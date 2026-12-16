@@ -57,6 +57,8 @@ choose a single ID and return only the requested JSON.
 existing values outside scope. Validate recipients, IDs, field values and dates before each update.
 Compare completed updates with the requested state and resolve gaps. Never repeat a successful write.
 {% endif %}"""
+FACTS = """Concise means no filler, not fewer facts. Put the exact values, dates, IDs, counts and comparison
+values you found into the files rather than only averages or summaries, and state what the sources do not show."""
 # Settings of every study reported before the model-card runs (hk1, hk2).
 FROZEN = dict(card=False, keep=False, limit=4096, retry=False)
 ARMS = {
@@ -71,6 +73,8 @@ ARMS = {
     "deliberatecard": dict(keep=False),
     "deliberatekeep": {},
     "deliberatehigh": dict(effort="high"),
+    "bare": dict(guard=False, draft=0),
+    "facts": dict(extra=FACTS),
 }
 # Arms that use the first study's tools: a plain Workspace and the find-based web prompt.
 LEGACY = {"basic", "checkpoint", "upstream", "upstreamlow"}
