@@ -75,6 +75,8 @@ ARMS = {
     "deliberatehigh": dict(effort="high"),
     "bare": dict(guard=False, draft=0),
     "facts": dict(extra=FACTS),
+    "high": dict(effort="high"),
+    "long": dict(limit=32768),
 }
 # Arms that use the first study's tools: a plain Workspace and the find-based web prompt.
 LEGACY = {"basic", "checkpoint", "upstream", "upstreamlow", "upstreamkeep"}
