@@ -6,13 +6,14 @@ import sys
 from functools import partial
 from pathlib import Path
 
-from minikwe.agent import Router, solve
+from minikwe.agent import VARIANTS, Router, solve
 
 
 def run(suite: str, policy: str, index: int, folder: Path) -> None:
     folder.mkdir(parents=True, exist_ok=True)
     trace = Path("/tmp/trajectory.json")
     router = Router()
+    tools = next((policy.removesuffix(v) for v in VARIANTS if policy.endswith(v)), policy)
     if policy in ("upstream", "upstreamlow"):
         from minikwe.upstream import solve as shell_solve
 
@@ -24,7 +25,7 @@ def run(suite: str, policy: str, index: int, folder: Path) -> None:
         if suite == "automation":
             from minikwe.automation import run
 
-            result = run(index, solver, policy=policy)
+            result = run(index, solver, policy=tools)
         elif suite == "replay":
             from minikwe.web import replay
 
@@ -35,7 +36,7 @@ def run(suite: str, policy: str, index: int, folder: Path) -> None:
                 episodes.append(json.loads(trace.read_bytes()))
                 return answer
 
-            result = replay(index, decide, policy=policy)
+            result = replay(index, decide, policy=tools)
             combined = episodes[0]
             statuses = [e["info"]["exit_status"] for e in episodes]
             combined["info"]["exit_status"] = next((s for s in statuses if s != "Submitted"), "Submitted")
@@ -50,12 +51,12 @@ def run(suite: str, policy: str, index: int, folder: Path) -> None:
         elif suite == "web":
             from minikwe.web import run
 
-            result = run(index, solver, policy=policy)
+            result = run(index, solver, policy=tools)
         elif suite == "office":
             from minikwe.jobbench import run
 
             os.environ["KWE_ARTIFACTS"] = str(folder / "files")
-            result = run(index, solver, router.judge, policy=policy)
+            result = run(index, solver, router.judge, policy=tools)
         else:
             raise ValueError(suite)
     finally:
