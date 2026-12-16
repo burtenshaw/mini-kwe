@@ -1,0 +1,2334 @@
+[
+  {
+    "task_id": "2cd6dc29-a1ae-4b9b-bd6b-d14e1005da2d",
+    "score": 0.25,
+    "passed": false,
+    "details": {
+      "website": "theweathernetwork",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 1,
+    "status": "Submitted",
+    "steps": 8,
+    "repeats": 0,
+    "cost": 0.00119604,
+    "tokens": 19209,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 19064,
+    "generated_tokens": 145,
+    "seconds": 5.94
+  },
+  {
+    "task_id": "e60febbe-af4c-4d2c-8cc4-39041485654d",
+    "score": 0.375,
+    "passed": false,
+    "details": {
+      "website": "apartments",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 10,
+    "status": "Submitted",
+    "steps": 12,
+    "repeats": 0,
+    "cost": 0.0019626,
+    "tokens": 42154,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 41854,
+    "generated_tokens": 300,
+    "seconds": 9.78
+  },
+  {
+    "task_id": "b32fcef3-1ca4-4334-9417-bc76995b8ca1",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "osu.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 11,
+    "status": "Submitted",
+    "steps": 11,
+    "repeats": 0,
+    "cost": 0.001656984,
+    "tokens": 30564,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 30278,
+    "generated_tokens": 286,
+    "seconds": 8.14
+  },
+  {
+    "task_id": "40d890b9-06ac-4e45-86bb-e7744aabdd64",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "glassdoor",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "glassdoor",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "glassdoor",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "glassdoor",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "glassdoor",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 12,
+    "status": "Submitted",
+    "steps": 4,
+    "repeats": 0,
+    "cost": 0.00055704,
+    "tokens": 8899,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 8822,
+    "generated_tokens": 77,
+    "seconds": 2.66
+  },
+  {
+    "task_id": "9ff58139-43f0-445d-9e69-dd96170ac72f",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "osu.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "LimitsExceeded",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 2,
+    "status": "LimitsExceeded",
+    "steps": 11,
+    "repeats": 1,
+    "cost": 0.001147032,
+    "tokens": 30365,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 9
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 29988,
+    "generated_tokens": 377,
+    "seconds": 10.25
+  },
+  {
+    "task_id": "869c6676-4263-4e5c-8b4c-f0f4037d36b9",
+    "score": 0.4,
+    "passed": false,
+    "details": {
+      "website": "apartments",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 20,
+    "status": "Submitted",
+    "steps": 12,
+    "repeats": 0,
+    "cost": 0.00200148,
+    "tokens": 42542,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 7
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 42190,
+    "generated_tokens": 352,
+    "seconds": 9.06
+  },
+  {
+    "task_id": "445462dc-e35d-420c-8eeb-718d39fac0ff",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "theweathernetwork",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 21,
+    "status": "Submitted",
+    "steps": 3,
+    "repeats": 0,
+    "cost": 0.00044454,
+    "tokens": 7174,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7127,
+    "generated_tokens": 47,
+    "seconds": 1.92
+  },
+  {
+    "task_id": "83e54729-fd0c-40fa-bab3-3005aa83188c",
+    "score": 0.3333333333333333,
+    "passed": false,
+    "details": {
+      "website": "ca.gov",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "ca.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "ca.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "ca.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 22,
+    "status": "Submitted",
+    "steps": 8,
+    "repeats": 1,
+    "cost": 0.001162044,
+    "tokens": 20820,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 20235,
+    "generated_tokens": 585,
+    "seconds": 9.73
+  },
+  {
+    "task_id": "d6ecc3ea-07f4-4399-8551-cc0add3780d5",
+    "score": 1,
+    "passed": true,
+    "details": {
+      "website": "twitter",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "twitter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "twitter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "twitter",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "twitter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 30,
+    "status": "Submitted",
+    "steps": 4,
+    "repeats": 0,
+    "cost": 0.0005739,
+    "tokens": 9230,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 9163,
+    "generated_tokens": 67,
+    "seconds": 2.19
+  },
+  {
+    "task_id": "e3abe9e7-3c19-43ab-99e5-ef22e79678d4",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "osu.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "LimitsExceeded",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 31,
+    "status": "LimitsExceeded",
+    "steps": 9,
+    "repeats": 0,
+    "cost": 0.001009248,
+    "tokens": 23976,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 8
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 23656,
+    "generated_tokens": 320,
+    "seconds": 7.63
+  },
+  {
+    "task_id": "e5414fb8-9216-409a-bb69-1ccb3cb81224",
+    "score": 0.2,
+    "passed": false,
+    "details": {
+      "website": "umich.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 32,
+    "status": "Submitted",
+    "steps": 5,
+    "repeats": 0,
+    "cost": 0.0008139600000000001,
+    "tokens": 12336,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 12090,
+    "generated_tokens": 246,
+    "seconds": 6.89
+  },
+  {
+    "task_id": "7480540d-0519-440b-b22e-fa7badf55822",
+    "score": 1,
+    "passed": true,
+    "details": {
+      "website": "weather",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 40,
+    "status": "Submitted",
+    "steps": 3,
+    "repeats": 0,
+    "cost": 0.00076956,
+    "tokens": 12556,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 12502,
+    "generated_tokens": 54,
+    "seconds": 3.68
+  },
+  {
+    "task_id": "b6908293-685b-4a8a-8c72-521c6b85dbcf",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "apartments",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 41,
+    "status": "Submitted",
+    "steps": 7,
+    "repeats": 0,
+    "cost": 0.0013638,
+    "tokens": 21250,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 20954,
+    "generated_tokens": 296,
+    "seconds": 4.83
+  },
+  {
+    "task_id": "c4dc5da3-adf2-4a11-b143-561cd9cdb844",
+    "score": 0.8,
+    "passed": false,
+    "details": {
+      "website": "umich.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "SELECT",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 42,
+    "status": "Submitted",
+    "steps": 5,
+    "repeats": 0,
+    "cost": 0.00069048,
+    "tokens": 11083,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 10998,
+    "generated_tokens": 85,
+    "seconds": 4.35
+  },
+  {
+    "task_id": "2cd6dc29-a1ae-4b9b-bd6b-d14e1005da2d",
+    "score": 0.375,
+    "passed": false,
+    "details": {
+      "website": "theweathernetwork",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 1,
+    "status": "Submitted",
+    "steps": 11,
+    "repeats": 1,
+    "cost": 0.001943352,
+    "tokens": 28863,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 27720,
+    "generated_tokens": 1143,
+    "seconds": 16.14
+  },
+  {
+    "task_id": "e60febbe-af4c-4d2c-8cc4-39041485654d",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "apartments",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 10,
+    "status": "Submitted",
+    "steps": 12,
+    "repeats": 0,
+    "cost": 0.003037992,
+    "tokens": 46557,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 45304,
+    "generated_tokens": 1253,
+    "seconds": 18.13
+  },
+  {
+    "task_id": "b32fcef3-1ca4-4334-9417-bc76995b8ca1",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "osu.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 11,
+    "status": "Submitted",
+    "steps": 8,
+    "repeats": 0,
+    "cost": 0.00144192,
+    "tokens": 21732,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 21272,
+    "generated_tokens": 460,
+    "seconds": 8.8
+  },
+  {
+    "task_id": "40d890b9-06ac-4e45-86bb-e7744aabdd64",
+    "score": 0.75,
+    "passed": false,
+    "details": {
+      "website": "glassdoor",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "glassdoor",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "glassdoor",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "glassdoor",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "glassdoor",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 12,
+    "status": "Submitted",
+    "steps": 4,
+    "repeats": 0,
+    "cost": 0.0006084,
+    "tokens": 9305,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 9138,
+    "generated_tokens": 167,
+    "seconds": 5.08
+  },
+  {
+    "task_id": "9ff58139-43f0-445d-9e69-dd96170ac72f",
+    "score": 0.3333333333333333,
+    "passed": false,
+    "details": {
+      "website": "osu.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 2,
+    "status": "Submitted",
+    "steps": 8,
+    "repeats": 1,
+    "cost": 0.001213344,
+    "tokens": 21655,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 21066,
+    "generated_tokens": 589,
+    "seconds": 9.51
+  },
+  {
+    "task_id": "869c6676-4263-4e5c-8b4c-f0f4037d36b9",
+    "score": 0.2,
+    "passed": false,
+    "details": {
+      "website": "apartments",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 20,
+    "status": "Submitted",
+    "steps": 6,
+    "repeats": 0,
+    "cost": 0.001055172,
+    "tokens": 18210,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 17897,
+    "generated_tokens": 313,
+    "seconds": 7.48
+  },
+  {
+    "task_id": "445462dc-e35d-420c-8eeb-718d39fac0ff",
+    "score": 0.3333333333333333,
+    "passed": false,
+    "details": {
+      "website": "theweathernetwork",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 21,
+    "status": "Submitted",
+    "steps": 5,
+    "repeats": 0,
+    "cost": 0.00092016,
+    "tokens": 13201,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 12774,
+    "generated_tokens": 427,
+    "seconds": 6.81
+  },
+  {
+    "task_id": "83e54729-fd0c-40fa-bab3-3005aa83188c",
+    "score": 0.3333333333333333,
+    "passed": false,
+    "details": {
+      "website": "ca.gov",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "ca.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "ca.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "ca.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 22,
+    "status": "Submitted",
+    "steps": 4,
+    "repeats": 0,
+    "cost": 0.000592392,
+    "tokens": 10247,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 9884,
+    "generated_tokens": 363,
+    "seconds": 4.81
+  },
+  {
+    "task_id": "d6ecc3ea-07f4-4399-8551-cc0add3780d5",
+    "score": 0.75,
+    "passed": false,
+    "details": {
+      "website": "twitter",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "twitter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "twitter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": false,
+          "value": false,
+          "available": true,
+          "website": "twitter",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "twitter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 30,
+    "status": "Submitted",
+    "steps": 4,
+    "repeats": 0,
+    "cost": 0.00067062,
+    "tokens": 9762,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 9479,
+    "generated_tokens": 283,
+    "seconds": 5.5
+  },
+  {
+    "task_id": "e3abe9e7-3c19-43ab-99e5-ef22e79678d4",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "osu.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "osu.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 31,
+    "status": "Submitted",
+    "steps": 4,
+    "repeats": 0,
+    "cost": 0.000624012,
+    "tokens": 11329,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 11077,
+    "generated_tokens": 252,
+    "seconds": 4.28
+  },
+  {
+    "task_id": "e5414fb8-9216-409a-bb69-1ccb3cb81224",
+    "score": 0.2,
+    "passed": false,
+    "details": {
+      "website": "umich.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 32,
+    "status": "Submitted",
+    "steps": 12,
+    "repeats": 5,
+    "cost": 0.0016845,
+    "tokens": 34304,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 13
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 33361,
+    "generated_tokens": 943,
+    "seconds": 16.05
+  },
+  {
+    "task_id": "7480540d-0519-440b-b22e-fa7badf55822",
+    "score": 1,
+    "passed": true,
+    "details": {
+      "website": "weather",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 40,
+    "status": "Submitted",
+    "steps": 3,
+    "repeats": 0,
+    "cost": 0.0008053800000000001,
+    "tokens": 12853,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 12739,
+    "generated_tokens": 114,
+    "seconds": 4.38
+  },
+  {
+    "task_id": "b6908293-685b-4a8a-8c72-521c6b85dbcf",
+    "score": 0.8333333333333334,
+    "passed": false,
+    "details": {
+      "website": "apartments",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "apartments",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 41,
+    "status": "Submitted",
+    "steps": 7,
+    "repeats": 0,
+    "cost": 0.001215312,
+    "tokens": 20104,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {
+      "find": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 19636,
+    "generated_tokens": 468,
+    "seconds": 9.31
+  },
+  {
+    "task_id": "c4dc5da3-adf2-4a11-b143-561cd9cdb844",
+    "score": 0.8,
+    "passed": false,
+    "details": {
+      "website": "umich.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "SELECT",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 42,
+    "status": "Submitted",
+    "steps": 5,
+    "repeats": 0,
+    "cost": 0.0007599,
+    "tokens": 11605,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replayA",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 11393,
+    "generated_tokens": 212,
+    "seconds": 4.82
+  }
+]

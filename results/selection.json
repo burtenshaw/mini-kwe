@@ -1,0 +1,95 @@
+{
+  "automation": {
+    "metrics": {
+      "basic": {
+        "pass": 0.5,
+        "score": 0.8223905723905724,
+        "usd": 0.00993694
+      },
+      "verify": {
+        "pass": 0.5,
+        "score": 0.8428927203065134,
+        "usd": 0.01037767
+      },
+      "focus": {
+        "pass": 0.3333333333333333,
+        "score": 0.8052229672200937,
+        "usd": 0.009544618
+      },
+      "checkpoint": {
+        "pass": 0.3333333333333333,
+        "score": 0.8305480593036815,
+        "usd": 0.01107458
+      },
+      "deliver": {
+        "pass": 0.3333333333333333,
+        "score": 0.7952967960464212,
+        "usd": 0.01102274
+      }
+    },
+    "challenger": "verify",
+    "incumbent": "verify"
+  },
+  "office": {
+    "metrics": {
+      "basic": {
+        "pass": 0,
+        "score": 0.474825,
+        "usd": 0.015441936
+      },
+      "verify": {
+        "pass": 0,
+        "score": 0.35362499999999997,
+        "usd": 0.018593871
+      },
+      "focus": {
+        "pass": 0,
+        "score": 0.1903,
+        "usd": 0.014440137
+      },
+      "checkpoint": {
+        "pass": 0,
+        "score": 0.604175,
+        "usd": 0.013053909
+      },
+      "deliver": {
+        "pass": 0,
+        "score": 0.5684750000000001,
+        "usd": 0.008630898
+      }
+    },
+    "challenger": "checkpoint",
+    "incumbent": "checkpoint"
+  },
+  "web": {
+    "metrics": {
+      "basic": {
+        "pass": 0.4166666666666667,
+        "score": 0.4166666666666667,
+        "usd": 0.00027008
+      },
+      "verify": {
+        "pass": 0.4166666666666667,
+        "score": 0.4166666666666667,
+        "usd": 0.000330163
+      },
+      "focus": {
+        "pass": 0.4166666666666667,
+        "score": 0.4166666666666667,
+        "usd": 0.000365809
+      },
+      "checkpoint": {
+        "pass": 0.4166666666666667,
+        "score": 0.4166666666666667,
+        "usd": 0.00024532
+      },
+      "deliver": {
+        "pass": 0.3333333333333333,
+        "score": 0.3333333333333333,
+        "usd": 0.00018487
+      }
+    },
+    "challenger": "checkpoint",
+    "incumbent": "checkpoint"
+  }
+}

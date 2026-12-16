@@ -1,0 +1,80 @@
+[
+  {
+    "task_id": "sales.zoom_stakeholder_mapping",
+    "score": 0.8333333333333334,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "sales",
+      "example_id": 0,
+      "contract_sha256": "11e08c19dbc646cd815202bbbd6346efe25c7ab5fac104d75bbf9cd1cfa505a8",
+      "scored": 18,
+      "excluded": 34,
+      "failed": [
+        "salesforce_field_contains",
+        "salesforce_note_labelled_value",
+        "salesforce_field_not_contains"
+      ]
+    },
+    "suite": "automation",
+    "policy": "basic",
+    "index": 0,
+    "status": "Submitted",
+    "steps": 25,
+    "repeats": 0,
+    "cost": 0.016412508,
+    "tokens": 731484,
+    "revision": "0dcb1b8bff56ecd08d37c7e877392a413f9939a9a2a1bf3dccc42c64e1d8aeb2",
+    "batch": "pilot",
+    "tools": {
+      "api_search": 20,
+      "api_fetch": 28
+    },
+    "truncations": 0,
+    "errors": 2,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 727203,
+    "generated_tokens": 4281,
+    "seconds": 42.63
+  },
+  {
+    "task_id": "sales.zoom_stakeholder_mapping",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "sales",
+      "example_id": 0,
+      "contract_sha256": "11e08c19dbc646cd815202bbbd6346efe25c7ab5fac104d75bbf9cd1cfa505a8",
+      "scored": 17,
+      "excluded": 35,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "verify",
+    "index": 0,
+    "status": "Submitted",
+    "steps": 19,
+    "repeats": 0,
+    "cost": 0.015250356,
+    "tokens": 512439,
+    "revision": "0dcb1b8bff56ecd08d37c7e877392a413f9939a9a2a1bf3dccc42c64e1d8aeb2",
+    "batch": "pilot",
+    "tools": {
+      "api_search": 16,
+      "api_fetch": 26
+    },
+    "truncations": 1,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 508059,
+    "generated_tokens": 4380,
+    "seconds": 49.2
+  }
+]

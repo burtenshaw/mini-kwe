@@ -1,0 +1,198 @@
+[
+  {
+    "task_id": "8cfb8d75-8076-4f0a-a7e0-4f0c5a94aaae",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "weather",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "basic",
+    "index": 0,
+    "status": "Submitted",
+    "steps": 6,
+    "repeats": 0,
+    "cost": 0.00146862,
+    "tokens": 23932,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replaypilot",
+    "tools": {},
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 23823,
+    "generated_tokens": 109,
+    "seconds": 4.75
+  },
+  {
+    "task_id": "8cfb8d75-8076-4f0a-a7e0-4f0c5a94aaae",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "weather",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "checkpoint",
+    "index": 0,
+    "status": "Submitted",
+    "steps": 12,
+    "repeats": 0,
+    "cost": 0.002860284,
+    "tokens": 51586,
+    "revision": "f08ee9d144a01b1fc6903a0328365d2848b5486e5f322e647334b454c7218918",
+    "batch": "replaypilot",
+    "tools": {
+      "find": 10
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 50399,
+    "generated_tokens": 1187,
+    "seconds": 30.11
+  }
+]

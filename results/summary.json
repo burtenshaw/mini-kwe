@@ -1,0 +1,709 @@
+{
+  "automation": {
+    "challenger": "verify",
+    "basic": {
+      "tasks": 24,
+      "pass_count": 4,
+      "score": 0.653142583269295,
+      "steps": 24.041666666666668,
+      "repeats": 84,
+      "errors": 37,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 21,
+        "LimitsExceeded": 3
+      },
+      "cost": 0.340553592,
+      "tokens": 17678912,
+      "model_seconds": 1703.57,
+      "failed_assertions": {
+        "calendly_event_cancelled": 1,
+        "gmail_message_sent_to_with_body_contains": 42,
+        "slack_labelled_value": 20,
+        "slack_message_exists": 9,
+        "twitter_tweet_posted": 3,
+        "twitter_tweet_not_posted": 2,
+        "gmail_message_not_sent_to_with_body_contains": 2,
+        "gmail_labelled_value": 31,
+        "gmail_no_labelled_value": 2,
+        "docusign_envelope_has_signer": 1,
+        "docusign_envelope_signed_by": 1,
+        "docusign_envelope_not_sent_to": 2,
+        "docusign_envelope_count": 1,
+        "confluence_action_exists": 1,
+        "confluence_page_labelled_value": 1,
+        "zendesk_comment_labelled_value": 3,
+        "zendesk_ticket_not_has_tag": 2,
+        "zendesk_comment_no_labelled_value": 2,
+        "google_sheets_row_not_exists": 16,
+        "google_sheets_row_count": 1,
+        "google_sheets_row_exists": 8,
+        "slack_message_not_in_channel": 1,
+        "zendesk_ticket_has_tag": 1,
+        "zendesk_ticket_exists": 2,
+        "xero_bill_not_exists": 2,
+        "any_of": 2,
+        "hubspot_contact_exists": 1,
+        "hubspot_contact_has_property": 2,
+        "hubspot_contact_not_exists": 3,
+        "hubspot_contact_count": 1,
+        "asana_action_not_exists": 1,
+        "gmail_message_not_sent_with_body": 1,
+        "hubspot_ticket_exists_with_subject": 1,
+        "hubspot_ticket_count": 1,
+        "quickbooks_vendor_exists": 1,
+        "quickbooks_vendor_not_exists": 1,
+        "salesforce_field_equals": 1,
+        "docusign_envelope_voided": 1,
+        "gmail_email_sent_count": 1,
+        "trello_action_not_exists": 3,
+        "gmail_message_not_sent_to": 9,
+        "google_calendar_event_exists": 1,
+        "google_calendar_event_not_exists": 2,
+        "google_calendar_event_count": 1,
+        "google_sheets_cell_equals": 7,
+        "gmail_message_sent_to": 7,
+        "google_sheets_cell_not_equals": 1,
+        "trello_action_exists": 2,
+        "gmail_email_not_sent_to": 2,
+        "slack_message_not_exists": 1,
+        "trello_action_count": 2
+      },
+      "domains": {
+        "finance": 0.8008658008658008,
+        "hr": 0.6739130434782609,
+        "marketing": 0.615641124871001,
+        "operations": 0.5209443573667711,
+        "sales": 0.5574324324324325,
+        "support": 0.7500587406015038
+      }
+    },
+    "candidate": {
+      "tasks": 24,
+      "pass_count": 5,
+      "score": 0.6568690886188007,
+      "steps": 24.875,
+      "repeats": 911,
+      "errors": 31,
+      "length_stops": 0,
+      "truncated_tools": 1,
+      "statuses": {
+        "Submitted": 22,
+        "LimitsExceeded": 2
+      },
+      "cost": 0.378779016,
+      "tokens": 18750427,
+      "model_seconds": 2055.19,
+      "failed_assertions": {
+        "slack_message_in_channel": 1,
+        "slack_labelled_value": 18,
+        "gmail_message_sent_to_with_body_contains": 46,
+        "gmail_email_sent_count": 2,
+        "twitter_tweet_posted": 1,
+        "gmail_labelled_value": 47,
+        "confluence_action_exists": 1,
+        "confluence_page_labelled_value": 1,
+        "zendesk_comment_labelled_value": 2,
+        "zendesk_ticket_not_has_tag": 3,
+        "zendesk_comment_no_labelled_value": 3,
+        "google_sheets_row_exists": 7,
+        "any_of": 1,
+        "google_sheets_row_not_exists": 14,
+        "slack_message_exists": 16,
+        "gmail_sent_to_one_line_body": 1,
+        "hubspot_contact_exists": 3,
+        "hubspot_contact_has_property": 6,
+        "hubspot_contact_count": 1,
+        "hubspot_ticket_exists_with_subject": 5,
+        "gmail_message_not_sent_to": 7,
+        "quickbooks_vendor_not_exists": 1,
+        "trello_card_in_list": 3,
+        "trello_card_not_in_list": 3,
+        "gmail_sent_to_no_line_claims": 1,
+        "gmail_message_sent_to": 9,
+        "gmail_labelled_items": 1,
+        "google_calendar_event_not_exists": 2,
+        "google_calendar_event_count": 1,
+        "google_sheets_cell_equals": 7,
+        "google_sheets_cell_not_equals": 1,
+        "trello_action_exists": 2,
+        "trello_action_not_exists": 2,
+        "gmail_email_not_sent_to": 2,
+        "trello_action_count": 2
+      },
+      "domains": {
+        "finance": 0.6736111111111112,
+        "hr": 0.6516563146997929,
+        "marketing": 0.6087018736566676,
+        "operations": 0.5071428571428571,
+        "sales": 0.6666666666666666,
+        "support": 0.8334357084357085
+      }
+    },
+    "paired": {
+      "delta": 0.0037265053495056377,
+      "interval": [
+        -0.14569624325598823,
+        0.15275412826844761
+      ],
+      "wins": 13,
+      "ties": 2,
+      "losses": 9
+    },
+    "strict": {
+      "delta": 0.041666666666666664,
+      "interval": [
+        -0.125,
+        0.20833333333333334
+      ],
+      "wins": 3,
+      "ties": 19,
+      "losses": 2
+    }
+  },
+  "office": {
+    "challenger": "checkpoint",
+    "basic": {
+      "tasks": 27,
+      "pass_count": 2,
+      "score": 0.2743259259259259,
+      "steps": 26.88888888888889,
+      "repeats": 129,
+      "errors": 43,
+      "length_stops": 0,
+      "truncated_tools": 11,
+      "statuses": {
+        "Submitted": 10,
+        "LimitsExceeded": 17
+      },
+      "cost": 0.526276776,
+      "tokens": 25610144,
+      "model_seconds": 2794.32,
+      "files": 22,
+      "empty": 17,
+      "reopened": 3,
+      "judge_calls": 58,
+      "shortened": 0,
+      "blocks": 303,
+      "blocks_passed": 107,
+      "criteria": 1094,
+      "criteria_passed": 416
+    },
+    "candidate": {
+      "tasks": 27,
+      "pass_count": 4,
+      "score": 0.5870703703703704,
+      "steps": 15,
+      "repeats": 23,
+      "errors": 16,
+      "length_stops": 6,
+      "truncated_tools": 4,
+      "statuses": {
+        "Submitted": 24,
+        "Truncated": 3
+      },
+      "cost": 0.332761296,
+      "tokens": 8563249,
+      "model_seconds": 3422.2599999999998,
+      "files": 52,
+      "empty": 3,
+      "reopened": 12,
+      "judge_calls": 110,
+      "shortened": 0,
+      "blocks": 303,
+      "blocks_passed": 188,
+      "criteria": 1094,
+      "criteria_passed": 831
+    },
+    "paired": {
+      "delta": 0.31274444444444444,
+      "interval": [
+        0.1893,
+        0.4447259259259259
+      ],
+      "wins": 18,
+      "ties": 6,
+      "losses": 3
+    },
+    "strict": {
+      "delta": 0.07407407407407407,
+      "interval": [
+        0.0,
+        0.18518518518518517
+      ],
+      "wins": 2,
+      "ties": 25,
+      "losses": 0
+    }
+  },
+  "web": {
+    "challenger": "checkpoint",
+    "basic": {
+      "tasks": 100,
+      "pass_count": 22,
+      "score": 0.22,
+      "steps": 3.21,
+      "repeats": 55,
+      "errors": 0,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 98,
+        "LimitsExceeded": 2
+      },
+      "cost": 0.043002912,
+      "tokens": 1075958,
+      "model_seconds": 386.64,
+      "decisions": 100,
+      "sites": 44,
+      "step_statuses": {},
+      "element": 36,
+      "operation": 66,
+      "available": 96,
+      "rendered": 96,
+      "correct": 22,
+      "by_op": {
+        "CLICK": [
+          11,
+          65
+        ],
+        "TYPE": [
+          11,
+          35
+        ]
+      }
+    },
+    "candidate": {
+      "tasks": 100,
+      "pass_count": 24,
+      "score": 0.24,
+      "steps": 1.96,
+      "repeats": 0,
+      "errors": 0,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 100
+      },
+      "cost": 0.035862552,
+      "tokens": 673632,
+      "model_seconds": 386.06,
+      "decisions": 100,
+      "sites": 44,
+      "step_statuses": {},
+      "element": 42,
+      "operation": 74,
+      "available": 96,
+      "rendered": 96,
+      "correct": 24,
+      "by_op": {
+        "CLICK": [
+          11,
+          65
+        ],
+        "TYPE": [
+          13,
+          35
+        ]
+      }
+    },
+    "paired": {
+      "delta": 0.02,
+      "interval": [
+        -0.05,
+        0.1
+      ],
+      "wins": 8,
+      "ties": 86,
+      "losses": 6
+    },
+    "strict": {
+      "delta": 0.02,
+      "interval": [
+        -0.05,
+        0.1
+      ],
+      "wins": 8,
+      "ties": 86,
+      "losses": 6
+    }
+  },
+  "replay": {
+    "challenger": "checkpoint",
+    "basic": {
+      "tasks": 50,
+      "pass_count": 3,
+      "score": 0.4613168630886022,
+      "steps": 10.14,
+      "repeats": 28,
+      "errors": 0,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 44,
+        "LimitsExceeded": 6
+      },
+      "cost": 0.085835544,
+      "tokens": 1548125,
+      "model_seconds": 536.33,
+      "decisions": 310,
+      "sites": 31,
+      "step_statuses": {
+        "Submitted": 303,
+        "LimitsExceeded": 7
+      },
+      "element": 144,
+      "operation": 274,
+      "available": 304,
+      "rendered": 304,
+      "correct": 136,
+      "by_op": {
+        "CLICK": [
+          102,
+          257
+        ],
+        "SELECT": [
+          5,
+          6
+        ],
+        "TYPE": [
+          29,
+          47
+        ]
+      }
+    },
+    "candidate": {
+      "tasks": 50,
+      "pass_count": 4,
+      "score": 0.5619067261241174,
+      "steps": 12.36,
+      "repeats": 126,
+      "errors": 0,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 44,
+        "LimitsExceeded": 6
+      },
+      "cost": 0.120780984,
+      "tokens": 2029166,
+      "model_seconds": 1028.24,
+      "decisions": 310,
+      "sites": 31,
+      "step_statuses": {
+        "Submitted": 298,
+        "LimitsExceeded": 12
+      },
+      "element": 189,
+      "operation": 266,
+      "available": 304,
+      "rendered": 304,
+      "correct": 173,
+      "by_op": {
+        "CLICK": [
+          141,
+          257
+        ],
+        "SELECT": [
+          5,
+          6
+        ],
+        "TYPE": [
+          27,
+          47
+        ]
+      }
+    },
+    "paired": {
+      "delta": 0.1005898630355152,
+      "interval": [
+        0.03454865424430641,
+        0.16694163083293517
+      ],
+      "wins": 26,
+      "ties": 17,
+      "losses": 7
+    },
+    "strict": {
+      "delta": 0.02,
+      "interval": [
+        -0.06,
+        0.1
+      ],
+      "wins": 3,
+      "ties": 45,
+      "losses": 2
+    }
+  },
+  "accounting": {
+    "evaluation": {
+      "cost": 1.863852672,
+      "tokens": 75929613,
+      "steps": 3947,
+      "judge_calls": 168,
+      "trials": 402
+    },
+    "development": {
+      "cost": 0.609137196,
+      "tokens": 23650322,
+      "steps": 988,
+      "judge_calls": 42,
+      "trials": 110
+    }
+  },
+  "public_including_dev": {
+    "basic": {
+      "tasks": 30,
+      "pass_count": 7,
+      "score": 0.6869921810935505,
+      "steps": 22.7,
+      "repeats": 84,
+      "errors": 39,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 27,
+        "LimitsExceeded": 3
+      },
+      "cost": 0.400175232,
+      "tokens": 19675029,
+      "model_seconds": 1999.57,
+      "failed_assertions": {
+        "salesforce_field_contains": 1,
+        "salesforce_note_labelled_value": 1,
+        "salesforce_field_not_contains": 1,
+        "freshdesk_ticket_not_exists": 3,
+        "helpscout_conversation_not_has_reply": 3,
+        "slack_labelled_value": 25,
+        "gmail_labelled_value": 34,
+        "gmail_message_sent_to_with_body_contains": 46,
+        "gmail_message_not_sent_to_with_body_contains": 5,
+        "slack_message_exists": 10,
+        "gmail_message_not_sent_to": 11,
+        "google_sheets_row_exists": 10,
+        "google_sheets_row_not_exists": 17,
+        "xero_bill_not_exists": 2,
+        "any_of": 2,
+        "hubspot_contact_exists": 1,
+        "hubspot_contact_has_property": 2,
+        "hubspot_contact_not_exists": 3,
+        "hubspot_contact_count": 1,
+        "asana_action_not_exists": 1,
+        "gmail_message_not_sent_with_body": 1,
+        "hubspot_ticket_exists_with_subject": 1,
+        "hubspot_ticket_count": 1,
+        "quickbooks_vendor_exists": 1,
+        "quickbooks_vendor_not_exists": 1,
+        "salesforce_field_equals": 1,
+        "docusign_envelope_voided": 1,
+        "gmail_email_sent_count": 1,
+        "trello_action_not_exists": 3,
+        "google_calendar_event_exists": 1,
+        "google_calendar_event_not_exists": 2,
+        "google_calendar_event_count": 1,
+        "google_sheets_cell_equals": 7,
+        "gmail_message_sent_to": 7,
+        "google_sheets_cell_not_equals": 1,
+        "trello_action_exists": 2,
+        "gmail_email_not_sent_to": 2,
+        "slack_message_not_exists": 1,
+        "trello_action_count": 2,
+        "gmail_no_labelled_value": 2,
+        "calendly_event_cancelled": 1,
+        "twitter_tweet_posted": 3,
+        "twitter_tweet_not_posted": 2,
+        "docusign_envelope_has_signer": 1,
+        "docusign_envelope_signed_by": 1,
+        "docusign_envelope_not_sent_to": 2,
+        "docusign_envelope_count": 1,
+        "confluence_action_exists": 1,
+        "confluence_page_labelled_value": 1,
+        "zendesk_comment_labelled_value": 3,
+        "zendesk_ticket_not_has_tag": 2,
+        "zendesk_comment_no_labelled_value": 2,
+        "google_sheets_row_count": 1,
+        "slack_message_not_in_channel": 1,
+        "zendesk_ticket_has_tag": 1,
+        "zendesk_ticket_exists": 2
+      },
+      "domains": {
+        "finance": 0.8406926406926407,
+        "hr": 0.6482213438735178,
+        "marketing": 0.6925128998968008,
+        "operations": 0.6167554858934169,
+        "sales": 0.6126126126126126,
+        "support": 0.7111581035923141
+      }
+    },
+    "verify": {
+      "tasks": 30,
+      "pass_count": 8,
+      "score": 0.6940738149563432,
+      "steps": 23.366666666666667,
+      "repeats": 914,
+      "errors": 33,
+      "length_stops": 0,
+      "truncated_tools": 2,
+      "statuses": {
+        "Submitted": 28,
+        "LimitsExceeded": 2
+      },
+      "cost": 0.441045036,
+      "tokens": 20842523,
+      "model_seconds": 2381.27,
+      "failed_assertions": {
+        "gmail_labelled_value": 53,
+        "gmail_message_not_sent_to_with_body_contains": 4,
+        "freshdesk_ticket_not_exists": 2,
+        "helpscout_conversation_not_has_reply": 2,
+        "slack_labelled_value": 24,
+        "gmail_message_sent_to_with_body_contains": 50,
+        "slack_message_exists": 17,
+        "gmail_message_not_sent_to": 8,
+        "google_sheets_row_exists": 8,
+        "any_of": 1,
+        "google_sheets_row_not_exists": 14,
+        "gmail_email_sent_count": 2,
+        "gmail_sent_to_one_line_body": 1,
+        "hubspot_contact_exists": 3,
+        "hubspot_contact_has_property": 6,
+        "hubspot_contact_count": 1,
+        "hubspot_ticket_exists_with_subject": 5,
+        "quickbooks_vendor_not_exists": 1,
+        "trello_card_in_list": 3,
+        "trello_card_not_in_list": 3,
+        "gmail_sent_to_no_line_claims": 1,
+        "gmail_message_sent_to": 9,
+        "gmail_labelled_items": 1,
+        "google_calendar_event_not_exists": 2,
+        "google_calendar_event_count": 1,
+        "google_sheets_cell_equals": 7,
+        "google_sheets_cell_not_equals": 1,
+        "trello_action_exists": 2,
+        "trello_action_not_exists": 2,
+        "gmail_email_not_sent_to": 2,
+        "trello_action_count": 2,
+        "slack_message_in_channel": 1,
+        "twitter_tweet_posted": 1,
+        "confluence_action_exists": 1,
+        "confluence_page_labelled_value": 1,
+        "zendesk_comment_labelled_value": 2,
+        "zendesk_ticket_not_has_tag": 3,
+        "zendesk_comment_no_labelled_value": 3
+      },
+      "domains": {
+        "finance": 0.7388888888888889,
+        "hr": 0.6454629827943171,
+        "marketing": 0.6702948322586674,
+        "operations": 0.6057142857142858,
+        "sales": 0.7333333333333333,
+        "support": 0.7707485667485667
+      }
+    },
+    "bounded": {
+      "tasks": 30,
+      "pass_count": 8,
+      "score": 0.6582783739438159,
+      "steps": 24.366666666666667,
+      "repeats": 34,
+      "errors": 32,
+      "length_stops": 0,
+      "truncated_tools": 1,
+      "statuses": {
+        "Submitted": 29,
+        "LimitsExceeded": 1
+      },
+      "cost": 0.473709264,
+      "tokens": 21912749,
+      "model_seconds": 1922.01,
+      "failed_assertions": {
+        "salesforce_field_contains": 1,
+        "salesforce_field_not_contains": 1,
+        "salesforce_note_exists_for_record": 1,
+        "salesforce_note_labelled_value": 1,
+        "freshdesk_ticket_not_exists": 3,
+        "helpscout_conversation_not_has_reply": 3,
+        "slack_labelled_value": 24,
+        "gmail_labelled_value": 39,
+        "calendly_event_cancelled": 1,
+        "gmail_message_sent_to_with_body_contains": 44,
+        "slack_message_exists": 18,
+        "twitter_tweet_posted": 1,
+        "zendesk_comment_labelled_value": 3,
+        "zendesk_ticket_not_has_tag": 1,
+        "zendesk_comment_no_labelled_value": 1,
+        "google_sheets_row_not_exists": 9,
+        "google_sheets_row_count": 2,
+        "google_sheets_row_exists": 6,
+        "slack_no_labelled_value": 1,
+        "zendesk_ticket_exists": 1,
+        "gmail_no_labelled_value": 2,
+        "xero_bill_exists": 1,
+        "any_of": 2,
+        "hubspot_contact_exists": 6,
+        "hubspot_contact_has_property": 12,
+        "hubspot_contact_not_exists": 3,
+        "hubspot_contact_count": 1,
+        "hubspot_ticket_exists_with_subject": 4,
+        "gmail_message_not_sent_to": 9,
+        "reamaze_conversation_has_tag": 1,
+        "hubspot_ticket_count": 1,
+        "quickbooks_vendor_exists": 2,
+        "gmail_message_sent_to": 9,
+        "quickbooks_vendor_not_exists": 2,
+        "gmail_labelled_items": 3,
+        "gmail_no_labelled_items": 1,
+        "salesforce_field_equals": 1,
+        "docusign_envelope_not_sent": 1,
+        "docusign_envelope_count": 1,
+        "gmail_email_sent_count": 1,
+        "trello_card_in_list": 3,
+        "trello_card_not_in_list": 2,
+        "gmail_sent_to_no_line_claims": 1,
+        "google_calendar_event_exists": 1,
+        "google_calendar_event_not_exists": 2,
+        "google_calendar_event_count": 1,
+        "google_sheets_cell_equals": 7,
+        "google_sheets_cell_not_equals": 1,
+        "trello_action_exists": 2,
+        "trello_action_not_exists": 2,
+        "gmail_email_not_sent_to": 2,
+        "slack_message_not_exists": 1,
+        "trello_action_count": 2
+      },
+      "domains": {
+        "finance": 0.6074853801169591,
+        "hr": 0.7533581780538302,
+        "marketing": 0.6919797041623668,
+        "operations": 0.5992610837438423,
+        "sales": 0.5814242814242814,
+        "support": 0.7161616161616162
+      },
+      "blocked": 14,
+      "max_executed": 93
+    }
+  },
+  "diagnostic_vs_verify": {
+    "paired": {
+      "delta": -0.035795441012527206,
+      "interval": [
+        -0.12979654476411254,
+        0.0547752899359022
+      ],
+      "wins": 9,
+      "ties": 7,
+      "losses": 14
+    },
+    "strict": {
+      "delta": 0,
+      "interval": [
+        -0.16666666666666666,
+        0.16666666666666666
+      ],
+      "wins": 4,
+      "ties": 22,
+      "losses": 4
+    }
+  }
+}
