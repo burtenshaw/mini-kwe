@@ -83,7 +83,7 @@ class Page:
         context = describe(parent) if parent is not None else ""
         return f"{str(dict(node.attrib))[:600]}\nParent {context}\n" + self.show(keys[max(0, pos - 5) : pos + 6])
 
-    def prompt(self, task: str, website: str, history: list[str], *, wide: bool = False, learned: str = "") -> str:
+    def prompt(self, task: str, website: str, history: list[str], *, learned: str = "") -> str:
         if learned:
             from minikwe.ranking import rank
 
@@ -91,15 +91,12 @@ class Page:
         else:
             ranked = self.rank(task, preview=True)
         chosen = set(ranked[:75] + list(self.nodes)[:30])
-        visible = self.show([key for key in self.nodes if wide or key in chosen])[:42000]
+        visible = self.show([key for key in self.nodes if key in chosen])[:42000]
         hint = "Likely controls by label and form type (may include later steps)"
         if learned:
             hint = (
                 "Likely next interactions ranked using prior human demonstrations. Favor the earliest applicable choice"
             )
-        if learned == "scout":
-            shortlist = set(ranked[:35])
-            visible = self.show([key for key in self.nodes if key in shortlist])
         return f"""Predict a person's next physical interaction on {website}. No action will be executed.
 Goal: {task}
 Completed actions, oldest first:

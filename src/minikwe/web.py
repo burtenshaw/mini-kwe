@@ -9,6 +9,7 @@ from statistics import mean
 from lxml import html
 
 from minikwe.agent import tool
+from minikwe.config import LEGACY
 from minikwe.navigation import Page
 
 
@@ -57,16 +58,10 @@ def run(index: int, solve, *, policy: str = "") -> dict:
 
 
 def predict(row: dict, solve, history: list[str] | None = None, *, policy: str = "") -> dict:
-    if policy in ("navigator", "atlas", "guide", "scout"):
+    if policy not in LEGACY:
         ids = {str(c["backend_node_id"]) for key in ("pos_candidates", "neg_candidates") for c in row[key]}
         page = Page(row["cleaned_html"], ids)
-        prompt = page.prompt(
-            row["confirmed_task"],
-            row["website"],
-            history or [],
-            wide=policy == "atlas",
-            learned=policy if policy in ("guide", "scout") else "",
-        )
+        prompt = page.prompt(row["confirmed_task"], row["website"], history or [], learned="guide")
         result = grade(row, solve(prompt, page.tools, page.execute))
         result["details"]["rendered"] = any(str(c["backend_node_id"]) in page.nodes for c in row["pos_candidates"])
         return result

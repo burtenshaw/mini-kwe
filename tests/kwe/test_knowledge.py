@@ -3,7 +3,8 @@ from pathlib import Path
 
 import pytest
 
-from minikwe.agent import POLICIES, Router, ScopedTools, ToolModel
+from minikwe.agent import ScopedTools
+from minikwe.config import ARMS
 from minikwe.office import Workspace
 from minikwe.web import candidates, grade
 
@@ -36,15 +37,13 @@ def test_deliverables(tmp_path: Path):
 
 def test_scoped_repeats_and_delivery(tmp_path: Path):
     ws = Workspace(tmp_path, tmp_path / "out")
-    tools = ScopedTools(ws.tools, ws.execute, True)
+    tools = ScopedTools(ws.tools, ws.execute, guard=True)
     assert "Unknown" in tools.execute({"name": "shell", "arguments": "{}"})
     assert "Invalid" in tools.execute({"name": "read", "arguments": "{"})
     arg = {"name": "query", "arguments": '{"sql":"select 1"}'}
     assert "No tabular" in tools.execute(arg)
     assert "Already" in tools.execute(arg)
-    model = ToolModel(Router(), ws.tools, 4096, "deliver")
-    assert [t["function"]["name"] for t in model.delivery_tools([{"role": "assistant"}] * 12)] == ["write"]
-    assert set(POLICIES) >= {"deliver", "basic", "verify"}
+    assert set(ARMS) >= {"adaptive", "publisher", "guide", "deliberate", "basic", "checkpoint"}
 
 
 @pytest.mark.parametrize(
@@ -74,38 +73,3 @@ def test_saved_page_is_inert(tmp_path: Path):
     result = ws.execute("read", {"name": "page.html", "offset": 0})
     assert "Evidence" in result and "https://example.org/ref" in result and "42" in result
     assert "hidden" not in result
-
-
-def test_tool_budget_and_invalidation(tmp_path: Path):
-    from minikwe.agent import BudgetedTools
-
-    ws = Workspace(tmp_path, tmp_path / "out")
-    tools = BudgetedTools(ws.tools, ws.execute, 5)
-    read = dict(name="inventory", arguments="{}")
-    write = dict(name="write", arguments=json.dumps({"name": "note.md", "content": "final"}))
-    assert "note.md" not in tools.execute(read)
-    assert "Duplicate" in tools.execute(read)
-    assert "Saved" in tools.execute(write)
-    assert "note.md" in tools.execute(read)
-    assert "Duplicate" in tools.execute(write)
-    assert "exhausted" in tools.execute(read)
-    assert tools.blocked == 3 and tools.remaining == 0
-
-
-def test_recovery_discards_partial_writes_and_stops_expanding(tmp_path: Path):
-    from minikwe.agent import KnowledgeAgent
-
-    ws = Workspace(tmp_path, tmp_path / "out")
-    model = ToolModel(Router(), ws.tools, 4096, "recover")
-    agent = KnowledgeAgent(
-        model, ScopedTools(ws.tools, ws.execute), system_template="test", instance_template="{{ task }}"
-    )
-    cut = {"content": "partial", "extra": {"usage": {"finish": "length"}}}
-    assert agent.execute_actions(cut)[0]["role"] == "user" and model.limit == 8192
-    partial = {
-        "id": "t",
-        "function": {"name": "write", "arguments": json.dumps({"name": "draft.txt", "content": "part"})},
-    }
-    assert "Nothing executed" in agent.execute_actions(dict(cut, tool_calls=[partial]))[0]["content"]
-    assert ws.artifacts() == {}
-    assert agent.execute_actions(cut)[0]["extra"]["exit_status"] == "Truncated" and model.limit == 8192

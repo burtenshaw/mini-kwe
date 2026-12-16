@@ -17,6 +17,7 @@ from openpyxl.utils import get_column_letter
 from pypdf import PdfReader
 
 from minikwe.agent import tool
+from minikwe.config import LEGACY
 
 
 def extract(path: Path) -> str:
@@ -246,8 +247,6 @@ class Workspace:
 
 
 def workspace_for(policy: str, inputs: Path, outputs: Path) -> Workspace:
-    if policy in ("analyst", "editor", "publisher", "proof"):
-        from minikwe.analyst import Analyst
+    from minikwe.analyst import Analyst
 
-        return Analyst(inputs, outputs)
-    return Workspace(inputs, outputs)
+    return (Workspace if policy in LEGACY else Analyst)(inputs, outputs)

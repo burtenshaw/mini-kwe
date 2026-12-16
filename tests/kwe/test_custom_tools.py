@@ -5,7 +5,7 @@ from pathlib import Path
 
 from openpyxl import load_workbook
 
-from minikwe.agent import Router, ToolModel
+from minikwe.agent import ToolModel
 from minikwe.analyst import Analyst
 from minikwe.navigation import Page
 from minikwe.office import Workspace, workspace_for
@@ -17,12 +17,12 @@ def test_searchable_snapshot_order_context_and_rank():
     source += "".join(f'<a backend_node_id="{i}">Article {i}</a>' for i in range(2, 200))
     source += '<input backend_node_id="200" placeholder="Origin"/><a backend_node_id="999">Hidden</a></main>'
     page = Page(source, {str(i) for i in range(1, 201)})
-    assert "200 input" in page.prompt("Set an origin", "example", [], wide=False)
+    assert "200 input" in page.prompt("Set an origin", "example", [])
     assert page.rank("Origin") == ["200"] and page.rank("open menu") == ["1"]
     assert page.execute("locate", {"query": "", "offset": 199}) == "200 matches\n200 input placeholder=Origin"
     assert "199 a Article 199" in page.execute("inspect", {"id": 200})
     assert "Unknown" in page.execute("inspect", {"id": "999"})
-    assert "Hidden" not in page.prompt("Set an origin", "example", ["click"], wide=True)
+    assert "Hidden" not in page.prompt("Set an origin", "example", ["click"])
 
 
 def test_large_sql_exports_and_constraints(tmp_path: Path):
@@ -82,14 +82,18 @@ def test_learned_order_is_invariant_to_candidate_ids():
     assert set(rank(a, task, [])) == set(a.nodes)
 
 
-def test_publisher_recovers_then_releases_research_tools(tmp_path: Path):
+def test_save_only_step_after_draft_turns_then_releases_research_tools(tmp_path: Path, scripted):
     ws = Analyst(tmp_path, tmp_path / "out")
-    model = ToolModel(Router(), ws.tools, 4096, "publisher")
+    router = scripted([({"role": "assistant", "content": "x"}, "stop")] * 2)
+    router.effort = "low"
+    model = ToolModel(router, ws.tools, 4096, draft=14)
     messages = [{"role": "assistant", "content": ""} for _ in range(14)]
-    assert {t["function"]["name"] for t in model.publishing_tools(messages)} == {"append", "write", "export"}
-    assert model.router.effort == "none" and messages[-1]["role"] == "user"
+    model.query(messages)
+    assert {t["function"]["name"] for t in router.sent[-1]["tools"]} == {"append", "write", "export"}
+    assert router.sent[-1]["reasoning_effort"] == "none" and router.sent[-1]["messages"][-1]["role"] == "user"
     messages.append({"role": "tool", "content": ws.execute("write", {"name": "draft.md", "content": "Draft"})})
-    assert model.publishing_tools(messages) == ws.tools and model.router.effort == "low"
+    model.query(messages)
+    assert router.sent[-1]["tools"] == ws.tools and router.sent[-1]["reasoning_effort"] == "low"
 
 
 def test_unreadable_office_package_does_not_hide_valid_files(tmp_path: Path):

@@ -56,22 +56,12 @@ def run(
     inputs: Path,
     destination: Path,
     bucket: str = typer.Option(..., envvar="BUCKET"),
-    policy: str = "publisher",
+    policy: str = "adaptive",
 ) -> None:
     """Send a task and a flat folder of reference files to a prepared private HF bucket."""
-    if policy not in (
-        "basic",
-        "verify",
-        "focus",
-        "checkpoint",
-        "deliver",
-        "bounded",
-        "recover",
-        "analyst",
-        "editor",
-        "publisher",
-        "proof",
-    ):
+    from minikwe.config import ARMS
+
+    if policy not in ARMS:
         raise typer.BadParameter("Unknown policy")
     if destination.exists() or inputs.is_symlink() or not inputs.is_dir():
         raise typer.BadParameter("Supply an input directory and a new output directory")
