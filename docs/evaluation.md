@@ -3,7 +3,9 @@
 The [tool study](tool-study.md) covers the current office default, learned
 web index, workflow settings and instructions for running the new comparison.
 See the [results and trace analysis](../results/tools.md) for what changed.
-The original policy and upstream comparisons are documented below.
+The original policy and upstream comparisons are documented below. They ran
+before the [model-settings change](../results/harness.md), and their commands
+need the code at commit 9724ae2.
 
 ## Reproduce the setup
 

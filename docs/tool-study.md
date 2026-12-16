@@ -15,8 +15,9 @@ returned files. The archive and task remain private to the bucket.
 mini-kwe "Reconcile the orders against the policy. Save a workbook and a short memo with citations." ./inputs ./output
 ```
 
-The office default is `publisher`. Add `--policy checkpoint` to use the previous
-version. Try `export` for reports that depend on many rows. The model can send
+The default arm is `adaptive`. It uses the publisher tools and safeguards with
+the model settings in the [harness report](../results/harness.md). Add
+`--policy publisher` for the settings used in this study. Try `export` for reports that depend on many rows. The model can send
 one read-only SQLite SELECT per worksheet or report section. CSV accepts one
 query. A narrative report inserts tab-separated results at matching
 `[[section]]` markers. An export can contain up to 10,000 data rows and
@@ -25,8 +26,7 @@ spreadsheet exports and refuses to overwrite inputs. The general-purpose
 write tool can still produce formulas. Inspect model-created files before use.
 
 The evaluation launcher resolves `recommended` before recording a manifest.
-It uses `publisher` for office work, `guide` for web predictions and replay,
-and `deliberate` for simulated workflow actions. These names are recorded
+It uses `adaptive` for every suite. These names are recorded
 explicitly so a later recommendation cannot change the run retrospectively.
 Workflow tools operate only on the benchmark simulator. Web tools inspect
 recorded pages.
@@ -46,8 +46,10 @@ python cloud/tool_report.py chart toolscomparison \
 
 ## Run a new generation
 
-These commands submit billed work. Use fresh prefixes and a fresh private
-bucket for a clean reproduction. The full sequence starts hundreds of jobs.
+These commands reproduce this study with the code at commit 9724ae2. The lean
+core retired most of its arms, so check out that commit or pass a trial's
+archived revision to `launch(..., revision=...)`. They submit billed work. Use
+fresh prefixes and a fresh private bucket for a clean reproduction. The full sequence starts hundreds of jobs.
 The launcher caps each batch at 40 outstanding trials, and batches for
 different policies can run concurrently. Use a smaller set for a plumbing test.
 

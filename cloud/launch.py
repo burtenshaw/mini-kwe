@@ -17,7 +17,7 @@ from minikwe.config import ARMS
 
 BUCKET = os.environ["BUCKET"]
 SUBMISSIONS = BoundedSemaphore(12)
-RECOMMENDED = {"web": "guide", "replay": "guide", "office": "publisher", "automation": "deliberate"}
+RECOMMENDED = {"web": "adaptive", "replay": "adaptive", "office": "adaptive", "automation": "adaptive"}
 COMMAND = """
 set -eu
 cd /tmp
