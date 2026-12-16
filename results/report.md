@@ -10,6 +10,9 @@ Both arms used its loop with the same new tools. Basic is a general instruction
 baseline. These comparisons measure policy changes within mini-kwe. They cannot
 tell us how much the new tools improved over the upstream software engineering agent.
 
+See the [separate mini-SWE-agent comparison](upstream.md) for a direct
+test of the original shell agent against the selected mini-kwe policies.
+
 ## Held-out results
 
 Each pair used the same task and code archive, with Qwen/Qwen4-35B-A3B through

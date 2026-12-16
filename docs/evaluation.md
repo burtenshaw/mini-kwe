@@ -27,8 +27,9 @@ load isolated dependency trees to keep AutomationBench and the office tools
 independent. Mount only trusted runtimes. Anyone who can replace them can change
 worker code. Keep the bucket private and control write access.
 
-The HF token is passed as a job secret. The agent gets a fixed tool list,
+The HF token is passed as a job secret. Mini-kwe gets a fixed tool list,
 no shell, no general network client and no access to the grading directory.
+The upstream comparison uses the isolated shell described below.
 JobBench tasks can include untrusted content. Do not treat model output,
 spreadsheet formulas or quoted links as verified. Review before downstream use.
 
@@ -188,3 +189,73 @@ To wait for and export these last two example batches, use
 `PYTHONPATH=cloud python -c 'from loop import wait; wait(["newbounds","newrecovery"])'`.
 The original [report script](../cloud/report.py) expects the original batch
 names in its configuration. Change them and the selection path for a fresh study.
+
+## Comparing against mini-SWE-agent
+
+The [upstream study](../results/upstream.md) compares complete agents. It uses
+the [stock agent at 04d809c](https://github.com/SWE-agent/mini-swe-agent/tree/04d809ceab9df28f9adaed044884180159172930).
+The earlier [policy study](../results/report.md) compares two prompts and
+execution policies within mini-kwe. Its `basic` arm already has the knowledge tools.
+
+Both agents receive the same benchmark task text. Upstream wraps it in
+[`mini.yaml`](../src/minisweagent/config/mini.yaml), including the workflow
+for fixing a software issue. It uses `DefaultAgent`, the original Bash tool,
+action parser, observation template, format-error handling and submission
+marker. The [adapter](../src/minikwe/upstream.py) connects it to the same HF
+model transport, limits and benchmark resources as mini-kwe.
+
+- For AutomationBench and Mind2Web, `bench FUNCTION_NAME 'JSON_OBJECT'`
+  forwards requests to the same simulated services or page search. The
+  wrapper includes function schemas. The model can script multiple calls in
+  a single Bash command. It can submit a web prediction in
+  `/outputs/answer.json` or after the usual submission marker.
+- For JobBench, the shell sees the original reference files under `/inputs`.
+  It can use Python, pandas, NumPy, DuckDB, openpyxl, pypdf, python-docx and
+  reportlab. It writes deliverables under `/outputs`. The same text extractor
+  and rubric judge grade the saved files for both agents, even at the turn cap.
+- Use only disposable Linux HF Jobs workers for this adapter. Each episode has
+  a separate filesystem root. The [child process](../cloud/swe_child.py)
+  drops privileges, clears inherited environment variables and restricts
+  system calls before executing Bash. The shell gets no bucket mount,
+  credentials, network access or grading code. The runner is experimental
+  and has no independent security audit.
+
+Use the same setup as above. If you have the three original runtime archives,
+build the additional shell packages with `bash cloud/build.sh shell`. A full
+new build includes them. Run `python cloud/test.py` before the campaign.
+The following commands launch two complete passes using fresh batch names
+and the same source archive. Each pass schedules 414 agent jobs including
+12 supplementary AutomationBench development trials. Each audit schedules
+54 additional jobs to regrade saved submissions in reverse rubric order.
+
+```bash
+python cloud/upstream_study.py run first
+revision=$(python -c 'import json,pathlib; print(json.loads(pathlib.Path("results/firstweb.jsonl").read_text().splitlines()[0])["revision"])')
+python cloud/upstream_study.py run second --revision "$revision"
+for batch in firstoffice secondoffice; do
+  python cloud/judge_audit.py launch "$batch"
+  python cloud/judge_audit.py collect "$batch"
+done
+python cloud/upstream_study.py report first --repeat second --audits
+```
+
+If a reversed-order judgment fails, inspect the failed job. For a malformed
+judge response, use `python cloud/judge_audit.py retry BATCH JOB_ID` and
+rerun `collect`. This preserves the failed job ID and refuses to replace a
+saved judgment.
+
+The published runs use `paired` and `repeat` as prefixes. The
+[trace audit](../cloud/head_to_head.py) checks the model, reasoning effort,
+agent class, budgets, token records and actual task text on both sides.
+Pairing additionally requires equal fixture metadata, task IDs and source
+hashes. The primary analysis averages the two trials per task for each
+agent, then resamples paired differences across distinct tasks. A second
+interval for Mind2Web resamples whole websites. Counts of passes, artifacts,
+tokens, costs and calls sum over both runs. The six development workflows
+appear only in the separate full-public diagnostic.
+
+Run `python cloud/head_to_head.py` against the published exports to verify
+the manifests, scores and confidence intervals without model calls. The raw
+trace checks require the original private bucket. The earlier sandbox
+diagnostic is reproducible there with
+`python cloud/upstream_study.py report paired --diagnostic`.
