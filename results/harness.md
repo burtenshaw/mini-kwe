@@ -144,6 +144,12 @@ the default, four in all, narrowed the facts lead to +1.5 points [−1.7, +5.0]
 at 16% more tokens per trial. It stays an optional arm and is not part of the
 default.
 
+Two further runs on the same 31 tasks tested a larger reasoning budget
+against two new runs of the default (71.8%). Effort `high` scored 72.1%, +0.3
+points [−3.7, +3.9], at 14% more cost per trial. A 32,768-token cap scored
+71.2%, −0.6 [−4.6, +3.4]. The remaining office failures do not come from a
+short reasoning budget, so the default keeps effort `low` and a 16k cap.
+
 ### Web replay
 
 Web replay asks for the next action on recorded Mind2Web pages, given the
