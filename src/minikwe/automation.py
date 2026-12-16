@@ -12,6 +12,8 @@ from automationbench.runner import AutomationBenchEnv
 from automationbench.tools.api import API_INTERFACE_VERSION
 from verifiers.types import AssistantMessage, State, ToolCall
 
+from minikwe.workflow import Catalog, Discussions, Roster, Workflow
+
 TASKS_PER_DOMAIN = 5
 N_TASKS = TASKS_PER_DOMAIN * len(PUBLIC_DOMAINS)
 Solver = Callable[[str, list[dict], Callable[[str, dict], str]], str]
@@ -46,9 +48,16 @@ def run(index: int, solve: Solver, *, policy: str = "") -> dict:
         return asyncio.run(env.env_response(messages, state))[0].content
 
     prompt = "\n\n".join(message["content"] for message in state["prompt"])
-    if policy in ("clerk", "ledger", "steward", "coordinator", "dispatch", "specialist"):
-        from minikwe.workflow import Workflow
-
+    if policy == "discuss":
+        discussions = Discussions(env._all_oai_tools, execute)
+        solve(prompt, discussions.tools, discussions.execute)
+    elif policy == "roster":
+        roster = Roster(env._all_oai_tools, execute)
+        solve(prompt, roster.tools, roster.execute)
+    elif policy in ("catalog", "runbook"):
+        catalog = Catalog(env._all_oai_tools, execute)
+        solve(prompt, catalog.tools, catalog.execute)
+    elif policy in ("clerk", "ledger", "steward", "coordinator", "dispatch", "specialist"):
         workflow = Workflow(
             env._all_oai_tools,
             execute,

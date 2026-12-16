@@ -8,7 +8,7 @@ from functools import cached_property
 from pathlib import Path
 
 from minikwe.agent import tool
-from minikwe.office import Workspace, extract
+from minikwe.office import Workspace, extract, quote
 
 EXPORT = tool(
     "export",
@@ -132,3 +132,78 @@ class Analyst(Workspace):
                 ]
             return json.dumps(listing)
         return super()._execute(action, args)
+
+
+class Reader(Analyst):
+    guidance = (
+        "No SQL tables are loaded. Use evidence, search and read for document data. "
+        "Saved files do not become tables. For query or export, use SELECT with verified values. "
+        "For example, replace the numbers in WITH data(x) AS (VALUES (3),(4)) SELECT SUM(x) FROM data."
+    )
+
+    def execute(self, action: str, args: dict) -> str:
+        result = super().execute(action, args)
+        if action == "inventory" and result.startswith("{"):
+            listing = json.loads(result)
+            if not listing["tables"]:
+                return json.dumps(dict(listing, sql_guidance=self.guidance))
+        if action in ("query", "export") and result.startswith("Tool error: no such table") and not self.tables:
+            return f"{result}. {self.guidance}"
+        return result
+
+
+class Auditor(Analyst):
+    tools = [
+        *Analyst.tools,
+        tool(
+            "revise",
+            "Replace one exact, unique passage in a saved .txt, .md, .csv or .docx. Include neighboring text if ambiguous.",
+            name="string",
+            old="string",
+            new="string",
+        ),
+    ]
+
+    def _execute(self, action: str, args: dict) -> str:
+        if action != "revise":
+            return super()._execute(action, args)
+        name, old, new = args["name"], args["old"], args["new"]
+        if not isinstance(old, str) or not old.strip() or not isinstance(new, str):
+            return "Supply a nonempty passage and a replacement string."
+        saved = {p.name: p for p in self.outputs.iterdir() if p.is_file() and not p.is_symlink()}
+        if name not in saved or saved[name].suffix.lower() not in (".txt", ".md", ".csv", ".docx"):
+            return "Choose a saved .txt, .md, .csv or .docx file."
+        path = saved[name]
+        text = extract(path) if path.suffix.lower() == ".docx" else path.read_bytes().decode("utf-8")
+        if old not in text or text.find(old) != text.rfind(old):
+            return "Passage absent or ambiguous. Read the file and copy one exact, unique passage."
+        return super()._execute("write", dict(name=name, content=text.replace(old, new, 1)))
+
+
+class Surveyor(Auditor):
+    @cached_property
+    def categories(self) -> dict:
+        results = {}
+        remaining = 4000
+        for name, table in self.tables.items():
+            if not 1 <= table["rows"] <= 50_000 or len(table["columns"]) > 64:
+                continue
+            results[name] = {}
+            for column in table["columns"]:
+                counts = self.select(f"SELECT {quote(column)}, COUNT(*) FROM {name} GROUP BY 1 LIMIT 9").fetchall()
+                if len(counts) <= 8 and all(len(str(v)) <= 60 for v, _ in counts):
+                    remaining -= len(json.dumps({column: counts}))
+                    if remaining < 0:
+                        return results
+                    results[name][column] = counts
+        return results
+
+    def _execute(self, action: str, args: dict) -> str:
+        response = super()._execute(action, args)
+        if action != "inventory":
+            return response
+        listing = json.loads(response)
+        for name, counts in self.categories.items():
+            if counts:
+                listing["tables"][name]["value_counts"] = counts
+        return json.dumps(listing)

@@ -52,6 +52,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+browser = ["playwright==1.56.0"]
 full = [
     "mini-kwe[dev]",
     "swe-rex>=1.4.0",
@@ -109,7 +110,7 @@ include = ["minisweagent*", "minikwe*"]
 
 [tool.setuptools.package-data]
 minisweagent = ["config/**/*"]
-minikwe = ["ranker.json"]
+minikwe = ["ranker.json", "observe.js"]
 
 [tool.ruff]
 # Exclude a variety of commonly ignored directories.

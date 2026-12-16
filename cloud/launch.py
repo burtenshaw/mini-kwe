@@ -15,7 +15,7 @@ import yaml
 
 BUCKET = os.environ["BUCKET"]
 SUBMISSIONS = BoundedSemaphore(12)
-RECOMMENDED = {"web": "guide", "replay": "guide", "office": "publisher", "automation": "deliberate"}
+RECOMMENDED = {"web": "guide", "replay": "guide", "office": "publisherkeep", "automation": "discusskeep"}
 COMMAND = """
 set -eu
 cd /tmp
@@ -37,14 +37,13 @@ def upload() -> str:
     content = io.BytesIO()
     with zipfile.ZipFile(content, "w", compression=zipfile.ZIP_DEFLATED) as z:
         z.writestr(zipfile.ZipInfo("cloud/plan.json"), Path("cloud/plan.json").read_bytes())
-        ranker = Path("src/minikwe/ranker.json")
-        if ranker.exists():
-            z.writestr(zipfile.ZipInfo(str(ranker)), ranker.read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
+        for asset in (Path("src/minikwe/ranker.json"), Path("src/minikwe/observe.js")):
+            z.writestr(zipfile.ZipInfo(str(asset)), asset.read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
         z.writestr(
             zipfile.ZipInfo("mini.json"),
             json.dumps(yaml.safe_load(Path("src/minisweagent/config/mini.yaml").read_text())),
         )
-        for directory in ["src/minikwe", "src/minisweagent", "tests/kwe", "tests/minikwe", "cloud"]:
+        for directory in ["src/minikwe", "src/minisweagent", "tests/kwe", "tests/minikwe", "tests/browser", "cloud"]:
             for path in sorted(Path(directory).rglob("*.py")):
                 z.writestr(zipfile.ZipInfo(str(path)), path.read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
     rev = hashlib.sha256(content.getvalue()).hexdigest()
@@ -52,9 +51,13 @@ def upload() -> str:
     return rev
 
 
-def launch(batch: str, suite: str, policies: str, indices: str, *, revision: str | None = None) -> None:
+def launch(
+    batch: str, suite: str, policies: str, indices: str, *, revision: str | None = None, office_split: str = "easy"
+) -> None:
     manifest = Path("results") / f"{batch}.jsonl"
     manifest.parent.mkdir(exist_ok=True)
+    if office_split not in {"easy", "main"} or (office_split != "easy" and suite != "office"):
+        raise ValueError("Invalid JobBench split")
     if suite not in RECOMMENDED:
         raise ValueError("Unknown suite")
     arms = [RECOMMENDED[suite] if p == "recommended" else p for p in policies.split(",")]
@@ -86,14 +89,17 @@ def launch(batch: str, suite: str, policies: str, indices: str, *, revision: str
                     str(index),
                     batch,
                 ],
-                env={"KWE_REV": rev},
+                env={"KWE_REV": rev, **({"KWE_JOBBENCH_SPLIT": office_split} if suite == "office" else {})},
                 secrets={"HF_TOKEN": hf.get_token()},
                 flavor="cpu-basic",
                 timeout="30m",
                 name=f"kwe-{batch}-{suite}-{policy}-{index}",
                 volumes=[hf.Volume(type="bucket", source=BUCKET, mount_path="/out", read_only=False)],
             )
-        return dict(batch=batch, suite=suite, policy=policy, index=index, job=job.id, revision=rev)
+        row = dict(batch=batch, suite=suite, policy=policy, index=index, job=job.id, revision=rev)
+        if suite == "office":
+            row["split"] = office_split
+        return row
 
     with manifest.open("x") as f, ThreadPoolExecutor(4) as pool:
         for start in range(0, len(jobs), 40):

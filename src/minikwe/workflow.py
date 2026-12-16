@@ -7,7 +7,7 @@ from collections import Counter
 from collections.abc import Callable
 from email.message import EmailMessage
 from email.policy import SMTP
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 from minikwe.agent import tool
 
@@ -33,6 +33,154 @@ RECALL = tool(
     term="string",
     offset="integer",
 )
+REVIEW = tool(
+    "review_roster",
+    "Read-only. Check proposed and excluded records for duplicates and missing evidence. "
+    "Returns literal mentions in prior GET replies. Use [] for an empty group. Mentions do not prove eligibility.",
+    include="array",
+    exclude="array",
+)
+for field in REVIEW["function"]["parameters"]["properties"].values():
+    field["items"] = {"type": "string"}
+DISCUSSION = tool(
+    "read_discussion",
+    "Read one listed channel (recent history and up to four reply threads) or mail thread "
+    "(threadId from a message listing). Empty id shows listed IDs still to inspect. Read-only.",
+    kind="string",
+    id="string",
+)
+DISCUSSION["function"]["parameters"]["properties"]["kind"]["enum"] = ["channel", "thread"]
+
+
+class Discussions:
+    """Derive read targets from successful native list calls. Preserve all native responses."""
+
+    def __init__(self, tools: list[dict], execute: Callable):
+        self.tools = [*tools, DISCUSSION]
+        self.call = execute
+        self.listed: dict[str, dict[str, str]] = {"channel": {}, "thread": {}}
+        self.opened: set[tuple[str, str]] = set()
+
+    def execute(self, name: str, args: dict) -> str:
+        if name == "read_discussion":
+            return self.read(args.get("kind"), args.get("id"))
+        reply = self.call(name, args)
+        if name == "api_fetch" and args.get("method") == "GET" and reply.startswith("{"):
+            self.observe(args, reply)
+        return reply
+
+    def observe(self, args: dict, reply: str) -> None:
+        url = str(args.get("url", "")).split("?")[0]
+        base, _, route = url.rpartition("/")
+        if route in ("conversations.list", "users.conversations", "messages", "threads"):
+            data = json.loads(reply)
+            for name, kind, key in (
+                ("channels", "channel", "id"),
+                ("messages", "thread", "threadId"),
+                ("threads", "thread", "id"),
+            ):
+                for item in data.get(name) or []:
+                    if isinstance(item, dict) and isinstance(item.get(key), str) and item[key] not in ("", ".", ".."):
+                        self.listed[kind][item[key]] = base
+        elif route == "conversations.history" and '"error"' not in reply:
+            if isinstance(args.get("params"), dict) and isinstance(args["params"].get("channel"), str):
+                self.opened.add(("channel", args["params"]["channel"]))
+        elif base.endswith("/threads") and '"error"' not in reply:
+            self.opened.add(("thread", unquote(route)))
+
+    def read(self, kind: str, key: str) -> str:
+        if kind not in ("channel", "thread") or not isinstance(key, str):
+            return "Use kind channel or thread and a string id."
+        if not key:
+            return json.dumps([k for k in self.listed[kind] if (kind, k) not in self.opened])
+        if key not in self.listed[kind]:
+            return "Choose an ID from a native channel, message or thread list."
+        base = self.listed[kind][key]
+
+        def get(path: str, **params) -> dict:
+            reply = self.call("api_fetch", dict(method="GET", url=f"{base}/{path}", params=params))
+            return json.loads(reply) if reply.startswith("{") else {"error": reply}
+
+        if kind == "thread":
+            data = get("threads/" + quote(key, safe=""))
+            roots = []
+        else:
+            data = get("conversations.history", channel=key, limit=40)
+            roots = [m["ts"] for m in data.get("messages", []) if m.get("reply_count") and m.get("ts")]
+        if "error" not in data:
+            self.opened.add((kind, key))
+        replies = [get("conversations.replies", channel=key, ts=ts, limit=20) for ts in roots[:4]]
+        return json.dumps(
+            dict(reads=1 + len(replies), remaining_roots=roots[4:], history=data, replies=replies),
+            separators=(",", ":"),
+            ensure_ascii=False,
+        )
+
+
+class Roster:
+    def __init__(self, tools: list[dict], execute: Callable):
+        self.tools = [*tools, REVIEW]
+        self.call = execute
+        self.reads: list[str] = []
+
+    def execute(self, name: str, args: dict) -> str:
+        if name == "review_roster":
+            return self.review(args.get("include"), args.get("exclude"))
+        response = self.call(name, args)
+        if name == "api_fetch" and args.get("method") == "GET" and '"error"' not in response:
+            self.reads.append(response)
+        return response
+
+    def review(self, include: list[str], exclude: list[str]) -> str:
+        if not all(
+            isinstance(group, list) and all(isinstance(k, str) and k.strip() for k in group)
+            for group in (include, exclude)
+        ) or not (include or exclude):
+            return "Supply two arrays of names or IDs, with at least one record."
+        records = Counter(k.strip().lower() for k in include + exclude)
+        evidence = {}
+        limit = max(1, min(4, 24 // len(records)))
+        for key in records:
+            term = re.compile(r"(?<!\w)" + re.escape(key) + r"(?!\w)", re.I)
+            mentions = [
+                text[max(0, hit.start() - 90) : hit.end() + 180] for text in self.reads if (hit := term.search(text))
+            ]
+            evidence[key] = dict(matching_reads=len(mentions), excerpts=list(dict.fromkeys(mentions))[-limit:])
+        return json.dumps(
+            dict(
+                included=len(include),
+                excluded=len(exclude),
+                repeated=[key for key, n in records.items() if n > 1],
+                unseen=[key for key, item in evidence.items() if not item["matching_reads"]],
+                evidence=evidence,
+            ),
+            ensure_ascii=False,
+        )
+
+
+class Catalog:
+    """Keep long endpoint schemas accessible without repeating them in every search."""
+
+    def __init__(self, tools: list[dict], execute: Callable):
+        self.tools = [*tools, tool("api_schema", "Show a complete api_search result by endpoint ID.", id="string")]
+        self.call = execute
+        self.endpoints: dict[str, dict] = {}
+
+    def execute(self, name: str, args: dict) -> str:
+        if name == "api_schema":
+            endpoint = self.endpoints.get(str(args.get("id", "")))
+            return json.dumps(endpoint) if endpoint else "Use an endpoint ID from api_search."
+        response = self.call(name, args)
+        if name != "api_search" or not response.startswith("{"):
+            return response
+        data = json.loads(response)
+        if not data.get("results"):
+            return response
+        self.endpoints.update((hit["id"], hit) for hit in data["results"])
+        data["results"][2:] = [
+            {k: hit[k] for k in ("id", "method", "url", "description")} for hit in data["results"][2:]
+        ]
+        return json.dumps(data, separators=(",", ":"), ensure_ascii=False)
 
 
 def mail(args: dict) -> dict:

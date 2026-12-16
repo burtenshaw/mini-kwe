@@ -10,6 +10,8 @@ from pathlib import Path
 import huggingface_hub as hf
 import typer
 
+from minikwe.office_round import OFFICE_PROMPTS
+
 app = typer.Typer(add_completion=False)
 WORKER = """
 set -eu
@@ -26,13 +28,14 @@ python -m minikwe.cli
 
 
 def work() -> None:
-    from minikwe.agent import Router, solve
+    from minikwe.agent import KEEP, Router, solve
     from minikwe.office import workspace_for
 
     root = Path("/out/work") / os.environ["RUN"]
     source = Path("inputs")
     source.mkdir(exist_ok=True)
-    workspace = workspace_for(os.environ["POLICY"], source, Path("outputs"))
+    policy = os.environ["POLICY"]
+    workspace = workspace_for(KEEP.get(policy, policy), source, Path("outputs"))
     trace = Path("trace.json")
     answer = solve(
         Path("task.txt").read_text(),
@@ -40,7 +43,7 @@ def work() -> None:
         workspace.execute,
         router=Router(),
         trace=trace,
-        policy=os.environ["POLICY"],
+        policy=policy,
         steps=32,
     )
     Path("answer.txt").write_text(answer)
@@ -56,7 +59,7 @@ def run(
     inputs: Path,
     destination: Path,
     bucket: str = typer.Option(..., envvar="BUCKET"),
-    policy: str = "publisher",
+    policy: str = "publisherkeep",
 ) -> None:
     """Send a task and a flat folder of reference files to a prepared private HF bucket."""
     if policy not in (
@@ -71,6 +74,8 @@ def run(
         "editor",
         "publisher",
         "proof",
+        *OFFICE_PROMPTS,
+        *(p + "keep" for p in ("publisher", "proof", *OFFICE_PROMPTS)),
     ):
         raise typer.BadParameter("Unknown policy")
     if destination.exists() or inputs.is_symlink() or not inputs.is_dir():

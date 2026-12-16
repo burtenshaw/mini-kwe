@@ -7,6 +7,7 @@ import json
 import sqlite3
 import time
 import zipfile
+from collections.abc import Iterator
 from functools import cached_property
 from pathlib import Path
 
@@ -110,14 +111,22 @@ class Workspace:
         if hasattr(self.db, "setlimit"):
             self.db.setlimit(sqlite3.SQLITE_LIMIT_LENGTH, 2_000_000)
 
+    def table_sources(self) -> Iterator[tuple[str, Iterator, dict]]:
+        for path in sorted(self.files.values()):
+            if path.suffix.lower() == ".csv":
+                yield path.name, csv.reader(io.StringIO(extract(path))), {}
+            elif path.suffix.lower() == ".xlsx":
+                for sheet in load_workbook(path, read_only=True, data_only=True):
+                    yield f"{path.name}/{sheet.title}", sheet.values, {}
+
     @cached_property
     def tables(self) -> dict:
         tables = {}
 
-        def add(source: str, rows) -> None:
+        for source, rows, metadata in self.table_sources():
             header = next(rows, [])
             if not header:
-                return
+                continue
             columns = []
             for i, cell in enumerate(header):
                 col = str(cell or f"col{i + 1}")
@@ -138,15 +147,11 @@ class Workspace:
                 ),
             )
             tables[name] = dict(
-                source=source, columns=columns, rows=self.db.execute(f"SELECT count(*) FROM {name}").fetchone()[0]
+                source=source,
+                columns=columns,
+                rows=self.db.execute(f"SELECT count(*) FROM {name}").fetchone()[0],
+                **metadata,
             )
-
-        for path in sorted(self.files.values()):
-            if path.suffix.lower() == ".csv":
-                add(path.name, csv.reader(io.StringIO(extract(path))))
-            elif path.suffix.lower() == ".xlsx":
-                for sheet in load_workbook(path, read_only=True, data_only=True):
-                    add(f"{path.name}/{sheet.title}", sheet.values)
         self.db.execute("PRAGMA query_only=ON")
         allowed = {sqlite3.SQLITE_READ, sqlite3.SQLITE_SELECT, sqlite3.SQLITE_FUNCTION, sqlite3.SQLITE_RECURSIVE}
         self.db.set_authorizer(
@@ -246,8 +251,20 @@ class Workspace:
 
 
 def workspace_for(policy: str, inputs: Path, outputs: Path) -> Workspace:
-    if policy in ("analyst", "editor", "publisher", "proof"):
-        from minikwe.analyst import Analyst
+    if policy == "tablesplus":
+        from minikwe.office_plus import TablesPlus
 
-        return Analyst(inputs, outputs)
+        return TablesPlus(inputs, outputs)
+    if policy == "tables":
+        from minikwe.office_tables import Tables
+
+        return Tables(inputs, outputs)
+    if policy in ("auditor", "surveyor", "scribe"):
+        from minikwe.analyst import Auditor, Surveyor
+
+        return (Auditor if policy == "auditor" else Surveyor)(inputs, outputs)
+    if policy in ("analyst", "editor", "publisher", "proof", "reader"):
+        from minikwe.analyst import Analyst, Reader
+
+        return (Reader if policy == "reader" else Analyst)(inputs, outputs)
     return Workspace(inputs, outputs)

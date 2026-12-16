@@ -11,6 +11,7 @@ from collections.abc import Callable
 from pathlib import Path
 from tempfile import TemporaryDirectory, TemporaryFile
 from types import SimpleNamespace
+from urllib.parse import unquote
 
 from minikwe.agent import Router, ScopedTools, ToolModel
 from minisweagent.agents.default import DefaultAgent
@@ -21,14 +22,15 @@ from minisweagent.models.utils.actions_toolcall import (
     parse_toolcall_actions,
 )
 
-BENCH = r"""#!/usr/local/bin/python3
-import fcntl, json, os, sys, time
+BENCH = r"""#!/usr/bin/env python3
+import fcntl, os, sys, time
 from pathlib import Path
+from urllib.parse import quote
 with open(__file__) as lock:
     fcntl.flock(lock, fcntl.LOCK_EX)
     token = os.urandom(16).hex()
-    request = dict(name=sys.argv[1], arguments=sys.argv[2] if len(sys.argv)>2 else "{}")
-    Path("/dev/request").write_text(json.dumps([token, request]) + "\n")
+    request = (token, quote(sys.argv[1]), quote(sys.argv[2] if len(sys.argv)>2 else "{}"))
+    Path("/dev/request").write_text("\t".join(request) + "\n")
     while True:
         reply = Path("/dev/response").read_text()
         if reply.startswith(token):
@@ -40,10 +42,12 @@ with open(__file__) as lock:
 
 class ShellModel(ToolModel):
     def __init__(self, router: Router, config: dict, policy: str = "upstream"):
-        super().__init__(router, [BASH_TOOL], 4096, policy)
+        super().__init__(router, [BASH_TOOL], 16384 if router.keep else 4096, policy)
         self.config = config
 
     def query(self, messages: list[dict]) -> dict:
+        # A shell format error adds feedback without retaining that assistant message.
+        del self.reasoning[sum(m["role"] == "assistant" for m in messages) :]
         msg = super().query(messages)
         calls = [
             SimpleNamespace(id=c["id"], function=SimpleNamespace(**c["function"])) for c in msg.get("tool_calls", [])
@@ -130,7 +134,11 @@ class Shell(LocalEnvironment):
                         raise ValueError("Oversized benchmark request")
                     while b"\n" in pending:
                         line, pending = pending.split(b"\n", 1)
-                        token, request = json.loads(line)
+                        parts = line.decode("ascii", errors="replace").split("\t")
+                        if len(parts) != 3 or len(parts[0]) != 32 or not all(c in "0123456789abcdef" for c in parts[0]):
+                            continue
+                        token, name, arguments = parts
+                        request = dict(name=unquote(name), arguments=unquote(arguments))
                         (dev / "reply").write_text(token + self.bridge.execute(request))
                         (dev / "reply").replace(dev / "response")
             output.seek(0)
@@ -154,6 +162,7 @@ def solve(
 ) -> str:
     config = json.loads(Path("/tmp/mini.json").read_bytes())
     router.effort = "none" if suite == "automation" and policy == "upstream" else "low"
+    router.card = router.keep = policy == "upstreamkeep"
     with TemporaryDirectory() as work:
         root = Path(work)
         env = Shell(root, ScopedTools([] if suite == "office" else tools, execute))

@@ -24,14 +24,17 @@ def candidates(row: dict) -> dict[str, str]:
     return elements
 
 
-def grade(row: dict, answer: str) -> dict:
+def prediction_from(answer: str) -> dict:
     match = re.search(r"\{.*\}", answer, re.S)
     try:
         prediction = json.loads(match[0]) if match else {}
     except json.JSONDecodeError:
         prediction = {}
-    if not isinstance(prediction, dict):
-        prediction = {}
+    return prediction if isinstance(prediction, dict) else {}
+
+
+def grade(row: dict, answer: str) -> dict:
+    prediction = prediction_from(answer)
     targets = {str(c["backend_node_id"]) for c in row["pos_candidates"]}
     hit = str(prediction.get("id")) in targets
     op = row["operation"]

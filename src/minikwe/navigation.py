@@ -83,7 +83,9 @@ class Page:
         context = describe(parent) if parent is not None else ""
         return f"{str(dict(node.attrib))[:600]}\nParent {context}\n" + self.show(keys[max(0, pos - 5) : pos + 6])
 
-    def prompt(self, task: str, website: str, history: list[str], *, wide: bool = False, learned: str = "") -> str:
+    def prompt(
+        self, task: str, website: str, history: list[str], *, wide: bool = False, learned: str = "", live: bool = False
+    ) -> str:
         if learned:
             from minikwe.ranking import rank
 
@@ -100,7 +102,8 @@ class Page:
         if learned == "scout":
             shortlist = set(ranked[:35])
             visible = self.show([key for key in self.nodes if key in shortlist])
-        return f"""Predict a person's next physical interaction on {website}. No action will be executed.
+        instruction = "This action will be executed in a sandbox." if live else "No action will be executed."
+        return f"""Predict a person's next physical interaction on {website}. {instruction}
 Goal: {task}
 Completed actions, oldest first:
 {chr(10).join(history) or "(none, start here)"}

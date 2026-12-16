@@ -6,14 +6,15 @@ import sys
 from functools import partial
 from pathlib import Path
 
-from minikwe.agent import Router, solve
+from minikwe.agent import KEEP, Router, solve
 
 
 def run(suite: str, policy: str, index: int, folder: Path) -> None:
     folder.mkdir(parents=True, exist_ok=True)
     trace = Path("/tmp/trajectory.json")
     router = Router()
-    if policy in ("upstream", "upstreamlow"):
+    tools_policy = KEEP.get(policy, policy)
+    if policy in ("upstream", "upstreamlow", "upstreamkeep"):
         from minikwe.upstream import solve as shell_solve
 
         implementation = partial(shell_solve, suite=suite, policy=policy)
@@ -24,7 +25,7 @@ def run(suite: str, policy: str, index: int, folder: Path) -> None:
         if suite == "automation":
             from minikwe.automation import run
 
-            result = run(index, solver, policy=policy)
+            result = run(index, solver, policy=tools_policy)
         elif suite == "replay":
             from minikwe.web import replay
 
@@ -55,7 +56,9 @@ def run(suite: str, policy: str, index: int, folder: Path) -> None:
             from minikwe.jobbench import run
 
             os.environ["KWE_ARTIFACTS"] = str(folder / "files")
-            result = run(index, solver, router.judge, policy=policy)
+            result = run(
+                index, solver, router.judge, split=os.getenv("KWE_JOBBENCH_SPLIT", "easy"), policy=tools_policy
+            )
         else:
             raise ValueError(suite)
     finally:

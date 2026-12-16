@@ -60,6 +60,12 @@ def _select(files: list[str], split: str, index: int) -> str:
     return tasks[index]
 
 
+def _prompt(folder: str) -> str:
+    return TASK.render(
+        instructions=_download(folder + "/task_folder/TASK_INSTRUCTIONS.txt").read_text(encoding="utf-8")
+    )
+
+
 def _stage(folder: str, inputs: Path) -> str:
     prefix = folder + "/task_folder/"
     inputs.mkdir()
@@ -69,7 +75,7 @@ def _stage(folder: str, inputs: Path) -> str:
             if name != Path(name).name or name in ("", ".", ".."):
                 raise ValueError("Invalid starter file path")
             shutil.copyfile(_download(path), inputs / name)
-    return TASK.render(instructions=_download(prefix + "TASK_INSTRUCTIONS.txt").read_text(encoding="utf-8"))
+    return _prompt(folder)
 
 
 def _evidence(artifacts: dict[str, str]) -> tuple[str, list[str]]:
