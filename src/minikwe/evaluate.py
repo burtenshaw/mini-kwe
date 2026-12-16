@@ -13,7 +13,13 @@ def run(suite: str, policy: str, index: int, folder: Path) -> None:
     folder.mkdir(parents=True, exist_ok=True)
     trace = Path("/tmp/trajectory.json")
     router = Router()
-    solver = partial(solve, policy=policy, router=router, trace=trace, steps=50 if suite == "automation" else 32)
+    if policy == "upstream":
+        from minikwe.upstream import solve as shell_solve
+
+        implementation = partial(shell_solve, suite=suite)
+    else:
+        implementation = partial(solve, policy=policy)
+    solver = partial(implementation, router=router, trace=trace, steps=50 if suite == "automation" else 32)
     try:
         if suite == "automation":
             from minikwe.automation import run

@@ -50,3 +50,46 @@ def test_paired_score_and_identity():
     for field in ("task_id", "revision"):
         with pytest.raises(ValueError):
             compare(rows[:-1] + [dict(rows[-1], **{field: "x"})], split, choice)
+
+    for policy in ("basic", "upstream"):
+        arms = [dict(r, policy=policy) if r["policy"] == "basic" else r for r in rows]
+        result = compare(arms, split, choice, baseline=policy)["web"]
+        assert result[policy]["score"] == 0 and result["strict"]["wins"] == 1
+        for broken in (
+            arms[1:],
+            arms + [arms[0]],
+            [dict(arms[0], details=dict(details, expected_op="TYPE")), *arms[1:]],
+        ):
+            with pytest.raises(ValueError):
+                compare(broken, split, choice, baseline=policy)
+    with pytest.raises(ValueError):
+        compare(rows, {"web": {"holdout": [7, 8], "dev": [8]}}, choice)
+
+    repeated = [
+        dict(r, replicate=run, score=int(run == 0 and r["score"]), passed=run == 0 and r["passed"])
+        for run in (1, 0)
+        for r in rows
+    ]
+    summary = compare(repeated, split, choice, repeats=2)["web"]
+    assert summary["candidate"]["tasks"] == 2 and summary["candidate"]["trials"] == 4
+    assert summary["candidate"]["runs"] == [dict(score=0.5, pass_count=1), dict(score=0, pass_count=0)]
+    assert summary["strict"] == dict(delta=0.25, interval=[0, 0.5], wins=1, ties=1, losses=0)
+    for broken in (
+        repeated[:-1],
+        [dict(repeated[0], replicate=0), *repeated[1:]],
+        [dict(r, task_id="wrong") if r["replicate"] and r["index"] == 7 else r for r in repeated],
+    ):
+        with pytest.raises(ValueError):
+            compare(broken, split, choice, repeats=2)
+
+
+def test_replay_rejects_misaligned_steps():
+    action = dict(website="example", available=True, rendered=True, expected_op="CLICK")
+    a = dict(website="example", actions=[action, dict(action, expected_op="TYPE")])
+    b = dict(website="example", actions=a["actions"][::-1])
+    rows = [
+        dict(suite="replay", task_id="example", index=2, policy=p, details=d, revision="test")
+        for p, d in (("upstream", a), ("checkpoint", b))
+    ]
+    with pytest.raises(ValueError, match="fixtures"):
+        compare(rows, {"replay": {"holdout": [2]}}, {"web": {"challenger": "checkpoint"}}, baseline="upstream")

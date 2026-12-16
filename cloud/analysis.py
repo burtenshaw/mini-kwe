@@ -76,39 +76,74 @@ def paired(a: list[dict], b: list[dict], key: str) -> dict:
     )
 
 
-def compare(rows: list[dict], plan: dict, selection: dict) -> dict:
+def fixture(suite: str, details: dict) -> tuple:
+    if suite == "automation":
+        return (details["contract_sha256"],)
+    if suite == "office":
+        return tuple(details[k] for k in ("revision", "split", "protocol", "max_score", "blocks", "criteria"))
+    if suite == "replay":
+        return (details["website"], *(fixture("web", action) for action in details["actions"]))
+    return tuple(details[k] for k in ("website", "available", "rendered", "expected_op"))
+
+
+def reduce_trials(rows: list[dict], repeats: int) -> tuple[dict, list[dict]]:
+    metrics = describe(rows)
+    if repeats == 1:
+        return metrics, rows
+    tasks = [rows[i : i + repeats] for i in range(0, len(rows), repeats)]
+    metrics.update(
+        tasks=len(tasks),
+        trials=len(rows),
+        pass_changed=sum(len({r["passed"] for r in task}) > 1 for task in tasks),
+        score_range=mean(max(r["score"] for r in task) - min(r["score"] for r in task) for task in tasks),
+        runs=[
+            dict(score=mean(r["score"] for r in run), pass_count=sum(r["passed"] for r in run))
+            for run in zip(*tasks, strict=True)
+        ],
+    )
+    return metrics, [{key: mean(r[key] for r in group) for key in ("score", "passed")} for group in tasks]
+
+
+def compare(rows: list[dict], plan: dict, selection: dict, *, baseline: str = "basic", repeats: int = 1) -> dict:
     result = {}
     seen = set()
     for suite, split in plan.items():
         choice = selection["web" if suite == "replay" else suite]["challenger"]
+        expected = [(i, n) for i in sorted(split["holdout"]) for n in range(repeats)]
+
+        def key(row: dict) -> tuple[int, int]:
+            return row["index"], row.get("replicate", 0)
 
         def cohort(policy: str) -> list:
-            trials = sorted(
-                [r for r in rows if r["suite"] == suite and r["policy"] == policy], key=lambda r: r["index"]
-            )
-            if [r["index"] for r in trials] != sorted(split["holdout"]):
+            trials = sorted([r for r in rows if r["suite"] == suite and r["policy"] == policy], key=key)
+            if list(map(key, trials)) != expected:
                 raise ValueError(f"Incomplete or duplicated {suite}/{policy}")
             return trials
 
-        a, b = cohort("basic"), cohort(choice)
-        ids = [r["task_id"] for r in a]
-        if ids != [r["task_id"] for r in b] or len(set(ids)) != len(ids) or set(ids) & seen:
-            raise ValueError("Non-paired or reused tasks")
+        if baseline == choice or set(split["holdout"]).intersection(split.get("dev", [])):
+            raise ValueError("Invalid baseline or overlapping folds")
+        a, b = cohort(baseline), cohort(choice)
+        ids = [r["task_id"] for r in a[::repeats]]
+        if len(set(ids)) != len(ids) or set(ids) & seen:
+            raise ValueError("Reused tasks")
         seen.update(ids)
-        if any(x["revision"] != y["revision"] for x, y in zip(a, b)):
-            raise ValueError("Mismatched paired source code")
-        if suite == "automation" and any(
-            x["details"]["contract_sha256"] != y["details"]["contract_sha256"] for x, y in zip(a, b)
-        ):
-            raise ValueError("Mismatched AutomationBench contracts")
-        result[suite] = dict(
-            challenger=choice,
-            basic=describe(a),
-            candidate=describe(b),
-            paired=paired(a, b, "score"),
-            strict=paired(a, b, "passed"),
-        )
-    if sum(s["basic"]["tasks"] * 2 for s in result.values()) != len(rows):
+        for i, pair in enumerate(zip(a, b, strict=True)):
+            reference = a[i - i % repeats]
+            for trial in pair:
+                if trial["task_id"] != reference["task_id"] or trial["revision"] != reference["revision"]:
+                    raise ValueError("Unmatched task or source revision")
+                if fixture(suite, trial["details"]) != fixture(suite, reference["details"]):
+                    raise ValueError(f"Mismatched {suite} fixtures")
+        a_stats, a_means = reduce_trials(a, repeats)
+        b_stats, b_means = reduce_trials(b, repeats)
+        result[suite] = {
+            "challenger": choice,
+            baseline: a_stats,
+            "candidate": b_stats,
+            "paired": paired(a_means, b_means, "score"),
+            "strict": paired(a_means, b_means, "passed"),
+        }
+    if sum(s[baseline]["tasks"] * 2 * repeats for s in result.values()) != len(rows):
         raise ValueError("Unexpected rows")
     return result
 

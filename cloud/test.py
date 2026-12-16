@@ -5,16 +5,18 @@ from launch import BUCKET, COMMAND, upload
 
 rev = upload()
 jobs = []
-for deps, test_dir in [("office", "tests/kwe"), ("automation", "tests/minikwe")]:
-    script = (
-        COMMAND.split("python -m minikwe.evaluate")[0]
-        + 'PYTHONPATH=/tmp/cloud:$PYTHONPATH python -m pytest -q --confcutdir="$2" "$2"'
-    )
+pytest = 'PYTHONPATH=/tmp/cloud:$PYTHONPATH python -m pytest -q --confcutdir="$2" "$2"'
+for name, args, check in [
+    ("office", ["office", "tests/kwe"], pytest),
+    ("automation", ["automation", "tests/minikwe"], pytest),
+    ("shell", ["office", "office", "upstream"], "python cloud/check_shell.py"),
+]:
+    script = COMMAND.split("python -m minikwe.evaluate")[0] + check
     job = hf.run_job(
         image="python:3.13-slim",
-        command=["bash", "-ec", script, "_", deps, test_dir],
-        env={"KWE_REV": rev},
-        name="kwe-tests-" + deps,
+        command=["bash", "-ec", script, "_", *args],
+        env={"KWE_REV": rev, "HF_TOKEN": "unavailable-to-shell"},
+        name="kwe-tests-" + name,
         flavor="cpu-basic",
         timeout="10m",
         volumes=[hf.Volume(type="bucket", source=BUCKET, mount_path="/out", read_only=True)],

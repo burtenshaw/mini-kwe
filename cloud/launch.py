@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import huggingface_hub as hf
+import yaml
 
 BUCKET = os.environ["BUCKET"]
 COMMAND = """
@@ -18,6 +19,10 @@ cd /tmp
 echo "$KWE_REV  /out/src/$KWE_REV.zip" | sha256sum -c -
 python -m zipfile -e "/out/src/$KWE_REV.zip" /tmp
 tar xzf "/out/$1.tgz"
+if [ "${3:-}" = upstream ] && [ "$1" != base ]; then
+    mkdir -p /tmp/extra
+    tar xzf /out/shell.tgz -C /tmp/extra
+fi
 export PYTHONPATH=/tmp/lib:/tmp/src MSWEA_SILENT_STARTUP=1
 python -m minikwe.evaluate "$2" "$3" "$4" "/out/$5/$2/$3/$4"
 """
@@ -27,6 +32,10 @@ def upload() -> str:
     content = io.BytesIO()
     with zipfile.ZipFile(content, "w", compression=zipfile.ZIP_DEFLATED) as z:
         z.writestr(zipfile.ZipInfo("cloud/plan.json"), Path("cloud/plan.json").read_bytes())
+        z.writestr(
+            zipfile.ZipInfo("mini.json"),
+            json.dumps(yaml.safe_load(Path("src/minisweagent/config/mini.yaml").read_text())),
+        )
         for directory in ["src/minikwe", "src/minisweagent", "tests/kwe", "tests/minikwe", "cloud"]:
             for path in sorted(Path(directory).rglob("*.py")):
                 z.writestr(zipfile.ZipInfo(str(path)), path.read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
@@ -35,7 +44,7 @@ def upload() -> str:
     return rev
 
 
-def launch(batch: str, suite: str, policies: str, indices: str) -> None:
+def launch(batch: str, suite: str, policies: str, indices: str, *, revision: str | None = None) -> None:
     manifest = Path("results") / f"{batch}.jsonl"
     manifest.parent.mkdir(exist_ok=True)
     jobs = [(p, int(i)) for i in indices.split(",") if i for p in policies.split(",")]
@@ -52,7 +61,7 @@ def launch(batch: str, suite: str, policies: str, indices: str) -> None:
         raise ValueError("Use a private bucket for benchmarks")
     if next(iter(hf.list_bucket_tree(BUCKET, prefix=batch + "/", recursive=True)), None) is not None:
         raise ValueError(f"Existing private results for {batch}. Choose a fresh batch ID.")
-    rev = upload()
+    rev = revision or upload()
 
     def submit(pair: tuple[str, int]) -> dict:
         policy, index = pair
