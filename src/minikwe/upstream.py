@@ -40,7 +40,7 @@ with open(__file__) as lock:
 
 class ShellModel(ToolModel):
     def __init__(self, router: Router, config: dict, policy: str = "upstream"):
-        super().__init__(router, [BASH_TOOL], 4096, policy)
+        super().__init__(router, [BASH_TOOL], 16384 if router.keep else 4096, policy)
         self.config = config
 
     def query(self, messages: list[dict]) -> dict:
@@ -154,6 +154,7 @@ def solve(
 ) -> str:
     config = json.loads(Path("/tmp/mini.json").read_bytes())
     router.effort = "none" if suite == "automation" and policy == "upstream" else "low"
+    router.card = router.keep = policy == "upstreamkeep"
     with TemporaryDirectory() as work:
         root = Path(work)
         env = Shell(root, ScopedTools([] if suite == "office" else tools, execute))

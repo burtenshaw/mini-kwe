@@ -13,7 +13,7 @@ def run(suite: str, policy: str, index: int, folder: Path) -> None:
     folder.mkdir(parents=True, exist_ok=True)
     trace = Path("/tmp/trajectory.json")
     router = Router()
-    if policy in ("upstream", "upstreamlow"):
+    if policy in ("upstream", "upstreamlow", "upstreamkeep"):
         from minikwe.upstream import solve as shell_solve
 
         implementation = partial(shell_solve, suite=suite, policy=policy)

@@ -77,4 +77,4 @@ ARMS = {
     "facts": dict(extra=FACTS),
 }
 # Arms that use the first study's tools: a plain Workspace and the find-based web prompt.
-LEGACY = {"basic", "checkpoint", "upstream", "upstreamlow"}
+LEGACY = {"basic", "checkpoint", "upstream", "upstreamlow", "upstreamkeep"}
