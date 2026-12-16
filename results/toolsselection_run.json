@@ -1,0 +1,29 @@
+{
+  "development": {
+    "automation": [
+      "d2automationverify",
+      "d2automationledger",
+      "d2automationsteward"
+    ],
+    "office": [
+      "d2officecheckpoint",
+      "d2officepublisher",
+      "d2officeproof"
+    ],
+    "web": [
+      "d2webcheckpoint",
+      "d2webnavigator",
+      "d2webguide",
+      "d2webscout"
+    ],
+    "replay": [
+      "d2replaycheckpoint",
+      "d2replaynavigator",
+      "d2replayguide",
+      "d2replayscout"
+    ]
+  },
+  "output": "toolsselection.json",
+  "job": "6b22e647ecc075d8acb61f25",
+  "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a"
+}

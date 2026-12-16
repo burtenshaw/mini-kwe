@@ -1,0 +1,16 @@
+{
+  "trials": 618,
+  "model_calls": 6900,
+  "send_email_episodes": 20,
+  "prompts_per_arm": 446,
+  "recall_episodes": 5,
+  "write_cells_episodes": 9,
+  "evidence_episodes": 22,
+  "draft_calls": 32,
+  "rescued_empty": 4,
+  "new_empty": 1,
+  "export_episodes": 5,
+  "saved_by_export": 7,
+  "locate_episodes": 68,
+  "inspect_episodes": 57
+}

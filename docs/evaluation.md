@@ -1,5 +1,10 @@
 # Running and interpreting the evaluations
 
+The [tool study](tool-study.md) covers the current office default, learned
+web index, workflow settings and instructions for running the new comparison.
+See the [results and trace analysis](../results/tools.md) for what changed.
+The original policy and upstream comparisons are documented below.
+
 ## Reproduce the setup
 
 Use the repository root and an active Python 3.13 environment. The local process

@@ -1,0 +1,659 @@
+{
+  "prefixes": {
+    "automation": [
+      "f1"
+    ],
+    "office": [
+      "f1b"
+    ],
+    "web": [
+      "f1"
+    ],
+    "replay": [
+      "f1"
+    ]
+  },
+  "selection": {
+    "automation": {
+      "challenger": "ledger",
+      "control": "verify",
+      "stats": {
+        "verify": {
+          "tasks": 6,
+          "pass_count": 2,
+          "score": 0.8363961988304094,
+          "steps": 19,
+          "repeats": 20,
+          "errors": 1,
+          "length_stops": 0,
+          "truncated_tools": 0,
+          "statuses": {
+            "Submitted": 6
+          },
+          "cost": 0.064766064,
+          "tokens": 2163060,
+          "model_seconds": 214.83,
+          "failed_assertions": {
+            "salesforce_field_contains": 2,
+            "salesforce_field_not_contains": 2,
+            "salesforce_note_labelled_value": 2,
+            "gmail_labelled_value": 6,
+            "gmail_message_sent_to_with_body_contains": 1,
+            "gmail_row_under_own_heading": 1,
+            "gmail_message_not_sent_to_with_body_contains": 2,
+            "freshdesk_ticket_exists": 1,
+            "freshdesk_ticket_not_exists": 2,
+            "helpscout_conversation_not_has_reply": 2,
+            "slack_labelled_value": 5
+          },
+          "domains": {
+            "finance": 1.0,
+            "hr": 0.92,
+            "marketing": 0.8541666666666666,
+            "operations": 1.0,
+            "sales": 0.6842105263157895,
+            "support": 0.56
+          },
+          "tools": {
+            "api_search": 59,
+            "api_fetch": 214,
+            "get_current_time": 2,
+            "base64_encode": 11
+          }
+        },
+        "ledger": {
+          "tasks": 6,
+          "pass_count": 3,
+          "score": 0.8557630906768838,
+          "steps": 19,
+          "repeats": 6,
+          "errors": 2,
+          "length_stops": 0,
+          "truncated_tools": 1,
+          "statuses": {
+            "Submitted": 6
+          },
+          "cost": 0.060973356000000006,
+          "tokens": 2299446,
+          "model_seconds": 190.88,
+          "failed_assertions": {
+            "gmail_message_not_sent_to_with_body_contains": 5,
+            "freshdesk_ticket_not_exists": 3,
+            "helpscout_conversation_not_has_reply": 3,
+            "slack_labelled_value": 5,
+            "gmail_labelled_value": 3,
+            "gmail_message_sent_to_with_body_contains": 4,
+            "slack_message_exists": 1,
+            "slack_message_not_exists": 1
+          },
+          "domains": {
+            "finance": 1.0,
+            "hr": 0.6206896551724138,
+            "marketing": 0.9583333333333334,
+            "operations": 1.0,
+            "sales": 1.0,
+            "support": 0.5555555555555556
+          },
+          "tools": {
+            "api_search": 66,
+            "api_fetch": 165,
+            "recall": 6,
+            "send_email": 12,
+            "get_current_time": 1,
+            "write_cells": 6
+          }
+        },
+        "steward": {
+          "tasks": 6,
+          "pass_count": 2,
+          "score": 0.7039529177210336,
+          "steps": 25.333333333333332,
+          "repeats": 6,
+          "errors": 3,
+          "length_stops": 0,
+          "truncated_tools": 0,
+          "statuses": {
+            "Submitted": 5,
+            "LimitsExceeded": 1
+          },
+          "cost": 0.09943074,
+          "tokens": 4613119,
+          "model_seconds": 219.98,
+          "failed_assertions": {
+            "gmail_labelled_value": 5,
+            "monday_action_exists": 2,
+            "slack_labelled_value": 8,
+            "freshdesk_ticket_exists": 1,
+            "helpscout_conversation_has_reply": 1,
+            "freshdesk_ticket_not_exists": 3,
+            "helpscout_conversation_not_has_reply": 3,
+            "slack_message_exists": 1,
+            "gmail_message_not_sent_to": 2,
+            "google_sheets_row_exists": 1
+          },
+          "domains": {
+            "finance": 1.0,
+            "hr": 0.7857142857142857,
+            "marketing": 0.9565217391304348,
+            "operations": 0.0,
+            "sales": 1.0,
+            "support": 0.48148148148148145
+          },
+          "tools": {
+            "api_search": 102,
+            "api_fetch": 202,
+            "send_email": 13,
+            "get_current_time": 3,
+            "write_cells": 3
+          }
+        }
+      },
+      "batches": [
+        "d2automationverify",
+        "d2automationledger",
+        "d2automationsteward"
+      ]
+    },
+    "office": {
+      "challenger": "publisher",
+      "control": "checkpoint",
+      "stats": {
+        "checkpoint": {
+          "tasks": 12,
+          "pass_count": 1,
+          "score": 0.5201666666666667,
+          "steps": 12.916666666666666,
+          "repeats": 10,
+          "errors": 2,
+          "length_stops": 8,
+          "truncated_tools": 2,
+          "statuses": {
+            "Truncated": 4,
+            "Submitted": 8
+          },
+          "cost": 0.137284008,
+          "tokens": 4034506,
+          "model_seconds": 674.56,
+          "files": 15,
+          "empty": 4,
+          "reopened": 3,
+          "judge_calls": 35,
+          "shortened": 0,
+          "blocks": 134,
+          "blocks_passed": 77,
+          "criteria": 453,
+          "criteria_passed": 283,
+          "tools": {
+            "inventory": 18,
+            "read": 42,
+            "search": 29,
+            "query": 123,
+            "write": 18,
+            "append": 3
+          }
+        },
+        "publisher": {
+          "tasks": 12,
+          "pass_count": 1,
+          "score": 0.6624666666666666,
+          "steps": 15.333333333333334,
+          "repeats": 12,
+          "errors": 8,
+          "length_stops": 6,
+          "truncated_tools": 0,
+          "statuses": {
+            "Submitted": 11,
+            "LimitsExceeded": 1
+          },
+          "cost": 0.167891868,
+          "tokens": 4019219,
+          "model_seconds": 801.66,
+          "files": 25,
+          "empty": 0,
+          "reopened": 6,
+          "judge_calls": 55,
+          "shortened": 2,
+          "blocks": 134,
+          "blocks_passed": 92,
+          "criteria": 453,
+          "criteria_passed": 390,
+          "tools": {
+            "inventory": 16,
+            "read": 40,
+            "query": 130,
+            "write": 29,
+            "search": 24,
+            "evidence": 22,
+            "export": 2
+          }
+        },
+        "proof": {
+          "tasks": 12,
+          "pass_count": 1,
+          "score": 0.620475,
+          "steps": 20.833333333333332,
+          "repeats": 29,
+          "errors": 17,
+          "length_stops": 11,
+          "truncated_tools": 0,
+          "statuses": {
+            "LimitsExceeded": 3,
+            "Submitted": 9
+          },
+          "cost": 0.245857476,
+          "tokens": 6697943,
+          "model_seconds": 1120.33,
+          "files": 26,
+          "empty": 0,
+          "reopened": 7,
+          "judge_calls": 54,
+          "shortened": 2,
+          "blocks": 134,
+          "blocks_passed": 87,
+          "criteria": 453,
+          "criteria_passed": 368,
+          "tools": {
+            "inventory": 20,
+            "read": 58,
+            "write": 45,
+            "query": 123,
+            "search": 35,
+            "evidence": 21,
+            "append": 4,
+            "export": 15
+          }
+        }
+      },
+      "batches": [
+        "d2officecheckpoint",
+        "d2officepublisher",
+        "d2officeproof"
+      ]
+    },
+    "web": {
+      "challenger": "guide",
+      "control": "checkpoint",
+      "stats": {
+        "checkpoint": {
+          "tasks": 30,
+          "pass_count": 12,
+          "score": 0.4,
+          "steps": 1.3333333333333333,
+          "repeats": 0,
+          "errors": 0,
+          "length_stops": 0,
+          "truncated_tools": 0,
+          "statuses": {
+            "Submitted": 30
+          },
+          "cost": 0.007433436,
+          "tokens": 117407,
+          "model_seconds": 44.68,
+          "decisions": 30,
+          "sites": 15,
+          "step_statuses": {},
+          "element": 13,
+          "operation": 18,
+          "available": 28,
+          "rendered": 28,
+          "correct": 12,
+          "by_op": {
+            "CLICK": [
+              6,
+              19
+            ],
+            "SELECT": [
+              1,
+              1
+            ],
+            "TYPE": [
+              5,
+              10
+            ]
+          },
+          "tools": {
+            "find": 11
+          }
+        },
+        "navigator": {
+          "tasks": 30,
+          "pass_count": 13,
+          "score": 0.43333333333333335,
+          "steps": 1.4,
+          "repeats": 0,
+          "errors": 0,
+          "length_stops": 0,
+          "truncated_tools": 0,
+          "statuses": {
+            "Submitted": 30
+          },
+          "cost": 0.007765212,
+          "tokens": 122854,
+          "model_seconds": 32.89,
+          "decisions": 30,
+          "sites": 15,
+          "step_statuses": {},
+          "element": 14,
+          "operation": 20,
+          "available": 28,
+          "rendered": 28,
+          "correct": 13,
+          "by_op": {
+            "CLICK": [
+              6,
+              19
+            ],
+            "SELECT": [
+              1,
+              1
+            ],
+            "TYPE": [
+              6,
+              10
+            ]
+          },
+          "tools": {
+            "inspect": 7,
+            "locate": 7
+          }
+        },
+        "guide": {
+          "tasks": 30,
+          "pass_count": 13,
+          "score": 0.43333333333333335,
+          "steps": 1.2,
+          "repeats": 0,
+          "errors": 0,
+          "length_stops": 0,
+          "truncated_tools": 0,
+          "statuses": {
+            "Submitted": 30
+          },
+          "cost": 0.005116188,
+          "tokens": 79658,
+          "model_seconds": 34.14,
+          "decisions": 30,
+          "sites": 15,
+          "step_statuses": {},
+          "element": 15,
+          "operation": 20,
+          "available": 28,
+          "rendered": 28,
+          "correct": 13,
+          "by_op": {
+            "CLICK": [
+              6,
+              19
+            ],
+            "SELECT": [
+              1,
+              1
+            ],
+            "TYPE": [
+              6,
+              10
+            ]
+          },
+          "tools": {
+            "locate": 6,
+            "inspect": 2
+          }
+        },
+        "scout": {
+          "tasks": 30,
+          "pass_count": 12,
+          "score": 0.4,
+          "steps": 1.1666666666666667,
+          "repeats": 0,
+          "errors": 0,
+          "length_stops": 0,
+          "truncated_tools": 0,
+          "statuses": {
+            "Submitted": 29,
+            "Empty": 1
+          },
+          "cost": 0.00303522,
+          "tokens": 43292,
+          "model_seconds": 29.830000000000002,
+          "decisions": 30,
+          "sites": 15,
+          "step_statuses": {},
+          "element": 15,
+          "operation": 20,
+          "available": 28,
+          "rendered": 28,
+          "correct": 12,
+          "by_op": {
+            "CLICK": [
+              6,
+              19
+            ],
+            "SELECT": [
+              1,
+              1
+            ],
+            "TYPE": [
+              5,
+              10
+            ]
+          },
+          "tools": {
+            "locate": 4,
+            "inspect": 2
+          }
+        }
+      },
+      "batches": [
+        "d2webcheckpoint",
+        "d2webnavigator",
+        "d2webguide",
+        "d2webscout"
+      ]
+    },
+    "replay": {
+      "challenger": "guide",
+      "control": "checkpoint",
+      "stats": {
+        "checkpoint": {
+          "tasks": 16,
+          "pass_count": 2,
+          "score": 0.5176948051948052,
+          "steps": 12.1875,
+          "repeats": 43,
+          "errors": 0,
+          "length_stops": 0,
+          "truncated_tools": 0,
+          "statuses": {
+            "LimitsExceeded": 4,
+            "Submitted": 12
+          },
+          "cost": 0.041119356,
+          "tokens": 719826,
+          "model_seconds": 233.33,
+          "decisions": 83,
+          "sites": 14,
+          "step_statuses": {
+            "Submitted": 79,
+            "LimitsExceeded": 4
+          },
+          "element": 39,
+          "operation": 72,
+          "available": 80,
+          "rendered": 80,
+          "correct": 37,
+          "by_op": {
+            "CLICK": [
+              30,
+              73
+            ],
+            "TYPE": [
+              7,
+              10
+            ]
+          },
+          "tools": {
+            "find": 177
+          }
+        },
+        "navigator": {
+          "tasks": 16,
+          "pass_count": 3,
+          "score": 0.5146171536796537,
+          "steps": 9.25,
+          "repeats": 3,
+          "errors": 0,
+          "length_stops": 0,
+          "truncated_tools": 0,
+          "statuses": {
+            "LimitsExceeded": 1,
+            "Submitted": 15
+          },
+          "cost": 0.02614554,
+          "tokens": 479278,
+          "model_seconds": 139.65,
+          "decisions": 83,
+          "sites": 14,
+          "step_statuses": {
+            "Submitted": 82,
+            "LimitsExceeded": 1
+          },
+          "element": 38,
+          "operation": 75,
+          "available": 80,
+          "rendered": 80,
+          "correct": 37,
+          "by_op": {
+            "CLICK": [
+              31,
+              73
+            ],
+            "TYPE": [
+              6,
+              10
+            ]
+          },
+          "tools": {
+            "locate": 35,
+            "inspect": 51
+          }
+        },
+        "guide": {
+          "tasks": 16,
+          "pass_count": 2,
+          "score": 0.5407535173160173,
+          "steps": 8.9375,
+          "repeats": 8,
+          "errors": 0,
+          "length_stops": 0,
+          "truncated_tools": 0,
+          "statuses": {
+            "Submitted": 15,
+            "LimitsExceeded": 1
+          },
+          "cost": 0.024688824,
+          "tokens": 392873,
+          "model_seconds": 133.85,
+          "decisions": 83,
+          "sites": 14,
+          "step_statuses": {
+            "Submitted": 82,
+            "LimitsExceeded": 1
+          },
+          "element": 39,
+          "operation": 74,
+          "available": 80,
+          "rendered": 80,
+          "correct": 38,
+          "by_op": {
+            "CLICK": [
+              32,
+              73
+            ],
+            "TYPE": [
+              6,
+              10
+            ]
+          },
+          "tools": {
+            "locate": 30,
+            "inspect": 52
+          }
+        },
+        "scout": {
+          "tasks": 16,
+          "pass_count": 3,
+          "score": 0.5257237554112554,
+          "steps": 7.8125,
+          "repeats": 3,
+          "errors": 0,
+          "length_stops": 0,
+          "truncated_tools": 0,
+          "statuses": {
+            "Submitted": 16
+          },
+          "cost": 0.013241952,
+          "tokens": 198072,
+          "model_seconds": 109.8,
+          "decisions": 83,
+          "sites": 14,
+          "step_statuses": {
+            "Submitted": 83
+          },
+          "element": 38,
+          "operation": 76,
+          "available": 80,
+          "rendered": 80,
+          "correct": 36,
+          "by_op": {
+            "CLICK": [
+              30,
+              73
+            ],
+            "TYPE": [
+              6,
+              10
+            ]
+          },
+          "tools": {
+            "locate": 24,
+            "inspect": 28
+          }
+        }
+      },
+      "batches": [
+        "d2replaycheckpoint",
+        "d2replaynavigator",
+        "d2replayguide",
+        "d2replayscout"
+      ]
+    }
+  },
+  "trial_revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+  "development": {
+    "automation": [
+      "d2automationverify",
+      "d2automationledger",
+      "d2automationsteward"
+    ],
+    "office": [
+      "d2officecheckpoint",
+      "d2officepublisher",
+      "d2officeproof"
+    ],
+    "web": [
+      "d2webcheckpoint",
+      "d2webnavigator",
+      "d2webguide",
+      "d2webscout"
+    ],
+    "replay": [
+      "d2replaycheckpoint",
+      "d2replaynavigator",
+      "d2replayguide",
+      "d2replayscout"
+    ]
+  },
+  "output": "toolscomparison.json",
+  "job": "6b22e8e30b2303e8158c6fd8",
+  "revision": "790a2133253132e163c92d8823de3b853937fa3734e95071d93fe7db57a00df4"
+}

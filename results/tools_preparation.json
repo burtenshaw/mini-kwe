@@ -1,0 +1,66 @@
+{
+  "stage": "6b22e2ff0b2303e8158c5db1",
+  "stage_revision": "4c06a57bc3edb283e7c9d130060f9001d8932480908f30cf67cb5f1f738d6f1b",
+  "ids": "6b22e5d80b2303e8158c64a6",
+  "distinct": {
+    "training": 909,
+    "development": 46,
+    "prior": 150,
+    "confirmation": 150,
+    "overlap": 0
+  },
+  "development_coverage": {
+    "job": "6b22e60becc075d8acb61ea5",
+    "web": {
+      "actions": 30,
+      "rendered": 28,
+      "original100": 27,
+      "lexical75": 25,
+      "learned75": 28,
+      "learned35": 26,
+      "learned10": 19,
+      "learned3": 14,
+      "learned1": 10
+    },
+    "replay": {
+      "actions": 83,
+      "rendered": 80,
+      "original100": 51,
+      "lexical75": 59,
+      "learned75": 71,
+      "learned35": 62,
+      "learned10": 46,
+      "learned3": 30,
+      "learned1": 16
+    }
+  },
+  "office_runtime": {
+    "build_and_read_encrypted_pdf": "6b22e6e5ecc075d8acb622c9",
+    "replaced_sha256": "9c49ca9f41f01c069ca03438b9935aa63c2c793f7f56b623401944d503ddfe97",
+    "office_v2_sha256": "a82a68882af1d51d399961b81f277907e5351b3b103f381c19c1c565ce375427",
+    "excluded_prefix": "f1office",
+    "replacement_prefix": "f1boffice"
+  },
+  "office_example": {
+    "job": "6b22e6a30b2303e8158c67dc",
+    "verified": "6b22e7620b2303e8158c6b28"
+  },
+  "independent_replay": {
+    "job": "6b22eb5cecc075d8acb63035",
+    "superseded_preparation": "6b22ea30ecc075d8acb62d34",
+    "prior_web_tasks": 346,
+    "training_tasks": 909,
+    "unused": 596,
+    "sample_size": 100,
+    "seed": 20261218,
+    "distinct_after_sampling": 1355
+  },
+  "tests": {
+    "revision": "8aba9e1c5b35437eedcdd59d551e5dab71454549df3286c1bf3c62bdb707f042",
+    "office": "6b22ebcf0b2303e8158c776f",
+    "automation": "6b22ebcf0b2303e8158c7775",
+    "shell": "6b22ebd00b2303e8158c7777",
+    "wheel": "6b22ec2a0b2303e8158c7930",
+    "wheel_input": "cc96e9a3f95f872a33372b2533b64aac0a9b207ed03f83f5f51601434e9a0ab0"
+  }
+}

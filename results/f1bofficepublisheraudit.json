@@ -1,0 +1,366 @@
+{
+  "summary": {
+    "publisher": {
+      "original": 0.628996875,
+      "reversed": 0.605246875,
+      "absolute_change": 0.030356249999999994,
+      "changed": 13,
+      "blocks": 372
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "policy": "publisher",
+      "original": 0.9,
+      "reversed": 0.775,
+      "changed": 1,
+      "blocks": 9,
+      "cost": 0.0016919399999999999,
+      "calls": 4,
+      "tokens": 17339
+    },
+    {
+      "index": 1,
+      "policy": "publisher",
+      "original": 0.9379,
+      "reversed": 0.9448,
+      "changed": 2,
+      "blocks": 17,
+      "cost": 0.0025737,
+      "calls": 7,
+      "tokens": 48845
+    },
+    {
+      "index": 15,
+      "policy": "publisher",
+      "original": 0.8143,
+      "reversed": 0.8143,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.00116592,
+      "calls": 3,
+      "tokens": 12832
+    },
+    {
+      "index": 18,
+      "policy": "publisher",
+      "original": 1.0,
+      "reversed": 1.0,
+      "changed": 0,
+      "blocks": 18,
+      "cost": 0.00407016,
+      "calls": 6,
+      "tokens": 48831
+    },
+    {
+      "index": 19,
+      "policy": "publisher",
+      "original": 0.0,
+      "reversed": 0.0,
+      "changed": 0,
+      "blocks": 18,
+      "cost": 0,
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "index": 24,
+      "policy": "publisher",
+      "original": 0.4487,
+      "reversed": 0.4487,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.00161202,
+      "calls": 4,
+      "tokens": 27776
+    },
+    {
+      "index": 25,
+      "policy": "publisher",
+      "original": 0.5135,
+      "reversed": 0.3378,
+      "changed": 2,
+      "blocks": 10,
+      "cost": 0.00581106,
+      "calls": 5,
+      "tokens": 96902
+    },
+    {
+      "index": 26,
+      "policy": "publisher",
+      "original": 0.4487,
+      "reversed": 0.3846,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.001439868,
+      "calls": 4,
+      "tokens": 22758
+    },
+    {
+      "index": 27,
+      "policy": "publisher",
+      "original": 0.3784,
+      "reversed": 0.3784,
+      "changed": 0,
+      "blocks": 10,
+      "cost": 0.002451516,
+      "calls": 8,
+      "tokens": 34505
+    },
+    {
+      "index": 28,
+      "policy": "publisher",
+      "original": 0.7635,
+      "reversed": 0.7095,
+      "changed": 1,
+      "blocks": 18,
+      "cost": 0.00335826,
+      "calls": 6,
+      "tokens": 40281
+    },
+    {
+      "index": 29,
+      "policy": "publisher",
+      "original": 0.7037,
+      "reversed": 0.7037,
+      "changed": 0,
+      "blocks": 11,
+      "cost": 0.00187092,
+      "calls": 5,
+      "tokens": 19712
+    },
+    {
+      "index": 3,
+      "policy": "publisher",
+      "original": 0.3333,
+      "reversed": 0.3333,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.00141486,
+      "calls": 3,
+      "tokens": 15286
+    },
+    {
+      "index": 31,
+      "policy": "publisher",
+      "original": 0.7746,
+      "reversed": 0.8208,
+      "changed": 1,
+      "blocks": 21,
+      "cost": 0.004350084,
+      "calls": 12,
+      "tokens": 56506
+    },
+    {
+      "index": 33,
+      "policy": "publisher",
+      "original": 0.7571,
+      "reversed": 0.6286,
+      "changed": 1,
+      "blocks": 8,
+      "cost": 0.00105768,
+      "calls": 3,
+      "tokens": 10448
+    },
+    {
+      "index": 34,
+      "policy": "publisher",
+      "original": 0.7838,
+      "reversed": 0.7838,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.0010212,
+      "calls": 3,
+      "tokens": 9775
+    },
+    {
+      "index": 35,
+      "policy": "publisher",
+      "original": 0.475,
+      "reversed": 0.475,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.00201906,
+      "calls": 4,
+      "tokens": 21751
+    },
+    {
+      "index": 36,
+      "policy": "publisher",
+      "original": 0.6471,
+      "reversed": 0.6471,
+      "changed": 0,
+      "blocks": 8,
+      "cost": 0.00136542,
+      "calls": 3,
+      "tokens": 15037
+    },
+    {
+      "index": 37,
+      "policy": "publisher",
+      "original": 0.5479,
+      "reversed": 0.4521,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.00142812,
+      "calls": 5,
+      "tokens": 13487
+    },
+    {
+      "index": 38,
+      "policy": "publisher",
+      "original": 0.4737,
+      "reversed": 0.5263,
+      "changed": 1,
+      "blocks": 16,
+      "cost": 0.001887828,
+      "calls": 7,
+      "tokens": 24704
+    },
+    {
+      "index": 39,
+      "policy": "publisher",
+      "original": 0.6235,
+      "reversed": 0.6235,
+      "changed": 0,
+      "blocks": 10,
+      "cost": 0.001467,
+      "calls": 4,
+      "tokens": 16155
+    },
+    {
+      "index": 4,
+      "policy": "publisher",
+      "original": 0.6905,
+      "reversed": 0.5833,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.001094172,
+      "calls": 4,
+      "tokens": 22299
+    },
+    {
+      "index": 47,
+      "policy": "publisher",
+      "original": 0.2647,
+      "reversed": 0.2647,
+      "changed": 0,
+      "blocks": 8,
+      "cost": 0.0026379840000000003,
+      "calls": 3,
+      "tokens": 97234
+    },
+    {
+      "index": 48,
+      "policy": "publisher",
+      "original": 0.0519,
+      "reversed": 0.0519,
+      "changed": 0,
+      "blocks": 10,
+      "cost": 0.0006592200000000001,
+      "calls": 4,
+      "tokens": 4702
+    },
+    {
+      "index": 49,
+      "policy": "publisher",
+      "original": 0.7722,
+      "reversed": 0.7722,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.00158586,
+      "calls": 3,
+      "tokens": 19261
+    },
+    {
+      "index": 5,
+      "policy": "publisher",
+      "original": 0.6282,
+      "reversed": 0.5128,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.00280176,
+      "calls": 5,
+      "tokens": 38148
+    },
+    {
+      "index": 50,
+      "policy": "publisher",
+      "original": 0.9125,
+      "reversed": 0.9125,
+      "changed": 0,
+      "blocks": 10,
+      "cost": 0.001098012,
+      "calls": 4,
+      "tokens": 13349
+    },
+    {
+      "index": 54,
+      "policy": "publisher",
+      "original": 0.4595,
+      "reversed": 0.4595,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.00344604,
+      "calls": 3,
+      "tokens": 50849
+    },
+    {
+      "index": 55,
+      "policy": "publisher",
+      "original": 0.8732,
+      "reversed": 0.8732,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.002620716,
+      "calls": 4,
+      "tokens": 54666
+    },
+    {
+      "index": 56,
+      "policy": "publisher",
+      "original": 0.7324,
+      "reversed": 0.7324,
+      "changed": 0,
+      "blocks": 10,
+      "cost": 0.0026421,
+      "calls": 5,
+      "tokens": 35887
+    },
+    {
+      "index": 6,
+      "policy": "publisher",
+      "original": 0.8299,
+      "reversed": 0.8299,
+      "changed": 0,
+      "blocks": 18,
+      "cost": 0.00373812,
+      "calls": 7,
+      "tokens": 53551
+    },
+    {
+      "index": 61,
+      "policy": "publisher",
+      "original": 1.0,
+      "reversed": 1.0,
+      "changed": 0,
+      "blocks": 19,
+      "cost": 0.005869416,
+      "calls": 9,
+      "tokens": 132915
+    },
+    {
+      "index": 62,
+      "policy": "publisher",
+      "original": 0.5882,
+      "reversed": 0.5882,
+      "changed": 0,
+      "blocks": 11,
+      "cost": 0.00124182,
+      "calls": 4,
+      "tokens": 12622
+    }
+  ],
+  "cost": 0.071491836
+}

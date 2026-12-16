@@ -1,0 +1,52 @@
+{
+  "exploration": {
+    "trials": 144,
+    "calls": 1258,
+    "tokens": 24608520,
+    "cost": 0.752781108
+  },
+  "selection": {
+    "trials": 238,
+    "calls": 1877,
+    "tokens": 25980553,
+    "cost": 0.90474924
+  },
+  "confirmation": {
+    "trials": 618,
+    "calls": 6900,
+    "tokens": 125031866,
+    "cost": 3.78880092
+  },
+  "workflow_followup": {
+    "trials": 360,
+    "calls": 7597,
+    "tokens": 189487525,
+    "cost": 5.1108297
+  },
+  "web_followup": {
+    "trials": 500,
+    "calls": 7661,
+    "tokens": 26913274,
+    "cost": 1.511997204
+  },
+  "audit": {
+    "trials": 96,
+    "cost": 0.166156212,
+    "tokens": 2457127,
+    "calls": 382
+  },
+  "office_diagnostics": {
+    "checkpoint": {
+      "both_saved": 27,
+      "baseline": 0.6608666666666667,
+      "publisher": 0.663625925925926,
+      "missing_contribution": 0.03945625
+    },
+    "upstream": {
+      "both_saved": 22,
+      "baseline": 0.6497772727272727,
+      "publisher": 0.6293818181818182,
+      "missing_contribution": 0.196296875
+    }
+  }
+}

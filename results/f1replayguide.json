@@ -1,0 +1,5060 @@
+[
+  {
+    "task_id": "24948950-6ab9-4a90-8aae-bd4f155ace1a",
+    "score": 0.5555555555555556,
+    "passed": false,
+    "details": {
+      "website": "landwatch",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": false,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "landwatch",
+          "expected_op": "SELECT",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10000,
+    "status": "Submitted",
+    "steps": 15,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.002978592,
+    "tokens": 44882,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 3,
+      "inspect": 6
+    },
+    "efforts": {
+      "low": 15
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 43492,
+    "generated_tokens": 1390,
+    "seconds": 24.32
+  },
+  {
+    "task_id": "67ae570b-5656-4d7f-a428-dca6ed2f9c65",
+    "score": 0.375,
+    "passed": false,
+    "details": {
+      "website": "webmd",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": false,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10001,
+    "status": "Submitted",
+    "steps": 13,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.001952376,
+    "tokens": 30174,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 5,
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 13
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 29482,
+    "generated_tokens": 692,
+    "seconds": 13.04
+  },
+  {
+    "task_id": "82d5f6bd-0296-4995-bcd3-5ddc52ddf170",
+    "score": 0.2,
+    "passed": false,
+    "details": {
+      "website": "student",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "student",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10002,
+    "status": "Submitted",
+    "steps": 18,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.003177348,
+    "tokens": 53041,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 8,
+      "locate": 6
+    },
+    "efforts": {
+      "low": 18
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 51307,
+    "generated_tokens": 1734,
+    "seconds": 24.09
+  },
+  {
+    "task_id": "a3d2c7ab-eadc-45c8-86a2-69300e358b04",
+    "score": 0.6,
+    "passed": false,
+    "details": {
+      "website": "accuweather",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "accuweather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "accuweather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "accuweather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "accuweather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "accuweather",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10003,
+    "status": "Submitted",
+    "steps": 9,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.00169008,
+    "tokens": 24128,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 4,
+      "inspect": 3
+    },
+    "efforts": {
+      "low": 9
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 23320,
+    "generated_tokens": 808,
+    "seconds": 11.34
+  },
+  {
+    "task_id": "d5cd0664-e9bb-4f46-a19f-daa5368247c0",
+    "score": 0.75,
+    "passed": false,
+    "details": {
+      "website": "healthline",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "healthline",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "healthline",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "healthline",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "healthline",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10004,
+    "status": "Submitted",
+    "steps": 7,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.001131756,
+    "tokens": 17502,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 3,
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 7
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 17011,
+    "generated_tokens": 491,
+    "seconds": 8.12
+  },
+  {
+    "task_id": "8a1322fc-1415-4ae8-bc9b-f5d3ec4e440b",
+    "score": 0,
+    "passed": false,
+    "details": {
+      "website": "cookpad",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10005,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000985236,
+    "tokens": 14145,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 2,
+      "locate": 1
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13471,
+    "generated_tokens": 674,
+    "seconds": 12.95
+  },
+  {
+    "task_id": "233be033-8b78-43e0-8869-3de251af6677",
+    "score": 0.8,
+    "passed": false,
+    "details": {
+      "website": "reddit",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10006,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00078888,
+    "tokens": 12373,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 1
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 12218,
+    "generated_tokens": 155,
+    "seconds": 8.9
+  },
+  {
+    "task_id": "2845e790-b6dc-4b9b-9b75-cffec5aa0765",
+    "score": 0,
+    "passed": false,
+    "details": {
+      "website": "glassdoor",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": false,
+          "website": "glassdoor",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "glassdoor",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "glassdoor",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10007,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00058116,
+    "tokens": 6846,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {},
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6278,
+    "generated_tokens": 568,
+    "seconds": 7.06
+  },
+  {
+    "task_id": "4b7571c7-732c-4c1e-946f-8bbc5397ce8b",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "finance.google",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "finance.google",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "finance.google",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "finance.google",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10008,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0006984000000000001,
+    "tokens": 10825,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 10662,
+    "generated_tokens": 163,
+    "seconds": 2.95
+  },
+  {
+    "task_id": "208a2fd8-db1d-47e7-a349-f1c5f9dbf245",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "theweathernetwork",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "LimitsExceeded",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10009,
+    "status": "LimitsExceeded",
+    "steps": 10,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.002161128,
+    "tokens": 36707,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 5,
+      "inspect": 5
+    },
+    "efforts": {
+      "low": 10
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 36188,
+    "generated_tokens": 519,
+    "seconds": 13.81
+  },
+  {
+    "task_id": "67d910dd-2010-45b1-ad31-0664f4a2321d",
+    "score": 0,
+    "passed": false,
+    "details": {
+      "website": "pinterest",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "pinterest",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "pinterest",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "pinterest",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "pinterest",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10010,
+    "status": "Submitted",
+    "steps": 8,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0013278,
+    "tokens": 20680,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 2,
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 8
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 20390,
+    "generated_tokens": 290,
+    "seconds": 6.14
+  },
+  {
+    "task_id": "f004058d-9b9c-41c4-ac84-24797f016a8f",
+    "score": 0.7142857142857143,
+    "passed": false,
+    "details": {
+      "website": "usnews.education",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usnews.education",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "usnews.education",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usnews.education",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usnews.education",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usnews.education",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usnews.education",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "usnews.education",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10011,
+    "status": "Submitted",
+    "steps": 22,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.004233228,
+    "tokens": 75471,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 7,
+      "inspect": 17
+    },
+    "efforts": {
+      "low": 22
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 73609,
+    "generated_tokens": 1862,
+    "seconds": 38.17
+  },
+  {
+    "task_id": "8e47b536-601a-4289-8016-17ebe0e698ae",
+    "score": 0.75,
+    "passed": false,
+    "details": {
+      "website": "drugs",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10012,
+    "status": "Submitted",
+    "steps": 7,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001105476,
+    "tokens": 16434,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 2,
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 7
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 15817,
+    "generated_tokens": 617,
+    "seconds": 8.49
+  },
+  {
+    "task_id": "12b7d4be-c4b3-461c-9d02-e181d08bb792",
+    "score": 0,
+    "passed": false,
+    "details": {
+      "website": "ca.gov",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "ca.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "ca.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "ca.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10013,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00038634,
+    "tokens": 5829,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {},
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5707,
+    "generated_tokens": 122,
+    "seconds": 3.76
+  },
+  {
+    "task_id": "c0338a77-e787-473d-abc4-e1c6484708f5",
+    "score": 0,
+    "passed": false,
+    "details": {
+      "website": "landwatch",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "landwatch",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10014,
+    "status": "Submitted",
+    "steps": 14,
+    "blocked": 0,
+    "repeats": 4,
+    "cost": 0.00269826,
+    "tokens": 41716,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 5,
+      "inspect": 3
+    },
+    "efforts": {
+      "low": 14
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 41065,
+    "generated_tokens": 651,
+    "seconds": 15.81
+  },
+  {
+    "task_id": "66e0ff15-3b76-4536-99b4-e567b1e7bba9",
+    "score": 0.25,
+    "passed": false,
+    "details": {
+      "website": "ups",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "ups",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "ups",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "ups",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "ups",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10015,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0006018600000000001,
+    "tokens": 9486,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {},
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 9377,
+    "generated_tokens": 109,
+    "seconds": 2.74
+  },
+  {
+    "task_id": "e046373c-8126-4b2b-a6b3-3c6e4eea9709",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "webmd",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10016,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0008952599999999999,
+    "tokens": 13621,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 3
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13361,
+    "generated_tokens": 260,
+    "seconds": 6.14
+  },
+  {
+    "task_id": "9fafad6c-a7ff-426c-97fe-8cba6bed949a",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "zocdoc",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": false,
+          "available": true,
+          "website": "zocdoc",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "zocdoc",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "zocdoc",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "zocdoc",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "zocdoc",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "zocdoc",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10017,
+    "status": "Submitted",
+    "steps": 9,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001264632,
+    "tokens": 20561,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 1,
+      "locate": 4
+    },
+    "efforts": {
+      "low": 9
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 20020,
+    "generated_tokens": 541,
+    "seconds": 13.0
+  },
+  {
+    "task_id": "89a03889-bbfe-4922-8c70-17b91f956b34",
+    "score": 0.5714285714285714,
+    "passed": false,
+    "details": {
+      "website": "webmd",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "webmd",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10018,
+    "status": "Submitted",
+    "steps": 10,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00157596,
+    "tokens": 24026,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 4
+    },
+    "efforts": {
+      "low": 10
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 23578,
+    "generated_tokens": 448,
+    "seconds": 9.61
+  },
+  {
+    "task_id": "f59b4328-1303-42c8-926e-d2a5379e1ad8",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "usnews.education",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usnews.education",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usnews.education",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10019,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000755676,
+    "tokens": 15886,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 3,
+      "inspect": 3
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 15231,
+    "generated_tokens": 655,
+    "seconds": 5.95
+  },
+  {
+    "task_id": "ec10879f-45c5-4fae-9cb2-7ea224e90b4f",
+    "score": 0.25,
+    "passed": false,
+    "details": {
+      "website": "justice.gov",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": false,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10020,
+    "status": "Submitted",
+    "steps": 17,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.003274272,
+    "tokens": 53587,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 3,
+      "inspect": 4
+    },
+    "efforts": {
+      "low": 17
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 51858,
+    "generated_tokens": 1729,
+    "seconds": 29.89
+  },
+  {
+    "task_id": "55025267-7139-4f94-86b3-0fb2157202bf",
+    "score": 0.25,
+    "passed": false,
+    "details": {
+      "website": "udemy",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "SELECT",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10021,
+    "status": "Submitted",
+    "steps": 10,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00151386,
+    "tokens": 21721,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 3
+    },
+    "efforts": {
+      "low": 10
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 21019,
+    "generated_tokens": 702,
+    "seconds": 11.59
+  },
+  {
+    "task_id": "174dfd52-ae65-4d5b-ba28-1a1762bff53a",
+    "score": 0.6,
+    "passed": false,
+    "details": {
+      "website": "umich.edu",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "SELECT",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "umich.edu",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10022,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00067938,
+    "tokens": 10308,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {},
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 10105,
+    "generated_tokens": 203,
+    "seconds": 4.62
+  },
+  {
+    "task_id": "e4e234e6-2dcc-48b5-83ac-168677c6470a",
+    "score": 0.75,
+    "passed": false,
+    "details": {
+      "website": "cookpad",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": false,
+          "available": true,
+          "website": "cookpad",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10023,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00071484,
+    "tokens": 9884,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 9478,
+    "generated_tokens": 406,
+    "seconds": 6.37
+  },
+  {
+    "task_id": "333eca5a-acd0-45ab-8795-77279ee24b64",
+    "score": 0.7142857142857143,
+    "passed": false,
+    "details": {
+      "website": "indeed",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "indeed",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "indeed",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "indeed",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "indeed",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "indeed",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "indeed",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "indeed",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10024,
+    "status": "Submitted",
+    "steps": 8,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00125076,
+    "tokens": 19361,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 1
+    },
+    "efforts": {
+      "low": 8
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 19064,
+    "generated_tokens": 297,
+    "seconds": 10.89
+  },
+  {
+    "task_id": "1d2c6252-6db6-4833-ac62-e33eadb431ba",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "reddit",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10025,
+    "status": "Submitted",
+    "steps": 10,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.001565376,
+    "tokens": 22264,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 3,
+      "locate": 3
+    },
+    "efforts": {
+      "low": 10
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 21280,
+    "generated_tokens": 984,
+    "seconds": 19.13
+  },
+  {
+    "task_id": "4712364d-811b-45ef-b631-551a7e95b7c1",
+    "score": 0.2,
+    "passed": false,
+    "details": {
+      "website": "udemy",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "udemy",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10026,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0009295800000000001,
+    "tokens": 12838,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 1
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 12307,
+    "generated_tokens": 531,
+    "seconds": 6.49
+  },
+  {
+    "task_id": "909d710b-39e9-4fb4-a6df-2eedd39ea841",
+    "score": 0.2,
+    "passed": false,
+    "details": {
+      "website": "babycenter",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "babycenter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "babycenter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "babycenter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "babycenter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "babycenter",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10027,
+    "status": "Submitted",
+    "steps": 8,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001128036,
+    "tokens": 16600,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 2,
+      "inspect": 1
+    },
+    "efforts": {
+      "low": 8
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 15941,
+    "generated_tokens": 659,
+    "seconds": 13.38
+  },
+  {
+    "task_id": "282f29ee-acff-452b-a700-a4e5c0de24c4",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "redfin",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "redfin",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "redfin",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "redfin",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "redfin",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "redfin",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "redfin",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "redfin",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "redfin",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10028,
+    "status": "Submitted",
+    "steps": 12,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001917492,
+    "tokens": 31727,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 3,
+      "locate": 1
+    },
+    "efforts": {
+      "low": 12
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 31243,
+    "generated_tokens": 484,
+    "seconds": 11.72
+  },
+  {
+    "task_id": "ed4fe7c1-a4e3-478b-975e-854f623f0c44",
+    "score": 0.4166666666666667,
+    "passed": false,
+    "details": {
+      "website": "pensketruckrental",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "pensketruckrental",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "pensketruckrental",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10029,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00274176,
+    "tokens": 40186,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 2,
+      "inspect": 4
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 39084,
+    "generated_tokens": 1102,
+    "seconds": 22.3
+  },
+  {
+    "task_id": "ce886520-cfdb-4d42-b9bb-083b71b56120",
+    "score": 0.6,
+    "passed": false,
+    "details": {
+      "website": "akc.org",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10030,
+    "status": "Submitted",
+    "steps": 7,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.0009144,
+    "tokens": 14155,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 2
+    },
+    "efforts": {
+      "low": 7
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13938,
+    "generated_tokens": 217,
+    "seconds": 7.1
+  },
+  {
+    "task_id": "bb78798e-7ada-4ae9-a551-c194aa9ef5e2",
+    "score": 0.625,
+    "passed": false,
+    "details": {
+      "website": "drugs",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "SELECT",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "SELECT",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10031,
+    "status": "Submitted",
+    "steps": 15,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.002274972,
+    "tokens": 35770,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 3,
+      "inspect": 7
+    },
+    "efforts": {
+      "low": 15
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 34903,
+    "generated_tokens": 867,
+    "seconds": 17.36
+  },
+  {
+    "task_id": "e06945d3-c1e5-4fcc-8c91-fa30b6f2d2e0",
+    "score": 0.25,
+    "passed": false,
+    "details": {
+      "website": "cookpad",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "cookpad",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10032,
+    "status": "Submitted",
+    "steps": 12,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001689168,
+    "tokens": 27896,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 5,
+      "inspect": 4
+    },
+    "efforts": {
+      "low": 12
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 27188,
+    "generated_tokens": 708,
+    "seconds": 17.01
+  },
+  {
+    "task_id": "30542c68-4a4a-4efb-8f55-503401e4ee67",
+    "score": 0.5714285714285714,
+    "passed": false,
+    "details": {
+      "website": "reddit",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10033,
+    "status": "Submitted",
+    "steps": 10,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0017607599999999999,
+    "tokens": 24066,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 2,
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 10
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 23010,
+    "generated_tokens": 1056,
+    "seconds": 11.86
+  },
+  {
+    "task_id": "0057b088-2275-40d8-a6de-e44160869d2d",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "finance.google",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "finance.google",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "finance.google",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "finance.google",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10034,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00058356,
+    "tokens": 8326,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {},
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 8046,
+    "generated_tokens": 280,
+    "seconds": 4.73
+  },
+  {
+    "task_id": "7ef4398b-2aef-4264-9794-33430cf6432d",
+    "score": 0.3333333333333333,
+    "passed": false,
+    "details": {
+      "website": "uhaul",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "uhaul",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "uhaul",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "uhaul",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10035,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00094656,
+    "tokens": 14441,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 2,
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 14174,
+    "generated_tokens": 267,
+    "seconds": 9.03
+  },
+  {
+    "task_id": "7de52c01-d9e4-437d-b9c9-1df4dfd58698",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "coinmarketcap",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10036,
+    "status": "Submitted",
+    "steps": 15,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.002818692,
+    "tokens": 45062,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 4,
+      "inspect": 5
+    },
+    "efforts": {
+      "low": 15
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 44241,
+    "generated_tokens": 821,
+    "seconds": 19.38
+  },
+  {
+    "task_id": "e23459fd-6e26-4ae3-af66-087deed6fea2",
+    "score": 0.3333333333333333,
+    "passed": false,
+    "details": {
+      "website": "craigslist.org",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": false,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10037,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00084474,
+    "tokens": 10799,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 2,
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 10143,
+    "generated_tokens": 656,
+    "seconds": 10.14
+  },
+  {
+    "task_id": "ee9cd8da-ed4f-44e9-a2ef-04f9788576b6",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "craigslist.org",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10038,
+    "status": "Submitted",
+    "steps": 11,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001331244,
+    "tokens": 25065,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 1,
+      "inspect": 4
+    },
+    "efforts": {
+      "low": 11
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 24765,
+    "generated_tokens": 300,
+    "seconds": 8.86
+  },
+  {
+    "task_id": "a02e8361-07ad-4448-81a0-b4894f68de4e",
+    "score": 0.4444444444444444,
+    "passed": false,
+    "details": {
+      "website": "akc.org",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10039,
+    "status": "Submitted",
+    "steps": 11,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00164496,
+    "tokens": 24286,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 1,
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 11
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 23660,
+    "generated_tokens": 626,
+    "seconds": 12.17
+  },
+  {
+    "task_id": "c61f4e8d-70db-4dbb-8105-53e91be93030",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "usps",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "usps",
+          "expected_op": "SELECT",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "usps",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10040,
+    "status": "Submitted",
+    "steps": 15,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00261342,
+    "tokens": 38672,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 1,
+      "inspect": 3
+    },
+    "efforts": {
+      "low": 15
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 37695,
+    "generated_tokens": 977,
+    "seconds": 14.62
+  },
+  {
+    "task_id": "54a41fe8-feb6-4fbe-a955-7830a69a8ae6",
+    "score": 0.25,
+    "passed": false,
+    "details": {
+      "website": "coinmarketcap",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "coinmarketcap",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10041,
+    "status": "Submitted",
+    "steps": 8,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001356792,
+    "tokens": 22867,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 2,
+      "inspect": 3
+    },
+    "efforts": {
+      "low": 8
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 22480,
+    "generated_tokens": 387,
+    "seconds": 5.47
+  },
+  {
+    "task_id": "37c0dd01-3c55-4179-a8cb-df883eab203f",
+    "score": 0.375,
+    "passed": false,
+    "details": {
+      "website": "thumbtack",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": false,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10042,
+    "status": "Submitted",
+    "steps": 9,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00169332,
+    "tokens": 23582,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 9
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 22654,
+    "generated_tokens": 928,
+    "seconds": 11.4
+  },
+  {
+    "task_id": "ba537ab6-59d0-4b85-8c22-91a4af753180",
+    "score": 1,
+    "passed": true,
+    "details": {
+      "website": "akc.org",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "akc.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10043,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00040271999999999997,
+    "tokens": 6182,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {},
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6076,
+    "generated_tokens": 106,
+    "seconds": 1.76
+  },
+  {
+    "task_id": "4c224b36-5550-4129-accd-de155481eb4d",
+    "score": 0.8,
+    "passed": false,
+    "details": {
+      "website": "accuweather",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "accuweather",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "accuweather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "accuweather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "accuweather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "accuweather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10044,
+    "status": "Submitted",
+    "steps": 9,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.00141456,
+    "tokens": 21861,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 3,
+      "inspect": 2
+    },
+    "efforts": {
+      "low": 9
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 21518,
+    "generated_tokens": 343,
+    "seconds": 5.26
+  },
+  {
+    "task_id": "aeb455c0-4a3c-4e1c-bcb3-0baad178271f",
+    "score": 0.4,
+    "passed": false,
+    "details": {
+      "website": "drugs",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10045,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00085188,
+    "tokens": 11963,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 1,
+      "inspect": 1
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 11516,
+    "generated_tokens": 447,
+    "seconds": 5.94
+  },
+  {
+    "task_id": "b707e935-bf1b-44db-9083-aaf4d5c3160c",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "theweathernetwork",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "theweathernetwork",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10046,
+    "status": "Submitted",
+    "steps": 10,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.0014820480000000001,
+    "tokens": 30191,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "locate": 5,
+      "inspect": 4
+    },
+    "efforts": {
+      "low": 10
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 29538,
+    "generated_tokens": 653,
+    "seconds": 10.23
+  },
+  {
+    "task_id": "ff8f6003-6068-4567-b1ef-61e3222d3bce",
+    "score": 0.5714285714285714,
+    "passed": false,
+    "details": {
+      "website": "craigslist.org",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10047,
+    "status": "Submitted",
+    "steps": 9,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00156588,
+    "tokens": 22573,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 3,
+      "locate": 1
+    },
+    "efforts": {
+      "low": 9
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 21868,
+    "generated_tokens": 705,
+    "seconds": 9.53
+  },
+  {
+    "task_id": "279cb741-5e36-46f2-9944-df23d5c8d3a5",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "drugs",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": true,
+          "available": false,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "drugs",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10048,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00026784,
+    "tokens": 3704,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {},
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 3552,
+    "generated_tokens": 152,
+    "seconds": 1.7
+  },
+  {
+    "task_id": "8a73fe1b-547c-4bbe-8070-d101dbd45bc3",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "student",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": false,
+          "available": true,
+          "website": "student",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "student",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "guide",
+    "index": 10049,
+    "status": "Submitted",
+    "steps": 14,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00223224,
+    "tokens": 33294,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1replayguide",
+    "tools": {
+      "inspect": 3
+    },
+    "efforts": {
+      "low": 14
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 32512,
+    "generated_tokens": 782,
+    "seconds": 13.37
+  }
+]

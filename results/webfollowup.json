@@ -1,0 +1,359 @@
+{
+  "revision": "8aba9e1c5b35437eedcdd59d551e5dab71454549df3286c1bf3c62bdb707f042",
+  "arms": {
+    "upstream": {
+      "tasks": 100,
+      "pass_count": 1,
+      "score": 0.43016697655629543,
+      "steps": 25.7,
+      "repeats": 667,
+      "errors": 0,
+      "length_stops": 6,
+      "truncated_tools": 0,
+      "statuses": {
+        "LimitsExceeded": 22,
+        "Submitted": 78
+      },
+      "cost": 0.591557016,
+      "tokens": 10950377,
+      "model_seconds": 2513.83,
+      "decisions": 684,
+      "sites": 49,
+      "step_statuses": {
+        "Submitted": 643,
+        "LimitsExceeded": 41
+      },
+      "element": 318,
+      "operation": 564,
+      "available": 642,
+      "rendered": 642,
+      "correct": 283,
+      "by_op": {
+        "CLICK": [
+          233,
+          572
+        ],
+        "SELECT": [
+          4,
+          18
+        ],
+        "TYPE": [
+          46,
+          94
+        ]
+      },
+      "first": 34
+    },
+    "checkpoint": {
+      "tasks": 100,
+      "pass_count": 2,
+      "score": 0.4261152423427965,
+      "steps": 16.89,
+      "repeats": 394,
+      "errors": 0,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "LimitsExceeded": 29,
+        "Submitted": 71
+      },
+      "cost": 0.363798552,
+      "tokens": 6508206,
+      "model_seconds": 1740.3,
+      "decisions": 684,
+      "sites": 49,
+      "step_statuses": {
+        "Submitted": 638,
+        "LimitsExceeded": 46
+      },
+      "element": 316,
+      "operation": 547,
+      "available": 642,
+      "rendered": 642,
+      "correct": 277,
+      "by_op": {
+        "CLICK": [
+          230,
+          572
+        ],
+        "SELECT": [
+          5,
+          18
+        ],
+        "TYPE": [
+          42,
+          94
+        ]
+      },
+      "first": 28
+    },
+    "guide": {
+      "tasks": 100,
+      "pass_count": 3,
+      "score": 0.4933684000897623,
+      "steps": 11.07,
+      "repeats": 46,
+      "errors": 0,
+      "length_stops": 1,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 94,
+        "LimitsExceeded": 5,
+        "Truncated": 1
+      },
+      "cost": 0.197445216,
+      "tokens": 3193511,
+      "model_seconds": 1171.12,
+      "decisions": 684,
+      "sites": 49,
+      "step_statuses": {
+        "Submitted": 678,
+        "LimitsExceeded": 5,
+        "Truncated": 1
+      },
+      "element": 362,
+      "operation": 602,
+      "available": 642,
+      "rendered": 642,
+      "correct": 329,
+      "by_op": {
+        "CLICK": [
+          275,
+          572
+        ],
+        "SELECT": [
+          8,
+          18
+        ],
+        "TYPE": [
+          46,
+          94
+        ]
+      },
+      "first": 37
+    },
+    "navigator": {
+      "tasks": 100,
+      "pass_count": 3,
+      "score": 0.48392251470579645,
+      "steps": 12.3,
+      "repeats": 42,
+      "errors": 1,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 94,
+        "LimitsExceeded": 6
+      },
+      "cost": 0.241117152,
+      "tokens": 4415072,
+      "model_seconds": 1078.66,
+      "decisions": 684,
+      "sites": 49,
+      "step_statuses": {
+        "Submitted": 678,
+        "LimitsExceeded": 6
+      },
+      "element": 348,
+      "operation": 595,
+      "available": 642,
+      "rendered": 642,
+      "correct": 315,
+      "by_op": {
+        "CLICK": [
+          260,
+          572
+        ],
+        "SELECT": [
+          7,
+          18
+        ],
+        "TYPE": [
+          48,
+          94
+        ]
+      },
+      "first": 35
+    },
+    "scout": {
+      "tasks": 100,
+      "pass_count": 2,
+      "score": 0.4372370165953757,
+      "steps": 10.65,
+      "repeats": 35,
+      "errors": 0,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 96,
+        "LimitsExceeded": 4
+      },
+      "cost": 0.118079268,
+      "tokens": 1846108,
+      "model_seconds": 859.06,
+      "decisions": 684,
+      "sites": 49,
+      "step_statuses": {
+        "Submitted": 680,
+        "LimitsExceeded": 4
+      },
+      "element": 325,
+      "operation": 591,
+      "available": 642,
+      "rendered": 642,
+      "correct": 292,
+      "by_op": {
+        "CLICK": [
+          238,
+          572
+        ],
+        "SELECT": [
+          7,
+          18
+        ],
+        "TYPE": [
+          47,
+          94
+        ]
+      },
+      "first": 34
+    }
+  },
+  "contrasts": {
+    "checkpoint_guide": {
+      "accuracy": {
+        "delta": 0.06725315774696579,
+        "interval": [
+          0.03501105920223567,
+          0.10046357314855767
+        ],
+        "wins": 41,
+        "ties": 46,
+        "losses": 13
+      },
+      "perfect": {
+        "delta": 0.01,
+        "interval": [
+          -0.02,
+          0.05
+        ],
+        "wins": 2,
+        "ties": 97,
+        "losses": 1
+      },
+      "first": {
+        "delta": 0.09,
+        "interval": [
+          0.0,
+          0.18
+        ],
+        "wins": 15,
+        "ties": 79,
+        "losses": 6
+      }
+    },
+    "upstream_guide": {
+      "accuracy": {
+        "delta": 0.06320142353346687,
+        "interval": [
+          0.028378371628371632,
+          0.09671685254889589
+        ],
+        "wins": 45,
+        "ties": 41,
+        "losses": 14
+      },
+      "perfect": {
+        "delta": 0.02,
+        "interval": [
+          -0.02,
+          0.06
+        ],
+        "wins": 3,
+        "ties": 96,
+        "losses": 1
+      },
+      "first": {
+        "delta": 0.03,
+        "interval": [
+          -0.04,
+          0.1
+        ],
+        "wins": 7,
+        "ties": 89,
+        "losses": 4
+      }
+    },
+    "navigator_guide": {
+      "accuracy": {
+        "delta": 0.009445885383965878,
+        "interval": [
+          -0.020664502164502167,
+          0.039359571371181276
+        ],
+        "wins": 28,
+        "ties": 51,
+        "losses": 21
+      },
+      "perfect": {
+        "delta": 0,
+        "interval": [
+          -0.03,
+          0.03
+        ],
+        "wins": 1,
+        "ties": 98,
+        "losses": 1
+      },
+      "first": {
+        "delta": 0.02,
+        "interval": [
+          -0.05,
+          0.09
+        ],
+        "wins": 7,
+        "ties": 88,
+        "losses": 5
+      }
+    },
+    "guide_scout": {
+      "accuracy": {
+        "delta": -0.056131383494386594,
+        "interval": [
+          -0.08815047697400638,
+          -0.024569481687902742
+        ],
+        "wins": 16,
+        "ties": 46,
+        "losses": 38
+      },
+      "perfect": {
+        "delta": -0.01,
+        "interval": [
+          -0.03,
+          0.0
+        ],
+        "wins": 0,
+        "ties": 99,
+        "losses": 1
+      },
+      "first": {
+        "delta": -0.03,
+        "interval": [
+          -0.09,
+          0.03
+        ],
+        "wins": 4,
+        "ties": 89,
+        "losses": 7
+      }
+    }
+  },
+  "traces": {
+    "trials": 500,
+    "model_calls": 7661,
+    "inspect_episodes": 71,
+    "prompts_per_arm": 684,
+    "locate_episodes": 71
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "summary": {
+    "checkpoint": {
+      "original": 0.5872125,
+      "reversed": 0.59341875,
+      "absolute_change": 0.04278125000000001,
+      "changed": 17,
+      "blocks": 372
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "policy": "checkpoint",
+      "original": 0.775,
+      "reversed": 0.775,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.001322172,
+      "calls": 4,
+      "tokens": 14580
+    },
+    {
+      "index": 1,
+      "policy": "checkpoint",
+      "original": 0.0,
+      "reversed": 0.0,
+      "changed": 0,
+      "blocks": 17,
+      "cost": 0,
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "index": 15,
+      "policy": "checkpoint",
+      "original": 0.8143,
+      "reversed": 0.8143,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.000992688,
+      "calls": 3,
+      "tokens": 13463
+    },
+    {
+      "index": 18,
+      "policy": "checkpoint",
+      "original": 1.0,
+      "reversed": 1.0,
+      "changed": 0,
+      "blocks": 18,
+      "cost": 0.002119404,
+      "calls": 7,
+      "tokens": 67234
+    },
+    {
+      "index": 19,
+      "policy": "checkpoint",
+      "original": 0.9474,
+      "reversed": 1.0,
+      "changed": 1,
+      "blocks": 18,
+      "cost": 0.002646552,
+      "calls": 7,
+      "tokens": 67954
+    },
+    {
+      "index": 24,
+      "policy": "checkpoint",
+      "original": 0.5769,
+      "reversed": 0.6667,
+      "changed": 1,
+      "blocks": 9,
+      "cost": 0.0014261999999999999,
+      "calls": 3,
+      "tokens": 16275
+    },
+    {
+      "index": 25,
+      "policy": "checkpoint",
+      "original": 0.527,
+      "reversed": 0.5405,
+      "changed": 2,
+      "blocks": 10,
+      "cost": 0.00237216,
+      "calls": 4,
+      "tokens": 26221
+    },
+    {
+      "index": 26,
+      "policy": "checkpoint",
+      "original": 0.6026,
+      "reversed": 0.4744,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.0022461959999999998,
+      "calls": 6,
+      "tokens": 30378
+    },
+    {
+      "index": 27,
+      "policy": "checkpoint",
+      "original": 0.5946,
+      "reversed": 0.5,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.002402928,
+      "calls": 6,
+      "tokens": 30062
+    },
+    {
+      "index": 28,
+      "policy": "checkpoint",
+      "original": 0.6689,
+      "reversed": 0.6689,
+      "changed": 0,
+      "blocks": 18,
+      "cost": 0.002667936,
+      "calls": 7,
+      "tokens": 33697
+    },
+    {
+      "index": 29,
+      "policy": "checkpoint",
+      "original": 0.716,
+      "reversed": 0.716,
+      "changed": 0,
+      "blocks": 11,
+      "cost": 0.001726152,
+      "calls": 5,
+      "tokens": 19343
+    },
+    {
+      "index": 3,
+      "policy": "checkpoint",
+      "original": 0.0972,
+      "reversed": 0.2222,
+      "changed": 1,
+      "blocks": 9,
+      "cost": 0.001059432,
+      "calls": 3,
+      "tokens": 11421
+    },
+    {
+      "index": 31,
+      "policy": "checkpoint",
+      "original": 0.8035,
+      "reversed": 0.8497,
+      "changed": 1,
+      "blocks": 21,
+      "cost": 0.002603736,
+      "calls": 8,
+      "tokens": 32082
+    },
+    {
+      "index": 33,
+      "policy": "checkpoint",
+      "original": 0.5286,
+      "reversed": 0.6571,
+      "changed": 1,
+      "blocks": 8,
+      "cost": 0.00092304,
+      "calls": 3,
+      "tokens": 8869
+    },
+    {
+      "index": 34,
+      "policy": "checkpoint",
+      "original": 0.7568,
+      "reversed": 0.6486,
+      "changed": 1,
+      "blocks": 9,
+      "cost": 0.001400712,
+      "calls": 4,
+      "tokens": 15294
+    },
+    {
+      "index": 35,
+      "policy": "checkpoint",
+      "original": 0.575,
+      "reversed": 0.575,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.001189008,
+      "calls": 3,
+      "tokens": 14500
+    },
+    {
+      "index": 36,
+      "policy": "checkpoint",
+      "original": 0.7647,
+      "reversed": 0.6471,
+      "changed": 1,
+      "blocks": 8,
+      "cost": 0.001355664,
+      "calls": 3,
+      "tokens": 19082
+    },
+    {
+      "index": 37,
+      "policy": "checkpoint",
+      "original": 0.0,
+      "reversed": 0.0,
+      "changed": 0,
+      "blocks": 10,
+      "cost": 0,
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "index": 38,
+      "policy": "checkpoint",
+      "original": 0.4825,
+      "reversed": 0.4649,
+      "changed": 2,
+      "blocks": 16,
+      "cost": 0.001770264,
+      "calls": 6,
+      "tokens": 20447
+    },
+    {
+      "index": 39,
+      "policy": "checkpoint",
+      "original": 0.6353,
+      "reversed": 0.7294,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.00138924,
+      "calls": 4,
+      "tokens": 14949
+    },
+    {
+      "index": 4,
+      "policy": "checkpoint",
+      "original": 0.7976,
+      "reversed": 0.6786,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.0018825600000000001,
+      "calls": 6,
+      "tokens": 48293
+    },
+    {
+      "index": 47,
+      "policy": "checkpoint",
+      "original": 0.0,
+      "reversed": 0.0,
+      "changed": 0,
+      "blocks": 8,
+      "cost": 0,
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "index": 48,
+      "policy": "checkpoint",
+      "original": 0.1429,
+      "reversed": 0.1429,
+      "changed": 0,
+      "blocks": 10,
+      "cost": 0.00076842,
+      "calls": 4,
+      "tokens": 5212
+    },
+    {
+      "index": 49,
+      "policy": "checkpoint",
+      "original": 0.6582,
+      "reversed": 0.6582,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.0016949400000000002,
+      "calls": 3,
+      "tokens": 19884
+    },
+    {
+      "index": 5,
+      "policy": "checkpoint",
+      "original": 0.4231,
+      "reversed": 0.5513,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.00314244,
+      "calls": 4,
+      "tokens": 39854
+    },
+    {
+      "index": 50,
+      "policy": "checkpoint",
+      "original": 0.8875,
+      "reversed": 0.8875,
+      "changed": 0,
+      "blocks": 10,
+      "cost": 0.001429752,
+      "calls": 5,
+      "tokens": 16643
+    },
+    {
+      "index": 54,
+      "policy": "checkpoint",
+      "original": 0.0,
+      "reversed": 0.0,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0,
+      "calls": 0,
+      "tokens": 0
+    },
+    {
+      "index": 55,
+      "policy": "checkpoint",
+      "original": 0.5352,
+      "reversed": 0.5352,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.003056928,
+      "calls": 7,
+      "tokens": 54783
+    },
+    {
+      "index": 56,
+      "policy": "checkpoint",
+      "original": 1.0,
+      "reversed": 1.0,
+      "changed": 0,
+      "blocks": 10,
+      "cost": 0.002455224,
+      "calls": 5,
+      "tokens": 32823
+    },
+    {
+      "index": 6,
+      "policy": "checkpoint",
+      "original": 0.9388,
+      "reversed": 0.9388,
+      "changed": 0,
+      "blocks": 18,
+      "cost": 0.00228522,
+      "calls": 7,
+      "tokens": 51094
+    },
+    {
+      "index": 61,
+      "policy": "checkpoint",
+      "original": 1.0,
+      "reversed": 1.0,
+      "changed": 0,
+      "blocks": 19,
+      "cost": 0.003647064,
+      "calls": 8,
+      "tokens": 66745
+    },
+    {
+      "index": 62,
+      "policy": "checkpoint",
+      "original": 0.5412,
+      "reversed": 0.6471,
+      "changed": 1,
+      "blocks": 11,
+      "cost": 0.0014583719999999999,
+      "calls": 5,
+      "tokens": 16880
+    }
+  ],
+  "cost": 0.053434404
+}

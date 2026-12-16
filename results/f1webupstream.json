@@ -1,0 +1,3902 @@
+[
+  {
+    "task_id": "12f65c16-2a55-4492-8c30-c887f6618145",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "indeed",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10000,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00038916,
+    "tokens": 5551,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5364,
+    "generated_tokens": 187,
+    "seconds": 2.2
+  },
+  {
+    "task_id": "b93b982d-1393-4b0e-8cbc-5e1717f16396",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "landwatch",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10001,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000930768,
+    "tokens": 17151,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 16822,
+    "generated_tokens": 329,
+    "seconds": 6.75
+  },
+  {
+    "task_id": "d21d71f9-c372-457e-9112-8c951f705327",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "indeed",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10002,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00092952,
+    "tokens": 14052,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13764,
+    "generated_tokens": 288,
+    "seconds": 5.11
+  },
+  {
+    "task_id": "a9c12e1b-74dd-439c-be23-e4b586d9d213",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "ca.gov",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10003,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000968088,
+    "tokens": 17318,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 16898,
+    "generated_tokens": 420,
+    "seconds": 6.25
+  },
+  {
+    "task_id": "7d047bb7-0a99-45e2-b4ed-bf5a904b66ec",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "usnews.education",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10004,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00038886,
+    "tokens": 5481,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5281,
+    "generated_tokens": 200,
+    "seconds": 2.81
+  },
+  {
+    "task_id": "d5df5b52-857f-429a-881f-bb11460bb9c2",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "osu.edu",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10005,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00074964,
+    "tokens": 10594,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 3
+    },
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 10214,
+    "generated_tokens": 380,
+    "seconds": 4.47
+  },
+  {
+    "task_id": "4bac0990-1005-429e-a9d7-aa825dc5ae7e",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": false,
+      "value": false,
+      "available": true,
+      "website": "twitter",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10006,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000800172,
+    "tokens": 13515,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13113,
+    "generated_tokens": 402,
+    "seconds": 4.8
+  },
+  {
+    "task_id": "72bb2bfd-f868-4aac-ae9a-48bc4c8a9457",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "dmv.virginia.gov",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10007,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000242952,
+    "tokens": 5248,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5050,
+    "generated_tokens": 198,
+    "seconds": 2.65
+  },
+  {
+    "task_id": "20bc1709-b43e-4da1-a71e-440d8fb93fd3",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": false,
+      "available": true,
+      "website": "linkedin",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10008,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00032611200000000004,
+    "tokens": 6409,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6166,
+    "generated_tokens": 243,
+    "seconds": 2.58
+  },
+  {
+    "task_id": "81593c29-cd59-4bfa-b739-02db2222bc00",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "babycenter",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10009,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000985968,
+    "tokens": 17061,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 16530,
+    "generated_tokens": 531,
+    "seconds": 6.35
+  },
+  {
+    "task_id": "18c84c8e-41d0-4890-980a-5d515c489116",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": false,
+      "available": true,
+      "website": "extraspace",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10010,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00050826,
+    "tokens": 7516,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7325,
+    "generated_tokens": 191,
+    "seconds": 3.14
+  },
+  {
+    "task_id": "c76f5aac-c014-4735-8ac1-f17e59220093",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "umich.edu",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10011,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001171332,
+    "tokens": 18831,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 8
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 18255,
+    "generated_tokens": 576,
+    "seconds": 5.82
+  },
+  {
+    "task_id": "aa065caa-40fc-4479-bdaf-284b1b7033bc",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "weather",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10012,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00065352,
+    "tokens": 9987,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 9806,
+    "generated_tokens": 181,
+    "seconds": 1.88
+  },
+  {
+    "task_id": "7137b440-868e-40ea-9a77-846e7af95cb9",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "pensketruckrental",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10013,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001000356,
+    "tokens": 20609,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 20083,
+    "generated_tokens": 526,
+    "seconds": 6.74
+  },
+  {
+    "task_id": "66c89053-2743-4c72-848b-aec13ea3d57d",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "healthline",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10014,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000624468,
+    "tokens": 11616,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 11201,
+    "generated_tokens": 415,
+    "seconds": 3.21
+  },
+  {
+    "task_id": "1a9de745-b4a1-4a10-bd69-a6be67683e33",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "fedex",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10015,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000784608,
+    "tokens": 14915,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 14626,
+    "generated_tokens": 289,
+    "seconds": 3.43
+  },
+  {
+    "task_id": "b47f2eb1-58d1-442d-a4b1-2463db44840f",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "bbb.org",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10016,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0007435079999999999,
+    "tokens": 14005,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13671,
+    "generated_tokens": 334,
+    "seconds": 6.09
+  },
+  {
+    "task_id": "acb41370-15e1-46ff-9d3a-fea889a29b36",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "petfinder",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10017,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000790812,
+    "tokens": 13794,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13479,
+    "generated_tokens": 315,
+    "seconds": 4.78
+  },
+  {
+    "task_id": "afe67cf4-e6af-4bcc-b87c-0648540ab442",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "finance.yahoo",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10018,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000780492,
+    "tokens": 18599,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 18185,
+    "generated_tokens": 414,
+    "seconds": 6.38
+  },
+  {
+    "task_id": "00eace8c-829d-4f27-a6b3-e05aeaa96881",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": false,
+      "available": true,
+      "website": "extraspace",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10019,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00050844,
+    "tokens": 7499,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7304,
+    "generated_tokens": 195,
+    "seconds": 2.23
+  },
+  {
+    "task_id": "16f742f7-22c2-4426-83a6-5a1b495f6177",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "reddit",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10020,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00044508000000000004,
+    "tokens": 6378,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6170,
+    "generated_tokens": 208,
+    "seconds": 4.9
+  },
+  {
+    "task_id": "d0a70037-c269-4dd1-9553-02bdb62dfde3",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "epicurious",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10021,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000504,
+    "tokens": 7425,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7230,
+    "generated_tokens": 195,
+    "seconds": 2.91
+  },
+  {
+    "task_id": "70f488de-8476-45df-a1da-a432e55f228b",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "dmv.virginia.gov",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10022,
+    "status": "Submitted",
+    "steps": 7,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001363524,
+    "tokens": 23418,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 10
+    },
+    "efforts": {
+      "low": 7
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 22681,
+    "generated_tokens": 737,
+    "seconds": 13.88
+  },
+  {
+    "task_id": "b60cd6a1-05e7-4e1b-a48c-e513c53c1c0f",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "gov.uk",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10023,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000681504,
+    "tokens": 13591,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13162,
+    "generated_tokens": 429,
+    "seconds": 6.65
+  },
+  {
+    "task_id": "7e03082e-3dee-4703-a6ce-098cd2bab36e",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "udemy",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10024,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000336792,
+    "tokens": 6887,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6704,
+    "generated_tokens": 183,
+    "seconds": 3.39
+  },
+  {
+    "task_id": "ff1de5de-7801-4187-a064-8e3bef382eda",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "ca.gov",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10025,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001030572,
+    "tokens": 17555,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 17193,
+    "generated_tokens": 362,
+    "seconds": 11.92
+  },
+  {
+    "task_id": "69abd425-1e56-4b82-b81f-abfeced850c0",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": false,
+      "available": true,
+      "website": "extraspace",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10026,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00052386,
+    "tokens": 7611,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7387,
+    "generated_tokens": 224,
+    "seconds": 4.32
+  },
+  {
+    "task_id": "631b0391-797f-486b-a098-ec5d6a73d1fe",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "babycenter",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10027,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0010725,
+    "tokens": 16125,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 15775,
+    "generated_tokens": 350,
+    "seconds": 5.66
+  },
+  {
+    "task_id": "698f3edc-eb67-4d04-8b9f-99f85b77029f",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "allrecipes",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10028,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00103512,
+    "tokens": 15287,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 14894,
+    "generated_tokens": 393,
+    "seconds": 9.12
+  },
+  {
+    "task_id": "785bdcfa-5211-4da6-9829-761b61e581bb",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "hiring.amazon",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10029,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000640512,
+    "tokens": 11279,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 10962,
+    "generated_tokens": 317,
+    "seconds": 8.25
+  },
+  {
+    "task_id": "8aa9bddc-77f2-418e-be06-4afc63f810f3",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "healthgrades",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10030,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000867432,
+    "tokens": 14856,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 14498,
+    "generated_tokens": 358,
+    "seconds": 6.3
+  },
+  {
+    "task_id": "de3a35e1-c965-4043-b622-2caf68eb562f",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "babycenter",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10031,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0008688120000000001,
+    "tokens": 14264,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13783,
+    "generated_tokens": 481,
+    "seconds": 4.28
+  },
+  {
+    "task_id": "119c9160-9889-49f2-bcb0-609da2e2939b",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "careers.walmart",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10032,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00054228,
+    "tokens": 7453,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7136,
+    "generated_tokens": 317,
+    "seconds": 6.86
+  },
+  {
+    "task_id": "6395ffd7-cde8-4d57-873e-ae4722d13055",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "epicurious",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10033,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000921396,
+    "tokens": 19913,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 19511,
+    "generated_tokens": 402,
+    "seconds": 4.93
+  },
+  {
+    "task_id": "f2cfae2c-fef2-423f-8b5e-eca6b4ec4c40",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "umich.edu",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10034,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0006064439999999999,
+    "tokens": 11985,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 11485,
+    "generated_tokens": 500,
+    "seconds": 7.6
+  },
+  {
+    "task_id": "40e4a02d-14d8-4c9b-a83e-9496d55e6eac",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "hiring.amazon",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10035,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000953292,
+    "tokens": 15717,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 15245,
+    "generated_tokens": 472,
+    "seconds": 7.45
+  },
+  {
+    "task_id": "7ffd9e73-ba5d-47a1-b5b9-00476e6f1121",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "careers.walmart",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10036,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00033124799999999997,
+    "tokens": 7419,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7142,
+    "generated_tokens": 277,
+    "seconds": 2.21
+  },
+  {
+    "task_id": "40e0550f-fdb5-435c-88cd-3198ba4a23a3",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "careers.walmart",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10037,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00049074,
+    "tokens": 7264,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7081,
+    "generated_tokens": 183,
+    "seconds": 4.85
+  },
+  {
+    "task_id": "707a0f16-2ea7-42cb-a9eb-6c14e9676ea6",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "weather",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10038,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00038882399999999996,
+    "tokens": 9868,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 9670,
+    "generated_tokens": 198,
+    "seconds": 3.51
+  },
+  {
+    "task_id": "2c7f54d8-3266-416a-bf64-7023521f94f8",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": false,
+      "website": "pinterest",
+      "expected_op": "CLICK",
+      "rendered": false
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10039,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0009575159999999999,
+    "tokens": 20070,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 19579,
+    "generated_tokens": 491,
+    "seconds": 6.91
+  },
+  {
+    "task_id": "228fc81a-5ffe-4c16-8fd4-59462690373c",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "coursera.org",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10040,
+    "status": "LimitsExceeded",
+    "steps": 32,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.013595388,
+    "tokens": 526194,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 38
+    },
+    "efforts": {
+      "low": 32
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 521983,
+    "generated_tokens": 4211,
+    "seconds": 42.16
+  },
+  {
+    "task_id": "6e046178-2984-4107-b3f4-d13329acc3a0",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": false,
+      "website": "drugs",
+      "expected_op": "CLICK",
+      "rendered": false
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10041,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0004044,
+    "tokens": 5755,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5558,
+    "generated_tokens": 197,
+    "seconds": 6.32
+  },
+  {
+    "task_id": "db6b218c-50de-4455-bf70-8bcda5e9a805",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "theweathernetwork",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10042,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000327312,
+    "tokens": 6694,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6504,
+    "generated_tokens": 190,
+    "seconds": 2.55
+  },
+  {
+    "task_id": "9d8ba96c-ff70-4846-a91b-818fa43bff04",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": false,
+      "available": true,
+      "website": "uhaul",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10043,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001319616,
+    "tokens": 25745,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 9
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 25182,
+    "generated_tokens": 563,
+    "seconds": 12.13
+  },
+  {
+    "task_id": "f9d02b1b-d4b1-497c-aae5-45be06feac06",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "fedex",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10044,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000942792,
+    "tokens": 16282,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 15958,
+    "generated_tokens": 324,
+    "seconds": 4.08
+  },
+  {
+    "task_id": "fa64e4d4-b7c6-46b4-88ef-b9dd8deab335",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "allrecipes",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10045,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000799728,
+    "tokens": 15267,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 14998,
+    "generated_tokens": 269,
+    "seconds": 4.31
+  },
+  {
+    "task_id": "85d6921e-4c9b-4774-96a0-f5b74dffa391",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "craigslist.org",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10046,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0008571,
+    "tokens": 12425,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 12053,
+    "generated_tokens": 372,
+    "seconds": 4.63
+  },
+  {
+    "task_id": "e4f179c3-abaa-4161-9e42-b091c9dfc9e0",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "mayoclinic.org",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10047,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000817608,
+    "tokens": 15305,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 14984,
+    "generated_tokens": 321,
+    "seconds": 5.78
+  },
+  {
+    "task_id": "c4a26624-ffae-466f-86bc-f5bdf4e5198c",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": false,
+      "available": true,
+      "website": "finance.yahoo",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10048,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001144488,
+    "tokens": 20108,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 19658,
+    "generated_tokens": 450,
+    "seconds": 7.14
+  },
+  {
+    "task_id": "c733437c-f53f-4076-81e2-4e93629ba25b",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "ohio.gov",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10049,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000615828,
+    "tokens": 11677,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 11303,
+    "generated_tokens": 374,
+    "seconds": 4.1
+  },
+  {
+    "task_id": "615dada2-ec72-4b11-97ee-bdd211341cc4",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "justice.gov",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10050,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0011303160000000001,
+    "tokens": 22980,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 7
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 22495,
+    "generated_tokens": 485,
+    "seconds": 7.94
+  },
+  {
+    "task_id": "fe788604-16a6-4aab-9a67-19c417b5ae18",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "ohiomeansjobs.ohio.gov",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10051,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00055344,
+    "tokens": 8324,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 8144,
+    "generated_tokens": 180,
+    "seconds": 2.6
+  },
+  {
+    "task_id": "fb498b54-59a3-40a6-ae27-af464ab49860",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "fedex",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10052,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000601752,
+    "tokens": 10668,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 10358,
+    "generated_tokens": 310,
+    "seconds": 6.21
+  },
+  {
+    "task_id": "13978dfc-d821-4ac3-b8f7-cd6ce6b8dc50",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "healthgrades",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10053,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00095544,
+    "tokens": 13879,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13470,
+    "generated_tokens": 409,
+    "seconds": 6.23
+  },
+  {
+    "task_id": "bc32ce7e-8f45-43c1-98ef-27d59afb9634",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": false,
+      "available": true,
+      "website": "thumbtack",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10054,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00074118,
+    "tokens": 10418,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 10031,
+    "generated_tokens": 387,
+    "seconds": 4.96
+  },
+  {
+    "task_id": "349f5f06-acda-4d1c-8569-c97a31c6107c",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "indeed",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10055,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00042852,
+    "tokens": 6057,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5840,
+    "generated_tokens": 217,
+    "seconds": 3.04
+  },
+  {
+    "task_id": "efa85d1d-0bb0-4254-b1a7-0b174eb94683",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "osu.edu",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10056,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00048132,
+    "tokens": 6917,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6696,
+    "generated_tokens": 221,
+    "seconds": 3.74
+  },
+  {
+    "task_id": "3d8c4d03-3791-481d-8782-cae61d63960d",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "indeed",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10057,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00043776000000000004,
+    "tokens": 6126,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5892,
+    "generated_tokens": 234,
+    "seconds": 2.39
+  },
+  {
+    "task_id": "215efc73-2d25-4126-b108-99856b19dc6c",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": false,
+      "available": true,
+      "website": "bbb.org",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10058,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000733392,
+    "tokens": 12607,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 12246,
+    "generated_tokens": 361,
+    "seconds": 6.1
+  },
+  {
+    "task_id": "2e946bdf-13bb-4636-881f-cb2c80b893a6",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "finance.yahoo",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10059,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0012737760000000001,
+    "tokens": 25221,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 7
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 24706,
+    "generated_tokens": 515,
+    "seconds": 8.14
+  },
+  {
+    "task_id": "ddc28045-4b8e-456b-8243-e5ae45c13bfe",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "accuweather",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10060,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00046848,
+    "tokens": 6868,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6680,
+    "generated_tokens": 188,
+    "seconds": 2.97
+  },
+  {
+    "task_id": "4f811227-6ecc-408c-90ed-ed49ed129cdc",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "extraspace",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10061,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000978048,
+    "tokens": 16374,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 15732,
+    "generated_tokens": 642,
+    "seconds": 9.55
+  },
+  {
+    "task_id": "5a05fede-f629-4323-a5f7-204d7dbe81cd",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "umich.edu",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10062,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00041885999999999996,
+    "tokens": 5876,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5655,
+    "generated_tokens": 221,
+    "seconds": 5.1
+  },
+  {
+    "task_id": "ceeac19a-5712-4576-9c61-c5813bbbd0ca",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "theweathernetwork",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10063,
+    "status": "Submitted",
+    "steps": 8,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.002110872,
+    "tokens": 43129,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 8
+    },
+    "efforts": {
+      "low": 8
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 42092,
+    "generated_tokens": 1037,
+    "seconds": 14.8
+  },
+  {
+    "task_id": "9118212c-abc2-4acb-bde1-df428eeb5ba3",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": false,
+      "available": true,
+      "website": "extraspace",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10064,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0005157600000000001,
+    "tokens": 7541,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7330,
+    "generated_tokens": 211,
+    "seconds": 5.85
+  },
+  {
+    "task_id": "96170ab8-845d-406b-bb1c-eb3874f3ce91",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "movoto",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10065,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000941316,
+    "tokens": 19295,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 18703,
+    "generated_tokens": 592,
+    "seconds": 9.38
+  },
+  {
+    "task_id": "0dc9dc8b-aba0-4b0a-8d9f-e4ca98fe1284",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "petfinder",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10066,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001119972,
+    "tokens": 18820,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 18413,
+    "generated_tokens": 407,
+    "seconds": 5.35
+  },
+  {
+    "task_id": "54c7bf71-9b18-4bb3-b9a5-b92bdbf48ce1",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "bbb.org",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10067,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00047616,
+    "tokens": 6181,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5830,
+    "generated_tokens": 351,
+    "seconds": 4.94
+  },
+  {
+    "task_id": "96309122-489f-4b6a-b1b9-719e2a39392b",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "apartments",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10068,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001137984,
+    "tokens": 25901,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 25318,
+    "generated_tokens": 583,
+    "seconds": 9.14
+  },
+  {
+    "task_id": "fe974654-02ba-4254-bee8-21087cc9b508",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "cookpad",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10069,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0003606,
+    "tokens": 5100,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 4918,
+    "generated_tokens": 182,
+    "seconds": 2.45
+  },
+  {
+    "task_id": "27437134-cd5f-4f09-b2c5-71a60d2145d1",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "fedex",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10070,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00037189199999999997,
+    "tokens": 7237,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7007,
+    "generated_tokens": 230,
+    "seconds": 3.16
+  },
+  {
+    "task_id": "0ef35dfc-23aa-480e-b4b5-5b011286db45",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "dmv.virginia.gov",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10071,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000453072,
+    "tokens": 8495,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 8246,
+    "generated_tokens": 249,
+    "seconds": 4.42
+  },
+  {
+    "task_id": "06a5e80a-ee78-43be-af39-e12834a81c09",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "usnews.education",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10072,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0009460439999999999,
+    "tokens": 17960,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 17523,
+    "generated_tokens": 437,
+    "seconds": 6.95
+  },
+  {
+    "task_id": "b4279cf6-3a5f-42f7-b524-a5c9c158e3b4",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "udemy",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10073,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00044928,
+    "tokens": 6613,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6438,
+    "generated_tokens": 175,
+    "seconds": 1.49
+  },
+  {
+    "task_id": "5d1d86c2-3093-4f21-b051-3da20f840648",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": false,
+      "available": true,
+      "website": "reddit",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10074,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00095154,
+    "tokens": 13864,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 4
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 13465,
+    "generated_tokens": 399,
+    "seconds": 6.04
+  },
+  {
+    "task_id": "159c4719-74a5-4068-9fb9-1e54badb80c9",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": false,
+      "available": true,
+      "website": "reddit",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10075,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00046332000000000003,
+    "tokens": 6807,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6624,
+    "generated_tokens": 183,
+    "seconds": 2.08
+  },
+  {
+    "task_id": "3068d843-a323-4eae-9199-a537c9a45765",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "careers.walmart",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10076,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00103626,
+    "tokens": 15426,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 15057,
+    "generated_tokens": 369,
+    "seconds": 5.34
+  },
+  {
+    "task_id": "c3e1b4ad-5238-4582-8082-2ebbddb1c65a",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": false,
+      "available": true,
+      "website": "finance.yahoo",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10077,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00051516,
+    "tokens": 7601,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7404,
+    "generated_tokens": 197,
+    "seconds": 2.22
+  },
+  {
+    "task_id": "566d826e-d5a1-4a5b-b4e8-7c7844e40db4",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "coinmarketcap",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10078,
+    "status": "Submitted",
+    "steps": 7,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001681056,
+    "tokens": 36956,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 9
+    },
+    "efforts": {
+      "low": 7
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 36336,
+    "generated_tokens": 620,
+    "seconds": 8.11
+  },
+  {
+    "task_id": "9c508ec3-73ab-4a12-9511-e1c1e089e3e7",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": false,
+      "available": true,
+      "website": "indeed",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10079,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00045816,
+    "tokens": 6756,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6580,
+    "generated_tokens": 176,
+    "seconds": 2.59
+  },
+  {
+    "task_id": "28c73a62-703b-49ee-97dd-7cc13f4b4763",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "udemy",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10080,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0004506,
+    "tokens": 6570,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6382,
+    "generated_tokens": 188,
+    "seconds": 3.48
+  },
+  {
+    "task_id": "c47cc903-6509-4173-9357-3dcd135363ab",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "finance.yahoo",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10081,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00081426,
+    "tokens": 12451,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 3
+    },
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 12227,
+    "generated_tokens": 224,
+    "seconds": 3.35
+  },
+  {
+    "task_id": "847788e5-3cdf-4a8f-a5f1-ad90ff752f78",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "mayoclinic.org",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10082,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000985296,
+    "tokens": 20713,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 20258,
+    "generated_tokens": 455,
+    "seconds": 8.15
+  },
+  {
+    "task_id": "4f9997df-052d-4e76-b2b5-3481d8de26f9",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "udemy",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10083,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00104538,
+    "tokens": 15198,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 14753,
+    "generated_tokens": 445,
+    "seconds": 6.63
+  },
+  {
+    "task_id": "a53a33a2-b257-4d49-9d97-87ed6f406e3d",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "babycenter",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10084,
+    "status": "Submitted",
+    "steps": 3,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0006188400000000001,
+    "tokens": 9269,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 3
+    },
+    "efforts": {
+      "low": 3
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 9060,
+    "generated_tokens": 209,
+    "seconds": 2.72
+  },
+  {
+    "task_id": "886b485c-1822-48d8-b923-d0d0047d9761",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "redfin",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10085,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00167124,
+    "tokens": 24479,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 7
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 23804,
+    "generated_tokens": 675,
+    "seconds": 11.5
+  },
+  {
+    "task_id": "e8a2c53e-afd8-4adf-bf10-cfe211e2f80c",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "usps",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10086,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00038964,
+    "tokens": 5439,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5228,
+    "generated_tokens": 211,
+    "seconds": 1.22
+  },
+  {
+    "task_id": "7c394990-0eb9-4745-94c1-c0df18104577",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": false,
+      "available": true,
+      "website": "twitter",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10087,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00043116,
+    "tokens": 6236,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6046,
+    "generated_tokens": 190,
+    "seconds": 2.27
+  },
+  {
+    "task_id": "7e2c11bf-f1af-439a-a668-93c8fc4c0747",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": false,
+      "available": true,
+      "website": "zocdoc",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10088,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00040932,
+    "tokens": 5907,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5724,
+    "generated_tokens": 183,
+    "seconds": 2.59
+  },
+  {
+    "task_id": "0d91fb81-2c31-4a86-98ce-88fc96f23957",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "healthline",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10089,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00046721999999999996,
+    "tokens": 6782,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6581,
+    "generated_tokens": 201,
+    "seconds": 3.08
+  },
+  {
+    "task_id": "12e66aec-3dcd-4fcf-a64a-58cff58e8464",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "coinmarketcap",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10090,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0005337600000000001,
+    "tokens": 7946,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 7756,
+    "generated_tokens": 190,
+    "seconds": 2.33
+  },
+  {
+    "task_id": "3154d1c8-e947-4eea-9213-cea0aa2a2df4",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "craigslist.org",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10091,
+    "status": "LimitsExceeded",
+    "steps": 32,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.0066228599999999995,
+    "tokens": 231459,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 32
+    },
+    "efforts": {
+      "low": 32
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 229409,
+    "generated_tokens": 2050,
+    "seconds": 35.57
+  },
+  {
+    "task_id": "b11977d2-b8fa-4719-9dea-30dac6066e94",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "usps",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10092,
+    "status": "Submitted",
+    "steps": 4,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000698472,
+    "tokens": 12155,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 4
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 11820,
+    "generated_tokens": 335,
+    "seconds": 5.04
+  },
+  {
+    "task_id": "9570dbac-f511-464c-b780-b25ced7b91aa",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "hiring.amazon",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10093,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001219992,
+    "tokens": 19777,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 7
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 19228,
+    "generated_tokens": 549,
+    "seconds": 7.59
+  },
+  {
+    "task_id": "fa2fb067-3007-4171-bfc2-c85bd2e7ff49",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "bbb.org",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10094,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00044892,
+    "tokens": 6107,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5832,
+    "generated_tokens": 275,
+    "seconds": 4.18
+  },
+  {
+    "task_id": "8ae1041c-eccf-42ea-b781-4a682e9435a9",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "element": true,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "ups",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10095,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00048276,
+    "tokens": 7056,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 6858,
+    "generated_tokens": 198,
+    "seconds": 2.48
+  },
+  {
+    "task_id": "d31b0344-68ec-4d97-a1cb-cde9e4071ecd",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "allrecipes",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10096,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000947316,
+    "tokens": 20025,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 19559,
+    "generated_tokens": 466,
+    "seconds": 10.39
+  },
+  {
+    "task_id": "5e73dffe-0ca3-42f1-a89a-e8165bf7783e",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": true,
+      "value": true,
+      "available": true,
+      "website": "akc.org",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10097,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000885192,
+    "tokens": 15082,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 6
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 14710,
+    "generated_tokens": 372,
+    "seconds": 7.78
+  },
+  {
+    "task_id": "007bd640-28c5-4c5b-aa2c-69de2b4e32e9",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": false,
+      "available": true,
+      "website": "bbb.org",
+      "expected_op": "TYPE",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10098,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.000877284,
+    "tokens": 16369,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 5
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 15843,
+    "generated_tokens": 526,
+    "seconds": 8.42
+  },
+  {
+    "task_id": "d69769ba-fc9a-436a-841a-c95d14c58055",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "element": false,
+      "operation": false,
+      "value": true,
+      "available": true,
+      "website": "drugs",
+      "expected_op": "CLICK",
+      "rendered": true
+    },
+    "suite": "web",
+    "policy": "upstream",
+    "index": 10099,
+    "status": "Submitted",
+    "steps": 2,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00036036,
+    "tokens": 5186,
+    "revision": "55befd6ad72ca5a6697d7abc51939a1bf6e77a7c6ce4db0f58e36c49f92e6d4a",
+    "batch": "f1webupstream",
+    "tools": {
+      "bash": 2
+    },
+    "efforts": {
+      "low": 2
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 5022,
+    "generated_tokens": 164,
+    "seconds": 3.8
+  }
+]
