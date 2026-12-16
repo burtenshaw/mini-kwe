@@ -1,0 +1,498 @@
+{
+  "batches": [
+    "wrpilot0a",
+    "wrpilot0b"
+  ],
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    23,
+    29
+  ],
+  "revision": "c49936b4ae40c03ad4eca1f4c1388814add736b568d45c91faef71449bcb17da",
+  "comparison": {
+    "challenger": "rosterkeep",
+    "deliberatekeep": {
+      "tasks": 9,
+      "pass_count": 12,
+      "score": 0.9230503795721187,
+      "steps": 17.444444444444443,
+      "repeats": 4,
+      "errors": 10,
+      "length_stops": 0,
+      "truncated_tools": 2,
+      "statuses": {
+        "Submitted": 18
+      },
+      "cost": 0.248402316,
+      "tokens": 7460401,
+      "model_seconds": 1942.48,
+      "failed_assertions": {
+        "gmail_labelled_value": 7,
+        "freshdesk_ticket_exists": 1,
+        "helpscout_conversation_has_reply": 1,
+        "freshdesk_ticket_not_exists": 1,
+        "helpscout_conversation_not_has_reply": 1,
+        "slack_labelled_value": 1,
+        "google_sheets_row_exists": 2,
+        "google_sheets_row_not_exists": 2,
+        "gmail_message_sent_to_with_body_contains": 3,
+        "gmail_message_not_sent_to": 5,
+        "google_calendar_event_not_exists": 4,
+        "google_calendar_event_count": 2,
+        "gmail_message_sent_to": 1
+      },
+      "domains": {
+        "finance": 1.0,
+        "hr": 0.8703416149068323,
+        "marketing": 0.9782608695652174,
+        "operations": 1.0,
+        "sales": 1.0,
+        "support": 0.8478260869565217
+      },
+      "trials": 18,
+      "pass_changed": 4,
+      "score_range": 0.0862663906142167,
+      "runs": [
+        {
+          "score": 0.9164941338854382,
+          "pass_count": 6
+        },
+        {
+          "score": 0.9296066252587992,
+          "pass_count": 6
+        }
+      ]
+    },
+    "candidate": {
+      "tasks": 9,
+      "pass_count": 13,
+      "score": 0.8998903909389843,
+      "steps": 19.333333333333332,
+      "repeats": 4,
+      "errors": 23,
+      "length_stops": 0,
+      "truncated_tools": 1,
+      "statuses": {
+        "Submitted": 18
+      },
+      "cost": 0.2781876,
+      "tokens": 9469863,
+      "model_seconds": 2153.47,
+      "failed_assertions": {
+        "salesforce_field_contains": 6,
+        "salesforce_note_exists_for_record": 1,
+        "salesforce_note_labelled_value": 6,
+        "google_sheets_row_exists": 2,
+        "google_sheets_row_not_exists": 2,
+        "gmail_message_sent_to_with_body_contains": 3,
+        "gmail_labelled_value": 3,
+        "gmail_message_not_sent_to": 5,
+        "google_calendar_event_not_exists": 4,
+        "google_calendar_event_count": 2,
+        "gmail_message_sent_to": 1
+      },
+      "domains": {
+        "finance": 1.0,
+        "hr": 0.8703416149068323,
+        "marketing": 1.0,
+        "operations": 1.0,
+        "sales": 0.6176470588235294,
+        "support": 1.0
+      },
+      "trials": 18,
+      "pass_changed": 3,
+      "score_range": 0.13258636788048553,
+      "runs": [
+        {
+          "score": 0.8812162546177892,
+          "pass_count": 7
+        },
+        {
+          "score": 0.9185645272601795,
+          "pass_count": 6
+        }
+      ]
+    },
+    "paired": {
+      "delta": -0.023159988633134412,
+      "interval": [
+        -0.12503552145495878,
+        0.050724637681159424
+      ],
+      "wins": 2,
+      "ties": 6,
+      "losses": 1
+    },
+    "strict": {
+      "delta": 0.05555555555555555,
+      "interval": [
+        -0.1111111111111111,
+        0.2222222222222222
+      ],
+      "wins": 2,
+      "ties": 6,
+      "losses": 1
+    }
+  },
+  "traces": {
+    "deliberatekeep": {
+      "episodes": 18,
+      "model_calls": 314,
+      "tool_calls": 731,
+      "followup_calls": 296,
+      "length_reminders": 0,
+      "calls_with_prior_reasoning": 294,
+      "episodes_with_prior_reasoning": 18,
+      "reasoning_chars_sent": 2268927,
+      "completed_reasoning_followups": 279,
+      "completed_reasoning_growth": 279,
+      "prompt_tokens": 7238885,
+      "generated_tokens": 221516,
+      "reasoning_tokens": 106321,
+      "cached_tokens": 4660992,
+      "calls_with_cache_metadata": 314,
+      "reached_cost_limit": 0,
+      "reached_turn_limit": 0,
+      "api_search_chars": 1293257,
+      "api_search_calls": 174,
+      "api_fetch_chars": 458275,
+      "api_fetch_calls": 495,
+      "reads": 359,
+      "other_methods": 136,
+      "read_only_episodes": 0,
+      "get_current_time_chars": 1040,
+      "get_current_time_calls": 11,
+      "base64_encode_chars": 46720,
+      "base64_encode_calls": 51,
+      "mail_requests": 50,
+      "mail_matches_earlier_encoding": 50
+    },
+    "rosterkeep": {
+      "episodes": 18,
+      "model_calls": 348,
+      "tool_calls": 812,
+      "followup_calls": 330,
+      "length_reminders": 0,
+      "calls_with_prior_reasoning": 330,
+      "episodes_with_prior_reasoning": 18,
+      "reasoning_chars_sent": 3223416,
+      "completed_reasoning_followups": 314,
+      "completed_reasoning_growth": 314,
+      "prompt_tokens": 9217382,
+      "generated_tokens": 252481,
+      "reasoning_tokens": 127177,
+      "cached_tokens": 6416640,
+      "calls_with_cache_metadata": 348,
+      "reached_cost_limit": 0,
+      "reached_turn_limit": 0,
+      "api_search_chars": 1358752,
+      "api_search_calls": 205,
+      "api_fetch_chars": 527607,
+      "api_fetch_calls": 531,
+      "reads": 394,
+      "review_roster_chars": 85611,
+      "review_roster_calls": 19,
+      "other_methods": 137,
+      "read_only_episodes": 0,
+      "base64_encode_chars": 42968,
+      "base64_encode_calls": 50,
+      "mail_requests": 55,
+      "mail_matches_earlier_encoding": 48,
+      "get_current_time_chars": 664,
+      "get_current_time_calls": 7
+    }
+  },
+  "cutoffs": {
+    "deliberatekeep": {
+      "calls": 314,
+      "no_tools": 18,
+      "length": 0,
+      "length_no_tools": 0,
+      "length_blank": 0,
+      "length_reasoning_only": 0,
+      "length_reasoning_only_tokens": 0,
+      "length_missing_reasoning": 0,
+      "affected_indices": [],
+      "events": []
+    },
+    "rosterkeep": {
+      "calls": 348,
+      "no_tools": 18,
+      "length": 0,
+      "length_no_tools": 0,
+      "length_blank": 0,
+      "length_reasoning_only": 0,
+      "length_reasoning_only_tokens": 0,
+      "length_missing_reasoning": 0,
+      "affected_indices": [],
+      "events": []
+    }
+  },
+  "reviews": [
+    {
+      "batch": "wrpilot0a",
+      "index": 0,
+      "first_other_method": 33,
+      "checks": [
+        {
+          "turn": 31,
+          "included": 8,
+          "excluded": 8,
+          "repeated": 0,
+          "unseen": 13
+        },
+        {
+          "turn": 32,
+          "included": 8,
+          "excluded": 9,
+          "repeated": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0a",
+      "index": 1,
+      "first_other_method": 15,
+      "checks": [
+        {
+          "turn": 13,
+          "included": 14,
+          "excluded": 11,
+          "repeated": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0a",
+      "index": 11,
+      "first_other_method": 12,
+      "checks": [
+        {
+          "turn": 11,
+          "included": 2,
+          "excluded": 2,
+          "repeated": 0,
+          "unseen": 4
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0a",
+      "index": 2,
+      "first_other_method": 6,
+      "checks": [
+        {
+          "turn": 8,
+          "included": 4,
+          "excluded": 6,
+          "repeated": 0,
+          "unseen": 10
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0a",
+      "index": 23,
+      "first_other_method": 17,
+      "checks": [
+        {
+          "turn": 16,
+          "included": 6,
+          "excluded": 16,
+          "repeated": 0,
+          "unseen": 1
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0a",
+      "index": 29,
+      "first_other_method": 16,
+      "checks": [
+        {
+          "turn": 14,
+          "included": 6,
+          "excluded": 9,
+          "repeated": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0a",
+      "index": 3,
+      "first_other_method": 16,
+      "checks": [
+        {
+          "turn": 15,
+          "included": 6,
+          "excluded": 15,
+          "repeated": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0a",
+      "index": 4,
+      "first_other_method": 13,
+      "checks": [
+        {
+          "turn": 11,
+          "included": 4,
+          "excluded": 4,
+          "repeated": 0,
+          "unseen": 6
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0a",
+      "index": 5,
+      "first_other_method": 12,
+      "checks": [
+        {
+          "turn": 10,
+          "included": 3,
+          "excluded": 11,
+          "repeated": 0,
+          "unseen": 14
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0b",
+      "index": 0,
+      "first_other_method": 20,
+      "checks": [
+        {
+          "turn": 19,
+          "included": 7,
+          "excluded": 5,
+          "repeated": 0,
+          "unseen": 12
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0b",
+      "index": 1,
+      "first_other_method": 16,
+      "checks": [
+        {
+          "turn": 12,
+          "included": 14,
+          "excluded": 11,
+          "repeated": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0b",
+      "index": 11,
+      "first_other_method": 15,
+      "checks": [
+        {
+          "turn": 14,
+          "included": 2,
+          "excluded": 2,
+          "repeated": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0b",
+      "index": 2,
+      "first_other_method": 9,
+      "checks": [
+        {
+          "turn": 9,
+          "included": 1,
+          "excluded": 6,
+          "repeated": 0,
+          "unseen": 7
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0b",
+      "index": 23,
+      "first_other_method": 14,
+      "checks": [
+        {
+          "turn": 13,
+          "included": 6,
+          "excluded": 16,
+          "repeated": 0,
+          "unseen": 22
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0b",
+      "index": 29,
+      "first_other_method": 17,
+      "checks": [
+        {
+          "turn": 15,
+          "included": 6,
+          "excluded": 8,
+          "repeated": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0b",
+      "index": 3,
+      "first_other_method": 17,
+      "checks": [
+        {
+          "turn": 16,
+          "included": 6,
+          "excluded": 14,
+          "repeated": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0b",
+      "index": 4,
+      "first_other_method": 11,
+      "checks": [
+        {
+          "turn": 10,
+          "included": 6,
+          "excluded": 6,
+          "repeated": 0,
+          "unseen": 12
+        }
+      ]
+    },
+    {
+      "batch": "wrpilot0b",
+      "index": 5,
+      "first_other_method": 11,
+      "checks": [
+        {
+          "turn": 9,
+          "included": 3,
+          "excluded": 11,
+          "repeated": 0,
+          "unseen": 0
+        }
+      ]
+    }
+  ]
+}

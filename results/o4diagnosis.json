@@ -1,0 +1,173 @@
+{
+  "d2officepublisher": {
+    "submissions": {
+      "tasks": 12,
+      "outputs_never_read": 15,
+      "files": 25,
+      "extra_saves": 4,
+      "length_stops": 6,
+      "empty_searches": 7,
+      "overwrites": 6,
+      "small_files": 0,
+      "characters": 658709,
+      "blocks": 134,
+      "lost_blocks": 42,
+      "single_miss_blocks": 27,
+      "lost_criteria": 63,
+      "failures_with_figures": 39,
+      "figure_visible_but_not_drafted": 9,
+      "figure_never_seen_or_drafted": 21
+    },
+    "formats": {
+      ".md": 15,
+      ".txt": 7,
+      ".xlsx": 1,
+      ".csv": 2
+    },
+    "failure_mentions": {
+      "numbers": 52,
+      "precision": 23,
+      "format": 30,
+      "evidence": 12,
+      "missing": 22,
+      "disagreement": 2
+    }
+  },
+  "d2officeproof": {
+    "submissions": {
+      "tasks": 12,
+      "outputs_never_read": 6,
+      "files": 26,
+      "extra_saves": 25,
+      "length_stops": 11,
+      "empty_searches": 18,
+      "overwrites": 33,
+      "small_files": 2,
+      "characters": 496503,
+      "blocks": 134,
+      "lost_blocks": 47,
+      "single_miss_blocks": 24,
+      "lost_criteria": 85,
+      "failures_with_figures": 58,
+      "figure_visible_but_not_drafted": 17,
+      "figure_never_seen_or_drafted": 20
+    },
+    "formats": {
+      ".md": 16,
+      ".txt": 5,
+      ".xlsx": 3,
+      ".csv": 2
+    },
+    "failure_mentions": {
+      "numbers": 69,
+      "format": 34,
+      "precision": 23,
+      "missing": 42,
+      "evidence": 14,
+      "disagreement": 5
+    }
+  },
+  "d1officeeditor": {
+    "submissions": {
+      "tasks": 12,
+      "outputs_never_read": 2,
+      "files": 24,
+      "extra_saves": 27,
+      "length_stops": 9,
+      "empty_searches": 7,
+      "overwrites": 25,
+      "small_files": 0,
+      "characters": 395311,
+      "blocks": 124,
+      "lost_blocks": 38,
+      "single_miss_blocks": 30,
+      "lost_criteria": 53,
+      "failures_with_figures": 30,
+      "figure_visible_but_not_drafted": 7,
+      "figure_never_seen_or_drafted": 16,
+      "empty": 1
+    },
+    "formats": {
+      ".md": 13,
+      ".xlsx": 2,
+      ".txt": 7,
+      ".csv": 2
+    },
+    "failure_mentions": {
+      "numbers": 36,
+      "precision": 16,
+      "missing": 17,
+      "format": 13,
+      "evidence": 19,
+      "disagreement": 5
+    }
+  },
+  "d1officeanalyst": {
+    "submissions": {
+      "tasks": 12,
+      "outputs_never_read": 13,
+      "files": 19,
+      "extra_saves": 1,
+      "length_stops": 2,
+      "empty_searches": 6,
+      "overwrites": 3,
+      "small_files": 0,
+      "characters": 275240,
+      "blocks": 114,
+      "lost_blocks": 31,
+      "single_miss_blocks": 15,
+      "lost_criteria": 56,
+      "failures_with_figures": 39,
+      "figure_visible_but_not_drafted": 11,
+      "figure_never_seen_or_drafted": 16,
+      "empty": 2
+    },
+    "formats": {
+      ".xlsx": 2,
+      ".md": 10,
+      ".txt": 6,
+      ".csv": 1
+    },
+    "failure_mentions": {
+      "numbers": 45,
+      "format": 27,
+      "evidence": 9,
+      "missing": 25,
+      "precision": 9,
+      "disagreement": 5
+    }
+  },
+  "d2officecheckpoint": {
+    "submissions": {
+      "tasks": 12,
+      "empty": 4,
+      "outputs_never_read": 9,
+      "files": 15,
+      "extra_saves": 4,
+      "length_stops": 0,
+      "empty_searches": 4,
+      "overwrites": 3,
+      "small_files": 0,
+      "characters": 95345,
+      "blocks": 95,
+      "lost_blocks": 18,
+      "single_miss_blocks": 13,
+      "lost_criteria": 24,
+      "failures_with_figures": 16,
+      "figure_visible_but_not_drafted": 2,
+      "figure_never_seen_or_drafted": 9
+    },
+    "formats": {
+      ".md": 9,
+      ".txt": 5,
+      ".csv": 1
+    },
+    "failure_mentions": {
+      "numbers": 18,
+      "evidence": 10,
+      "format": 5,
+      "precision": 4,
+      "missing": 8
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "publisher": {
+    "episodes": 51,
+    "errors": 47,
+    "episodes_with_invalid_json": 13,
+    "invalid_json": 16,
+    "invalid_write_json": 16,
+    "repeated_invalid_json": 0,
+    "invalid_writes_without_submission": 0
+  },
+  "surveyor": {
+    "episodes": 51,
+    "errors": 100,
+    "episodes_with_invalid_json": 15,
+    "million_token_episodes": 8,
+    "million_token_total": 14591726,
+    "invalid_json": 57,
+    "invalid_write_json": 55,
+    "repeated_invalid_json": 21,
+    "invalid_writes_without_submission": 18
+  }
+}

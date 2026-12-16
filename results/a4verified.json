@@ -1,0 +1,21 @@
+{
+  "distinct_jobs": 234,
+  "prior": {
+    "trials": 18,
+    "steps": 277,
+    "tokens": 5118334,
+    "cost": 0.198558456
+  },
+  "dev": {
+    "trials": 72,
+    "steps": 1357,
+    "tokens": 24987131,
+    "cost": 0.778367616
+  },
+  "confirm": {
+    "trials": 144,
+    "steps": 2697,
+    "tokens": 61292974,
+    "cost": 1.861380312
+  }
+}

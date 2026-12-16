@@ -1,0 +1,400 @@
+{
+  "revision": "f8c800dbfa08394dcec7bf8efc68df2439b5aa5aa31da6531de5d5b8c0692153",
+  "batches": [
+    "a5dev1",
+    "a5dev2"
+  ],
+  "stats": {
+    "reconcile": {
+      "tasks": 6,
+      "pass_count": 5,
+      "score": 0.847961331834083,
+      "steps": 17.75,
+      "repeats": 6,
+      "errors": 5,
+      "length_stops": 0,
+      "truncated_tools": 1,
+      "statuses": {
+        "Submitted": 12
+      },
+      "cost": 0.125184216,
+      "tokens": 4203239,
+      "model_seconds": 761.56,
+      "failed_assertions": {
+        "salesforce_field_contains": 1,
+        "salesforce_note_labelled_value": 1,
+        "salesforce_field_not_contains": 1,
+        "gmail_labelled_value": 9,
+        "gmail_message_sent_to_with_body_contains": 9,
+        "gmail_row_under_own_heading": 1,
+        "gmail_message_not_sent_to_with_body_contains": 8,
+        "freshdesk_ticket_exists": 3,
+        "helpscout_conversation_has_reply": 3,
+        "freshdesk_ticket_not_exists": 3,
+        "helpscout_conversation_not_has_reply": 3,
+        "slack_labelled_value": 5,
+        "slack_message_exists": 2,
+        "slack_message_not_exists": 2
+      },
+      "domains": {
+        "finance": 1.0,
+        "hr": 0.6379310344827587,
+        "marketing": 0.9053442028985508,
+        "operations": 1.0,
+        "sales": 0.9166666666666667,
+        "support": 0.6278260869565218
+      },
+      "trials": 12,
+      "pass_changed": 1,
+      "score_range": 0.07319277861069463,
+      "runs": [
+        {
+          "score": 0.8619490254872564,
+          "pass_count": 3
+        },
+        {
+          "score": 0.8339736381809095,
+          "pass_count": 2
+        }
+      ]
+    },
+    "progress": {
+      "tasks": 6,
+      "pass_count": 4,
+      "score": 0.8339842549174585,
+      "steps": 17.916666666666668,
+      "repeats": 3,
+      "errors": 13,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 12
+      },
+      "cost": 0.133767624,
+      "tokens": 4453899,
+      "model_seconds": 794.45,
+      "failed_assertions": {
+        "salesforce_field_contains": 2,
+        "salesforce_note_labelled_value": 2,
+        "salesforce_field_not_contains": 2,
+        "gmail_message_sent_to_with_body_contains": 5,
+        "gmail_row_under_own_heading": 1,
+        "gmail_labelled_value": 9,
+        "gmail_message_not_sent_to_with_body_contains": 4,
+        "helpscout_conversation_has_reply": 2,
+        "freshdesk_ticket_exists": 1,
+        "freshdesk_ticket_not_exists": 6,
+        "helpscout_conversation_not_has_reply": 6,
+        "slack_labelled_value": 7,
+        "slack_message_not_in_channel": 1,
+        "slack_message_exists": 1,
+        "slack_message_not_exists": 1
+      },
+      "domains": {
+        "finance": 0.8888888888888888,
+        "hr": 0.8275862068965517,
+        "marketing": 0.9354764107308049,
+        "operations": 1.0,
+        "sales": 0.8333333333333334,
+        "support": 0.5186206896551724
+      },
+      "trials": 12,
+      "pass_changed": 2,
+      "score_range": 0.09519933886484654,
+      "runs": [
+        {
+          "score": 0.7868443555999778,
+          "pass_count": 1
+        },
+        {
+          "score": 0.8811241542349393,
+          "pass_count": 3
+        }
+      ]
+    }
+  },
+  "strict": {
+    "delta": -0.08333333333333333,
+    "interval": [
+      -0.3333333333333333,
+      0.16666666666666666
+    ],
+    "wins": 1,
+    "ties": 3,
+    "losses": 2
+  },
+  "partial": {
+    "delta": -0.013977076916624457,
+    "interval": [
+      -0.08732772502637574,
+      0.07828449472072474
+    ],
+    "wins": 2,
+    "ties": 1,
+    "losses": 3
+  },
+  "behavior": {
+    "reconcile": {
+      "reminded": 0,
+      "reminders": 0,
+      "read_only": 0,
+      "median_turn": 13.5,
+      "median_reads": 18.5,
+      "episodes": [
+        {
+          "batch": "a5dev1",
+          "index": 0,
+          "reminders": [],
+          "reads": 27,
+          "first_other_method_turn": 20
+        },
+        {
+          "batch": "a5dev1",
+          "index": 1,
+          "reminders": [],
+          "reads": 31,
+          "first_other_method_turn": 16
+        },
+        {
+          "batch": "a5dev1",
+          "index": 2,
+          "reminders": [],
+          "reads": 13,
+          "first_other_method_turn": 11
+        },
+        {
+          "batch": "a5dev1",
+          "index": 3,
+          "reminders": [],
+          "reads": 24,
+          "first_other_method_turn": 15
+        },
+        {
+          "batch": "a5dev1",
+          "index": 4,
+          "reminders": [],
+          "reads": 17,
+          "first_other_method_turn": 13
+        },
+        {
+          "batch": "a5dev1",
+          "index": 5,
+          "reminders": [],
+          "reads": 13,
+          "first_other_method_turn": 10
+        },
+        {
+          "batch": "a5dev2",
+          "index": 0,
+          "reminders": [],
+          "reads": 24,
+          "first_other_method_turn": 23
+        },
+        {
+          "batch": "a5dev2",
+          "index": 1,
+          "reminders": [],
+          "reads": 41,
+          "first_other_method_turn": 13
+        },
+        {
+          "batch": "a5dev2",
+          "index": 2,
+          "reminders": [],
+          "reads": 10,
+          "first_other_method_turn": 7
+        },
+        {
+          "batch": "a5dev2",
+          "index": 3,
+          "reminders": [],
+          "reads": 20,
+          "first_other_method_turn": 15
+        },
+        {
+          "batch": "a5dev2",
+          "index": 4,
+          "reminders": [],
+          "reads": 15,
+          "first_other_method_turn": 14
+        },
+        {
+          "batch": "a5dev2",
+          "index": 5,
+          "reminders": [],
+          "reads": 15,
+          "first_other_method_turn": 10
+        }
+      ]
+    },
+    "progress": {
+      "reminded": 11,
+      "reminders": 11,
+      "read_only": 0,
+      "median_turn": 12.5,
+      "median_reads": 15.5,
+      "episodes": [
+        {
+          "batch": "a5dev1",
+          "index": 0,
+          "reminders": [
+            16
+          ],
+          "reads": 19,
+          "first_other_method_turn": 20
+        },
+        {
+          "batch": "a5dev1",
+          "index": 1,
+          "reminders": [
+            10
+          ],
+          "reads": 25,
+          "first_other_method_turn": 11
+        },
+        {
+          "batch": "a5dev1",
+          "index": 2,
+          "reminders": [
+            11
+          ],
+          "reads": 12,
+          "first_other_method_turn": 12
+        },
+        {
+          "batch": "a5dev1",
+          "index": 3,
+          "reminders": [
+            10
+          ],
+          "reads": 22,
+          "first_other_method_turn": 13
+        },
+        {
+          "batch": "a5dev1",
+          "index": 4,
+          "reminders": [
+            10
+          ],
+          "reads": 13,
+          "first_other_method_turn": 11
+        },
+        {
+          "batch": "a5dev1",
+          "index": 5,
+          "reminders": [
+            10
+          ],
+          "reads": 15,
+          "first_other_method_turn": 12
+        },
+        {
+          "batch": "a5dev2",
+          "index": 0,
+          "reminders": [
+            14
+          ],
+          "reads": 24,
+          "first_other_method_turn": 22
+        },
+        {
+          "batch": "a5dev2",
+          "index": 1,
+          "reminders": [
+            10
+          ],
+          "reads": 15,
+          "first_other_method_turn": 15
+        },
+        {
+          "batch": "a5dev2",
+          "index": 2,
+          "reminders": [],
+          "reads": 9,
+          "first_other_method_turn": 7
+        },
+        {
+          "batch": "a5dev2",
+          "index": 3,
+          "reminders": [
+            10
+          ],
+          "reads": 20,
+          "first_other_method_turn": 15
+        },
+        {
+          "batch": "a5dev2",
+          "index": 4,
+          "reminders": [
+            10
+          ],
+          "reads": 15,
+          "first_other_method_turn": 11
+        },
+        {
+          "batch": "a5dev2",
+          "index": 5,
+          "reminders": [
+            10
+          ],
+          "reads": 16,
+          "first_other_method_turn": 13
+        }
+      ]
+    }
+  },
+  "traces": {
+    "progress": {
+      "episodes": 12,
+      "model_calls": 215,
+      "tool_calls": 475,
+      "api_search_chars": 702291,
+      "api_search_calls": 123,
+      "api_fetch_chars": 334872,
+      "api_fetch_calls": 329,
+      "base64_encode_chars": 21244,
+      "base64_encode_calls": 23,
+      "mail_requests": 22,
+      "mail_matches_earlier_encoding": 22
+    },
+    "reconcile": {
+      "episodes": 12,
+      "model_calls": 213,
+      "tool_calls": 490,
+      "api_search_chars": 647048,
+      "api_search_calls": 118,
+      "api_fetch_chars": 332933,
+      "api_fetch_calls": 349,
+      "base64_encode_chars": 22244,
+      "base64_encode_calls": 23,
+      "mail_requests": 22,
+      "mail_matches_earlier_encoding": 21
+    }
+  },
+  "cutoffs": {
+    "progress": {
+      "calls": 215,
+      "no_tools": 12,
+      "length": 0,
+      "length_no_tools": 0,
+      "length_blank": 0,
+      "length_reasoning_only": 0,
+      "length_reasoning_only_tokens": 0,
+      "length_missing_reasoning": 0,
+      "affected_indices": [],
+      "events": []
+    },
+    "reconcile": {
+      "calls": 213,
+      "no_tools": 12,
+      "length": 0,
+      "length_no_tools": 0,
+      "length_blank": 0,
+      "length_reasoning_only": 0,
+      "length_reasoning_only_tokens": 0,
+      "length_missing_reasoning": 0,
+      "affected_indices": [],
+      "events": []
+    }
+  }
+}

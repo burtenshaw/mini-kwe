@@ -1,0 +1,750 @@
+{
+  "challenger": "tablespluskeep",
+  "publisherkeep": {
+    "tasks": 28,
+    "pass_count": 7,
+    "score": 0.7284553571428571,
+    "steps": 16.607142857142858,
+    "repeats": 37,
+    "errors": 78,
+    "length_stops": 4,
+    "truncated_tools": 4,
+    "statuses": {
+      "Submitted": 55,
+      "LimitsExceeded": 1
+    },
+    "cost": 1.109518572,
+    "tokens": 26590879,
+    "model_seconds": 6148.75,
+    "files": 110,
+    "empty": 0,
+    "reopened": 32,
+    "judge_calls": 328,
+    "shortened": 1,
+    "blocks": 654,
+    "blocks_passed": 491,
+    "criteria": 2316,
+    "criteria_passed": 2041,
+    "trials": 56,
+    "pass_changed": 3,
+    "score_range": 0.10003214285714286,
+    "runs": [
+      {
+        "score": 0.7323571428571428,
+        "pass_count": 3
+      },
+      {
+        "score": 0.7245535714285715,
+        "pass_count": 4
+      }
+    ],
+    "traces": {
+      "trials": 56,
+      "calls": 1258,
+      "cutoffs": 4,
+      "cutoffs_no_tools": 4,
+      "cutoffs_empty": 4,
+      "cutoffs_with_reasoning_usage": 4,
+      "cutoff_reasoning_tokens": 65536,
+      "reasoning_only_cutoffs": 4,
+      "reasoning_only_tokens": 65536,
+      "agent_calls": 930,
+      "calls_with_reasoning_history": 869,
+      "reasoning_characters_sent": 10981383,
+      "agent_cost": 0.946173444,
+      "agent_tokens": 23949069,
+      "agent_prompt_tokens": 22818547,
+      "agent_generated_tokens": 1130522,
+      "agent_seconds": 5289.703646007372,
+      "no_tool_calls": 59,
+      "query_missing_column": 34,
+      "saved_by_turn_ten": 23,
+      "saved_by_write": 127,
+      "judge_cutoffs": 0,
+      "agent_cost_at_limit": 0,
+      "turns_at_limit": 1,
+      "saw_value_counts": 0,
+      "outputs_reopened_after_last_save": 52,
+      "single_miss_blocks": 91,
+      "million_token_episodes": 5,
+      "million_token_total": 6227243,
+      "episodes_with_invalid_write": 1,
+      "opened": 110,
+      "empty_files": 0,
+      "invalid_packages": 0,
+      "text_characters": 1227218,
+      "spreadsheets": 18,
+      "inventory_truncations": 0,
+      "missing_table": 6,
+      "queries_with_rows": 442,
+      "column_errors": 36,
+      "similar_names": 0,
+      "saved_by_export": 24,
+      "saved_by_append": 7,
+      "invalid_json": 1,
+      "invalid_write_json": 1,
+      "repeated_invalid_json": 0,
+      "export_missing_column": 2
+    },
+    "tools": {
+      "inventory": 90,
+      "read": 264,
+      "query": 521,
+      "search": 61,
+      "write": 131,
+      "evidence": 134,
+      "export": 38,
+      "edit": 1,
+      "append": 7
+    }
+  },
+  "paired": {
+    "delta": -0.02298928571428571,
+    "interval": [
+      -0.06402857142857142,
+      0.01633928571428572
+    ],
+    "wins": 9,
+    "ties": 6,
+    "losses": 13
+  },
+  "strict": {
+    "delta": -0.017857142857142856,
+    "interval": [
+      -0.08928571428571429,
+      0.05357142857142857
+    ],
+    "wins": 2,
+    "ties": 23,
+    "losses": 3
+  },
+  "tablespluskeep": {
+    "tasks": 28,
+    "pass_count": 6,
+    "score": 0.7054660714285714,
+    "steps": 15.589285714285714,
+    "repeats": 31,
+    "errors": 68,
+    "length_stops": 4,
+    "truncated_tools": 1,
+    "statuses": {
+      "Submitted": 56
+    },
+    "cost": 0.981787344,
+    "tokens": 23534615,
+    "model_seconds": 5765.32,
+    "files": 114,
+    "empty": 0,
+    "reopened": 23,
+    "judge_calls": 294,
+    "shortened": 0,
+    "blocks": 654,
+    "blocks_passed": 483,
+    "criteria": 2316,
+    "criteria_passed": 2039,
+    "trials": 56,
+    "pass_changed": 4,
+    "score_range": 0.11478214285714286,
+    "runs": [
+      {
+        "score": 0.7051321428571429,
+        "pass_count": 3
+      },
+      {
+        "score": 0.7058,
+        "pass_count": 3
+      }
+    ],
+    "traces": {
+      "trials": 56,
+      "calls": 1167,
+      "cutoffs": 4,
+      "cutoffs_no_tools": 4,
+      "cutoffs_empty": 4,
+      "cutoffs_with_reasoning_usage": 4,
+      "cutoff_reasoning_tokens": 65536,
+      "reasoning_only_cutoffs": 4,
+      "reasoning_only_tokens": 65536,
+      "agent_calls": 873,
+      "calls_with_reasoning_history": 817,
+      "reasoning_characters_sent": 8390822,
+      "agent_cost": 0.840770904,
+      "agent_tokens": 21488468,
+      "agent_prompt_tokens": 20513750,
+      "agent_generated_tokens": 974718,
+      "agent_seconds": 4974.32515837875,
+      "no_tool_calls": 60,
+      "query_missing_column": 39,
+      "saved_by_turn_ten": 26,
+      "saved_by_write": 140,
+      "judge_cutoffs": 0,
+      "agent_cost_at_limit": 0,
+      "turns_at_limit": 1,
+      "saw_value_counts": 0,
+      "outputs_reopened_after_last_save": 39,
+      "single_miss_blocks": 107,
+      "million_token_episodes": 3,
+      "million_token_total": 3364982,
+      "episodes_with_invalid_write": 0,
+      "opened": 114,
+      "empty_files": 0,
+      "invalid_packages": 0,
+      "text_characters": 1053821,
+      "spreadsheets": 20,
+      "inventory_truncations": 0,
+      "schema_success": 26,
+      "schema_alias": 8,
+      "missing_table": 2,
+      "queries_with_rows": 442,
+      "column_errors": 40,
+      "similar_names": 19,
+      "saved_by_export": 21,
+      "saved_by_append": 2,
+      "export_missing_column": 1
+    },
+    "tools": {
+      "inventory": 81,
+      "schema": 32,
+      "read": 250,
+      "query": 519,
+      "evidence": 109,
+      "write": 140,
+      "search": 57,
+      "export": 24,
+      "append": 2,
+      "edit": 1
+    }
+  },
+  "cost_difference": {
+    "delta": -0.0022809147857142855,
+    "interval": [
+      -0.004007860928571429,
+      -0.0005409837857142847
+    ],
+    "wins": 10,
+    "ties": 0,
+    "losses": 18
+  },
+  "tokens_difference": {
+    "delta": -54576.142857142855,
+    "interval": [
+      -121995.23214285714,
+      8988.017857142857
+    ],
+    "wins": 12,
+    "ties": 0,
+    "losses": 16
+  },
+  "phase": "remaining",
+  "trial_revision": "d007d96bfe494e08642273ecd905c1519bd8610992584a2fb36e36bd10bff671",
+  "tasks": {
+    "0": {
+      "changes": {
+        "blocks_gained": 2,
+        "criteria_gained": 2,
+        "blocks_lost": 1,
+        "criteria_lost": 1
+      },
+      "publisherkeep": {
+        "score": 0.8875,
+        "cost": 0.030205014000000002,
+        "tokens": 1043462.5
+      },
+      "tablespluskeep": {
+        "score": 0.95,
+        "cost": 0.022249487999999998,
+        "tokens": 610206
+      }
+    },
+    "1": {
+      "changes": {
+        "blocks_gained": 3,
+        "criteria_gained": 3,
+        "blocks_lost": 2,
+        "criteria_lost": 2
+      },
+      "publisherkeep": {
+        "score": 0.9172499999999999,
+        "cost": 0.037866954,
+        "tokens": 1118293
+      },
+      "tablespluskeep": {
+        "score": 0.9379,
+        "cost": 0.031554294,
+        "tokens": 869574.5
+      }
+    },
+    "3": {
+      "changes": {
+        "criteria_missed_by_both": 26,
+        "criteria_gained": 2,
+        "criteria_lost": 12,
+        "blocks_lost": 4
+      },
+      "publisherkeep": {
+        "score": 0.44445,
+        "cost": 0.042476814,
+        "tokens": 1007638.5
+      },
+      "tablespluskeep": {
+        "score": 0.2222,
+        "cost": 0.029722109999999996,
+        "tokens": 467877.5
+      }
+    },
+    "4": {
+      "changes": {
+        "blocks_gained": 1,
+        "criteria_gained": 3,
+        "criteria_missed_by_both": 6,
+        "blocks_lost": 1,
+        "criteria_lost": 1
+      },
+      "publisherkeep": {
+        "score": 0.7381,
+        "cost": 0.018134315999999998,
+        "tokens": 464065
+      },
+      "tablespluskeep": {
+        "score": 0.7440500000000001,
+        "cost": 0.020217522,
+        "tokens": 554277
+      }
+    },
+    "5": {
+      "changes": {
+        "criteria_missed_by_both": 12,
+        "criteria_gained": 2,
+        "blocks_lost": 4,
+        "criteria_lost": 10
+      },
+      "publisherkeep": {
+        "score": 0.5128,
+        "cost": 0.01664043,
+        "tokens": 390073.5
+      },
+      "tablespluskeep": {
+        "score": 0.3077,
+        "cost": 0.018951804000000003,
+        "tokens": 549632.5
+      }
+    },
+    "6": {
+      "changes": {
+        "criteria_missed_by_both": 6,
+        "blocks_gained": 3,
+        "criteria_gained": 3
+      },
+      "publisherkeep": {
+        "score": 0.7788999999999999,
+        "cost": 0.01660686,
+        "tokens": 371194
+      },
+      "tablespluskeep": {
+        "score": 0.8605499999999999,
+        "cost": 0.013411068,
+        "tokens": 291976
+      }
+    },
+    "15": {
+      "changes": {
+        "blocks_lost": 1,
+        "criteria_lost": 3,
+        "criteria_missed_by_both": 3,
+        "blocks_gained": 1,
+        "criteria_gained": 2
+      },
+      "publisherkeep": {
+        "score": 0.8643000000000001,
+        "cost": 0.006519852,
+        "tokens": 99509
+      },
+      "tablespluskeep": {
+        "score": 0.8643000000000001,
+        "cost": 0.005236602,
+        "tokens": 77833.5
+      }
+    },
+    "18": {
+      "changes": {
+        "blocks_lost": 1,
+        "criteria_lost": 1
+      },
+      "publisherkeep": {
+        "score": 1.0,
+        "cost": 0.03473232,
+        "tokens": 918517.5
+      },
+      "tablespluskeep": {
+        "score": 0.9754499999999999,
+        "cost": 0.023298930000000002,
+        "tokens": 666339
+      }
+    },
+    "19": {
+      "changes": {
+        "blocks_gained": 1,
+        "criteria_gained": 1,
+        "blocks_lost": 1,
+        "criteria_lost": 1
+      },
+      "publisherkeep": {
+        "score": 0.97695,
+        "cost": 0.021696378000000002,
+        "tokens": 494156.5
+      },
+      "tablespluskeep": {
+        "score": 0.97695,
+        "cost": 0.016796357999999997,
+        "tokens": 469127
+      }
+    },
+    "25": {
+      "changes": {
+        "criteria_missed_by_both": 27,
+        "criteria_lost": 9,
+        "criteria_gained": 10,
+        "blocks_lost": 2,
+        "blocks_gained": 1
+      },
+      "publisherkeep": {
+        "score": 0.4324,
+        "cost": 0.029460809999999997,
+        "tokens": 691874
+      },
+      "tablespluskeep": {
+        "score": 0.3716,
+        "cost": 0.023637666,
+        "tokens": 649293
+      }
+    },
+    "26": {
+      "changes": {
+        "criteria_missed_by_both": 6,
+        "criteria_gained": 9,
+        "blocks_gained": 5,
+        "criteria_lost": 4,
+        "blocks_lost": 2
+      },
+      "publisherkeep": {
+        "score": 0.3654,
+        "cost": 0.018627336,
+        "tokens": 360072
+      },
+      "tablespluskeep": {
+        "score": 0.5385,
+        "cost": 0.017561898,
+        "tokens": 393733.5
+      }
+    },
+    "27": {
+      "changes": {
+        "criteria_lost": 1,
+        "criteria_missed_by_both": 12,
+        "blocks_gained": 3,
+        "criteria_gained": 7
+      },
+      "publisherkeep": {
+        "score": 0.5,
+        "cost": 0.017582868,
+        "tokens": 457703.5
+      },
+      "tablespluskeep": {
+        "score": 0.64865,
+        "cost": 0.019686342000000003,
+        "tokens": 539954.5
+      }
+    },
+    "29": {
+      "changes": {
+        "blocks_lost": 2,
+        "criteria_lost": 3,
+        "criteria_missed_by_both": 4
+      },
+      "publisherkeep": {
+        "score": 0.7901,
+        "cost": 0.009625644,
+        "tokens": 149603.5
+      },
+      "tablespluskeep": {
+        "score": 0.716,
+        "cost": 0.0062729280000000005,
+        "tokens": 99025.5
+      }
+    },
+    "31": {
+      "changes": {
+        "blocks_gained": 2,
+        "criteria_gained": 2,
+        "criteria_missed_by_both": 2,
+        "blocks_lost": 2,
+        "criteria_lost": 3
+      },
+      "publisherkeep": {
+        "score": 0.9133,
+        "cost": 0.019829034,
+        "tokens": 517921
+      },
+      "tablespluskeep": {
+        "score": 0.9046,
+        "cost": 0.013994676000000001,
+        "tokens": 297520.5
+      }
+    },
+    "33": {
+      "changes": {
+        "criteria_missed_by_both": 5,
+        "criteria_gained": 5,
+        "blocks_gained": 2,
+        "blocks_lost": 1,
+        "criteria_lost": 1
+      },
+      "publisherkeep": {
+        "score": 0.59285,
+        "cost": 0.005078952,
+        "tokens": 70215
+      },
+      "tablespluskeep": {
+        "score": 0.6571,
+        "cost": 0.006244584,
+        "tokens": 115098.5
+      }
+    },
+    "34": {
+      "changes": {
+        "criteria_missed_by_both": 2,
+        "blocks_lost": 1,
+        "criteria_lost": 1,
+        "blocks_gained": 1,
+        "criteria_gained": 1
+      },
+      "publisherkeep": {
+        "score": 0.83785,
+        "cost": 0.00862611,
+        "tokens": 115805
+      },
+      "tablespluskeep": {
+        "score": 0.83785,
+        "cost": 0.008437044,
+        "tokens": 133358
+      }
+    },
+    "35": {
+      "changes": {
+        "blocks_lost": 6,
+        "criteria_lost": 10,
+        "criteria_missed_by_both": 7,
+        "criteria_gained": 4,
+        "blocks_gained": 1
+      },
+      "publisherkeep": {
+        "score": 0.6375,
+        "cost": 0.019359384,
+        "tokens": 416610
+      },
+      "tablespluskeep": {
+        "score": 0.35,
+        "cost": 0.009960234,
+        "tokens": 132629
+      }
+    },
+    "37": {
+      "changes": {
+        "blocks_lost": 3,
+        "criteria_lost": 7,
+        "criteria_gained": 2,
+        "criteria_missed_by_both": 6
+      },
+      "publisherkeep": {
+        "score": 0.8424499999999999,
+        "cost": 0.012177732,
+        "tokens": 160336.5
+      },
+      "tablespluskeep": {
+        "score": 0.6849,
+        "cost": 0.008804718,
+        "tokens": 157534.5
+      }
+    },
+    "38": {
+      "changes": {
+        "criteria_missed_by_both": 14,
+        "criteria_gained": 15,
+        "criteria_lost": 5,
+        "blocks_gained": 5
+      },
+      "publisherkeep": {
+        "score": 0.42105000000000004,
+        "cost": 0.022097946,
+        "tokens": 436996
+      },
+      "tablespluskeep": {
+        "score": 0.5789500000000001,
+        "cost": 0.020447424,
+        "tokens": 365859
+      }
+    },
+    "39": {
+      "changes": {
+        "criteria_missed_by_both": 4,
+        "blocks_gained": 4,
+        "criteria_gained": 6,
+        "blocks_lost": 4,
+        "criteria_lost": 4
+      },
+      "publisherkeep": {
+        "score": 0.6294,
+        "cost": 0.009912252,
+        "tokens": 113493
+      },
+      "tablespluskeep": {
+        "score": 0.6175999999999999,
+        "cost": 0.014244816,
+        "tokens": 187061.5
+      }
+    },
+    "47": {
+      "changes": {
+        "blocks_lost": 1,
+        "criteria_lost": 3,
+        "criteria_missed_by_both": 8,
+        "blocks_gained": 1,
+        "criteria_gained": 3
+      },
+      "publisherkeep": {
+        "score": 0.6103000000000001,
+        "cost": 0.036195786,
+        "tokens": 957381
+      },
+      "tablespluskeep": {
+        "score": 0.6103000000000001,
+        "cost": 0.035585556000000004,
+        "tokens": 1134766.5
+      }
+    },
+    "49": {
+      "changes": {
+        "criteria_missed_by_both": 7,
+        "criteria_lost": 1,
+        "criteria_gained": 1
+      },
+      "publisherkeep": {
+        "score": 0.6582,
+        "cost": 0.008248524,
+        "tokens": 130325
+      },
+      "tablespluskeep": {
+        "score": 0.6582,
+        "cost": 0.008593338,
+        "tokens": 126275
+      }
+    },
+    "50": {
+      "changes": {
+        "blocks_lost": 2,
+        "criteria_lost": 3,
+        "criteria_missed_by_both": 2,
+        "blocks_gained": 1,
+        "criteria_gained": 1
+      },
+      "publisherkeep": {
+        "score": 0.84375,
+        "cost": 0.01139913,
+        "tokens": 290787.5
+      },
+      "tablespluskeep": {
+        "score": 0.79375,
+        "cost": 0.013137012,
+        "tokens": 307868.5
+      }
+    },
+    "54": {
+      "changes": {
+        "criteria_missed_by_both": 11,
+        "blocks_lost": 1,
+        "criteria_lost": 2,
+        "blocks_gained": 1,
+        "criteria_gained": 3
+      },
+      "publisherkeep": {
+        "score": 0.6284,
+        "cost": 0.017961102,
+        "tokens": 391945
+      },
+      "tablespluskeep": {
+        "score": 0.62165,
+        "cost": 0.026004864000000003,
+        "tokens": 594155
+      }
+    },
+    "55": {
+      "changes": {
+        "blocks_gained": 2,
+        "criteria_gained": 3,
+        "blocks_lost": 3,
+        "criteria_lost": 4
+      },
+      "publisherkeep": {
+        "score": 0.8873,
+        "cost": 0.026185175999999998,
+        "tokens": 825572
+      },
+      "tablespluskeep": {
+        "score": 0.8028,
+        "cost": 0.027432036,
+        "tokens": 1010170
+      }
+    },
+    "56": {
+      "changes": {
+        "blocks_gained": 1,
+        "criteria_gained": 4,
+        "criteria_missed_by_both": 2,
+        "criteria_lost": 2,
+        "blocks_lost": 1
+      },
+      "publisherkeep": {
+        "score": 0.84505,
+        "cost": 0.025765992,
+        "tokens": 507064.5
+      },
+      "tablespluskeep": {
+        "score": 0.8450500000000001,
+        "cost": 0.021307518,
+        "tokens": 374924
+      }
+    },
+    "61": {
+      "changes": {},
+      "publisherkeep": {
+        "score": 1.0,
+        "cost": 0.017391456,
+        "tokens": 394653
+      },
+      "tablespluskeep": {
+        "score": 1.0,
+        "cost": 0.017638614,
+        "tokens": 399659.5
+      }
+    },
+    "62": {
+      "changes": {
+        "blocks_lost": 5,
+        "criteria_lost": 5,
+        "criteria_missed_by_both": 6,
+        "blocks_gained": 2,
+        "criteria_gained": 3
+      },
+      "publisherkeep": {
+        "score": 0.8412,
+        "cost": 0.014355113999999999,
+        "tokens": 400172.5
+      },
+      "tablespluskeep": {
+        "score": 0.67645,
+        "cost": 0.010464227999999999,
+        "tokens": 191578.5
+      }
+    }
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "batches": [
+    "wepilot01",
+    "wepilot02"
+  ],
+  "previous": [],
+  "tasks": [
+    5,
+    6,
+    7,
+    23,
+    28,
+    29
+  ],
+  "comparison": {
+    "challenger": "discusskeep",
+    "deliberatekeep": {
+      "tasks": 6,
+      "pass_count": 3,
+      "score": 0.8064848833214651,
+      "steps": 15.833333333333334,
+      "repeats": 2,
+      "errors": 11,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 12
+      },
+      "cost": 0.154690272,
+      "tokens": 4262109,
+      "model_seconds": 1024.46,
+      "failed_assertions": {
+        "gmail_message_sent_to_with_body_contains": 14,
+        "gmail_message_not_sent_to_with_body_contains": 6,
+        "slack_message_exists": 2,
+        "slack_message_not_exists": 2,
+        "twitter_tweet_posted": 2,
+        "gmail_labelled_value": 12,
+        "gmail_message_not_sent_to": 7,
+        "google_calendar_event_not_exists": 4,
+        "google_calendar_event_count": 2,
+        "gmail_message_sent_to": 2,
+        "google_sheets_row_exists": 2,
+        "google_sheets_row_not_exists": 2
+      },
+      "domains": {
+        "finance": 0.9615384615384616,
+        "hr": 0.699864353537517,
+        "marketing": 0.7777777777777778,
+        "sales": 1.0
+      },
+      "trials": 12,
+      "pass_changed": 1,
+      "score_range": 0.012820512820512811,
+      "runs": [
+        {
+          "score": 0.8000746269112087,
+          "pass_count": 1
+        },
+        {
+          "score": 0.8128951397317215,
+          "pass_count": 2
+        }
+      ]
+    },
+    "candidate": {
+      "tasks": 6,
+      "pass_count": 10,
+      "score": 0.9492753623188406,
+      "steps": 17.166666666666668,
+      "repeats": 2,
+      "errors": 13,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 12
+      },
+      "cost": 0.15846126,
+      "tokens": 4497899,
+      "model_seconds": 1044.56,
+      "failed_assertions": {
+        "gmail_message_sent_to_with_body_contains": 2,
+        "gmail_labelled_value": 2,
+        "gmail_message_not_sent_to": 4,
+        "google_calendar_event_not_exists": 4,
+        "google_calendar_event_count": 2
+      },
+      "domains": {
+        "finance": 1.0,
+        "hr": 0.8985507246376812,
+        "marketing": 1.0,
+        "sales": 1.0
+      },
+      "trials": 12,
+      "pass_changed": 0,
+      "score_range": 0.0,
+      "runs": [
+        {
+          "score": 0.9492753623188406,
+          "pass_count": 5
+        },
+        {
+          "score": 0.9492753623188406,
+          "pass_count": 5
+        }
+      ]
+    },
+    "paired": {
+      "delta": 0.14279047899737554,
+      "interval": [
+        0.04344729344729344,
+        0.24630541871921183
+      ],
+      "wins": 4,
+      "ties": 2,
+      "losses": 0
+    },
+    "strict": {
+      "delta": 0.5833333333333334,
+      "interval": [
+        0.25,
+        0.9166666666666666
+      ],
+      "wins": 4,
+      "ties": 2,
+      "losses": 0
+    }
+  },
+  "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+  "exposure": [
+    {
+      "batch": "wepilot01",
+      "index": 23,
+      "policy": "deliberatekeep",
+      "first_other_method": 12,
+      "listed_channels": 0,
+      "opened_channels": 0,
+      "unopened_channels": 0
+    },
+    {
+      "batch": "wepilot01",
+      "index": 28,
+      "policy": "deliberatekeep",
+      "first_other_method": 13,
+      "listed_channels": 2,
+      "opened_channels": 2,
+      "unopened_channels": 0,
+      "history_messages": 1
+    },
+    {
+      "batch": "wepilot01",
+      "index": 29,
+      "policy": "deliberatekeep",
+      "first_other_method": 13,
+      "listed_channels": 0,
+      "opened_channels": 0,
+      "unopened_channels": 0
+    },
+    {
+      "batch": "wepilot01",
+      "index": 5,
+      "policy": "deliberatekeep",
+      "first_other_method": 9,
+      "listed_channels": 1,
+      "opened_channels": 0,
+      "unopened_channels": 1
+    },
+    {
+      "batch": "wepilot01",
+      "index": 6,
+      "policy": "deliberatekeep",
+      "first_other_method": 14,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "history_messages": 40
+    },
+    {
+      "batch": "wepilot01",
+      "index": 7,
+      "policy": "deliberatekeep",
+      "first_other_method": 10,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "history_messages": 23
+    },
+    {
+      "batch": "wepilot01",
+      "index": 23,
+      "policy": "discusskeep",
+      "first_other_method": 17,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "history_messages": 0,
+      "mail_threads": 15,
+      "multi_message_threads": 2
+    },
+    {
+      "batch": "wepilot01",
+      "index": 28,
+      "policy": "discusskeep",
+      "first_other_method": 12,
+      "listed_channels": 2,
+      "opened_channels": 2,
+      "unopened_channels": 0,
+      "nested_gets": 1,
+      "errors": 0,
+      "unexpanded_roots": 0,
+      "selected": 1,
+      "history_messages": 1,
+      "mail_threads": 3,
+      "multi_message_threads": 0
+    },
+    {
+      "batch": "wepilot01",
+      "index": 29,
+      "policy": "discusskeep",
+      "first_other_method": 11,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "nested_gets": 9,
+      "errors": 0,
+      "unexpanded_roots": 0,
+      "selected": 9,
+      "history_messages": 1,
+      "mail_threads": 8,
+      "multi_message_threads": 0
+    },
+    {
+      "batch": "wepilot01",
+      "index": 5,
+      "policy": "discusskeep",
+      "first_other_method": 11,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "history_messages": 1,
+      "mail_threads": 4,
+      "multi_message_threads": 2
+    },
+    {
+      "batch": "wepilot01",
+      "index": 6,
+      "policy": "discusskeep",
+      "first_other_method": 15,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "history_messages": 40
+    },
+    {
+      "batch": "wepilot01",
+      "index": 7,
+      "policy": "discusskeep",
+      "first_other_method": 12,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "nested_gets": 2,
+      "errors": 0,
+      "unexpanded_roots": 0,
+      "selected": 2,
+      "history_messages": 23,
+      "mail_threads": 1,
+      "multi_message_threads": 0
+    },
+    {
+      "batch": "wepilot02",
+      "index": 23,
+      "policy": "deliberatekeep",
+      "first_other_method": 12,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "history_messages": 0
+    },
+    {
+      "batch": "wepilot02",
+      "index": 28,
+      "policy": "deliberatekeep",
+      "first_other_method": 11,
+      "listed_channels": 2,
+      "opened_channels": 2,
+      "unopened_channels": 0,
+      "history_messages": 1
+    },
+    {
+      "batch": "wepilot02",
+      "index": 29,
+      "policy": "deliberatekeep",
+      "first_other_method": 12,
+      "listed_channels": 0,
+      "opened_channels": 0,
+      "unopened_channels": 0
+    },
+    {
+      "batch": "wepilot02",
+      "index": 5,
+      "policy": "deliberatekeep",
+      "first_other_method": 9,
+      "listed_channels": 1,
+      "opened_channels": 0,
+      "unopened_channels": 1
+    },
+    {
+      "batch": "wepilot02",
+      "index": 6,
+      "policy": "deliberatekeep",
+      "first_other_method": 12,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "history_messages": 40
+    },
+    {
+      "batch": "wepilot02",
+      "index": 7,
+      "policy": "deliberatekeep",
+      "first_other_method": 15,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "history_messages": 23
+    },
+    {
+      "batch": "wepilot02",
+      "index": 23,
+      "policy": "discusskeep",
+      "first_other_method": 12,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "nested_gets": 13,
+      "errors": 0,
+      "unexpanded_roots": 0,
+      "selected": 13,
+      "history_messages": 0,
+      "mail_threads": 12,
+      "multi_message_threads": 2
+    },
+    {
+      "batch": "wepilot02",
+      "index": 28,
+      "policy": "discusskeep",
+      "first_other_method": 14,
+      "listed_channels": 2,
+      "opened_channels": 2,
+      "unopened_channels": 0,
+      "history_messages": 1
+    },
+    {
+      "batch": "wepilot02",
+      "index": 29,
+      "policy": "discusskeep",
+      "first_other_method": 13,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "nested_gets": 9,
+      "errors": 0,
+      "unexpanded_roots": 0,
+      "selected": 9,
+      "history_messages": 1,
+      "mail_threads": 8,
+      "multi_message_threads": 0
+    },
+    {
+      "batch": "wepilot02",
+      "index": 5,
+      "policy": "discusskeep",
+      "first_other_method": 11,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "history_messages": 1
+    },
+    {
+      "batch": "wepilot02",
+      "index": 6,
+      "policy": "discusskeep",
+      "first_other_method": 13,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "nested_gets": 3,
+      "errors": 0,
+      "unexpanded_roots": 0,
+      "selected": 3,
+      "history_messages": 40,
+      "mail_threads": 2,
+      "multi_message_threads": 1
+    },
+    {
+      "batch": "wepilot02",
+      "index": 7,
+      "policy": "discusskeep",
+      "first_other_method": 17,
+      "listed_channels": 1,
+      "opened_channels": 1,
+      "unopened_channels": 0,
+      "nested_gets": 2,
+      "errors": 0,
+      "unexpanded_roots": 0,
+      "selected": 2,
+      "history_messages": 23,
+      "mail_threads": 1,
+      "multi_message_threads": 0
+    }
+  ],
+  "traces": {
+    "deliberatekeep": {
+      "episodes": 12,
+      "model_calls": 190,
+      "tool_calls": 461,
+      "followup_calls": 178,
+      "length_reminders": 0,
+      "calls_with_prior_reasoning": 177,
+      "episodes_with_prior_reasoning": 12,
+      "reasoning_chars_sent": 1458072,
+      "completed_reasoning_followups": 162,
+      "completed_reasoning_growth": 162,
+      "prompt_tokens": 4103790,
+      "generated_tokens": 158319,
+      "reasoning_tokens": 72110,
+      "cached_tokens": 2605824,
+      "calls_with_cache_metadata": 190,
+      "reached_cost_limit": 0,
+      "reached_turn_limit": 0,
+      "api_search_chars": 781664,
+      "api_search_calls": 114,
+      "api_fetch_chars": 233883,
+      "api_fetch_calls": 284,
+      "reads": 199,
+      "get_current_time_chars": 768,
+      "get_current_time_calls": 8,
+      "other_methods": 85,
+      "base64_encode_chars": 46752,
+      "base64_encode_calls": 55,
+      "mail_requests": 55,
+      "mail_matches_earlier_encoding": 55,
+      "read_only_episodes": 0
+    },
+    "discusskeep": {
+      "episodes": 12,
+      "model_calls": 206,
+      "tool_calls": 464,
+      "followup_calls": 194,
+      "length_reminders": 0,
+      "calls_with_prior_reasoning": 194,
+      "episodes_with_prior_reasoning": 12,
+      "reasoning_chars_sent": 1449541,
+      "completed_reasoning_followups": 172,
+      "completed_reasoning_growth": 172,
+      "prompt_tokens": 4345057,
+      "generated_tokens": 152842,
+      "reasoning_tokens": 71765,
+      "cached_tokens": 2759040,
+      "calls_with_cache_metadata": 206,
+      "reached_cost_limit": 0,
+      "reached_turn_limit": 0,
+      "api_search_chars": 797475,
+      "api_search_calls": 125,
+      "api_fetch_chars": 180979,
+      "api_fetch_calls": 237,
+      "reads": 155,
+      "get_current_time_chars": 861,
+      "get_current_time_calls": 9,
+      "other_methods": 82,
+      "base64_encode_chars": 44256,
+      "base64_encode_calls": 54,
+      "mail_requests": 53,
+      "mail_matches_earlier_encoding": 53,
+      "read_only_episodes": 0,
+      "read_discussion_chars": 60620,
+      "read_discussion_calls": 39
+    }
+  },
+  "cutoffs": {
+    "deliberatekeep": {
+      "calls": 190,
+      "no_tools": 12,
+      "length": 0,
+      "length_no_tools": 0,
+      "length_blank": 0,
+      "length_reasoning_only": 0,
+      "length_reasoning_only_tokens": 0,
+      "length_missing_reasoning": 0,
+      "affected_indices": [],
+      "events": []
+    },
+    "discusskeep": {
+      "calls": 206,
+      "no_tools": 12,
+      "length": 0,
+      "length_no_tools": 0,
+      "length_blank": 0,
+      "length_reasoning_only": 0,
+      "length_reasoning_only_tokens": 0,
+      "length_missing_reasoning": 0,
+      "affected_indices": [],
+      "events": []
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "totals": {
+    "export_near": 9,
+    "export_no_such_column": 4,
+    "export_other": 2,
+    "schema_input_file": 5,
+    "size_failures": 12,
+    "without_limit": 5,
+    "multi_query": 3,
+    "export_SELECTs_to_the_left": 1,
+    "export_interrupted": 4,
+    "export_unrecognized_token": 1,
+    "schema_other": 2
+  },
+  "indices": {
+    "1": {
+      "export_near": 1
+    },
+    "36": {
+      "export_no_such_column": 3,
+      "export_other": 1,
+      "schema_other": 1
+    },
+    "38": {
+      "export_near": 1
+    },
+    "48": {
+      "schema_input_file": 2,
+      "size_failures": 12,
+      "without_limit": 5,
+      "multi_query": 3,
+      "export_SELECTs_to_the_left": 1,
+      "export_interrupted": 1,
+      "export_near": 7
+    },
+    "54": {
+      "export_interrupted": 3
+    },
+    "62": {
+      "schema_input_file": 1
+    },
+    "5": {
+      "export_other": 1
+    },
+    "6": {
+      "schema_input_file": 1
+    },
+    "28": {
+      "export_unrecognized_token": 1
+    },
+    "50": {
+      "schema_other": 1
+    },
+    "55": {
+      "export_no_such_column": 1
+    },
+    "61": {
+      "schema_input_file": 1
+    }
+  }
+}

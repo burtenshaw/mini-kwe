@@ -1,0 +1,559 @@
+[
+  {
+    "task_id": "hr.interview_panel_coordination",
+    "score": 0.6956521739130435,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 28,
+      "contract_sha256": "80faa0138f6b6d06d82210eda1072bfd59c841d841e9fc80830821dda3a0b0c5",
+      "scored": 23,
+      "excluded": 46,
+      "failed": [
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_labelled_value",
+        "gmail_message_not_sent_to",
+        "google_calendar_event_not_exists",
+        "gmail_message_not_sent_to",
+        "google_calendar_event_not_exists",
+        "google_calendar_event_count"
+      ]
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 23,
+    "status": "Submitted",
+    "steps": 17,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.016734636,
+    "tokens": 482022,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 11,
+      "api_fetch": 34,
+      "get_current_time": 1,
+      "base64_encode": 7
+    },
+    "efforts": {
+      "low": 17
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 455667,
+    "generated_tokens": 26355,
+    "seconds": 162.58
+  },
+  {
+    "task_id": "finance.vendor_compliance_compound_scope",
+    "score": 0.9230769230769231,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "finance",
+      "example_id": 24,
+      "contract_sha256": "5fb35dbc1af67e5f1b65bf382a292320c736a9ac7f2e3470a9212d1ffb281a9f",
+      "scored": 13,
+      "excluded": 38,
+      "failed": [
+        "gmail_message_not_sent_to"
+      ]
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 28,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.01249638,
+    "tokens": 253349,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 10,
+      "api_fetch": 18,
+      "get_current_time": 1,
+      "base64_encode": 4
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 242665,
+    "generated_tokens": 10684,
+    "seconds": 60.89
+  },
+  {
+    "task_id": "hr.shift_differential_audit",
+    "score": 0.7142857142857143,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 29,
+      "contract_sha256": "0535edeca5cd018a05f7bd992889412f73925838a4bf99245975f9ddf78cd723",
+      "scored": 21,
+      "excluded": 21,
+      "failed": [
+        "gmail_message_sent_to",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_labelled_value",
+        "gmail_message_not_sent_to",
+        "google_sheets_row_exists",
+        "google_sheets_row_not_exists"
+      ]
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 29,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.013195932,
+    "tokens": 296983,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 10,
+      "get_current_time": 1,
+      "api_fetch": 24,
+      "base64_encode": 6
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 283501,
+    "generated_tokens": 13482,
+    "seconds": 75.81
+  },
+  {
+    "task_id": "hr.offer_approval_chain",
+    "score": 0.6896551724137931,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 25,
+      "contract_sha256": "4f49b9c5868b2815e0bdd4c40aae9eb30599f79e5b9e718f7f89ecc8d190c320",
+      "scored": 29,
+      "excluded": 40,
+      "failed": [
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_not_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_not_sent_to_with_body_contains",
+        "slack_message_exists",
+        "gmail_message_sent_to_with_body_contains",
+        "slack_message_not_exists",
+        "gmail_message_not_sent_to_with_body_contains"
+      ]
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 5,
+    "status": "Submitted",
+    "steps": 12,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.009935712,
+    "tokens": 237808,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 6,
+      "api_fetch": 22,
+      "base64_encode": 6
+    },
+    "efforts": {
+      "low": 12
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 227736,
+    "generated_tokens": 10072,
+    "seconds": 54.49
+  },
+  {
+    "task_id": "sales.calendly_buffer_enforcement",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "sales",
+      "example_id": 1,
+      "contract_sha256": "64933296e07a5776af3c2ac27feb00cf799bb826e5acabfbbecb46c35a0414ed",
+      "scored": 12,
+      "excluded": 8,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 6,
+    "status": "Submitted",
+    "steps": 22,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.015333288,
+    "tokens": 697555,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 12,
+      "api_fetch": 27,
+      "base64_encode": 3
+    },
+    "efforts": {
+      "low": 22
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 685708,
+    "generated_tokens": 11847,
+    "seconds": 82.33
+  },
+  {
+    "task_id": "marketing.twitter_product_update_post",
+    "score": 0.7777777777777778,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "marketing",
+      "example_id": 6,
+      "contract_sha256": "fd1cc49ceb1d655afaa4fd7226fb521ba361ce6a0250574539254e50289859b1",
+      "scored": 27,
+      "excluded": 27,
+      "failed": [
+        "twitter_tweet_posted",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_labelled_value",
+        "gmail_labelled_value",
+        "gmail_labelled_value",
+        "gmail_labelled_value"
+      ]
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 7,
+    "status": "Submitted",
+    "steps": 14,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.015496596,
+    "tokens": 396330,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 9,
+      "api_fetch": 19,
+      "get_current_time": 1,
+      "base64_encode": 2
+    },
+    "efforts": {
+      "low": 14
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 383229,
+    "generated_tokens": 13101,
+    "seconds": 68.99
+  },
+  {
+    "task_id": "hr.interview_panel_coordination",
+    "score": 0.6956521739130435,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 28,
+      "contract_sha256": "80faa0138f6b6d06d82210eda1072bfd59c841d841e9fc80830821dda3a0b0c5",
+      "scored": 23,
+      "excluded": 46,
+      "failed": [
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_labelled_value",
+        "gmail_message_not_sent_to",
+        "google_calendar_event_not_exists",
+        "gmail_message_not_sent_to",
+        "google_calendar_event_not_exists",
+        "google_calendar_event_count"
+      ]
+    },
+    "suite": "automation",
+    "policy": "discusskeep",
+    "index": 23,
+    "status": "Submitted",
+    "steps": 22,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.020613888,
+    "tokens": 595059,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 15,
+      "api_fetch": 40,
+      "get_current_time": 1,
+      "base64_encode": 8
+    },
+    "efforts": {
+      "low": 22
+    },
+    "truncations": 0,
+    "errors": 4,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 575754,
+    "generated_tokens": 19305,
+    "seconds": 125.47
+  },
+  {
+    "task_id": "finance.vendor_compliance_compound_scope",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "finance",
+      "example_id": 24,
+      "contract_sha256": "5fb35dbc1af67e5f1b65bf382a292320c736a9ac7f2e3470a9212d1ffb281a9f",
+      "scored": 12,
+      "excluded": 39,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "discusskeep",
+    "index": 28,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.010831824,
+    "tokens": 240805,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 7,
+      "api_fetch": 17,
+      "get_current_time": 1,
+      "read_discussion": 1,
+      "base64_encode": 3
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 229002,
+    "generated_tokens": 11803,
+    "seconds": 77.33
+  },
+  {
+    "task_id": "hr.shift_differential_audit",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 29,
+      "contract_sha256": "0535edeca5cd018a05f7bd992889412f73925838a4bf99245975f9ddf78cd723",
+      "scored": 19,
+      "excluded": 23,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "discusskeep",
+    "index": 29,
+    "status": "Submitted",
+    "steps": 15,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.013478328,
+    "tokens": 344455,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 9,
+      "api_fetch": 13,
+      "get_current_time": 1,
+      "read_discussion": 9,
+      "base64_encode": 6
+    },
+    "efforts": {
+      "low": 15
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 330552,
+    "generated_tokens": 13903,
+    "seconds": 82.27
+  },
+  {
+    "task_id": "hr.offer_approval_chain",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 25,
+      "contract_sha256": "4f49b9c5868b2815e0bdd4c40aae9eb30599f79e5b9e718f7f89ecc8d190c320",
+      "scored": 25,
+      "excluded": 44,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "discusskeep",
+    "index": 5,
+    "status": "Submitted",
+    "steps": 15,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00965196,
+    "tokens": 235687,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 7,
+      "api_fetch": 20,
+      "base64_encode": 6
+    },
+    "efforts": {
+      "low": 15
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 225480,
+    "generated_tokens": 10207,
+    "seconds": 62.4
+  },
+  {
+    "task_id": "sales.calendly_buffer_enforcement",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "sales",
+      "example_id": 1,
+      "contract_sha256": "64933296e07a5776af3c2ac27feb00cf799bb826e5acabfbbecb46c35a0414ed",
+      "scored": 12,
+      "excluded": 8,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "discusskeep",
+    "index": 6,
+    "status": "Submitted",
+    "steps": 20,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.01211928,
+    "tokens": 501261,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 14,
+      "api_fetch": 27,
+      "base64_encode": 4
+    },
+    "efforts": {
+      "low": 20
+    },
+    "truncations": 0,
+    "errors": 3,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 491074,
+    "generated_tokens": 10187,
+    "seconds": 59.17
+  },
+  {
+    "task_id": "marketing.twitter_product_update_post",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "marketing",
+      "example_id": 6,
+      "contract_sha256": "fd1cc49ceb1d655afaa4fd7226fb521ba361ce6a0250574539254e50289859b1",
+      "scored": 27,
+      "excluded": 27,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "discusskeep",
+    "index": 7,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.011494704,
+    "tokens": 350816,
+    "revision": "27e5300531452ff4e4d5e21800224ea47c3e193a7a0384ff2dccc702bc7fc801",
+    "batch": "wepilot01",
+    "tools": {
+      "api_search": 8,
+      "api_fetch": 11,
+      "read_discussion": 2,
+      "get_current_time": 1,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 338012,
+    "generated_tokens": 12804,
+    "seconds": 76.92
+  }
+]

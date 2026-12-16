@@ -1,0 +1,486 @@
+{
+  "batches": [
+    "a4dev1",
+    "a4dev2",
+    "a4dev3"
+  ],
+  "revisions": [
+    "3930805691fd480516e2faf8140dd79ebe7f9379b75e347fce772b65107c10af"
+  ],
+  "tasks": [
+    "sales.zoom_stakeholder_mapping",
+    "marketing.competitive_feature",
+    "operations.sheets_monday_vendor_setup",
+    "support.helpscout_freshdesk_transfer",
+    "finance.budget_reallocation",
+    "hr.offer_approval_chain"
+  ],
+  "stats": {
+    "deliberate": {
+      "tasks": 6,
+      "pass_count": 9,
+      "score": 0.835469881158492,
+      "steps": 17.61111111111111,
+      "repeats": 9,
+      "errors": 17,
+      "length_stops": 0,
+      "truncated_tools": 1,
+      "statuses": {
+        "Submitted": 18
+      },
+      "cost": 0.195153684,
+      "tokens": 6499374,
+      "model_seconds": 787.54,
+      "failed_assertions": {
+        "salesforce_field_contains": 4,
+        "salesforce_note_exists_for_record": 1,
+        "salesforce_note_labelled_value": 6,
+        "salesforce_field_not_contains": 2,
+        "gmail_labelled_value": 12,
+        "gmail_message_sent_to_with_body_contains": 14,
+        "gmail_row_under_own_heading": 1,
+        "freshdesk_ticket_exists": 5,
+        "helpscout_conversation_has_reply": 4,
+        "freshdesk_ticket_not_exists": 4,
+        "helpscout_conversation_not_has_reply": 4,
+        "slack_labelled_value": 7,
+        "gmail_message_not_sent_to_with_body_contains": 5,
+        "slack_message_exists": 2,
+        "slack_message_not_exists": 2
+      },
+      "domains": {
+        "finance": 1.0,
+        "hr": 0.6535632183908046,
+        "marketing": 0.9637681159420289,
+        "operations": 1.0,
+        "sales": 0.759545923632611,
+        "support": 0.6359420289855072
+      },
+      "trials": 18,
+      "pass_changed": 2,
+      "score_range": 0.1587948131197559,
+      "runs": [
+        {
+          "score": 0.8046247464503042,
+          "pass_count": 3
+        },
+        {
+          "score": 0.8586956521739131,
+          "pass_count": 4
+        },
+        {
+          "score": 0.8430892448512586,
+          "pass_count": 2
+        }
+      ]
+    },
+    "reconcile": {
+      "tasks": 6,
+      "pass_count": 10,
+      "score": 0.8868350064526445,
+      "steps": 18,
+      "repeats": 12,
+      "errors": 7,
+      "length_stops": 0,
+      "truncated_tools": 2,
+      "statuses": {
+        "Submitted": 18
+      },
+      "cost": 0.210259092,
+      "tokens": 7124367,
+      "model_seconds": 830.1,
+      "failed_assertions": {
+        "salesforce_field_contains": 1,
+        "salesforce_note_labelled_value": 1,
+        "salesforce_field_not_contains": 1,
+        "gmail_labelled_value": 13,
+        "gmail_message_sent_to_with_body_contains": 5,
+        "gmail_row_under_own_heading": 1,
+        "gmail_message_not_sent_to_with_body_contains": 5,
+        "freshdesk_ticket_not_exists": 7,
+        "helpscout_conversation_not_has_reply": 7,
+        "slack_labelled_value": 9,
+        "freshdesk_ticket_exists": 2,
+        "helpscout_conversation_has_reply": 2,
+        "slack_message_exists": 1,
+        "slack_message_not_exists": 1
+      },
+      "domains": {
+        "finance": 1.0,
+        "hr": 0.8622222222222222,
+        "marketing": 0.9424915201973482,
+        "operations": 1.0,
+        "sales": 0.9444444444444444,
+        "support": 0.5718518518518518
+      },
+      "trials": 18,
+      "pass_changed": 3,
+      "score_range": 0.10885668276972625,
+      "runs": [
+        {
+          "score": 0.9333333333333333,
+          "pass_count": 5
+        },
+        {
+          "score": 0.8529951690821256,
+          "pass_count": 3
+        },
+        {
+          "score": 0.8741765169424744,
+          "pass_count": 2
+        }
+      ]
+    },
+    "catalog": {
+      "tasks": 6,
+      "pass_count": 7,
+      "score": 0.8228746929726626,
+      "steps": 19.22222222222222,
+      "repeats": 12,
+      "errors": 16,
+      "length_stops": 0,
+      "truncated_tools": 1,
+      "statuses": {
+        "Submitted": 18
+      },
+      "cost": 0.183421716,
+      "tokens": 5544104,
+      "model_seconds": 814.69,
+      "failed_assertions": {
+        "salesforce_field_contains": 4,
+        "salesforce_note_labelled_value": 5,
+        "salesforce_field_not_contains": 4,
+        "gmail_labelled_value": 15,
+        "gmail_message_not_sent_to_with_body_contains": 14,
+        "freshdesk_ticket_exists": 5,
+        "helpscout_conversation_has_reply": 4,
+        "freshdesk_ticket_not_exists": 4,
+        "helpscout_conversation_not_has_reply": 4,
+        "slack_labelled_value": 8,
+        "gmail_message_sent_to_with_body_contains": 12,
+        "slack_message_exists": 3,
+        "slack_message_not_exists": 3
+      },
+      "domains": {
+        "finance": 1.0,
+        "hr": 0.6436781609195402,
+        "marketing": 0.9088356973995272,
+        "operations": 1.0,
+        "sales": 0.7777777777777778,
+        "support": 0.6069565217391304
+      },
+      "trials": 18,
+      "pass_changed": 1,
+      "score_range": 0.12602130672252523,
+      "runs": [
+        {
+          "score": 0.8460871647509579,
+          "pass_count": 3
+        },
+        {
+          "score": 0.8210105939937833,
+          "pass_count": 2
+        },
+        {
+          "score": 0.8015263201732468,
+          "pass_count": 2
+        }
+      ]
+    },
+    "runbook": {
+      "tasks": 6,
+      "pass_count": 9,
+      "score": 0.8716089459866863,
+      "steps": 20.555555555555557,
+      "repeats": 10,
+      "errors": 15,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 18
+      },
+      "cost": 0.189533124,
+      "tokens": 5819286,
+      "model_seconds": 844.33,
+      "failed_assertions": {
+        "salesforce_field_contains": 2,
+        "salesforce_note_labelled_value": 2,
+        "salesforce_field_not_contains": 2,
+        "gmail_labelled_value": 14,
+        "gmail_message_not_sent_to_with_body_contains": 4,
+        "freshdesk_ticket_exists": 4,
+        "helpscout_conversation_has_reply": 4,
+        "freshdesk_ticket_not_exists": 8,
+        "helpscout_conversation_not_has_reply": 8,
+        "slack_labelled_value": 8,
+        "gmail_message_sent_to_with_body_contains": 4,
+        "slack_message_exists": 1,
+        "slack_message_not_exists": 1
+      },
+      "domains": {
+        "finance": 1.0,
+        "hr": 0.8832183908045977,
+        "marketing": 0.9498920752389762,
+        "operations": 1.0,
+        "sales": 0.888888888888889,
+        "support": 0.5076543209876543
+      },
+      "trials": 18,
+      "pass_changed": 3,
+      "score_range": 0.10677273262501925,
+      "runs": [
+        {
+          "score": 0.8640729635182409,
+          "pass_count": 3
+        },
+        {
+          "score": 0.8649514053060152,
+          "pass_count": 2
+        },
+        {
+          "score": 0.8858024691358025,
+          "pass_count": 4
+        }
+      ]
+    }
+  },
+  "means": {
+    "deliberate": [
+      {
+        "score": 0.759545923632611,
+        "passed": 0.3333333333333333
+      },
+      {
+        "score": 0.9637681159420289,
+        "passed": 0.6666666666666666
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.6359420289855072,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.6535632183908046,
+        "passed": 0
+      }
+    ],
+    "reconcile": [
+      {
+        "score": 0.9444444444444444,
+        "passed": 0.6666666666666666
+      },
+      {
+        "score": 0.9424915201973482,
+        "passed": 0.3333333333333333
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.5718518518518518,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.8622222222222222,
+        "passed": 0.3333333333333333
+      }
+    ],
+    "catalog": [
+      {
+        "score": 0.7777777777777778,
+        "passed": 0.3333333333333333
+      },
+      {
+        "score": 0.9088356973995272,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.6069565217391304,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.6436781609195402,
+        "passed": 0
+      }
+    ],
+    "runbook": [
+      {
+        "score": 0.888888888888889,
+        "passed": 0.3333333333333333
+      },
+      {
+        "score": 0.9498920752389762,
+        "passed": 0.3333333333333333
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.5076543209876543,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.8832183908045977,
+        "passed": 0.3333333333333333
+      }
+    ]
+  },
+  "contrasts": {
+    "reconcile": {
+      "passed": {
+        "delta": 0.05555555555555555,
+        "interval": [
+          -0.1111111111111111,
+          0.2222222222222222
+        ],
+        "wins": 2,
+        "ties": 3,
+        "losses": 1
+      },
+      "score": {
+        "delta": 0.05136512529415249,
+        "interval": [
+          -0.028455590959445387,
+          0.13159982276023427
+        ],
+        "wins": 2,
+        "ties": 2,
+        "losses": 2
+      }
+    },
+    "catalog": {
+      "passed": {
+        "delta": -0.1111111111111111,
+        "interval": [
+          -0.3333333333333333,
+          0.0
+        ],
+        "wins": 0,
+        "ties": 5,
+        "losses": 1
+      },
+      "score": {
+        "delta": -0.01259518818582935,
+        "interval": [
+          -0.03280355980402233,
+          0.004429775136511549
+        ],
+        "wins": 1,
+        "ties": 2,
+        "losses": 3
+      }
+    },
+    "runbook": {
+      "passed": {
+        "delta": 0.0,
+        "interval": [
+          -0.16666666666666666,
+          0.16666666666666666
+        ],
+        "wins": 1,
+        "ties": 4,
+        "losses": 1
+      },
+      "score": {
+        "delta": 0.036139064828194255,
+        "interval": [
+          -0.04738791623363522,
+          0.1317221636095533
+        ],
+        "wins": 2,
+        "ties": 2,
+        "losses": 2
+      }
+    }
+  },
+  "challenger": "reconcile",
+  "traces": {
+    "catalog": {
+      "episodes": 18,
+      "model_calls": 346,
+      "tool_calls": 780,
+      "api_search_chars": 648765,
+      "api_search_calls": 224,
+      "api_fetch_chars": 488842,
+      "api_fetch_calls": 505,
+      "api_schema_chars": 16021,
+      "api_schema_calls": 13,
+      "base64_encode_chars": 36488,
+      "base64_encode_calls": 35,
+      "mail_requests": 34,
+      "mail_matches_earlier_encoding": 34,
+      "get_current_time_chars": 280,
+      "get_current_time_calls": 3
+    },
+    "deliberate": {
+      "episodes": 18,
+      "model_calls": 317,
+      "tool_calls": 708,
+      "api_search_chars": 986136,
+      "api_search_calls": 169,
+      "api_fetch_chars": 476778,
+      "api_fetch_calls": 501,
+      "base64_encode_chars": 36392,
+      "base64_encode_calls": 38,
+      "mail_requests": 36,
+      "mail_matches_earlier_encoding": 34
+    },
+    "reconcile": {
+      "episodes": 18,
+      "model_calls": 324,
+      "tool_calls": 762,
+      "api_search_chars": 1088096,
+      "api_search_calls": 182,
+      "api_fetch_chars": 564425,
+      "api_fetch_calls": 542,
+      "base64_encode_chars": 32656,
+      "base64_encode_calls": 37,
+      "mail_requests": 36,
+      "mail_matches_earlier_encoding": 35,
+      "get_current_time_chars": 93,
+      "get_current_time_calls": 1
+    },
+    "runbook": {
+      "episodes": 18,
+      "model_calls": 370,
+      "tool_calls": 812,
+      "api_search_chars": 626222,
+      "api_search_calls": 217,
+      "api_fetch_chars": 475546,
+      "api_fetch_calls": 541,
+      "api_schema_chars": 20993,
+      "api_schema_calls": 17,
+      "base64_encode_chars": 34300,
+      "base64_encode_calls": 36,
+      "mail_requests": 33,
+      "mail_matches_earlier_encoding": 32,
+      "get_current_time_chars": 94,
+      "get_current_time_calls": 1
+    }
+  }
+}

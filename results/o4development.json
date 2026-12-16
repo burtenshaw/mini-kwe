@@ -1,0 +1,326 @@
+{
+  "revision": "8c0850d30a1baf9c59a7f6b15e3b51e1befa4c12347d4fca65db35d3667ac223",
+  "challenger": "surveyor",
+  "stats": {
+    "publisher": {
+      "tasks": 12,
+      "pass_count": 5,
+      "score": 0.6520958333333333,
+      "steps": 15.416666666666666,
+      "repeats": 24,
+      "errors": 12,
+      "length_stops": 4,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 21,
+        "LimitsExceeded": 3
+      },
+      "cost": 0.310462152,
+      "tokens": 8926568,
+      "model_seconds": 1394.03,
+      "files": 48,
+      "empty": 0,
+      "reopened": 8,
+      "judge_calls": 102,
+      "shortened": 4,
+      "blocks": 268,
+      "blocks_passed": 185,
+      "criteria": 906,
+      "criteria_passed": 758,
+      "trials": 24,
+      "pass_changed": 1,
+      "score_range": 0.17914166666666667,
+      "runs": [
+        {
+          "score": 0.626975,
+          "pass_count": 2
+        },
+        {
+          "score": 0.6772166666666667,
+          "pass_count": 3
+        }
+      ],
+      "tools": {
+        "inventory": 37,
+        "evidence": 45,
+        "query": 263,
+        "write": 56,
+        "read": 79,
+        "append": 3,
+        "export": 8,
+        "search": 35,
+        "edit": 1
+      },
+      "criterion_fraction": 0.8138921588482992
+    },
+    "auditor": {
+      "tasks": 12,
+      "pass_count": 3,
+      "score": 0.6409541666666667,
+      "steps": 16.5,
+      "repeats": 27,
+      "errors": 21,
+      "length_stops": 13,
+      "truncated_tools": 1,
+      "statuses": {
+        "Submitted": 22,
+        "LimitsExceeded": 2
+      },
+      "cost": 0.31879764,
+      "tokens": 8485544,
+      "model_seconds": 1559.4,
+      "files": 49,
+      "empty": 0,
+      "reopened": 19,
+      "judge_calls": 102,
+      "shortened": 3,
+      "blocks": 268,
+      "blocks_passed": 180,
+      "criteria": 906,
+      "criteria_passed": 762,
+      "trials": 24,
+      "pass_changed": 1,
+      "score_range": 0.1886416666666667,
+      "runs": [
+        {
+          "score": 0.6293583333333334,
+          "pass_count": 1
+        },
+        {
+          "score": 0.65255,
+          "pass_count": 2
+        }
+      ],
+      "tools": {
+        "inventory": 29,
+        "evidence": 36,
+        "read": 90,
+        "query": 267,
+        "write": 57,
+        "export": 25,
+        "revise": 17,
+        "search": 41,
+        "append": 1
+      },
+      "criterion_fraction": 0.823040766900416
+    },
+    "surveyor": {
+      "tasks": 12,
+      "pass_count": 2,
+      "score": 0.671975,
+      "steps": 16.958333333333332,
+      "repeats": 39,
+      "errors": 33,
+      "length_stops": 13,
+      "truncated_tools": 3,
+      "statuses": {
+        "LimitsExceeded": 3,
+        "Submitted": 21
+      },
+      "cost": 0.397585848,
+      "tokens": 11098228,
+      "model_seconds": 1772.82,
+      "files": 47,
+      "empty": 0,
+      "reopened": 18,
+      "judge_calls": 107,
+      "shortened": 4,
+      "blocks": 268,
+      "blocks_passed": 187,
+      "criteria": 906,
+      "criteria_passed": 769,
+      "trials": 24,
+      "pass_changed": 0,
+      "score_range": 0.14855,
+      "runs": [
+        {
+          "score": 0.6733833333333333,
+          "pass_count": 1
+        },
+        {
+          "score": 0.6705666666666666,
+          "pass_count": 1
+        }
+      ],
+      "tools": {
+        "inventory": 30,
+        "evidence": 46,
+        "query": 238,
+        "read": 93,
+        "write": 63,
+        "revise": 23,
+        "search": 35,
+        "export": 23
+      },
+      "criterion_fraction": 0.8333360758799355
+    }
+  },
+  "contrasts": {
+    "auditor": {
+      "score": {
+        "delta": -0.011141666666666675,
+        "interval": [
+          -0.08524166666666667,
+          0.06104166666666664
+        ],
+        "wins": 6,
+        "ties": 1,
+        "losses": 5
+      },
+      "perfect": {
+        "delta": -0.08333333333333333,
+        "interval": [
+          -0.25,
+          0.0
+        ],
+        "wins": 0,
+        "ties": 11,
+        "losses": 1
+      }
+    },
+    "surveyor": {
+      "score": {
+        "delta": 0.019879166666666667,
+        "interval": [
+          -0.041524999999999986,
+          0.08096666666666665
+        ],
+        "wins": 6,
+        "ties": 2,
+        "losses": 4
+      },
+      "perfect": {
+        "delta": -0.125,
+        "interval": [
+          -0.2916666666666667,
+          0.0
+        ],
+        "wins": 0,
+        "ties": 10,
+        "losses": 2
+      }
+    }
+  },
+  "traces": {
+    "publisher": {
+      "trials": 24,
+      "calls": 472,
+      "cutoffs": 4,
+      "cutoffs_no_tools": 4,
+      "cutoffs_empty": 4,
+      "cutoffs_with_reasoning_usage": 4,
+      "cutoff_reasoning_tokens": 16384,
+      "reasoning_only_cutoffs": 4,
+      "reasoning_only_tokens": 16384,
+      "no_tool_calls": 25,
+      "saved_by_write": 54,
+      "saw_value_counts": 0,
+      "outputs_reopened_after_last_save": 12,
+      "saved_by_append": 3,
+      "query_missing_column": 4,
+      "saved_by_export": 6,
+      "export_missing_column": 1,
+      "indices": {
+        "cutoffs": [
+          2,
+          60
+        ],
+        "cutoffs_no_tools": [
+          2,
+          60
+        ],
+        "cutoffs_empty": [
+          2,
+          60
+        ],
+        "reasoning_only_cutoffs": [
+          2,
+          60
+        ]
+      }
+    },
+    "auditor": {
+      "trials": 24,
+      "calls": 498,
+      "cutoffs": 13,
+      "cutoffs_no_tools": 13,
+      "cutoffs_empty": 13,
+      "cutoffs_with_reasoning_usage": 13,
+      "cutoff_reasoning_tokens": 49152,
+      "reasoning_only_cutoffs": 12,
+      "reasoning_only_tokens": 49152,
+      "no_tool_calls": 35,
+      "saved_by_write": 55,
+      "saw_value_counts": 0,
+      "outputs_reopened_after_last_save": 22,
+      "saved_by_revise": 17,
+      "export_missing_column": 10,
+      "saved_by_export": 11,
+      "query_missing_column": 2,
+      "saved_by_append": 1,
+      "indices": {
+        "cutoffs": [
+          2,
+          14,
+          53
+        ],
+        "cutoffs_no_tools": [
+          2,
+          14,
+          53
+        ],
+        "cutoffs_empty": [
+          2,
+          14,
+          53
+        ],
+        "reasoning_only_cutoffs": [
+          2,
+          14,
+          53
+        ]
+      }
+    },
+    "surveyor": {
+      "trials": 24,
+      "calls": 514,
+      "cutoffs": 13,
+      "cutoffs_no_tools": 13,
+      "cutoffs_empty": 13,
+      "cutoffs_with_reasoning_usage": 13,
+      "cutoff_reasoning_tokens": 53248,
+      "reasoning_only_cutoffs": 13,
+      "reasoning_only_tokens": 53248,
+      "no_tool_calls": 34,
+      "saved_by_write": 60,
+      "saw_value_counts": 14,
+      "outputs_reopened_after_last_save": 24,
+      "saved_by_revise": 22,
+      "query_missing_column": 14,
+      "export_missing_column": 13,
+      "saved_by_export": 9,
+      "indices": {
+        "cutoffs": [
+          2,
+          53,
+          60
+        ],
+        "cutoffs_no_tools": [
+          2,
+          53,
+          60
+        ],
+        "cutoffs_empty": [
+          2,
+          53,
+          60
+        ],
+        "reasoning_only_cutoffs": [
+          2,
+          53,
+          60
+        ]
+      }
+    }
+  }
+}

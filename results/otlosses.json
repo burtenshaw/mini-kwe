@@ -1,0 +1,394 @@
+{
+  "tools": {
+    "publisherkeep": {
+      "references_column_49": 5,
+      "replaced_output": 68,
+      "table_ids_mentioned": 150,
+      "empty_evidence": 55,
+      "export_multiple_csv_queries": 1,
+      "export_success": 30,
+      "export_missing_column": 3,
+      "export_other_tool_error": 3,
+      "export_nonempty_text": 1
+    },
+    "tableskeep": {
+      "references_column_49": 1,
+      "replaced_output": 47,
+      "table_ids_mentioned": 150,
+      "empty_evidence": 42,
+      "schema_success": 26,
+      "export_other_tool_error": 17,
+      "export_missing_column": 4,
+      "export_success": 28,
+      "schema_unknown_id": 7,
+      "export_size_limit": 12,
+      "export_invalid_queries": 1
+    }
+  },
+  "changes": {
+    "0": {
+      "gained": 0,
+      "gained_twice": 0,
+      "lost": 0,
+      "lost_twice": 0
+    },
+    "1": {
+      "gained": 0,
+      "gained_twice": 0,
+      "lost": 1,
+      "lost_twice": 0
+    },
+    "3": {
+      "gained": 3,
+      "gained_twice": 0,
+      "lost": 19,
+      "lost_twice": 4
+    },
+    "4": {
+      "gained": 4,
+      "gained_twice": 0,
+      "lost": 1,
+      "lost_twice": 0
+    },
+    "5": {
+      "gained": 11,
+      "gained_twice": 2,
+      "lost": 4,
+      "lost_twice": 0
+    },
+    "6": {
+      "gained": 8,
+      "gained_twice": 1,
+      "lost": 2,
+      "lost_twice": 0
+    },
+    "15": {
+      "gained": 3,
+      "gained_twice": 0,
+      "lost": 1,
+      "lost_twice": 0
+    },
+    "18": {
+      "gained": 0,
+      "gained_twice": 0,
+      "lost": 0,
+      "lost_twice": 0
+    },
+    "19": {
+      "gained": 3,
+      "gained_twice": 0,
+      "lost": 3,
+      "lost_twice": 1
+    },
+    "24": {
+      "gained": 10,
+      "gained_twice": 1,
+      "lost": 8,
+      "lost_twice": 0
+    },
+    "25": {
+      "gained": 6,
+      "gained_twice": 0,
+      "lost": 3,
+      "lost_twice": 0
+    },
+    "26": {
+      "gained": 2,
+      "gained_twice": 0,
+      "lost": 8,
+      "lost_twice": 2
+    },
+    "27": {
+      "gained": 2,
+      "gained_twice": 0,
+      "lost": 4,
+      "lost_twice": 0
+    },
+    "28": {
+      "gained": 0,
+      "gained_twice": 0,
+      "lost": 4,
+      "lost_twice": 0
+    },
+    "29": {
+      "gained": 1,
+      "gained_twice": 0,
+      "lost": 2,
+      "lost_twice": 0
+    },
+    "31": {
+      "gained": 3,
+      "gained_twice": 0,
+      "lost": 2,
+      "lost_twice": 0
+    },
+    "33": {
+      "gained": 8,
+      "gained_twice": 1,
+      "lost": 3,
+      "lost_twice": 0
+    },
+    "34": {
+      "gained": 1,
+      "gained_twice": 0,
+      "lost": 0,
+      "lost_twice": 0
+    },
+    "35": {
+      "gained": 7,
+      "gained_twice": 0,
+      "lost": 4,
+      "lost_twice": 0
+    },
+    "36": {
+      "gained": 1,
+      "gained_twice": 0,
+      "lost": 9,
+      "lost_twice": 2
+    },
+    "37": {
+      "gained": 6,
+      "gained_twice": 0,
+      "lost": 2,
+      "lost_twice": 0
+    },
+    "38": {
+      "gained": 18,
+      "gained_twice": 4,
+      "lost": 4,
+      "lost_twice": 0
+    },
+    "39": {
+      "gained": 3,
+      "gained_twice": 1,
+      "lost": 5,
+      "lost_twice": 1
+    },
+    "47": {
+      "gained": 5,
+      "gained_twice": 0,
+      "lost": 6,
+      "lost_twice": 0
+    },
+    "48": {
+      "gained": 21,
+      "gained_twice": 5,
+      "lost": 1,
+      "lost_twice": 0
+    },
+    "49": {
+      "gained": 1,
+      "gained_twice": 0,
+      "lost": 2,
+      "lost_twice": 0
+    },
+    "50": {
+      "gained": 0,
+      "gained_twice": 0,
+      "lost": 0,
+      "lost_twice": 0
+    },
+    "54": {
+      "gained": 7,
+      "gained_twice": 0,
+      "lost": 6,
+      "lost_twice": 1
+    },
+    "55": {
+      "gained": 1,
+      "gained_twice": 0,
+      "lost": 2,
+      "lost_twice": 0
+    },
+    "56": {
+      "gained": 3,
+      "gained_twice": 0,
+      "lost": 3,
+      "lost_twice": 1
+    },
+    "61": {
+      "gained": 0,
+      "gained_twice": 0,
+      "lost": 0,
+      "lost_twice": 0
+    },
+    "62": {
+      "gained": 2,
+      "gained_twice": 0,
+      "lost": 7,
+      "lost_twice": 1
+    }
+  },
+  "totals": {
+    "lost": 116,
+    "gained": 140,
+    "lost_twice": 13,
+    "gained_twice": 15
+  },
+  "focus": {
+    "24": {
+      "ot1_publisherkeep": {
+        "references_column_49": 3,
+        "replaced_output": 0,
+        "table_ids_mentioned": 1
+      },
+      "ot1_tableskeep": {
+        "references_column_49": 0,
+        "replaced_output": 0,
+        "table_ids_mentioned": 1
+      },
+      "ot2_publisherkeep": {
+        "references_column_49": 1,
+        "empty_evidence": 1,
+        "replaced_output": 4,
+        "table_ids_mentioned": 1
+      },
+      "ot2_tableskeep": {
+        "schema_success": 1,
+        "references_column_49": 0,
+        "empty_evidence": 2,
+        "replaced_output": 1,
+        "table_ids_mentioned": 1
+      },
+      "gained_mentions": {
+        "evidence": 4,
+        "precision": 4,
+        "format": 5,
+        "numbers": 3,
+        "missing": 2
+      },
+      "lost_mentions": {
+        "evidence": 2,
+        "precision": 2,
+        "missing": 3,
+        "format": 4,
+        "numbers": 2
+      }
+    },
+    "28": {
+      "ot1_publisherkeep": {
+        "references_column_49": 0,
+        "empty_evidence": 2,
+        "replaced_output": 3,
+        "export_missing_column": 2,
+        "export_success": 3,
+        "table_ids_mentioned": 22
+      },
+      "ot1_tableskeep": {
+        "references_column_49": 0,
+        "empty_evidence": 1,
+        "schema_success": 2,
+        "replaced_output": 0,
+        "table_ids_mentioned": 7
+      },
+      "ot2_publisherkeep": {
+        "references_column_49": 0,
+        "empty_evidence": 1,
+        "replaced_output": 1,
+        "export_nonempty_text": 1,
+        "export_success": 1,
+        "table_ids_mentioned": 9
+      },
+      "ot2_tableskeep": {
+        "references_column_49": 0,
+        "schema_success": 2,
+        "empty_evidence": 2,
+        "replaced_output": 2,
+        "export_other_tool_error": 1,
+        "table_ids_mentioned": 4
+      },
+      "gained_mentions": {},
+      "lost_mentions": {
+        "numbers": 4,
+        "precision": 2,
+        "format": 4,
+        "missing": 1
+      }
+    },
+    "36": {
+      "ot1_publisherkeep": {
+        "empty_evidence": 1,
+        "replaced_output": 0,
+        "table_ids_mentioned": 0
+      },
+      "ot1_tableskeep": {
+        "references_column_49": 0,
+        "empty_evidence": 1,
+        "replaced_output": 0,
+        "export_missing_column": 3,
+        "schema_success": 1,
+        "export_other_tool_error": 1,
+        "table_ids_mentioned": 3
+      },
+      "ot2_publisherkeep": {
+        "empty_evidence": 2,
+        "replaced_output": 0,
+        "table_ids_mentioned": 0
+      },
+      "ot2_tableskeep": {
+        "schema_unknown_id": 1,
+        "references_column_49": 0,
+        "empty_evidence": 3,
+        "replaced_output": 0,
+        "table_ids_mentioned": 1
+      },
+      "gained_mentions": {
+        "numbers": 1,
+        "precision": 1,
+        "missing": 1,
+        "format": 1,
+        "disagreement": 1
+      },
+      "lost_mentions": {
+        "numbers": 9,
+        "format": 4,
+        "evidence": 6,
+        "precision": 3,
+        "missing": 3,
+        "disagreement": 1
+      }
+    },
+    "48": {
+      "ot1_publisherkeep": {
+        "references_column_49": 0,
+        "replaced_output": 0,
+        "table_ids_mentioned": 1
+      },
+      "ot1_tableskeep": {
+        "schema_unknown_id": 1,
+        "references_column_49": 0,
+        "empty_evidence": 4,
+        "export_size_limit": 6,
+        "export_success": 4,
+        "replaced_output": 2,
+        "export_other_tool_error": 1,
+        "table_ids_mentioned": 3
+      },
+      "ot2_publisherkeep": {
+        "references_column_49": 0,
+        "replaced_output": 2,
+        "table_ids_mentioned": 2
+      },
+      "ot2_tableskeep": {
+        "schema_unknown_id": 1,
+        "schema_success": 1,
+        "references_column_49": 0,
+        "export_size_limit": 6,
+        "export_success": 6,
+        "replaced_output": 2,
+        "export_other_tool_error": 8,
+        "table_ids_mentioned": 3
+      },
+      "gained_mentions": {
+        "numbers": 18,
+        "missing": 13,
+        "format": 9,
+        "precision": 8,
+        "evidence": 1
+      },
+      "lost_mentions": {
+        "numbers": 1
+      }
+    }
+  }
+}

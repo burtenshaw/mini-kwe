@@ -1,6 +1,6 @@
 # Using and evaluating the knowledge-work tools
 
-[Results and limitations](../results/tools.md) · [Interactive comparison](../results/toolscomparison.html) · [Initial study](evaluation.md)
+[Matched comparisons](../results/fairness.md) · [Browser tasks](browser-study.md) · [Historical study](../results/tools.md)
 
 ## Run an office task
 
@@ -15,8 +15,8 @@ returned files. The archive and task remain private to the bucket.
 mini-kwe "Reconcile the orders against the policy. Save a workbook and a short memo with citations." ./inputs ./output
 ```
 
-The office default is `publisher`. Add `--policy checkpoint` to use the previous
-version. Try `export` for reports that depend on many rows. The model can send
+The office default is `publisherkeep`. Use `--policy publisher` to reproduce
+the earlier inference profile. Try `export` for reports that depend on many rows. The model can send
 one read-only SQLite SELECT per worksheet or report section. CSV accepts one
 query. A narrative report inserts tab-separated results at matching
 `[[section]]` markers. An export can contain up to 10,000 data rows and
@@ -25,11 +25,69 @@ spreadsheet exports and refuses to overwrite inputs. The general-purpose
 write tool can still produce formulas. Inspect model-created files before use.
 
 The evaluation launcher resolves `recommended` before recording a manifest.
-It uses `publisher` for office work, `guide` for web predictions and replay,
-and `deliberate` for simulated workflow actions. These names are recorded
+It uses `publisherkeep` for office work, `guide` for web predictions and replay,
+and [`discusskeep`](../results/workflow-evidence.md) for simulated workflow actions. These names are recorded
 explicitly so a later recommendation cannot change the run retrospectively.
 Workflow tools operate only on the benchmark simulator. Web tools inspect
-recorded pages.
+recorded pages in this study. For live actions and end-state scoring use the
+[separate browser runner](browser-study.md).
+
+## Retaining context for office and workflow tools
+
+The follow-up studies use `publisherkeep` and `deliberatekeep` as incumbents.
+They compare [office variants](../results/office-keep.md) and
+[workflow variants](../results/workflow-keep.md) with the same inference
+settings on previously used tasks. To compare either current office or
+workflow recommendation with the shell, pass `upstreamkeep,recommended` as
+the policy list. Base names such as `publisher`, `deliberate` and `discuss`
+keep the original 4,096-token setting.
+
+The `keep` suffix follows the supplied harness experiment in commit
+`050b204`. It reuses the base policy's tools and instructions, sends prior
+completed reasoning fields back to the provider, increases the maximum
+response to 16,384 tokens, and asks for a smaller step after a blank cut-off
+when another turn remains. Publisher retains its specific recovery for
+writing files. In thinking mode the sampling values are temperature 1,
+top-p 0.95 and top-k 20. Publisher can temporarily disable thinking to finish
+a draft. That mode uses temperature 0.7, top-p 0.8, top-k 20 and presence
+penalty 1.5. The judge still uses temperature zero and 4,096 tokens.
+
+Retained reasoning is scoped to one solve and attached only to outgoing
+assistant messages. The private trajectory contains usage counts, including
+the number of prior reasoning characters sent. It omits the provider's
+reasoning field. Regular model output and tool arguments may contain
+sensitive data. Keep the bucket private. The per-task turn, time and cost
+checks still apply, and a single larger completion can cost more. The
+browser's independent `retain` experiment keeps the 4,096-token output cap
+and temperature zero, with a six-turn memory window.
+
+## What goes into a policy
+
+The [configuration](../src/minikwe/config.py) keeps published prompts,
+effort, tool preparation, delivery reminders and retry options together.
+The [agent](../src/minikwe/agent.py) runs these options through the
+mini-SWE-agent loop. The task runner selects a workspace and registers
+its tools. The [browser controller](../src/minikwe/interaction.py)
+selects the observation format and permitted actions separately.
+
+The [discussion tool](../src/minikwe/workflow.py) reads a channel or
+thread through the simulator before a decision. Its instructions ask the
+agent to look for updates that affect the requested action. The benchmark
+API and its access scope are unchanged. The two optional office policies
+`tableskeep` and `tablespluskeep` index delimited text and large schemas.
+[Tables Plus](../results/oxreport.md) resolves unambiguous source names
+and suggests corrections for missing columns. Neither table variant
+showed a reliable gain over the default.
+
+The two-file port in `9259286` preserves the old names for reproducing
+studies. HF CPU Job `6b231e290b2303e8158d54e6` compared it with `4888297`
+using 78 names and aliases. All 974 prepared request pairs and 624
+action or exit pairs matched. The comparison inspected actual request
+payloads before authentication. It used no model calls. This checks the
+tested inputs, including later turns and truncated responses. It provides
+no score estimate. The next commit, `7a684ec`, also strips provider
+reasoning from recorded messages if a caller manually enables retention
+without changing sampling.
 
 ## Check the archived results
 

@@ -1,5 +1,9 @@
 # Which mini-kwe changes helped?
 
+> These historical runs used temperature zero, 4,096 output tokens and no
+> retained reasoning. The [matched audit](fairness.md) covers the newer
+> settings. The [browser study](browser.md) measures actual completion.
+
 On 100 fresh Mind2Web replays, **mini-kwe scored 49.3%** versus 42.6% for its
 predecessor and 43.0% for the original mini-SWE-agent. It used half as many
 tokens as its predecessor. The office agent saved files on **31 of 32 tasks**,

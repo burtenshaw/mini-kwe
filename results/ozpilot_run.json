@@ -1,0 +1,53 @@
+{
+  "fixtures": {
+    "revision": "63da70a21cd45caaa3fb0769701fe0c1bbff58de",
+    "seed": 20261216,
+    "focus": 48,
+    "eligible": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14,
+      18,
+      20,
+      35,
+      36,
+      40,
+      41,
+      42,
+      44,
+      48,
+      49,
+      60
+    ],
+    "selected": [
+      48,
+      7,
+      9,
+      10,
+      18,
+      20,
+      35,
+      36,
+      41,
+      42,
+      44,
+      60
+    ]
+  },
+  "batches": [
+    "oz1",
+    "oz2"
+  ],
+  "exports": {
+    "oz1": "c0cddf11197661aaffa544ba19adce33441bb5a6b1e8b852b2b73d88e8614f74",
+    "oz2": "91279310802387883a133b315faffd9db57ef94fbd001036ec1e30fd82a9e082"
+  },
+  "trial_revision": "50668b1c305708a4462c0e1c34b46f4b7c0cbb18fac562de6cc15e4381090d9a",
+  "output": "ozpilot.json",
+  "job": "6b2309110b2303e8158cf5ae",
+  "revision": "cd5bd76693e01eb2037116d71b150ec9f29b113b0bef2976a867960f2d6893ff"
+}

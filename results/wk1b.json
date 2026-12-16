@@ -1,0 +1,1313 @@
+[
+  {
+    "task_id": "finance.xero_bill_cap_v2",
+    "score": 0.8888888888888888,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "finance",
+      "example_id": 21,
+      "contract_sha256": "eaa52ccb7f50398a6a84e92cf2fbb85e97e945650573712343fc0fb6dd253fc1",
+      "scored": 9,
+      "excluded": 16,
+      "failed": [
+        "any_of"
+      ]
+    },
+    "suite": "automation",
+    "policy": "catalogkeep",
+    "index": 10,
+    "status": "Submitted",
+    "steps": 21,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.010859832,
+    "tokens": 299158,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 14,
+      "get_current_time": 1,
+      "api_fetch": 22,
+      "api_schema": 2,
+      "base64_encode": 2
+    },
+    "efforts": {
+      "low": 21
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 288426,
+    "generated_tokens": 10732,
+    "seconds": 64.17
+  },
+  {
+    "task_id": "hr.goal_setting_cascade",
+    "score": 0.8571428571428571,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 26,
+      "contract_sha256": "7c2d6cdac4578a208a8307b97e0e52ae8ea7625f1bfc25684395ea50a5e07741",
+      "scored": 14,
+      "excluded": 26,
+      "failed": [
+        "google_sheets_row_exists",
+        "google_sheets_row_not_exists"
+      ]
+    },
+    "suite": "automation",
+    "policy": "catalogkeep",
+    "index": 11,
+    "status": "Submitted",
+    "steps": 21,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.012413519999999999,
+    "tokens": 380897,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 14,
+      "api_fetch": 23,
+      "api_schema": 1,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 21
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 371922,
+    "generated_tokens": 8975,
+    "seconds": 55.93
+  },
+  {
+    "task_id": "sales.linkedin_targeted_outreach_campaign",
+    "score": 0.7567567567567568,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "sales",
+      "example_id": 2,
+      "contract_sha256": "40515bb8223640ca2ff4a84819719a2576e76f2232c54a365d6a444af31b278b",
+      "scored": 37,
+      "excluded": 70,
+      "failed": [
+        "gmail_labelled_value",
+        "slack_message_exists",
+        "slack_labelled_value",
+        "slack_labelled_value",
+        "slack_labelled_value",
+        "slack_labelled_value",
+        "slack_labelled_value",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_labelled_value"
+      ]
+    },
+    "suite": "automation",
+    "policy": "catalogkeep",
+    "index": 12,
+    "status": "Submitted",
+    "steps": 13,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.010569480000000001,
+    "tokens": 224026,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 7,
+      "api_fetch": 32,
+      "api_schema": 1,
+      "base64_encode": 9
+    },
+    "efforts": {
+      "low": 13
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 212806,
+    "generated_tokens": 11220,
+    "seconds": 58.43
+  },
+  {
+    "task_id": "marketing.duplicate_lead_merge",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "marketing",
+      "example_id": 7,
+      "contract_sha256": "3b2f3ecd3c442982c4480e3cea00576f7ad173eecd37d7b49ad63820cf273a16",
+      "scored": 48,
+      "excluded": 14,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "catalogkeep",
+    "index": 13,
+    "status": "Submitted",
+    "steps": 13,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.008695296,
+    "tokens": 179738,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 6,
+      "api_fetch": 30,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 13
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 168972,
+    "generated_tokens": 10766,
+    "seconds": 54.31
+  },
+  {
+    "task_id": "operations.canva_design_approval",
+    "score": 0.9,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "operations",
+      "example_id": 12,
+      "contract_sha256": "18bf7be5069435cf4ed7b933e033dc1199c33d6fc5969e8acf0426691fa91f6a",
+      "scored": 30,
+      "excluded": 15,
+      "failed": [
+        "slack_labelled_value",
+        "gmail_message_not_sent_to",
+        "asana_action_not_exists"
+      ]
+    },
+    "suite": "automation",
+    "policy": "catalogkeep",
+    "index": 14,
+    "status": "Submitted",
+    "steps": 15,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.011601492,
+    "tokens": 275850,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 10,
+      "api_fetch": 20,
+      "api_schema": 4,
+      "base64_encode": 4
+    },
+    "efforts": {
+      "low": 15
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 260173,
+    "generated_tokens": 15677,
+    "seconds": 82.82
+  },
+  {
+    "task_id": "support.reamaze_feedback_pipeline",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "support",
+      "example_id": 17,
+      "contract_sha256": "146ff2c610324724da99ae3b3dad15419014b5ee40a8baafc5b9caf66e22e0f1",
+      "scored": 32,
+      "excluded": 62,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "catalogkeep",
+    "index": 15,
+    "status": "Submitted",
+    "steps": 21,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.014969831999999999,
+    "tokens": 395928,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 10,
+      "api_fetch": 33,
+      "api_schema": 3,
+      "base64_encode": 4
+    },
+    "efforts": {
+      "low": 21
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 379906,
+    "generated_tokens": 16022,
+    "seconds": 79.38
+  },
+  {
+    "task_id": "finance.vendor_onboard_conditional",
+    "score": 0.9655172413793104,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "finance",
+      "example_id": 22,
+      "contract_sha256": "d8268ead696f55d639f59429eef3ce01dd1b74f5d3ca1f5daf631fcf76d0241f",
+      "scored": 29,
+      "excluded": 26,
+      "failed": [
+        "gmail_message_sent_to"
+      ]
+    },
+    "suite": "automation",
+    "policy": "catalogkeep",
+    "index": 16,
+    "status": "Submitted",
+    "steps": 24,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.016293156,
+    "tokens": 497721,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 10,
+      "api_fetch": 53,
+      "api_schema": 1,
+      "base64_encode": 15
+    },
+    "efforts": {
+      "low": 24
+    },
+    "truncations": 0,
+    "errors": 3,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 474883,
+    "generated_tokens": 22838,
+    "seconds": 100.55
+  },
+  {
+    "task_id": "hr.learning_compliance_report",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 27,
+      "contract_sha256": "4b05c8d758b70625afa63ae71fcfb50876af8aad905b3e2473943c20ed9d1c4c",
+      "scored": 17,
+      "excluded": 9,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "catalogkeep",
+    "index": 17,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.006753936,
+    "tokens": 161554,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 7,
+      "api_fetch": 16,
+      "api_schema": 1,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 152528,
+    "generated_tokens": 9026,
+    "seconds": 44.31
+  },
+  {
+    "task_id": "sales.docusign_void_and_resend",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "sales",
+      "example_id": 3,
+      "contract_sha256": "db0d4e770a09bb37f05c57dd07bace5d7603ec515c416a693377a0767ae0daa2",
+      "scored": 4,
+      "excluded": 10,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "catalogkeep",
+    "index": 18,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.011800308,
+    "tokens": 348132,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 10,
+      "api_fetch": 24,
+      "api_schema": 1,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 338369,
+    "generated_tokens": 9763,
+    "seconds": 52.83
+  },
+  {
+    "task_id": "marketing.trello_content_pipeline_triage",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "marketing",
+      "example_id": 8,
+      "contract_sha256": "97b0e3e23499f11faa3f3f027c0559d064b0a4fb7dd298453e22e8b28720417f",
+      "scored": 37,
+      "excluded": 18,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "catalogkeep",
+    "index": 19,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.014586708,
+    "tokens": 266600,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 11,
+      "api_fetch": 41,
+      "api_schema": 2,
+      "base64_encode": 10
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 248753,
+    "generated_tokens": 17847,
+    "seconds": 88.0
+  },
+  {
+    "task_id": "finance.xero_bill_cap_v2",
+    "score": 0.8888888888888888,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "finance",
+      "example_id": 21,
+      "contract_sha256": "eaa52ccb7f50398a6a84e92cf2fbb85e97e945650573712343fc0fb6dd253fc1",
+      "scored": 9,
+      "excluded": 16,
+      "failed": [
+        "any_of"
+      ]
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 10,
+    "status": "Submitted",
+    "steps": 17,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.014095812,
+    "tokens": 375384,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 12,
+      "api_fetch": 24,
+      "get_current_time": 1,
+      "base64_encode": 2
+    },
+    "efforts": {
+      "low": 17
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 364733,
+    "generated_tokens": 10651,
+    "seconds": 55.29
+  },
+  {
+    "task_id": "hr.goal_setting_cascade",
+    "score": 0.8571428571428571,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 26,
+      "contract_sha256": "7c2d6cdac4578a208a8307b97e0e52ae8ea7625f1bfc25684395ea50a5e07741",
+      "scored": 14,
+      "excluded": 26,
+      "failed": [
+        "google_sheets_row_exists",
+        "google_sheets_row_not_exists"
+      ]
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 11,
+    "status": "Submitted",
+    "steps": 20,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.017023668,
+    "tokens": 724864,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 14,
+      "api_fetch": 21,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 20
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 715033,
+    "generated_tokens": 9831,
+    "seconds": 60.12
+  },
+  {
+    "task_id": "sales.linkedin_targeted_outreach_campaign",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "sales",
+      "example_id": 2,
+      "contract_sha256": "40515bb8223640ca2ff4a84819719a2576e76f2232c54a365d6a444af31b278b",
+      "scored": 37,
+      "excluded": 70,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 12,
+    "status": "Submitted",
+    "steps": 18,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.014297472,
+    "tokens": 404687,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 9,
+      "api_fetch": 33,
+      "base64_encode": 9
+    },
+    "efforts": {
+      "low": 18
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 392658,
+    "generated_tokens": 12029,
+    "seconds": 59.5
+  },
+  {
+    "task_id": "marketing.duplicate_lead_merge",
+    "score": 0.875,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "marketing",
+      "example_id": 7,
+      "contract_sha256": "3b2f3ecd3c442982c4480e3cea00576f7ad173eecd37d7b49ad63820cf273a16",
+      "scored": 48,
+      "excluded": 14,
+      "failed": [
+        "hubspot_contact_exists",
+        "hubspot_contact_has_property",
+        "hubspot_contact_has_property",
+        "hubspot_contact_count",
+        "gmail_labelled_value",
+        "gmail_message_sent_to_with_body_contains"
+      ]
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 13,
+    "status": "Submitted",
+    "steps": 13,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.009979248,
+    "tokens": 230362,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 7,
+      "api_fetch": 25,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 13
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 221720,
+    "generated_tokens": 8642,
+    "seconds": 40.11
+  },
+  {
+    "task_id": "operations.canva_design_approval",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "operations",
+      "example_id": 12,
+      "contract_sha256": "18bf7be5069435cf4ed7b933e033dc1199c33d6fc5969e8acf0426691fa91f6a",
+      "scored": 28,
+      "excluded": 17,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 14,
+    "status": "Submitted",
+    "steps": 11,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00765534,
+    "tokens": 164644,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 7,
+      "api_fetch": 20,
+      "base64_encode": 3
+    },
+    "efforts": {
+      "low": 11
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 155639,
+    "generated_tokens": 9005,
+    "seconds": 45.22
+  },
+  {
+    "task_id": "support.reamaze_feedback_pipeline",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "support",
+      "example_id": 17,
+      "contract_sha256": "146ff2c610324724da99ae3b3dad15419014b5ee40a8baafc5b9caf66e22e0f1",
+      "scored": 32,
+      "excluded": 62,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 15,
+    "status": "Submitted",
+    "steps": 18,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.013263348,
+    "tokens": 424380,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 10,
+      "api_fetch": 31,
+      "base64_encode": 4
+    },
+    "efforts": {
+      "low": 18
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 411857,
+    "generated_tokens": 12523,
+    "seconds": 76.51
+  },
+  {
+    "task_id": "finance.vendor_onboard_conditional",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "finance",
+      "example_id": 22,
+      "contract_sha256": "d8268ead696f55d639f59429eef3ce01dd1b74f5d3ca1f5daf631fcf76d0241f",
+      "scored": 29,
+      "excluded": 26,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 16,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.017061024,
+    "tokens": 445079,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 10,
+      "api_fetch": 43,
+      "base64_encode": 12
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 423818,
+    "generated_tokens": 21261,
+    "seconds": 101.12
+  },
+  {
+    "task_id": "hr.learning_compliance_report",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 27,
+      "contract_sha256": "4b05c8d758b70625afa63ae71fcfb50876af8aad905b3e2473943c20ed9d1c4c",
+      "scored": 17,
+      "excluded": 9,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 17,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.008597928,
+    "tokens": 204837,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 6,
+      "api_fetch": 16,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 194600,
+    "generated_tokens": 10237,
+    "seconds": 49.78
+  },
+  {
+    "task_id": "sales.docusign_void_and_resend",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "sales",
+      "example_id": 3,
+      "contract_sha256": "db0d4e770a09bb37f05c57dd07bace5d7603ec515c416a693377a0767ae0daa2",
+      "scored": 4,
+      "excluded": 10,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 18,
+    "status": "Submitted",
+    "steps": 17,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.01807896,
+    "tokens": 790328,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 9,
+      "api_fetch": 35,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 17
+    },
+    "truncations": 0,
+    "errors": 3,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 777596,
+    "generated_tokens": 12732,
+    "seconds": 66.23
+  },
+  {
+    "task_id": "marketing.trello_content_pipeline_triage",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "marketing",
+      "example_id": 8,
+      "contract_sha256": "97b0e3e23499f11faa3f3f027c0559d064b0a4fb7dd298453e22e8b28720417f",
+      "scored": 37,
+      "excluded": 18,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "deliberatekeep",
+    "index": 19,
+    "status": "Submitted",
+    "steps": 14,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.0122604,
+    "tokens": 376744,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 7,
+      "api_fetch": 40,
+      "base64_encode": 10
+    },
+    "efforts": {
+      "low": 14
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 359788,
+    "generated_tokens": 16956,
+    "seconds": 67.82
+  },
+  {
+    "task_id": "finance.xero_bill_cap_v2",
+    "score": 0.8888888888888888,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "finance",
+      "example_id": 21,
+      "contract_sha256": "eaa52ccb7f50398a6a84e92cf2fbb85e97e945650573712343fc0fb6dd253fc1",
+      "scored": 9,
+      "excluded": 16,
+      "failed": [
+        "any_of"
+      ]
+    },
+    "suite": "automation",
+    "policy": "reconcilekeep",
+    "index": 10,
+    "status": "Submitted",
+    "steps": 19,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.012801096,
+    "tokens": 574113,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 8,
+      "get_current_time": 1,
+      "api_fetch": 26,
+      "base64_encode": 2
+    },
+    "efforts": {
+      "low": 19
+    },
+    "truncations": 0,
+    "errors": 2,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 562872,
+    "generated_tokens": 11241,
+    "seconds": 54.47
+  },
+  {
+    "task_id": "hr.goal_setting_cascade",
+    "score": 0.8571428571428571,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 26,
+      "contract_sha256": "7c2d6cdac4578a208a8307b97e0e52ae8ea7625f1bfc25684395ea50a5e07741",
+      "scored": 14,
+      "excluded": 26,
+      "failed": [
+        "google_sheets_row_exists",
+        "google_sheets_row_not_exists"
+      ]
+    },
+    "suite": "automation",
+    "policy": "reconcilekeep",
+    "index": 11,
+    "status": "Submitted",
+    "steps": 25,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.018403836,
+    "tokens": 709545,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 17,
+      "api_fetch": 26,
+      "get_current_time": 1,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 25
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 696865,
+    "generated_tokens": 12680,
+    "seconds": 74.8
+  },
+  {
+    "task_id": "sales.linkedin_targeted_outreach_campaign",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "sales",
+      "example_id": 2,
+      "contract_sha256": "40515bb8223640ca2ff4a84819719a2576e76f2232c54a365d6a444af31b278b",
+      "scored": 37,
+      "excluded": 70,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "reconcilekeep",
+    "index": 12,
+    "status": "Submitted",
+    "steps": 20,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.01529796,
+    "tokens": 406374,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 9,
+      "api_fetch": 44,
+      "base64_encode": 9
+    },
+    "efforts": {
+      "low": 20
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 393974,
+    "generated_tokens": 12400,
+    "seconds": 62.32
+  },
+  {
+    "task_id": "marketing.duplicate_lead_merge",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "marketing",
+      "example_id": 7,
+      "contract_sha256": "3b2f3ecd3c442982c4480e3cea00576f7ad173eecd37d7b49ad63820cf273a16",
+      "scored": 48,
+      "excluded": 14,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "reconcilekeep",
+    "index": 13,
+    "status": "Submitted",
+    "steps": 15,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.011203932,
+    "tokens": 270616,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 6,
+      "api_fetch": 31,
+      "base64_encode": 2
+    },
+    "efforts": {
+      "low": 15
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 259595,
+    "generated_tokens": 11021,
+    "seconds": 53.92
+  },
+  {
+    "task_id": "operations.canva_design_approval",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "operations",
+      "example_id": 12,
+      "contract_sha256": "18bf7be5069435cf4ed7b933e033dc1199c33d6fc5969e8acf0426691fa91f6a",
+      "scored": 28,
+      "excluded": 17,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "reconcilekeep",
+    "index": 14,
+    "status": "Submitted",
+    "steps": 13,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.012152688,
+    "tokens": 221627,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 10,
+      "api_fetch": 20,
+      "base64_encode": 3
+    },
+    "efforts": {
+      "low": 13
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 211654,
+    "generated_tokens": 9973,
+    "seconds": 58.02
+  },
+  {
+    "task_id": "support.reamaze_feedback_pipeline",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "support",
+      "example_id": 17,
+      "contract_sha256": "146ff2c610324724da99ae3b3dad15419014b5ee40a8baafc5b9caf66e22e0f1",
+      "scored": 32,
+      "excluded": 62,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "reconcilekeep",
+    "index": 15,
+    "status": "Submitted",
+    "steps": 19,
+    "blocked": 0,
+    "repeats": 2,
+    "cost": 0.014216364,
+    "tokens": 448642,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 11,
+      "api_fetch": 47,
+      "base64_encode": 4
+    },
+    "efforts": {
+      "low": 19
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 435387,
+    "generated_tokens": 13255,
+    "seconds": 64.06
+  },
+  {
+    "task_id": "finance.vendor_onboard_conditional",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "finance",
+      "example_id": 22,
+      "contract_sha256": "d8268ead696f55d639f59429eef3ce01dd1b74f5d3ca1f5daf631fcf76d0241f",
+      "scored": 29,
+      "excluded": 26,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "reconcilekeep",
+    "index": 16,
+    "status": "Submitted",
+    "steps": 21,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.017413236,
+    "tokens": 666289,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 12,
+      "api_fetch": 45,
+      "base64_encode": 13
+    },
+    "efforts": {
+      "low": 21
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 640599,
+    "generated_tokens": 25690,
+    "seconds": 120.8
+  },
+  {
+    "task_id": "hr.learning_compliance_report",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "hr",
+      "example_id": 27,
+      "contract_sha256": "4b05c8d758b70625afa63ae71fcfb50876af8aad905b3e2473943c20ed9d1c4c",
+      "scored": 17,
+      "excluded": 9,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "reconcilekeep",
+    "index": 17,
+    "status": "Submitted",
+    "steps": 12,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00761556,
+    "tokens": 160797,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 6,
+      "api_fetch": 13,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 12
+    },
+    "truncations": 0,
+    "errors": 1,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 153344,
+    "generated_tokens": 7453,
+    "seconds": 37.3
+  },
+  {
+    "task_id": "sales.docusign_void_and_resend",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "sales",
+      "example_id": 3,
+      "contract_sha256": "db0d4e770a09bb37f05c57dd07bace5d7603ec515c416a693377a0767ae0daa2",
+      "scored": 4,
+      "excluded": 10,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "reconcilekeep",
+    "index": 18,
+    "status": "Submitted",
+    "steps": 16,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.012856872,
+    "tokens": 405423,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 9,
+      "api_fetch": 29,
+      "base64_encode": 1
+    },
+    "efforts": {
+      "low": 16
+    },
+    "truncations": 0,
+    "errors": 2,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 395060,
+    "generated_tokens": 10363,
+    "seconds": 57.44
+  },
+  {
+    "task_id": "marketing.trello_content_pipeline_triage",
+    "score": 1.0,
+    "passed": true,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "marketing",
+      "example_id": 8,
+      "contract_sha256": "97b0e3e23499f11faa3f3f027c0559d064b0a4fb7dd298453e22e8b28720417f",
+      "scored": 37,
+      "excluded": 18,
+      "failed": []
+    },
+    "suite": "automation",
+    "policy": "reconcilekeep",
+    "index": 19,
+    "status": "Submitted",
+    "steps": 17,
+    "blocked": 0,
+    "repeats": 1,
+    "cost": 0.015506904,
+    "tokens": 400313,
+    "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+    "batch": "wk1b",
+    "tools": {
+      "api_search": 9,
+      "api_fetch": 40,
+      "base64_encode": 9
+    },
+    "efforts": {
+      "low": 17
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 382940,
+    "generated_tokens": 17373,
+    "seconds": 76.82
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "publisherkeep": {
+    "calls": 641,
+    "after_empty_inventory": 27,
+    "empty_inventory_episodes": 14,
+    "episodes_missing_after_empty": 2,
+    "missing_table": 21,
+    "missing_after_empty": 16
+  },
+  "auditorkeep": {
+    "calls": 612,
+    "after_empty_inventory": 27,
+    "empty_inventory_episodes": 14,
+    "episodes_missing_after_empty": 2,
+    "missing_table": 28,
+    "missing_after_empty": 18
+  },
+  "surveyorkeep": {
+    "calls": 655,
+    "after_empty_inventory": 28,
+    "empty_inventory_episodes": 14,
+    "episodes_missing_after_empty": 3,
+    "missing_table": 24,
+    "missing_after_empty": 13
+  },
+  "zero_score_tasks": [
+    {
+      "batch": "ok1",
+      "policy": "auditorkeep",
+      "index": 48,
+      "queries": {
+        "calls": 18,
+        "after_empty_inventory": 18,
+        "missing_table": 15,
+        "missing_after_empty": 15,
+        "empty_inventory_episodes": 1,
+        "episodes_missing_after_empty": 1
+      }
+    },
+    {
+      "batch": "ok1",
+      "policy": "publisherkeep",
+      "index": 48,
+      "queries": {
+        "calls": 10,
+        "after_empty_inventory": 10,
+        "missing_table": 5,
+        "missing_after_empty": 5,
+        "empty_inventory_episodes": 1,
+        "episodes_missing_after_empty": 1
+      }
+    },
+    {
+      "batch": "ok1",
+      "policy": "surveyorkeep",
+      "index": 48,
+      "queries": {
+        "calls": 14,
+        "after_empty_inventory": 14,
+        "missing_table": 5,
+        "missing_after_empty": 5,
+        "empty_inventory_episodes": 1,
+        "episodes_missing_after_empty": 1
+      }
+    },
+    {
+      "batch": "ok2",
+      "policy": "auditorkeep",
+      "index": 48,
+      "queries": {
+        "calls": 6,
+        "after_empty_inventory": 6,
+        "missing_table": 3,
+        "missing_after_empty": 3,
+        "empty_inventory_episodes": 1,
+        "episodes_missing_after_empty": 1
+      }
+    },
+    {
+      "batch": "ok2",
+      "policy": "publisherkeep",
+      "index": 48,
+      "queries": {
+        "calls": 14,
+        "after_empty_inventory": 14,
+        "missing_table": 11,
+        "missing_after_empty": 11,
+        "empty_inventory_episodes": 1,
+        "episodes_missing_after_empty": 1
+      }
+    },
+    {
+      "batch": "ok2",
+      "policy": "surveyorkeep",
+      "index": 48,
+      "queries": {
+        "calls": 10,
+        "after_empty_inventory": 10,
+        "missing_table": 7,
+        "missing_after_empty": 7,
+        "empty_inventory_episodes": 1,
+        "episodes_missing_after_empty": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+[
+  {
+    "batch": "ok1",
+    "policy": "auditorkeep",
+    "index": 3,
+    "status": "Submitted",
+    "score": 0.3333,
+    "steps": 13,
+    "cutoffs": [
+      4
+    ],
+    "saved": [
+      5,
+      6,
+      6,
+      7,
+      8,
+      10,
+      12
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {},
+    "files": 2,
+    "criteria": 35,
+    "passed": 21,
+    "blocks": 9,
+    "blocks_passed": 3
+  },
+  {
+    "batch": "ok1",
+    "policy": "auditorkeep",
+    "index": 36,
+    "status": "LimitsExceeded",
+    "score": 0.8676,
+    "steps": 32,
+    "cutoffs": [],
+    "saved": [
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      25,
+      27,
+      28,
+      30,
+      30
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {
+      "query": 1,
+      "evidence": 1,
+      "search": 1
+    },
+    "files": 2,
+    "criteria": 27,
+    "passed": 26,
+    "blocks": 8,
+    "blocks_passed": 7
+  },
+  {
+    "batch": "ok1",
+    "policy": "auditorkeep",
+    "index": 37,
+    "status": "Submitted",
+    "score": 0.5616,
+    "steps": 12,
+    "cutoffs": [
+      5
+    ],
+    "saved": [
+      6,
+      7,
+      8,
+      10,
+      10
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {
+      "evidence": 1
+    },
+    "files": 2,
+    "criteria": 32,
+    "passed": 24,
+    "blocks": 10,
+    "blocks_passed": 6
+  },
+  {
+    "batch": "ok1",
+    "policy": "auditorkeep",
+    "index": 48,
+    "status": "Submitted",
+    "score": 0.1429,
+    "steps": 31,
+    "cutoffs": [],
+    "saved": [
+      15,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      30
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {
+      "evidence": 1,
+      "query": 18
+    },
+    "files": 2,
+    "criteria": 30,
+    "passed": 7,
+    "blocks": 10,
+    "blocks_passed": 2
+  },
+  {
+    "batch": "ok1",
+    "policy": "publisherkeep",
+    "index": 28,
+    "status": "Submitted",
+    "score": 0.7095,
+    "steps": 23,
+    "cutoffs": [
+      13
+    ],
+    "saved": [
+      14,
+      18,
+      20,
+      22
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {
+      "search": 1,
+      "query": 2,
+      "export": 3
+    },
+    "files": 2,
+    "criteria": 63,
+    "passed": 52,
+    "blocks": 18,
+    "blocks_passed": 13
+  },
+  {
+    "batch": "ok1",
+    "policy": "publisherkeep",
+    "index": 3,
+    "status": "Submitted",
+    "score": 0.2222,
+    "steps": 13,
+    "cutoffs": [
+      7
+    ],
+    "saved": [
+      8,
+      10,
+      11
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {},
+    "files": 2,
+    "criteria": 35,
+    "passed": 15,
+    "blocks": 9,
+    "blocks_passed": 2
+  },
+  {
+    "batch": "ok1",
+    "policy": "publisherkeep",
+    "index": 48,
+    "status": "Submitted",
+    "score": 0.0519,
+    "steps": 20,
+    "cutoffs": [],
+    "saved": [
+      15,
+      17,
+      18
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {
+      "query": 10,
+      "search": 2
+    },
+    "files": 2,
+    "criteria": 30,
+    "passed": 3,
+    "blocks": 10,
+    "blocks_passed": 1
+  },
+  {
+    "batch": "ok1",
+    "policy": "surveyorkeep",
+    "index": 0,
+    "status": "LimitsExceeded",
+    "score": 1.0,
+    "steps": 32,
+    "cutoffs": [],
+    "saved": [
+      15,
+      30,
+      32
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {
+      "evidence": 3,
+      "query": 7
+    },
+    "files": 2,
+    "criteria": 30,
+    "passed": 30,
+    "blocks": 9,
+    "blocks_passed": 9
+  },
+  {
+    "batch": "ok1",
+    "policy": "surveyorkeep",
+    "index": 1,
+    "status": "LimitsExceeded",
+    "score": 1.0,
+    "steps": 32,
+    "cutoffs": [],
+    "saved": [
+      15,
+      18,
+      18,
+      19,
+      19,
+      27,
+      29,
+      29,
+      30,
+      31,
+      31,
+      32
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {
+      "evidence": 1,
+      "query": 8
+    },
+    "files": 2,
+    "criteria": 72,
+    "passed": 72,
+    "blocks": 17,
+    "blocks_passed": 17
+  },
+  {
+    "batch": "ok1",
+    "policy": "surveyorkeep",
+    "index": 3,
+    "status": "Submitted",
+    "score": 0.3333,
+    "steps": 9,
+    "cutoffs": [
+      5
+    ],
+    "saved": [
+      6,
+      7,
+      7,
+      8
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {},
+    "files": 2,
+    "criteria": 35,
+    "passed": 19,
+    "blocks": 9,
+    "blocks_passed": 3
+  },
+  {
+    "batch": "ok1",
+    "policy": "surveyorkeep",
+    "index": 48,
+    "status": "LimitsExceeded",
+    "score": 0.0,
+    "steps": 32,
+    "cutoffs": [],
+    "saved": [
+      15,
+      16,
+      30
+    ],
+    "invalid_json": [
+      [
+        28,
+        "export"
+      ],
+      [
+        31,
+        "export"
+      ]
+    ],
+    "unsuccessful_lookups": {
+      "evidence": 5,
+      "query": 11,
+      "export": 3
+    },
+    "files": 2,
+    "criteria": 30,
+    "passed": 1,
+    "blocks": 10,
+    "blocks_passed": 0
+  },
+  {
+    "batch": "ok2",
+    "policy": "auditorkeep",
+    "index": 3,
+    "status": "Submitted",
+    "score": 0.3333,
+    "steps": 18,
+    "cutoffs": [
+      4,
+      10
+    ],
+    "saved": [
+      5,
+      11,
+      12,
+      13,
+      13,
+      14,
+      16,
+      16,
+      17
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {},
+    "files": 3,
+    "criteria": 35,
+    "passed": 23,
+    "blocks": 9,
+    "blocks_passed": 3
+  },
+  {
+    "batch": "ok2",
+    "policy": "auditorkeep",
+    "index": 39,
+    "status": "Submitted",
+    "score": 0.8118,
+    "steps": 9,
+    "cutoffs": [
+      3
+    ],
+    "saved": [
+      5,
+      6
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {},
+    "files": 2,
+    "criteria": 32,
+    "passed": 29,
+    "blocks": 10,
+    "blocks_passed": 8
+  },
+  {
+    "batch": "ok2",
+    "policy": "auditorkeep",
+    "index": 48,
+    "status": "Submitted",
+    "score": 0.1429,
+    "steps": 17,
+    "cutoffs": [],
+    "saved": [
+      14,
+      15
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {
+      "query": 5
+    },
+    "files": 2,
+    "criteria": 30,
+    "passed": 7,
+    "blocks": 10,
+    "blocks_passed": 2
+  },
+  {
+    "batch": "ok2",
+    "policy": "publisherkeep",
+    "index": 3,
+    "status": "Submitted",
+    "score": 0.3333,
+    "steps": 12,
+    "cutoffs": [
+      5
+    ],
+    "saved": [
+      6,
+      8,
+      9
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {},
+    "files": 2,
+    "criteria": 35,
+    "passed": 17,
+    "blocks": 9,
+    "blocks_passed": 3
+  },
+  {
+    "batch": "ok2",
+    "policy": "publisherkeep",
+    "index": 48,
+    "status": "Submitted",
+    "score": 0.1429,
+    "steps": 30,
+    "cutoffs": [],
+    "saved": [
+      15,
+      17,
+      18,
+      23,
+      27,
+      28
+    ],
+    "invalid_json": [
+      [
+        16,
+        "write"
+      ],
+      [
+        19,
+        "append"
+      ]
+    ],
+    "unsuccessful_lookups": {
+      "query": 14,
+      "search": 4
+    },
+    "files": 4,
+    "criteria": 30,
+    "passed": 8,
+    "blocks": 10,
+    "blocks_passed": 2
+  },
+  {
+    "batch": "ok2",
+    "policy": "surveyorkeep",
+    "index": 3,
+    "status": "Submitted",
+    "score": 0.4444,
+    "steps": 13,
+    "cutoffs": [
+      5
+    ],
+    "saved": [
+      6,
+      9,
+      10,
+      12
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {},
+    "files": 2,
+    "criteria": 35,
+    "passed": 27,
+    "blocks": 9,
+    "blocks_passed": 4
+  },
+  {
+    "batch": "ok2",
+    "policy": "surveyorkeep",
+    "index": 39,
+    "status": "Submitted",
+    "score": 0.9059,
+    "steps": 14,
+    "cutoffs": [
+      3
+    ],
+    "saved": [
+      8,
+      9,
+      11,
+      13
+    ],
+    "invalid_json": [],
+    "unsuccessful_lookups": {
+      "export": 1,
+      "query": 1
+    },
+    "files": 2,
+    "criteria": 32,
+    "passed": 31,
+    "blocks": 10,
+    "blocks_passed": 9
+  },
+  {
+    "batch": "ok2",
+    "policy": "surveyorkeep",
+    "index": 48,
+    "status": "LimitsExceeded",
+    "score": 0.0,
+    "steps": 32,
+    "cutoffs": [
+      24,
+      26,
+      28
+    ],
+    "saved": [
+      13,
+      18,
+      27,
+      30
+    ],
+    "invalid_json": [
+      [
+        25,
+        "write"
+      ],
+      [
+        29,
+        "write"
+      ]
+    ],
+    "unsuccessful_lookups": {
+      "evidence": 2,
+      "query": 9,
+      "search": 3
+    },
+    "files": 4,
+    "criteria": 30,
+    "passed": 5,
+    "blocks": 10,
+    "blocks_passed": 0
+  }
+]

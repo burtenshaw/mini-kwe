@@ -1,0 +1,125 @@
+{
+  "batches": [
+    "wx1deliberate",
+    "wx2deliberate",
+    "wx3deliberate"
+  ],
+  "revisions": [
+    "044b668a27705ec5dbdf1c2c7b3fc966ea1efe5ae6841951a2a124deb99c3098",
+    "37eea9a05218a8629bec223bba62f7cc3a96ec1df0eff4e6d45df2fc624466dd",
+    "c25d1cb2ed7b60bf3395e51b61db68ae49d0ebd9281c297f518b7c153c2d3a89"
+  ],
+  "tasks": [
+    "sales.zoom_stakeholder_mapping",
+    "marketing.competitive_feature",
+    "operations.sheets_monday_vendor_setup",
+    "support.helpscout_freshdesk_transfer",
+    "finance.budget_reallocation",
+    "hr.offer_approval_chain"
+  ],
+  "stats": {
+    "deliberate": {
+      "tasks": 6,
+      "pass_count": 6,
+      "score": 0.8473183120248949,
+      "steps": 15.38888888888889,
+      "repeats": 4,
+      "errors": 2,
+      "length_stops": 0,
+      "truncated_tools": 1,
+      "statuses": {
+        "Submitted": 18
+      },
+      "cost": 0.198558456,
+      "tokens": 5118334,
+      "model_seconds": 1055.02,
+      "failed_assertions": {
+        "salesforce_field_contains": 3,
+        "salesforce_note_labelled_value": 4,
+        "salesforce_field_not_contains": 3,
+        "gmail_labelled_value": 15,
+        "gmail_message_sent_to_with_body_contains": 15,
+        "gmail_row_under_own_heading": 3,
+        "gmail_message_not_sent_to_with_body_contains": 11,
+        "slack_labelled_value": 8,
+        "freshdesk_ticket_exists": 2,
+        "helpscout_conversation_has_reply": 2,
+        "freshdesk_ticket_not_exists": 2,
+        "helpscout_conversation_not_has_reply": 2,
+        "slack_message_exists": 3,
+        "slack_message_not_exists": 3
+      },
+      "domains": {
+        "finance": 1.0,
+        "hr": 0.632183908045977,
+        "marketing": 0.8788159111933395,
+        "operations": 1.0,
+        "sales": 0.8148148148148149,
+        "support": 0.758095238095238
+      },
+      "trials": 18,
+      "pass_changed": 0,
+      "score_range": 0.07486013663212294,
+      "runs": [
+        {
+          "score": 0.8707015539849123,
+          "pass_count": 2
+        },
+        {
+          "score": 0.8511123533133804,
+          "pass_count": 2
+        },
+        {
+          "score": 0.820141028776392,
+          "pass_count": 2
+        }
+      ]
+    }
+  },
+  "means": {
+    "deliberate": [
+      {
+        "score": 0.8148148148148149,
+        "passed": 0
+      },
+      {
+        "score": 0.8788159111933395,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.758095238095238,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.632183908045977,
+        "passed": 0
+      }
+    ]
+  },
+  "contrasts": {},
+  "traces": {
+    "deliberate": {
+      "episodes": 18,
+      "model_calls": 277,
+      "tool_calls": 644,
+      "api_search_chars": 982393,
+      "api_search_calls": 176,
+      "api_fetch_chars": 473528,
+      "api_fetch_calls": 434,
+      "base64_encode_chars": 31440,
+      "base64_encode_calls": 33,
+      "mail_requests": 33,
+      "mail_matches_earlier_encoding": 33,
+      "get_current_time_chars": 93,
+      "get_current_time_calls": 1
+    }
+  }
+}

@@ -1,5 +1,10 @@
 # How mini-kwe compares with mini-SWE-agent
 
+> These results apply to the historical configuration with temperature
+> zero, 4,096 output tokens and no retained reasoning. The original shell
+> improved substantially under the [newer matched settings](fairness.md).
+> See [verified browser completion](browser.md) for end-to-end web results.
+
 **Mini-kwe used 28% fewer tokens and cost 26% less in inference.**
 Its largest observed advantage was on office work, where it submitted
 files more often. The original shell agent passed more automation workflows.

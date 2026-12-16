@@ -1,0 +1,211 @@
+[
+  {
+    "batch": "oxpilot1",
+    "index": 24,
+    "policy": "publisherkeep",
+    "files": 2,
+    "extracted_characters": 18910,
+    "evidence_with_headers": 19035,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": []
+  },
+  {
+    "batch": "oxpilot1",
+    "index": 28,
+    "policy": "publisherkeep",
+    "files": 2,
+    "extracted_characters": 12048,
+    "evidence_with_headers": 12148,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": [
+      14,
+      6,
+      11,
+      7,
+      3
+    ]
+  },
+  {
+    "batch": "oxpilot1",
+    "index": 36,
+    "policy": "publisherkeep",
+    "files": 2,
+    "extracted_characters": 16086,
+    "evidence_with_headers": 16176,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": []
+  },
+  {
+    "batch": "oxpilot1",
+    "index": 48,
+    "policy": "publisherkeep",
+    "files": 2,
+    "extracted_characters": 28578,
+    "evidence_with_headers": 28657,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": [
+      65,
+      66,
+      21,
+      7
+    ]
+  },
+  {
+    "batch": "oxpilot1",
+    "index": 24,
+    "policy": "tablespluskeep",
+    "files": 2,
+    "extracted_characters": 13397,
+    "evidence_with_headers": 13495,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": []
+  },
+  {
+    "batch": "oxpilot1",
+    "index": 28,
+    "policy": "tablespluskeep",
+    "files": 2,
+    "extracted_characters": 17486,
+    "evidence_with_headers": 17604,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": []
+  },
+  {
+    "batch": "oxpilot1",
+    "index": 36,
+    "policy": "tablespluskeep",
+    "files": 2,
+    "extracted_characters": 15897,
+    "evidence_with_headers": 15989,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": [
+      8
+    ]
+  },
+  {
+    "batch": "oxpilot1",
+    "index": 48,
+    "policy": "tablespluskeep",
+    "files": 6,
+    "extracted_characters": 7750748,
+    "evidence_with_headers": 79997,
+    "truncated": 5,
+    "rows_after_first_per_sheet_or_csv": [
+      9000,
+      709,
+      15,
+      9000,
+      9000,
+      9000,
+      7254
+    ]
+  },
+  {
+    "batch": "oxpilot2",
+    "index": 24,
+    "policy": "publisherkeep",
+    "files": 2,
+    "extracted_characters": 26637,
+    "evidence_with_headers": 26735,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": []
+  },
+  {
+    "batch": "oxpilot2",
+    "index": 28,
+    "policy": "publisherkeep",
+    "files": 3,
+    "extracted_characters": 18144,
+    "evidence_with_headers": 18309,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": [
+      14,
+      7,
+      10,
+      4,
+      9,
+      0
+    ]
+  },
+  {
+    "batch": "oxpilot2",
+    "index": 36,
+    "policy": "publisherkeep",
+    "files": 2,
+    "extracted_characters": 15238,
+    "evidence_with_headers": 15330,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": [
+      6,
+      5
+    ]
+  },
+  {
+    "batch": "oxpilot2",
+    "index": 48,
+    "policy": "publisherkeep",
+    "files": 3,
+    "extracted_characters": 11541,
+    "evidence_with_headers": 11646,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": [
+      1,
+      1,
+      8,
+      31,
+      1
+    ]
+  },
+  {
+    "batch": "oxpilot2",
+    "index": 24,
+    "policy": "tablespluskeep",
+    "files": 2,
+    "extracted_characters": 14439,
+    "evidence_with_headers": 14547,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": []
+  },
+  {
+    "batch": "oxpilot2",
+    "index": 28,
+    "policy": "tablespluskeep",
+    "files": 2,
+    "extracted_characters": 11206,
+    "evidence_with_headers": 11334,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": [
+      12,
+      4,
+      4,
+      4,
+      4,
+      3
+    ]
+  },
+  {
+    "batch": "oxpilot2",
+    "index": 36,
+    "policy": "tablespluskeep",
+    "files": 2,
+    "extracted_characters": 13478,
+    "evidence_with_headers": 13568,
+    "truncated": 0,
+    "rows_after_first_per_sheet_or_csv": []
+  },
+  {
+    "batch": "oxpilot2",
+    "index": 48,
+    "policy": "tablespluskeep",
+    "files": 2,
+    "extracted_characters": 1796847,
+    "evidence_with_headers": 79998,
+    "truncated": 1,
+    "rows_after_first_per_sheet_or_csv": [
+      9200,
+      709,
+      13,
+      7
+    ]
+  }
+]

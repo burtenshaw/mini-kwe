@@ -1,0 +1,859 @@
+{
+  "batches": [
+    "wk1a",
+    "wk1b",
+    "wk1c",
+    "wk2a",
+    "wk2b",
+    "wk2c"
+  ],
+  "revision": "8c4afcc77534dc71d7a20ea5dcb4f3bf79f327c03d4600a9a042d7be59b2b1a3",
+  "tasks": [
+    "sales.zoom_stakeholder_mapping",
+    "marketing.competitive_feature",
+    "operations.sheets_monday_vendor_setup",
+    "support.helpscout_freshdesk_transfer",
+    "finance.budget_reallocation",
+    "hr.offer_approval_chain",
+    "sales.calendly_buffer_enforcement",
+    "marketing.twitter_product_update_post",
+    "operations.docusign_policy_ack",
+    "support.zendesk_sla_breach_escalation",
+    "finance.xero_bill_cap_v2",
+    "hr.goal_setting_cascade",
+    "sales.linkedin_targeted_outreach_campaign",
+    "marketing.duplicate_lead_merge",
+    "operations.canva_design_approval",
+    "support.reamaze_feedback_pipeline",
+    "finance.vendor_onboard_conditional",
+    "hr.learning_compliance_report",
+    "sales.docusign_void_and_resend",
+    "marketing.trello_content_pipeline_triage",
+    "operations.time_off_request_conflicts",
+    "support.hiver_priority_override",
+    "finance.overdue_jigsaw_scope",
+    "hr.interview_panel_coordination",
+    "sales.deal_review_preparation",
+    "marketing.loyalty_tier_review",
+    "operations.janitorial_service_quality_audit",
+    "support.gorgias_returns_workflow",
+    "finance.vendor_compliance_compound_scope",
+    "hr.shift_differential_audit"
+  ],
+  "traces": {
+    "catalogkeep": {
+      "episodes": 60,
+      "model_calls": 1155,
+      "tool_calls": 2691,
+      "followup_calls": 1095,
+      "length_reminders": 0,
+      "calls_with_prior_reasoning": 1093,
+      "episodes_with_prior_reasoning": 60,
+      "reasoning_chars_sent": 9162779,
+      "completed_reasoning_followups": 965,
+      "completed_reasoning_growth": 965,
+      "prompt_tokens": 19666395,
+      "generated_tokens": 759256,
+      "reasoning_tokens": 346838,
+      "cached_tokens": 12666240,
+      "calls_with_cache_metadata": 1155,
+      "reached_cost_limit": 0,
+      "reached_turn_limit": 0,
+      "api_search_chars": 2059458,
+      "api_search_calls": 668,
+      "api_fetch_chars": 1463671,
+      "api_fetch_calls": 1701,
+      "reads": 1194,
+      "other_methods": 507,
+      "read_only_episodes": 0,
+      "api_schema_chars": 115240,
+      "api_schema_calls": 92,
+      "api_schema_resolved": 91,
+      "base64_encode_chars": 175996,
+      "base64_encode_calls": 207,
+      "mail_requests": 204,
+      "mail_matches_earlier_encoding": 200,
+      "get_current_time_chars": 2182,
+      "get_current_time_calls": 23
+    },
+    "deliberatekeep": {
+      "episodes": 60,
+      "model_calls": 1040,
+      "tool_calls": 2503,
+      "followup_calls": 980,
+      "length_reminders": 0,
+      "calls_with_prior_reasoning": 976,
+      "episodes_with_prior_reasoning": 60,
+      "reasoning_chars_sent": 7856928,
+      "completed_reasoning_followups": 903,
+      "completed_reasoning_growth": 903,
+      "prompt_tokens": 25305754,
+      "generated_tokens": 726768,
+      "reasoning_tokens": 332915,
+      "cached_tokens": 16988544,
+      "calls_with_cache_metadata": 1040,
+      "reached_cost_limit": 0,
+      "reached_turn_limit": 0,
+      "api_search_chars": 4421402,
+      "api_search_calls": 616,
+      "api_fetch_chars": 1471371,
+      "api_fetch_calls": 1663,
+      "reads": 1162,
+      "get_current_time_chars": 1905,
+      "get_current_time_calls": 20,
+      "other_methods": 501,
+      "read_only_episodes": 0,
+      "base64_encode_chars": 167396,
+      "base64_encode_calls": 204,
+      "mail_requests": 201,
+      "mail_matches_earlier_encoding": 198
+    },
+    "reconcilekeep": {
+      "episodes": 60,
+      "model_calls": 1057,
+      "tool_calls": 2534,
+      "followup_calls": 997,
+      "length_reminders": 0,
+      "calls_with_prior_reasoning": 993,
+      "episodes_with_prior_reasoning": 60,
+      "reasoning_chars_sent": 8687385,
+      "completed_reasoning_followups": 909,
+      "completed_reasoning_growth": 909,
+      "prompt_tokens": 25200752,
+      "generated_tokens": 763595,
+      "reasoning_tokens": 368071,
+      "cached_tokens": 16905600,
+      "calls_with_cache_metadata": 1057,
+      "reached_cost_limit": 0,
+      "reached_turn_limit": 0,
+      "api_search_chars": 4268957,
+      "api_search_calls": 600,
+      "api_fetch_chars": 1553603,
+      "api_fetch_calls": 1706,
+      "reads": 1201,
+      "other_methods": 505,
+      "read_only_episodes": 0,
+      "get_current_time_chars": 2089,
+      "get_current_time_calls": 22,
+      "base64_encode_chars": 162240,
+      "base64_encode_calls": 206,
+      "mail_requests": 200,
+      "mail_matches_earlier_encoding": 195
+    }
+  },
+  "cutoffs": {
+    "catalogkeep": {
+      "calls": 1155,
+      "no_tools": 60,
+      "length": 0,
+      "length_no_tools": 0,
+      "length_blank": 0,
+      "length_reasoning_only": 0,
+      "length_reasoning_only_tokens": 0,
+      "length_missing_reasoning": 0,
+      "affected_indices": [],
+      "events": []
+    },
+    "deliberatekeep": {
+      "calls": 1040,
+      "no_tools": 60,
+      "length": 0,
+      "length_no_tools": 0,
+      "length_blank": 0,
+      "length_reasoning_only": 0,
+      "length_reasoning_only_tokens": 0,
+      "length_missing_reasoning": 0,
+      "affected_indices": [],
+      "events": []
+    },
+    "reconcilekeep": {
+      "calls": 1057,
+      "no_tools": 60,
+      "length": 0,
+      "length_no_tools": 0,
+      "length_blank": 0,
+      "length_reasoning_only": 0,
+      "length_reasoning_only_tokens": 0,
+      "length_missing_reasoning": 0,
+      "affected_indices": [],
+      "events": []
+    }
+  },
+  "stats": {
+    "deliberatekeep": {
+      "tasks": 30,
+      "pass_count": 47,
+      "score": 0.9434337687099317,
+      "steps": 17.333333333333332,
+      "repeats": 19,
+      "errors": 60,
+      "length_stops": 0,
+      "truncated_tools": 2,
+      "statuses": {
+        "Submitted": 60
+      },
+      "cost": 0.811634712,
+      "tokens": 26032522,
+      "model_seconds": 3994.11,
+      "failed_assertions": {
+        "gmail_message_sent_to_with_body_contains": 14,
+        "gmail_message_not_sent_to_with_body_contains": 5,
+        "slack_message_exists": 2,
+        "slack_message_not_exists": 2,
+        "slack_labelled_value": 7,
+        "gmail_labelled_value": 14,
+        "any_of": 3,
+        "google_sheets_row_exists": 3,
+        "google_sheets_row_not_exists": 5,
+        "hubspot_contact_exists": 1,
+        "hubspot_contact_has_property": 2,
+        "hubspot_contact_count": 1,
+        "gmail_message_not_sent_to": 7,
+        "asana_action_not_exists": 1,
+        "quickbooks_vendor_not_exists": 1,
+        "quickbooks_vendor_exists": 1,
+        "google_sheets_row_updated": 1,
+        "gmail_labelled_items": 1,
+        "gmail_no_labelled_items": 1,
+        "google_calendar_event_exists": 2,
+        "google_calendar_event_count": 3,
+        "google_calendar_event_not_exists": 5,
+        "gmail_message_sent_to": 1
+      },
+      "domains": {
+        "finance": 0.9289958407605466,
+        "hr": 0.792816448918398,
+        "marketing": 0.9875,
+        "operations": 0.99,
+        "sales": 1.0,
+        "support": 0.9612903225806452
+      },
+      "trials": 60,
+      "pass_changed": 7,
+      "score_range": 0.06427117893624441,
+      "runs": [
+        {
+          "score": 0.9353778756364963,
+          "pass_count": 23
+        },
+        {
+          "score": 0.9514896617833669,
+          "pass_count": 24
+        }
+      ],
+      "zeros": 0,
+      "schema_episodes": 0,
+      "episodes_by_failure": {
+        "gmail_message_not_sent_to_with_body_contains": 2,
+        "gmail_message_sent_to_with_body_contains": 6,
+        "slack_message_exists": 2,
+        "slack_message_not_exists": 2,
+        "gmail_labelled_value": 6,
+        "slack_labelled_value": 2,
+        "any_of": 3,
+        "google_sheets_row_exists": 3,
+        "google_sheets_row_not_exists": 4,
+        "hubspot_contact_count": 1,
+        "hubspot_contact_exists": 1,
+        "hubspot_contact_has_property": 1,
+        "asana_action_not_exists": 1,
+        "gmail_message_not_sent_to": 4,
+        "gmail_labelled_items": 1,
+        "gmail_no_labelled_items": 1,
+        "google_sheets_row_updated": 1,
+        "quickbooks_vendor_exists": 1,
+        "quickbooks_vendor_not_exists": 1,
+        "google_calendar_event_count": 2,
+        "google_calendar_event_exists": 1,
+        "google_calendar_event_not_exists": 2,
+        "gmail_message_sent_to": 1
+      }
+    },
+    "reconcilekeep": {
+      "tasks": 30,
+      "pass_count": 44,
+      "score": 0.9465090714503098,
+      "steps": 17.616666666666667,
+      "repeats": 26,
+      "errors": 53,
+      "length_stops": 0,
+      "truncated_tools": 7,
+      "statuses": {
+        "Submitted": 60
+      },
+      "cost": 0.82332012,
+      "tokens": 25964347,
+      "model_seconds": 4239.04,
+      "failed_assertions": {
+        "slack_labelled_value": 1,
+        "twitter_tweet_count": 1,
+        "twitter_tweet_not_posted": 4,
+        "gmail_message_sent_to_with_body_contains": 14,
+        "gmail_labelled_value": 15,
+        "any_of": 1,
+        "google_sheets_row_exists": 7,
+        "google_sheets_row_not_exists": 4,
+        "hubspot_contact_exists": 1,
+        "hubspot_contact_has_property": 2,
+        "hubspot_contact_count": 1,
+        "google_sheets_row_count": 1,
+        "gmail_message_not_sent_to": 6,
+        "google_calendar_event_not_exists": 4,
+        "google_calendar_event_count": 2,
+        "slack_message_not_exists": 3,
+        "gmail_message_sent_to": 2
+      },
+      "domains": {
+        "finance": 0.924040404040404,
+        "hr": 0.8376514431859701,
+        "marketing": 0.9428618134263296,
+        "operations": 1.0,
+        "sales": 1.0,
+        "support": 0.9745007680491551
+      },
+      "trials": 60,
+      "pass_changed": 10,
+      "score_range": 0.058120573455488066,
+      "runs": [
+        {
+          "score": 0.9404164155412402,
+          "pass_count": 21
+        },
+        {
+          "score": 0.9526017273593794,
+          "pass_count": 23
+        }
+      ],
+      "zeros": 0,
+      "schema_episodes": 0,
+      "episodes_by_failure": {
+        "slack_labelled_value": 1,
+        "gmail_labelled_value": 10,
+        "gmail_message_sent_to_with_body_contains": 8,
+        "twitter_tweet_count": 1,
+        "twitter_tweet_not_posted": 1,
+        "any_of": 1,
+        "google_sheets_row_exists": 5,
+        "google_sheets_row_not_exists": 4,
+        "hubspot_contact_count": 1,
+        "hubspot_contact_exists": 1,
+        "hubspot_contact_has_property": 1,
+        "google_sheets_row_count": 1,
+        "gmail_message_not_sent_to": 4,
+        "google_calendar_event_count": 2,
+        "google_calendar_event_not_exists": 2,
+        "slack_message_not_exists": 1,
+        "gmail_message_sent_to": 2
+      }
+    },
+    "catalogkeep": {
+      "tasks": 30,
+      "pass_count": 40,
+      "score": 0.93502360688437,
+      "steps": 19.25,
+      "repeats": 28,
+      "errors": 55,
+      "length_stops": 0,
+      "truncated_tools": 0,
+      "statuses": {
+        "Submitted": 60
+      },
+      "cost": 0.73134018,
+      "tokens": 20425651,
+      "model_seconds": 4201.95,
+      "failed_assertions": {
+        "freshdesk_ticket_exists": 1,
+        "helpscout_conversation_has_reply": 1,
+        "freshdesk_ticket_not_exists": 1,
+        "helpscout_conversation_not_has_reply": 1,
+        "slack_labelled_value": 15,
+        "gmail_labelled_value": 13,
+        "gmail_message_sent_to_with_body_contains": 16,
+        "gmail_message_not_sent_to_with_body_contains": 6,
+        "slack_message_exists": 4,
+        "slack_message_not_exists": 2,
+        "gmail_email_sent_count": 1,
+        "any_of": 2,
+        "google_sheets_row_exists": 4,
+        "google_sheets_row_not_exists": 4,
+        "hubspot_contact_exists": 1,
+        "hubspot_contact_has_property": 2,
+        "hubspot_contact_count": 1,
+        "gmail_message_not_sent_to": 8,
+        "asana_action_not_exists": 2,
+        "hubspot_ticket_exists_with_subject": 2,
+        "hubspot_ticket_count": 1,
+        "gmail_message_sent_to": 3,
+        "google_calendar_event_not_exists": 4,
+        "google_calendar_event_count": 2
+      },
+      "domains": {
+        "finance": 0.9743295019157088,
+        "hr": 0.7913471835510816,
+        "marketing": 0.9875,
+        "operations": 0.98,
+        "sales": 0.9263513513513514,
+        "support": 0.9506136044880785
+      },
+      "trials": 60,
+      "pass_changed": 6,
+      "score_range": 0.030111557124663475,
+      "runs": [
+        {
+          "score": 0.9283011616553717,
+          "pass_count": 19
+        },
+        {
+          "score": 0.9417460521133685,
+          "pass_count": 21
+        }
+      ],
+      "zeros": 0,
+      "schema_episodes": 54,
+      "episodes_by_failure": {
+        "freshdesk_ticket_exists": 1,
+        "freshdesk_ticket_not_exists": 1,
+        "gmail_labelled_value": 9,
+        "helpscout_conversation_has_reply": 1,
+        "helpscout_conversation_not_has_reply": 1,
+        "slack_labelled_value": 7,
+        "gmail_message_not_sent_to_with_body_contains": 2,
+        "gmail_message_sent_to_with_body_contains": 10,
+        "slack_message_exists": 4,
+        "slack_message_not_exists": 2,
+        "gmail_email_sent_count": 1,
+        "any_of": 2,
+        "google_sheets_row_exists": 4,
+        "google_sheets_row_not_exists": 4,
+        "hubspot_contact_count": 1,
+        "hubspot_contact_exists": 1,
+        "hubspot_contact_has_property": 1,
+        "asana_action_not_exists": 2,
+        "gmail_message_not_sent_to": 6,
+        "hubspot_ticket_count": 1,
+        "hubspot_ticket_exists_with_subject": 1,
+        "gmail_message_sent_to": 3,
+        "google_calendar_event_count": 2,
+        "google_calendar_event_not_exists": 2
+      }
+    }
+  },
+  "means": {
+    "deliberatekeep": [
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.7019704433497538,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.8064516129032258,
+        "passed": 0.5
+      },
+      {
+        "score": 0.9444444444444444,
+        "passed": 0.5
+      },
+      {
+        "score": 0.8571428571428571,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.9375,
+        "passed": 0.5
+      },
+      {
+        "score": 0.95,
+        "passed": 0.5
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.8823529411764706,
+        "passed": 0.5
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.8181818181818181,
+        "passed": 0.5
+      },
+      {
+        "score": 0.5478260869565217,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.8571428571428572,
+        "passed": 0.5
+      }
+    ],
+    "reconcilekeep": [
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.98,
+        "passed": 0.5
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.7903225806451613,
+        "passed": 0.5
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.967741935483871,
+        "passed": 0.5
+      },
+      {
+        "score": 0.9444444444444444,
+        "passed": 0.5
+      },
+      {
+        "score": 0.8571428571428571,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.9375,
+        "passed": 0.5
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.9411764705882353,
+        "passed": 0.5
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.9864864864864865,
+        "passed": 0.5
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.9047619047619048,
+        "passed": 0.5
+      },
+      {
+        "score": 0.9090909090909092,
+        "passed": 0.5
+      },
+      {
+        "score": 0.6956521739130435,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.7666666666666666,
+        "passed": 0.5
+      },
+      {
+        "score": 0.7142857142857143,
+        "passed": 0
+      }
+    ],
+    "catalogkeep": [
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.8478260869565217,
+        "passed": 0.5
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.6896551724137931,
+        "passed": 0
+      },
+      {
+        "score": 0.875,
+        "passed": 0.5
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.967741935483871,
+        "passed": 0.5
+      },
+      {
+        "score": 0.8888888888888888,
+        "passed": 0
+      },
+      {
+        "score": 0.8571428571428571,
+        "passed": 0
+      },
+      {
+        "score": 0.7567567567567568,
+        "passed": 0
+      },
+      {
+        "score": 0.9375,
+        "passed": 0.5
+      },
+      {
+        "score": 0.9,
+        "passed": 0
+      },
+      {
+        "score": 0.9375,
+        "passed": 0.5
+      },
+      {
+        "score": 0.9827586206896552,
+        "passed": 0.5
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.6956521739130435,
+        "passed": 0
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 1.0,
+        "passed": 1
+      },
+      {
+        "score": 0.7142857142857143,
+        "passed": 0
+      }
+    ]
+  },
+  "contrasts": {
+    "reconcilekeep": {
+      "passed": {
+        "delta": -0.05,
+        "interval": [
+          -0.15,
+          0.05
+        ],
+        "wins": 3,
+        "ties": 21,
+        "losses": 6
+      },
+      "score": {
+        "delta": 0.0030753027403781757,
+        "interval": [
+          -0.03187064316096574,
+          0.03819330105740127
+        ],
+        "wins": 6,
+        "ties": 18,
+        "losses": 6
+      },
+      "cost": 0.014397373383902234,
+      "tokens": -0.002618839619150215
+    },
+    "catalogkeep": {
+      "passed": {
+        "delta": -0.11666666666666667,
+        "interval": [
+          -0.21666666666666667,
+          -0.016666666666666666
+        ],
+        "wins": 1,
+        "ties": 22,
+        "losses": 7
+      },
+      "score": {
+        "delta": -0.008410161825561565,
+        "interval": [
+          -0.039144057880032626,
+          0.021875776337223294
+        ],
+        "wins": 4,
+        "ties": 18,
+        "losses": 8
+      },
+      "cost": -0.09892939620847563,
+      "tokens": -0.2153794780236813
+    }
+  }
+}

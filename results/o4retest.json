@@ -1,0 +1,219 @@
+{
+  "revision": "8c0850d30a1baf9c59a7f6b15e3b51e1befa4c12347d4fca65db35d3667ac223",
+  "challenger": "surveyor",
+  "stats": {
+    "publisher": {
+      "tasks": 51,
+      "pass_count": 5,
+      "score": 0.6578490196078431,
+      "steps": 16.784313725490197,
+      "repeats": 44,
+      "errors": 47,
+      "length_stops": 4,
+      "truncated_tools": 4,
+      "statuses": {
+        "Submitted": 50,
+        "LimitsExceeded": 1
+      },
+      "cost": 0.7449486,
+      "tokens": 18987475,
+      "model_seconds": 4990.87,
+      "files": 104,
+      "empty": 0,
+      "reopened": 25,
+      "judge_calls": 259,
+      "shortened": 0,
+      "blocks": 576,
+      "blocks_passed": 396,
+      "criteria": 2057,
+      "criteria_passed": 1726,
+      "tools": {
+        "inventory": 77,
+        "query": 416,
+        "read": 239,
+        "evidence": 148,
+        "search": 31,
+        "write": 130,
+        "export": 27,
+        "append": 20,
+        "edit": 1
+      },
+      "criterion_fraction": 0.8176368284765343
+    },
+    "surveyor": {
+      "tasks": 51,
+      "pass_count": 6,
+      "score": 0.6674176470588236,
+      "steps": 18.254901960784313,
+      "repeats": 80,
+      "errors": 100,
+      "length_stops": 11,
+      "truncated_tools": 3,
+      "statuses": {
+        "LimitsExceeded": 6,
+        "Submitted": 45
+      },
+      "cost": 0.965674092,
+      "tokens": 29228376,
+      "model_seconds": 5601.09,
+      "files": 98,
+      "empty": 1,
+      "reopened": 36,
+      "judge_calls": 253,
+      "shortened": 1,
+      "blocks": 576,
+      "blocks_passed": 393,
+      "criteria": 2057,
+      "criteria_passed": 1685,
+      "tools": {
+        "inventory": 74,
+        "read": 282,
+        "query": 380,
+        "evidence": 155,
+        "write": 157,
+        "append": 26,
+        "revise": 60,
+        "search": 33,
+        "export": 18
+      },
+      "criterion_fraction": 0.810314929449872
+    }
+  },
+  "contrasts": {
+    "surveyor": {
+      "score": {
+        "delta": 0.009568627450980386,
+        "interval": [
+          -0.0439,
+          0.06054313725490195
+        ],
+        "wins": 18,
+        "ties": 17,
+        "losses": 16
+      },
+      "perfect": {
+        "delta": 0.0196078431372549,
+        "interval": [
+          0.0,
+          0.058823529411764705
+        ],
+        "wins": 1,
+        "ties": 50,
+        "losses": 0
+      }
+    }
+  },
+  "traces": {
+    "publisher": {
+      "trials": 51,
+      "calls": 1115,
+      "cutoffs": 4,
+      "cutoffs_no_tools": 4,
+      "cutoffs_empty": 4,
+      "cutoffs_with_reasoning_usage": 4,
+      "cutoff_reasoning_tokens": 16384,
+      "reasoning_only_cutoffs": 4,
+      "reasoning_only_tokens": 16384,
+      "no_tool_calls": 54,
+      "saved_by_write": 113,
+      "query_missing_column": 18,
+      "saw_value_counts": 0,
+      "outputs_reopened_after_last_save": 38,
+      "saved_by_export": 21,
+      "saved_by_append": 20,
+      "export_missing_column": 1,
+      "indices": {
+        "cutoffs": [
+          3,
+          37,
+          41,
+          42
+        ],
+        "cutoffs_no_tools": [
+          3,
+          37,
+          41,
+          42
+        ],
+        "cutoffs_empty": [
+          3,
+          37,
+          41,
+          42
+        ],
+        "reasoning_only_cutoffs": [
+          3,
+          37,
+          41,
+          42
+        ]
+      }
+    },
+    "surveyor": {
+      "trials": 51,
+      "calls": 1184,
+      "cutoffs": 11,
+      "cutoffs_no_tools": 11,
+      "cutoffs_empty": 11,
+      "cutoffs_with_reasoning_usage": 11,
+      "cutoff_reasoning_tokens": 45056,
+      "reasoning_only_cutoffs": 11,
+      "reasoning_only_tokens": 45056,
+      "no_tool_calls": 56,
+      "saved_by_write": 101,
+      "saw_value_counts": 31,
+      "outputs_reopened_after_last_save": 48,
+      "saved_by_append": 24,
+      "saved_by_revise": 55,
+      "saved_by_export": 14,
+      "query_missing_column": 13,
+      "export_missing_column": 1,
+      "indices": {
+        "cutoffs": [
+          3,
+          13,
+          24,
+          35,
+          37,
+          39,
+          42,
+          47,
+          48
+        ],
+        "cutoffs_no_tools": [
+          3,
+          13,
+          24,
+          35,
+          37,
+          39,
+          42,
+          47,
+          48
+        ],
+        "cutoffs_empty": [
+          3,
+          13,
+          24,
+          35,
+          37,
+          39,
+          42,
+          47,
+          48
+        ],
+        "reasoning_only_cutoffs": [
+          3,
+          13,
+          24,
+          35,
+          37,
+          39,
+          42,
+          47,
+          48
+        ]
+      }
+    }
+  }
+}

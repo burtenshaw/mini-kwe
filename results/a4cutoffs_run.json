@@ -1,0 +1,17 @@
+{
+  "groups": {
+    "dev": [
+      "a4dev1",
+      "a4dev2",
+      "a4dev3"
+    ],
+    "confirm": [
+      "a4confirm1",
+      "a4confirm2",
+      "a4confirm3"
+    ]
+  },
+  "output": "a4cutoffs.json",
+  "job": "6b22fad00b2303e8158caae3",
+  "revision": "3253e36d2cb1b371d3b7682cf879a4d76ab58f094d922ae1972bfe05a741783b"
+}

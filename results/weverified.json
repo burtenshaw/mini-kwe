@@ -1,0 +1,64 @@
+{
+  "distinct_jobs": 120,
+  "pilot": {
+    "regression": false,
+    "coverage": {
+      "deliberatekeep": {
+        "chat_history": 6,
+        "chat_replies": 0,
+        "multiple_messages": 0,
+        "uninspected": 2,
+        "helper_used": 0,
+        "selected": 0,
+        "listed": 0,
+        "rejected": 0,
+        "nested_gets": 0,
+        "errors": 0
+      },
+      "discusskeep": {
+        "chat_history": 10,
+        "chat_replies": 0,
+        "multiple_messages": 4,
+        "uninspected": 0,
+        "helper_used": 7,
+        "selected": 39,
+        "listed": 0,
+        "rejected": 0,
+        "nested_gets": 39,
+        "errors": 0
+      }
+    }
+  },
+  "remaining": {
+    "regression": false,
+    "coverage": {
+      "deliberatekeep": {
+        "chat_history": 21,
+        "chat_replies": 2,
+        "multiple_messages": 5,
+        "uninspected": 4,
+        "helper_used": 0,
+        "selected": 0,
+        "listed": 0,
+        "rejected": 0,
+        "nested_gets": 0,
+        "errors": 0
+      },
+      "discusskeep": {
+        "chat_history": 22,
+        "chat_replies": 2,
+        "multiple_messages": 12,
+        "uninspected": 2,
+        "helper_used": 42,
+        "selected": 191,
+        "listed": 7,
+        "rejected": 3,
+        "nested_gets": 193,
+        "errors": 0
+      }
+    }
+  },
+  "steps": 2146,
+  "tokens": 53052328,
+  "cost": 1.76910948
+}

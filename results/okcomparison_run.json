@@ -1,0 +1,48 @@
+{
+  "indices": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    15,
+    18,
+    19,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    47,
+    48,
+    49,
+    50,
+    54,
+    55,
+    56,
+    61,
+    62
+  ],
+  "batches": [
+    "ok1",
+    "ok2"
+  ],
+  "trial_revision": "ea16f7405eb472a8d49c6268a6e5461462c7de23881ea8284bdea3039f16cb78",
+  "exports": {
+    "ok1": "e89924eafcc8c8e3f79bead34887c52574767aaf16a8bdf024bda8a134f727d1",
+    "ok2": "42cc135dfd8b51913c33f6d12ee8ab26f640e299a2b37cefc82246869d2d5f77"
+  },
+  "output": "okcomparison.json",
+  "job": "6b230445ecc075d8acb697c3",
+  "revision": "6ca302a34b6101f166337769387fac34e0f57e9a653b262f79792a2973a057ce"
+}

@@ -1,0 +1,568 @@
+{
+  "challenger": "tablespluskeep",
+  "publisherkeep": {
+    "tasks": 4,
+    "pass_count": 0,
+    "score": 0.5307999999999999,
+    "steps": 19.625,
+    "repeats": 8,
+    "errors": 22,
+    "length_stops": 1,
+    "truncated_tools": 4,
+    "statuses": {
+      "Submitted": 8
+    },
+    "cost": 0.253613364,
+    "tokens": 7525472,
+    "model_seconds": 1050.34,
+    "files": 18,
+    "empty": 0,
+    "reopened": 6,
+    "judge_calls": 33,
+    "shortened": 0,
+    "blocks": 90,
+    "blocks_passed": 51,
+    "criteria": 302,
+    "criteria_passed": 222,
+    "trials": 8,
+    "pass_changed": 0,
+    "score_range": 0.04979999999999998,
+    "runs": [
+      {
+        "score": 0.52835,
+        "pass_count": 0
+      },
+      {
+        "score": 0.53325,
+        "pass_count": 0
+      }
+    ],
+    "traces": {
+      "trials": 8,
+      "calls": 190,
+      "cutoffs": 1,
+      "cutoffs_no_tools": 1,
+      "cutoffs_empty": 1,
+      "cutoffs_with_reasoning_usage": 1,
+      "cutoff_reasoning_tokens": 16384,
+      "reasoning_only_cutoffs": 1,
+      "reasoning_only_tokens": 16384,
+      "agent_calls": 157,
+      "calls_with_reasoning_history": 149,
+      "reasoning_characters_sent": 2260954,
+      "agent_cost": 0.23712000000000003,
+      "agent_tokens": 7276552,
+      "agent_prompt_tokens": 7037488,
+      "agent_generated_tokens": 239064,
+      "agent_seconds": 975.0127022844681,
+      "no_tool_calls": 9,
+      "saved_by_turn_ten": 2,
+      "saved_by_write": 25,
+      "judge_cutoffs": 0,
+      "agent_cost_at_limit": 0,
+      "turns_at_limit": 0,
+      "saw_value_counts": 0,
+      "outputs_reopened_after_last_save": 11,
+      "single_miss_blocks": 13,
+      "million_token_episodes": 2,
+      "million_token_total": 3652130,
+      "episodes_with_invalid_write": 1,
+      "opened": 18,
+      "empty_files": 0,
+      "invalid_packages": 0,
+      "text_characters": 147182,
+      "spreadsheets": 7,
+      "inventory_truncations": 3,
+      "missing_table": 14,
+      "queries_with_rows": 65,
+      "query_missing_column": 6,
+      "column_errors": 6,
+      "similar_names": 0,
+      "invalid_json": 1,
+      "invalid_write_json": 1,
+      "repeated_invalid_json": 0,
+      "saved_by_append": 1
+    },
+    "tools": {
+      "inventory": 15,
+      "query": 97,
+      "evidence": 54,
+      "read": 48,
+      "write": 26,
+      "search": 16,
+      "append": 1
+    }
+  },
+  "paired": {
+    "delta": 0.026937500000000003,
+    "interval": [
+      -0.169025,
+      0.22290000000000001
+    ],
+    "wins": 2,
+    "ties": 0,
+    "losses": 2
+  },
+  "strict": {
+    "delta": 0,
+    "interval": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "ties": 4,
+    "losses": 0
+  },
+  "tablespluskeep": {
+    "tasks": 4,
+    "pass_count": 0,
+    "score": 0.5577375,
+    "steps": 21.25,
+    "repeats": 7,
+    "errors": 14,
+    "length_stops": 0,
+    "truncated_tools": 1,
+    "statuses": {
+      "Submitted": 8
+    },
+    "cost": 0.179540268,
+    "tokens": 4516599,
+    "model_seconds": 823.88,
+    "files": 20,
+    "empty": 0,
+    "reopened": 6,
+    "judge_calls": 41,
+    "shortened": 6,
+    "blocks": 90,
+    "blocks_passed": 56,
+    "criteria": 302,
+    "criteria_passed": 253,
+    "trials": 8,
+    "pass_changed": 0,
+    "score_range": 0.08407500000000001,
+    "runs": [
+      {
+        "score": 0.5189,
+        "pass_count": 0
+      },
+      {
+        "score": 0.596575,
+        "pass_count": 0
+      }
+    ],
+    "traces": {
+      "trials": 8,
+      "calls": 211,
+      "cutoffs": 0,
+      "cutoffs_no_tools": 0,
+      "cutoffs_empty": 0,
+      "cutoffs_with_reasoning_usage": 0,
+      "cutoff_reasoning_tokens": 0,
+      "reasoning_only_cutoffs": 0,
+      "reasoning_only_tokens": 0,
+      "agent_calls": 170,
+      "calls_with_reasoning_history": 162,
+      "reasoning_characters_sent": 2272581,
+      "agent_cost": 0.149144304,
+      "agent_tokens": 3747129,
+      "agent_prompt_tokens": 3594698,
+      "agent_generated_tokens": 152431,
+      "agent_seconds": 734.6569102314825,
+      "no_tool_calls": 8,
+      "saved_by_turn_ten": 0,
+      "saved_by_write": 16,
+      "judge_cutoffs": 0,
+      "agent_cost_at_limit": 0,
+      "turns_at_limit": 0,
+      "saw_value_counts": 0,
+      "outputs_reopened_after_last_save": 11,
+      "single_miss_blocks": 22,
+      "million_token_episodes": 1,
+      "million_token_total": 1268451,
+      "episodes_with_invalid_write": 0,
+      "opened": 20,
+      "empty_files": 0,
+      "invalid_packages": 0,
+      "text_characters": 9633498,
+      "spreadsheets": 8,
+      "inventory_truncations": 0,
+      "missing_table": 0,
+      "queries_with_rows": 84,
+      "query_missing_column": 5,
+      "schema_success": 9,
+      "schema_alias": 0,
+      "column_errors": 6,
+      "similar_names": 3,
+      "saved_by_export": 12,
+      "oversized": 3,
+      "later_export_success": 3,
+      "export_missing_column": 1
+    },
+    "tools": {
+      "inventory": 12,
+      "query": 105,
+      "evidence": 62,
+      "read": 27,
+      "write": 16,
+      "schema": 9,
+      "export": 20,
+      "search": 3
+    }
+  },
+  "cost_difference": {
+    "delta": -0.009259137,
+    "interval": [
+      -0.0188757405,
+      -0.003073591500000002
+    ],
+    "wins": 0,
+    "ties": 0,
+    "losses": 4
+  },
+  "tokens_difference": {
+    "delta": -376109.125,
+    "interval": [
+      -768081.25,
+      -133551.25
+    ],
+    "wins": 0,
+    "ties": 0,
+    "losses": 4
+  },
+  "expand": true,
+  "phase": "pilot",
+  "trial_revision": "d007d96bfe494e08642273ecd905c1519bd8610992584a2fb36e36bd10bff671",
+  "tasks": {
+    "24": {
+      "changes": {
+        "criteria_missed_by_both": 9,
+        "blocks_lost": 3,
+        "criteria_lost": 6,
+        "blocks_gained": 2,
+        "criteria_gained": 5
+      },
+      "publisherkeep": {
+        "score": 0.4936,
+        "cost": 0.021003702,
+        "tokens": 550658,
+        "traces": {
+          "trials": 2,
+          "calls": 45,
+          "agent_calls": 39,
+          "calls_with_reasoning_history": 37,
+          "reasoning_characters_sent": 246160,
+          "agent_cost": 0.038870208,
+          "agent_tokens": 1057043,
+          "agent_prompt_tokens": 1018938,
+          "agent_generated_tokens": 38105,
+          "agent_seconds": 189.66580336593324,
+          "no_tool_calls": 2,
+          "saved_by_write": 6,
+          "outputs_reopened_after_last_save": 2,
+          "single_miss_blocks": 4,
+          "opened": 4,
+          "text_characters": 45547,
+          "queries_with_rows": 31
+        },
+        "tools": {
+          "inventory": 4,
+          "query": 31,
+          "evidence": 20,
+          "read": 8,
+          "write": 6,
+          "search": 1
+        }
+      },
+      "tablespluskeep": {
+        "score": 0.4423,
+        "cost": 0.01529052,
+        "tokens": 281400,
+        "traces": {
+          "trials": 2,
+          "calls": 42,
+          "agent_calls": 36,
+          "calls_with_reasoning_history": 34,
+          "reasoning_characters_sent": 343048,
+          "agent_cost": 0.028186452000000008,
+          "agent_tokens": 533552,
+          "agent_prompt_tokens": 505377,
+          "agent_generated_tokens": 28175,
+          "agent_seconds": 142.7342476330232,
+          "no_tool_calls": 2,
+          "saved_by_write": 4,
+          "outputs_reopened_after_last_save": 3,
+          "single_miss_blocks": 5,
+          "opened": 4,
+          "text_characters": 27836,
+          "queries_with_rows": 30
+        },
+        "tools": {
+          "inventory": 2,
+          "query": 33,
+          "evidence": 19,
+          "read": 5,
+          "write": 4,
+          "search": 1
+        }
+      }
+    },
+    "28": {
+      "changes": {
+        "criteria_missed_by_both": 2,
+        "blocks_gained": 7,
+        "criteria_gained": 13,
+        "criteria_lost": 2,
+        "blocks_lost": 1
+      },
+      "publisherkeep": {
+        "score": 0.7027,
+        "cost": 0.042237834,
+        "tokens": 1439824,
+        "traces": {
+          "trials": 2,
+          "calls": 55,
+          "agent_calls": 42,
+          "calls_with_reasoning_history": 40,
+          "reasoning_characters_sent": 710362,
+          "agent_cost": 0.078127332,
+          "agent_tokens": 2797054,
+          "agent_prompt_tokens": 2741017,
+          "agent_generated_tokens": 56037,
+          "agent_seconds": 249.0499194469594,
+          "no_tool_calls": 2,
+          "query_missing_column": 6,
+          "saved_by_write": 7,
+          "outputs_reopened_after_last_save": 3,
+          "single_miss_blocks": 6,
+          "opened": 5,
+          "text_characters": 30192,
+          "spreadsheets": 3,
+          "inventory_truncations": 3,
+          "queries_with_rows": 34,
+          "column_errors": 6,
+          "million_token_episodes": 1,
+          "million_token_total": 2143634,
+          "missing_table": 1
+        },
+        "tools": {
+          "inventory": 3,
+          "query": 49,
+          "evidence": 6,
+          "write": 7,
+          "read": 10,
+          "search": 1
+        }
+      },
+      "tablespluskeep": {
+        "score": 0.89525,
+        "cost": 0.018974574,
+        "tokens": 471748,
+        "traces": {
+          "trials": 2,
+          "calls": 62,
+          "agent_calls": 46,
+          "calls_with_reasoning_history": 44,
+          "reasoning_characters_sent": 446701,
+          "agent_cost": 0.031000727999999998,
+          "agent_tokens": 843531,
+          "agent_prompt_tokens": 807560,
+          "agent_generated_tokens": 35971,
+          "agent_seconds": 183.42275738238823,
+          "no_tool_calls": 2,
+          "query_missing_column": 4,
+          "saved_by_write": 5,
+          "single_miss_blocks": 4,
+          "opened": 4,
+          "text_characters": 28692,
+          "schema_success": 8,
+          "queries_with_rows": 22,
+          "column_errors": 4,
+          "similar_names": 3,
+          "outputs_reopened_after_last_save": 1,
+          "spreadsheets": 1
+        },
+        "tools": {
+          "inventory": 4,
+          "evidence": 3,
+          "schema": 8,
+          "query": 37,
+          "read": 3,
+          "write": 5,
+          "search": 1
+        }
+      }
+    },
+    "36": {
+      "changes": {
+        "criteria_missed_by_both": 2,
+        "blocks_lost": 5,
+        "criteria_lost": 6,
+        "criteria_gained": 1
+      },
+      "publisherkeep": {
+        "score": 0.875,
+        "cost": 0.021044472,
+        "tokens": 633463,
+        "traces": {
+          "trials": 2,
+          "calls": 40,
+          "agent_calls": 34,
+          "calls_with_reasoning_history": 32,
+          "reasoning_characters_sent": 228690,
+          "agent_cost": 0.03918336,
+          "agent_tokens": 1229517,
+          "agent_prompt_tokens": 1199254,
+          "agent_generated_tokens": 30263,
+          "agent_seconds": 146.72513438318856,
+          "no_tool_calls": 2,
+          "saved_by_write": 5,
+          "outputs_reopened_after_last_save": 3,
+          "opened": 4,
+          "text_characters": 31324,
+          "saved_by_turn_ten": 1,
+          "single_miss_blocks": 1,
+          "spreadsheets": 1
+        },
+        "tools": {
+          "inventory": 3,
+          "read": 16,
+          "search": 11,
+          "evidence": 13,
+          "write": 5
+        }
+      },
+      "tablespluskeep": {
+        "score": 0.5882499999999999,
+        "cost": 0.015101495999999999,
+        "tokens": 465366,
+        "traces": {
+          "trials": 2,
+          "calls": 41,
+          "agent_calls": 32,
+          "calls_with_reasoning_history": 30,
+          "reasoning_characters_sent": 155613,
+          "agent_cost": 0.026171688000000005,
+          "agent_tokens": 878976,
+          "agent_prompt_tokens": 858530,
+          "agent_generated_tokens": 20446,
+          "agent_seconds": 100.50108637689846,
+          "no_tool_calls": 2,
+          "saved_by_write": 4,
+          "outputs_reopened_after_last_save": 3,
+          "single_miss_blocks": 6,
+          "opened": 4,
+          "text_characters": 29375,
+          "spreadsheets": 1,
+          "queries_with_rows": 10
+        },
+        "tools": {
+          "inventory": 2,
+          "read": 10,
+          "query": 10,
+          "evidence": 23,
+          "write": 4
+        }
+      }
+    },
+    "48": {
+      "changes": {
+        "blocks_gained": 5,
+        "criteria_gained": 27,
+        "criteria_missed_by_both": 21,
+        "criteria_lost": 1
+      },
+      "publisherkeep": {
+        "score": 0.0519,
+        "cost": 0.042520674,
+        "tokens": 1138791,
+        "traces": {
+          "trials": 2,
+          "calls": 50,
+          "cutoffs": 1,
+          "cutoffs_no_tools": 1,
+          "cutoffs_empty": 1,
+          "cutoffs_with_reasoning_usage": 1,
+          "cutoff_reasoning_tokens": 16384,
+          "reasoning_only_cutoffs": 1,
+          "reasoning_only_tokens": 16384,
+          "agent_calls": 42,
+          "calls_with_reasoning_history": 40,
+          "reasoning_characters_sent": 1075742,
+          "agent_cost": 0.0809391,
+          "agent_tokens": 2192938,
+          "agent_prompt_tokens": 2078279,
+          "agent_generated_tokens": 114659,
+          "agent_seconds": 389.5718450883869,
+          "no_tool_calls": 3,
+          "saved_by_write": 7,
+          "invalid_json": 1,
+          "invalid_write_json": 1,
+          "saved_by_append": 1,
+          "outputs_reopened_after_last_save": 3,
+          "single_miss_blocks": 2,
+          "million_token_episodes": 1,
+          "million_token_total": 1508496,
+          "episodes_with_invalid_write": 1,
+          "opened": 5,
+          "text_characters": 40119,
+          "spreadsheets": 3,
+          "missing_table": 13,
+          "saved_by_turn_ten": 1
+        },
+        "tools": {
+          "inventory": 5,
+          "read": 14,
+          "evidence": 15,
+          "query": 17,
+          "write": 8,
+          "search": 3,
+          "append": 1
+        }
+      },
+      "tablespluskeep": {
+        "score": 0.30515000000000003,
+        "cost": 0.040403544,
+        "tokens": 1039785.5,
+        "traces": {
+          "trials": 2,
+          "calls": 66,
+          "agent_calls": 56,
+          "calls_with_reasoning_history": 54,
+          "reasoning_characters_sent": 1327219,
+          "agent_cost": 0.063785436,
+          "agent_tokens": 1491070,
+          "agent_prompt_tokens": 1423231,
+          "agent_generated_tokens": 67839,
+          "agent_seconds": 307.9988188391726,
+          "no_tool_calls": 2,
+          "query_missing_column": 1,
+          "saved_by_export": 12,
+          "saved_by_write": 3,
+          "outputs_reopened_after_last_save": 4,
+          "single_miss_blocks": 7,
+          "million_token_episodes": 1,
+          "million_token_total": 1268451,
+          "opened": 8,
+          "text_characters": 9547595,
+          "spreadsheets": 6,
+          "queries_with_rows": 22,
+          "column_errors": 2,
+          "oversized": 3,
+          "later_export_success": 3,
+          "export_missing_column": 1,
+          "schema_success": 1
+        },
+        "tools": {
+          "inventory": 4,
+          "evidence": 17,
+          "query": 25,
+          "export": 20,
+          "search": 1,
+          "read": 9,
+          "write": 3,
+          "schema": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "index": 24,
+    "inventory": 1541,
+    "tables": 1,
+    "columns": 56,
+    "text": []
+  },
+  {
+    "index": 28,
+    "inventory": 39125,
+    "tables": 36,
+    "columns": 373,
+    "text": []
+  },
+  {
+    "index": 36,
+    "inventory": 210,
+    "tables": 0,
+    "columns": 0,
+    "text": [
+      {
+        "size": 131213,
+        "lines": 548,
+        "replacement": 0,
+        "nul": 0,
+        ",": {
+          "columns": 20,
+          "unique": 20,
+          "empty": 0,
+          "longest": 14,
+          "widths": [
+            [
+              20,
+              548
+            ]
+          ]
+        }
+      },
+      {
+        "size": 6296,
+        "lines": 42,
+        "replacement": 0,
+        "nul": 0,
+        ",": {
+          "columns": 12,
+          "unique": 12,
+          "empty": 0,
+          "longest": 15,
+          "widths": [
+            [
+              12,
+              42
+            ]
+          ]
+        }
+      },
+      {
+        "size": 2296,
+        "lines": 6,
+        "replacement": 0,
+        "nul": 0,
+        ",": {
+          "columns": 34,
+          "unique": 34,
+          "empty": 0,
+          "longest": 16,
+          "widths": [
+            [
+              34,
+              6
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "index": 48,
+    "inventory": 133,
+    "tables": 0,
+    "columns": 0,
+    "text": [
+      {
+        "size": 7065165,
+        "lines": 43109,
+        "replacement": 0,
+        "nul": 0,
+        ",": {
+          "columns": 24,
+          "unique": 16,
+          "empty": 8,
+          "longest": 38,
+          "widths": [
+            [
+              24,
+              43109
+            ]
+          ]
+        }
+      },
+      {
+        "size": 7096147,
+        "lines": 43254,
+        "replacement": 0,
+        "nul": 0,
+        ",": {
+          "columns": 24,
+          "unique": 16,
+          "empty": 8,
+          "longest": 38,
+          "widths": [
+            [
+              24,
+              43254
+            ]
+          ]
+        }
+      }
+    ]
+  }
+]

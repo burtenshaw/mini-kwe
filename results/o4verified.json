@@ -1,0 +1,113 @@
+{
+  "development": {
+    "trials": 72,
+    "calls": 1484,
+    "tokens": 28510340,
+    "cost": 1.02684564
+  },
+  "retest": {
+    "trials": 102,
+    "calls": 2299,
+    "tokens": 48215851,
+    "cost": 1.710622692,
+    "audit": {
+      "trials": 102,
+      "calls": 485,
+      "tokens": 3283637,
+      "cost": 0.22213971600000001,
+      "blocks": 1152,
+      "changed": 48,
+      "mean_absolute_change": {
+        "publisher": 0.036482352941176466,
+        "surveyor": 0.037098039215686274
+      }
+    },
+    "reversed": {
+      "paired": {
+        "delta": -0.00013725490196078743,
+        "interval": [
+          -0.058343137254901964,
+          0.056221568627450966
+        ],
+        "wins": 19,
+        "ties": 15,
+        "losses": 17
+      },
+      "publisher": 0.6577313725490196,
+      "surveyor": 0.6575941176470588
+    },
+    "average": {
+      "paired": {
+        "delta": 0.004715686274509804,
+        "interval": [
+          -0.05012843137254902,
+          0.057364705882352936
+        ],
+        "wins": 18,
+        "ties": 14,
+        "losses": 19
+      },
+      "publisher": 0.6577901960784314,
+      "surveyor": 0.6625058823529412
+    },
+    "both_saved": {
+      "tasks": 50,
+      "publisher": 0.65425,
+      "surveyor": 0.680766
+    }
+  },
+  "auxiliary": {
+    "trials": 8,
+    "calls": 195,
+    "tokens": 3947164,
+    "cost": 0.151971216,
+    "audit": {
+      "trials": 8,
+      "calls": 28,
+      "tokens": 212206,
+      "cost": 0.01484226,
+      "blocks": 68,
+      "changed": 8,
+      "mean_absolute_change": {
+        "publisher": 0.02272500000000001,
+        "surveyor": 0.14685
+      }
+    },
+    "reversed": {
+      "paired": {
+        "delta": -0.09512499999999999,
+        "interval": [
+          -0.174975,
+          -0.016649999999999998
+        ],
+        "wins": 0,
+        "ties": 1,
+        "losses": 3
+      },
+      "publisher": 0.5757749999999999,
+      "surveyor": 0.48064999999999997
+    },
+    "average": {
+      "paired": {
+        "delta": -0.055787499999999976,
+        "interval": [
+          -0.12888749999999996,
+          0.01720000000000005
+        ],
+        "wins": 1,
+        "ties": 0,
+        "losses": 3
+      },
+      "publisher": 0.5871375,
+      "surveyor": 0.53135
+    },
+    "both_saved": {
+      "tasks": 4,
+      "publisher": 0.5985,
+      "surveyor": 0.58205
+    }
+  },
+  "jobs": 292,
+  "regrades": 1,
+  "audit_revision": "fa8efebed98279581df15cfd971cdcca68480687e9f1d9b56255038ef5154d18"
+}

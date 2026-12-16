@@ -1,0 +1,125 @@
+{
+  "summary": {
+    "publisher": {
+      "original": 0.5985,
+      "reversed": 0.5757749999999999,
+      "absolute_change": 0.02272500000000001,
+      "changed": 3,
+      "blocks": 34
+    },
+    "surveyor": {
+      "original": 0.58205,
+      "reversed": 0.48064999999999997,
+      "absolute_change": 0.14685,
+      "changed": 5,
+      "blocks": 34
+    }
+  },
+  "rows": [
+    {
+      "index": 19,
+      "split": "main",
+      "task_id": "human_resources_specialists__task1",
+      "policy": "publisher",
+      "original": 0.9062,
+      "reversed": 0.9062,
+      "changed": 2,
+      "blocks": 8,
+      "cost": 0.00160392,
+      "calls": 3,
+      "tokens": 20152
+    },
+    {
+      "index": 19,
+      "split": "main",
+      "task_id": "human_resources_specialists__task1",
+      "policy": "surveyor",
+      "original": 1.0,
+      "reversed": 0.7812,
+      "changed": 2,
+      "blocks": 8,
+      "cost": 0.00144714,
+      "calls": 3,
+      "tokens": 17779
+    },
+    {
+      "index": 45,
+      "split": "main",
+      "task_id": "secretaries_and_administrative_assistants_except_legal_medical_and_executive__task1",
+      "policy": "publisher",
+      "original": 0.7,
+      "reversed": 0.7,
+      "changed": 0,
+      "blocks": 7,
+      "cost": 0.00173802,
+      "calls": 3,
+      "tokens": 22807
+    },
+    {
+      "index": 45,
+      "split": "main",
+      "task_id": "secretaries_and_administrative_assistants_except_legal_medical_and_executive__task1",
+      "policy": "surveyor",
+      "original": 0.8333,
+      "reversed": 0.6667,
+      "changed": 1,
+      "blocks": 7,
+      "cost": 0.0016932,
+      "calls": 3,
+      "tokens": 22400
+    },
+    {
+      "index": 47,
+      "split": "main",
+      "task_id": "social_science_research_assistants__task1",
+      "policy": "publisher",
+      "original": 0.4545,
+      "reversed": 0.3636,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.00197184,
+      "calls": 4,
+      "tokens": 25469
+    },
+    {
+      "index": 47,
+      "split": "main",
+      "task_id": "social_science_research_assistants__task1",
+      "policy": "surveyor",
+      "original": 0.2727,
+      "reversed": 0.3636,
+      "changed": 1,
+      "blocks": 10,
+      "cost": 0.001347048,
+      "calls": 4,
+      "tokens": 23606
+    },
+    {
+      "index": 61,
+      "split": "main",
+      "task_id": "training_and_development_specialists__task1",
+      "policy": "publisher",
+      "original": 0.3333,
+      "reversed": 0.3333,
+      "changed": 0,
+      "blocks": 9,
+      "cost": 0.003050952,
+      "calls": 5,
+      "tokens": 55594
+    },
+    {
+      "index": 61,
+      "split": "main",
+      "task_id": "training_and_development_specialists__task1",
+      "policy": "surveyor",
+      "original": 0.2222,
+      "reversed": 0.1111,
+      "changed": 1,
+      "blocks": 9,
+      "cost": 0.00199014,
+      "calls": 3,
+      "tokens": 24399
+    }
+  ],
+  "cost": 0.01484226
+}

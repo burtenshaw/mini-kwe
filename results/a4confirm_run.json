@@ -1,0 +1,30 @@
+{
+  "stage": "confirm",
+  "batches": [
+    "a4confirm1",
+    "a4confirm2",
+    "a4confirm3"
+  ],
+  "selection": {
+    "batches": [
+      "a4dev1",
+      "a4dev2",
+      "a4dev3"
+    ],
+    "revisions": [
+      "3930805691fd480516e2faf8140dd79ebe7f9379b75e347fce772b65107c10af"
+    ],
+    "tasks": [
+      "sales.zoom_stakeholder_mapping",
+      "marketing.competitive_feature",
+      "operations.sheets_monday_vendor_setup",
+      "support.helpscout_freshdesk_transfer",
+      "finance.budget_reallocation",
+      "hr.offer_approval_chain"
+    ],
+    "challenger": "reconcile"
+  },
+  "output": "a4confirm.json",
+  "job": "6b22faa4ecc075d8acb66534",
+  "revision": "332f3c3fed839dd803bb3b79a2a446c6e6d5107898b5fae64ada256368f26920"
+}

@@ -1,0 +1,8 @@
+{
+  "job": "6b2305acecc075d8acb69d95",
+  "stage": "COMPLETED",
+  "passed": 40,
+  "trial_revision": "50668b1c305708a4462c0e1c34b46f4b7c0cbb18fac562de6cc15e4381090d9a",
+  "office_v2_sha256": "a82a68882af1d51d399961b81f277907e5351b3b103f381c19c1c565ce375427",
+  "command": "python -m pytest -q --confcutdir=tests/kwe tests/kwe"
+}

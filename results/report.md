@@ -1,5 +1,9 @@
 # What changed when mini-kwe checked its work
 
+> This historical study used temperature zero, a 4,096-token output cap and
+> no retained reasoning. See the [settings-matched audit](fairness.md)
+> and [verified browser completion](browser.md) for the later comparisons.
+
 The strongest result was on office tasks. **The selected policy saved files
 more often.** In 27 held-out JobBench Easy tasks it left three submissions
 empty. The basic policy left 17 empty. The result is specific to these tasks,

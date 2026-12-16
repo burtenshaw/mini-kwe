@@ -1,0 +1,533 @@
+{
+  "trial_revision": "ea16f7405eb472a8d49c6268a6e5461462c7de23881ea8284bdea3039f16cb78",
+  "stats": {
+    "publisherkeep": {
+      "tasks": 32,
+      "pass_count": 9,
+      "score": 0.7101703125,
+      "steps": 16.953125,
+      "repeats": 44,
+      "errors": 106,
+      "length_stops": 3,
+      "truncated_tools": 4,
+      "statuses": {
+        "Submitted": 64
+      },
+      "cost": 1.29335082,
+      "tokens": 34409971,
+      "model_seconds": 7870.54,
+      "files": 133,
+      "empty": 0,
+      "reopened": 35,
+      "judge_calls": 340,
+      "shortened": 1,
+      "blocks": 744,
+      "blocks_passed": 551,
+      "criteria": 2618,
+      "criteria_passed": 2283,
+      "trials": 64,
+      "pass_changed": 3,
+      "score_range": 0.112040625,
+      "runs": [
+        {
+          "score": 0.6807875,
+          "pass_count": 5
+        },
+        {
+          "score": 0.739553125,
+          "pass_count": 4
+        }
+      ],
+      "tools": {
+        "inventory": 107,
+        "query": 641,
+        "read": 318,
+        "evidence": 192,
+        "write": 163,
+        "search": 85,
+        "export": 30,
+        "append": 7
+      },
+      "zero_scores": 0,
+      "regrades": 0,
+      "unreadable_packages": 0,
+      "criterion_fraction": 0.8504171449308042
+    },
+    "auditorkeep": {
+      "tasks": 32,
+      "pass_count": 6,
+      "score": 0.7097625,
+      "steps": 17.734375,
+      "repeats": 36,
+      "errors": 89,
+      "length_stops": 5,
+      "truncated_tools": 9,
+      "statuses": {
+        "Submitted": 63,
+        "LimitsExceeded": 1
+      },
+      "cost": 1.301582364,
+      "tokens": 37126678,
+      "model_seconds": 7678.16,
+      "files": 129,
+      "empty": 0,
+      "reopened": 57,
+      "judge_calls": 354,
+      "shortened": 0,
+      "blocks": 744,
+      "blocks_passed": 550,
+      "criteria": 2618,
+      "criteria_passed": 2285,
+      "trials": 64,
+      "pass_changed": 0,
+      "score_range": 0.08641874999999999,
+      "runs": [
+        {
+          "score": 0.729040625,
+          "pass_count": 3
+        },
+        {
+          "score": 0.690484375,
+          "pass_count": 3
+        }
+      ],
+      "tools": {
+        "inventory": 96,
+        "query": 612,
+        "read": 330,
+        "evidence": 216,
+        "search": 78,
+        "write": 126,
+        "export": 19,
+        "revise": 133,
+        "append": 3
+      },
+      "zero_scores": 0,
+      "regrades": 1,
+      "unreadable_packages": 0,
+      "criterion_fraction": 0.852080829982179
+    },
+    "surveyorkeep": {
+      "tasks": 32,
+      "pass_count": 9,
+      "score": 0.7362875,
+      "steps": 18.140625,
+      "repeats": 42,
+      "errors": 98,
+      "length_stops": 6,
+      "truncated_tools": 3,
+      "statuses": {
+        "LimitsExceeded": 4,
+        "Submitted": 60
+      },
+      "cost": 1.397517756,
+      "tokens": 38550500,
+      "model_seconds": 8696.2,
+      "files": 129,
+      "empty": 0,
+      "reopened": 59,
+      "judge_calls": 327,
+      "shortened": 1,
+      "blocks": 744,
+      "blocks_passed": 568,
+      "criteria": 2618,
+      "criteria_passed": 2305,
+      "trials": 64,
+      "pass_changed": 3,
+      "score_range": 0.12034375,
+      "runs": [
+        {
+          "score": 0.7393125,
+          "pass_count": 6
+        },
+        {
+          "score": 0.7332625,
+          "pass_count": 3
+        }
+      ],
+      "tools": {
+        "inventory": 97,
+        "read": 355,
+        "query": 655,
+        "evidence": 244,
+        "write": 128,
+        "revise": 100,
+        "search": 73,
+        "export": 36
+      },
+      "zero_scores": 2,
+      "regrades": 0,
+      "unreadable_packages": 0,
+      "criterion_fraction": 0.861707457375054
+    }
+  },
+  "contrasts": {
+    "auditorkeep": {
+      "score": {
+        "delta": -0.0004078125000000119,
+        "interval": [
+          -0.02659375,
+          0.025337499999999985
+        ],
+        "wins": 16,
+        "ties": 5,
+        "losses": 11
+      },
+      "perfect": {
+        "delta": -0.046875,
+        "interval": [
+          -0.109375,
+          0.0
+        ],
+        "wins": 0,
+        "ties": 29,
+        "losses": 3
+      },
+      "cost": {
+        "delta": 0.00012861787500000063,
+        "interval": [
+          -0.0021979261874999997,
+          0.0025630396875
+        ],
+        "wins": 17,
+        "ties": 0,
+        "losses": 15
+      },
+      "tokens": {
+        "delta": 42448.546875,
+        "interval": [
+          -55902.203125,
+          144797.9375
+        ],
+        "wins": 19,
+        "ties": 0,
+        "losses": 13
+      },
+      "steps": {
+        "delta": 0.78125,
+        "interval": [
+          -0.390625,
+          1.9375
+        ],
+        "wins": 16,
+        "ties": 1,
+        "losses": 15
+      }
+    },
+    "surveyorkeep": {
+      "score": {
+        "delta": 0.026117187500000003,
+        "interval": [
+          -0.016556249999999988,
+          0.06868125000000001
+        ],
+        "wins": 15,
+        "ties": 5,
+        "losses": 12
+      },
+      "perfect": {
+        "delta": 0.0,
+        "interval": [
+          -0.078125,
+          0.078125
+        ],
+        "wins": 3,
+        "ties": 26,
+        "losses": 3
+      },
+      "cost": {
+        "delta": 0.001627608375000001,
+        "interval": [
+          -0.00047418581249999926,
+          0.0038567373750000005
+        ],
+        "wins": 20,
+        "ties": 0,
+        "losses": 12
+      },
+      "tokens": {
+        "delta": 64695.765625,
+        "interval": [
+          4328.609375,
+          126216.40625
+        ],
+        "wins": 21,
+        "ties": 0,
+        "losses": 11
+      },
+      "steps": {
+        "delta": 1.1875,
+        "interval": [
+          0.03125,
+          2.359375
+        ],
+        "wins": 19,
+        "ties": 0,
+        "losses": 13
+      }
+    }
+  },
+  "surveyor_vs_auditor": {
+    "score": {
+      "delta": 0.026525000000000017,
+      "interval": [
+        -0.011407812499999996,
+        0.06478750000000004
+      ],
+      "wins": 16,
+      "ties": 5,
+      "losses": 11
+    },
+    "cost": {
+      "delta": 0.0014989905000000003,
+      "interval": [
+        -0.0015695038125000003,
+        0.004815899250000001
+      ],
+      "wins": 19,
+      "ties": 0,
+      "losses": 13
+    },
+    "tokens": {
+      "delta": 22247.21875,
+      "interval": [
+        -101843.875,
+        129098.765625
+      ],
+      "wins": 21,
+      "ties": 0,
+      "losses": 11
+    }
+  },
+  "traces": {
+    "publisherkeep": {
+      "invalid_json": 3,
+      "invalid_write_json": 1,
+      "repeated_invalid_json": 0,
+      "saved_by_revise": 0,
+      "saved_by_turn_ten": 24,
+      "trials": 64,
+      "calls": 1425,
+      "cutoffs": 3,
+      "cutoffs_no_tools": 3,
+      "cutoffs_empty": 3,
+      "cutoffs_with_reasoning_usage": 3,
+      "cutoff_reasoning_tokens": 49152,
+      "reasoning_only_cutoffs": 3,
+      "reasoning_only_tokens": 49152,
+      "agent_calls": 1085,
+      "calls_with_reasoning_history": 1021,
+      "reasoning_characters_sent": 12649790,
+      "agent_cost": 1.131907344,
+      "agent_tokens": 31821633,
+      "agent_prompt_tokens": 30555394,
+      "agent_generated_tokens": 1266239,
+      "agent_seconds": 6909.525356886123,
+      "no_tool_calls": 67,
+      "saved_by_write": 161,
+      "query_missing_column": 48,
+      "judge_cutoffs": 0,
+      "agent_cost_at_limit": 0,
+      "turns_at_limit": 1,
+      "saw_value_counts": 0,
+      "outputs_reopened_after_last_save": 67,
+      "single_miss_blocks": 104,
+      "million_token_episodes": 6,
+      "million_token_total": 9806832,
+      "episodes_with_invalid_write": 1,
+      "saved_by_export": 20,
+      "saved_by_append": 6,
+      "export_missing_column": 1,
+      "episodes_with_history": 64,
+      "episodes_with_revisions": 0,
+      "indices": {
+        "cutoffs": [
+          3,
+          28
+        ],
+        "cutoffs_no_tools": [
+          3,
+          28
+        ],
+        "cutoffs_empty": [
+          3,
+          28
+        ],
+        "reasoning_only_cutoffs": [
+          3,
+          28
+        ],
+        "invalid_write_json": [
+          48
+        ],
+        "million_token_episodes": [
+          25,
+          28,
+          47,
+          48,
+          55
+        ],
+        "agent_cost_at_limit": [],
+        "turns_at_limit": [
+          0
+        ]
+      }
+    },
+    "auditorkeep": {
+      "invalid_json": 0,
+      "invalid_write_json": 0,
+      "repeated_invalid_json": 0,
+      "saved_by_revise": 130,
+      "saved_by_turn_ten": 24,
+      "trials": 64,
+      "calls": 1489,
+      "cutoffs": 5,
+      "cutoffs_no_tools": 5,
+      "cutoffs_empty": 5,
+      "cutoffs_with_reasoning_usage": 5,
+      "cutoff_reasoning_tokens": 81920,
+      "reasoning_only_cutoffs": 5,
+      "reasoning_only_tokens": 81920,
+      "agent_calls": 1135,
+      "calls_with_reasoning_history": 1065,
+      "reasoning_characters_sent": 12864577,
+      "agent_cost": 1.1235508560000003,
+      "agent_tokens": 34231417,
+      "agent_prompt_tokens": 33069624,
+      "agent_generated_tokens": 1161793,
+      "agent_seconds": 6614.606967780419,
+      "no_tool_calls": 68,
+      "saved_by_write": 125,
+      "saved_by_export": 12,
+      "judge_cutoffs": 0,
+      "agent_cost_at_limit": 0,
+      "turns_at_limit": 1,
+      "saw_value_counts": 0,
+      "outputs_reopened_after_last_save": 62,
+      "single_miss_blocks": 106,
+      "million_token_episodes": 7,
+      "million_token_total": 12238931,
+      "episodes_with_invalid_write": 0,
+      "query_missing_column": 32,
+      "export_missing_column": 3,
+      "saved_by_append": 3,
+      "episodes_with_history": 64,
+      "episodes_with_revisions": 46,
+      "indices": {
+        "cutoffs": [
+          3,
+          37,
+          39
+        ],
+        "cutoffs_no_tools": [
+          3,
+          37,
+          39
+        ],
+        "cutoffs_empty": [
+          3,
+          37,
+          39
+        ],
+        "reasoning_only_cutoffs": [
+          3,
+          37,
+          39
+        ],
+        "invalid_write_json": [],
+        "million_token_episodes": [
+          4,
+          19,
+          25,
+          28,
+          36,
+          48
+        ],
+        "agent_cost_at_limit": [],
+        "turns_at_limit": [
+          36
+        ]
+      }
+    },
+    "surveyorkeep": {
+      "invalid_json": 4,
+      "invalid_write_json": 2,
+      "repeated_invalid_json": 1,
+      "saved_by_revise": 99,
+      "saved_by_turn_ten": 24,
+      "trials": 64,
+      "calls": 1488,
+      "cutoffs": 6,
+      "cutoffs_no_tools": 6,
+      "cutoffs_empty": 6,
+      "cutoffs_with_reasoning_usage": 6,
+      "cutoff_reasoning_tokens": 98304,
+      "reasoning_only_cutoffs": 6,
+      "reasoning_only_tokens": 98304,
+      "agent_calls": 1161,
+      "calls_with_reasoning_history": 1093,
+      "reasoning_characters_sent": 15817626,
+      "agent_cost": 1.2241175519999996,
+      "agent_tokens": 35967215,
+      "agent_prompt_tokens": 34575278,
+      "agent_generated_tokens": 1391937,
+      "agent_seconds": 7714.938543718628,
+      "no_tool_calls": 66,
+      "saved_by_write": 124,
+      "query_missing_column": 30,
+      "judge_cutoffs": 0,
+      "agent_cost_at_limit": 0,
+      "turns_at_limit": 6,
+      "saw_value_counts": 38,
+      "outputs_reopened_after_last_save": 62,
+      "single_miss_blocks": 95,
+      "million_token_episodes": 10,
+      "million_token_total": 14783238,
+      "episodes_with_invalid_write": 1,
+      "saved_by_export": 21,
+      "episodes_with_history": 64,
+      "episodes_with_revisions": 45,
+      "indices": {
+        "cutoffs": [
+          3,
+          39,
+          48
+        ],
+        "cutoffs_no_tools": [
+          3,
+          39,
+          48
+        ],
+        "cutoffs_empty": [
+          3,
+          39,
+          48
+        ],
+        "reasoning_only_cutoffs": [
+          3,
+          39,
+          48
+        ],
+        "invalid_write_json": [
+          48
+        ],
+        "million_token_episodes": [
+          0,
+          1,
+          28,
+          47,
+          48,
+          55,
+          56
+        ],
+        "agent_cost_at_limit": [],
+        "turns_at_limit": [
+          0,
+          1,
+          47,
+          48
+        ]
+      }
+    }
+  }
+}

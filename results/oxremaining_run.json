@@ -1,0 +1,55 @@
+{
+  "plan": {
+    "arms": [
+      "publisherkeep",
+      "tablespluskeep"
+    ],
+    "pilot": [
+      48,
+      36,
+      28,
+      24
+    ],
+    "remaining": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      15,
+      18,
+      19,
+      25,
+      26,
+      27,
+      29,
+      31,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      47,
+      49,
+      50,
+      54,
+      55,
+      56,
+      61,
+      62
+    ],
+    "rule": "Positive pilot mean score difference, at least two task wins and no extra empty submissions.",
+    "trial_revision": "d007d96bfe494e08642273ecd905c1519bd8610992584a2fb36e36bd10bff671"
+  },
+  "prefix": "ox",
+  "phase": "remaining",
+  "exports": {
+    "oxremaining1": "ed0df1514bb7d7096ca333460b02a4a013a6a266e96364e4e3ff489286fd10b7",
+    "oxremaining2": "935831f15b32b56be51ef451bd8ffc8edac090c3729d7a0d3721d4f99998afb9"
+  },
+  "output": "oxremaining.json",
+  "job": "6b231e640b2303e8158d5622",
+  "revision": "9924b4c6a605d53e88e3bdce973659c3b99d68107df5adb85fe3c305fdd94da9"
+}
