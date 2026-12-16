@@ -47,3 +47,16 @@ def test_recovery_keeps_call_budget_and_never_executes_partial_batch(tmp_path: P
     agent.n_calls = 2
     assert agent.execute_actions(cutoff)[0]["extra"]["exit_status"] == "Truncated"
     assert "transient" not in str(agent.serialize())
+
+
+def test_record_excludes_private_fields_even_when_sampling_and_retention_are_independent():
+    model = ToolModel(Router(), [], 16384, "deliberate")
+    model.router.keep = True
+    for card, finish in [(False, "stop"), (True, "stop"), (True, "length")]:
+        model.router.card = card
+        model.router.usage.append(dict(finish=finish, cost=0.01))
+        message = model.record(dict(role="assistant", content="answer", reasoning="private"))
+        assert message["content"] == "answer" and message["extra"]["cost"] == 0.01
+        assert "reasoning" not in message and "private" not in str(model.serialize())
+    assert model.reasoning == ["private", ""]
+    assert model.router.usage[-1]["reasoning_characters"] == 7

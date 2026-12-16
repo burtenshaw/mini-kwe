@@ -109,11 +109,13 @@ class ToolModel:
         tools = self.options.prepare(self, wire)
         if self.router.card:
             restore_reasoning(wire, self.reasoning)
-        message = self.router.complete(wire, tools, self.limit, "agent")
+        return self.record(self.router.complete(wire, tools, self.limit, "agent"))
+
+    def record(self, message: dict) -> dict:
+        reasoning = message.pop("reasoning", "")
         usage = self.router.usage[-1]
         if self.router.card:
             usage["reasoning_characters"] = sum(map(len, self.reasoning))
-            reasoning = message.pop("reasoning", "")
             self.reasoning.append("" if usage["finish"] == "length" else reasoning)
         message["extra"] = {"cost": usage.get("cost", 0), "usage": usage}
         return message
