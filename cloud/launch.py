@@ -13,6 +13,8 @@ from threading import BoundedSemaphore
 import huggingface_hub as hf
 import yaml
 
+from minikwe.config import ARMS
+
 BUCKET = os.environ["BUCKET"]
 SUBMISSIONS = BoundedSemaphore(12)
 RECOMMENDED = {"web": "guide", "replay": "guide", "office": "publisher", "automation": "deliberate"}
@@ -61,6 +63,8 @@ def launch(batch: str, suite: str, policies: str, indices: str, *, revision: str
     jobs = [(p, int(i)) for i in indices.split(",") if i for p in arms]
     if not jobs or any(not p.isalnum() or i < 0 for p, i in jobs):
         raise ValueError("Invalid trial configuration")
+    if revision is None and any(p not in ARMS and not p.startswith("upstream") for p, _ in jobs):
+        raise ValueError("Unknown arm. Pass the archived revision to rerun a retired arm.")
     if not batch.isalnum() or len(set(jobs)) != len(jobs) or manifest.exists():
         raise ValueError("Use a fresh alphanumeric batch ID and distinct trials")
 

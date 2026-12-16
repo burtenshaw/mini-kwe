@@ -21,6 +21,8 @@ def compare(rows: list[dict], baseline: str) -> dict:
     by = defaultdict(lambda: defaultdict(list))
     for r in rows:
         by[r["policy"]][r["index"]].append(r)
+    if baseline not in by:
+        raise ValueError(f"No {baseline} trials in these batches")
     tasks = sorted(set.intersection(*(set(t) for t in by.values())))
     report = {}
     for policy, runs in by.items():

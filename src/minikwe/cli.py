@@ -10,6 +10,8 @@ from pathlib import Path
 import huggingface_hub as hf
 import typer
 
+from minikwe.config import ARMS
+
 app = typer.Typer(add_completion=False)
 WORKER = """
 set -eu
@@ -59,8 +61,6 @@ def run(
     policy: str = "adaptive",
 ) -> None:
     """Send a task and a flat folder of reference files to a prepared private HF bucket."""
-    from minikwe.config import ARMS
-
     if policy not in ARMS:
         raise typer.BadParameter("Unknown policy")
     if destination.exists() or inputs.is_symlink() or not inputs.is_dir():

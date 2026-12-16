@@ -199,6 +199,9 @@ def solve(
     options = ARMS[policy] | options if policy else options
     config = KnowledgeConfig(**options, step_limit=steps, output_path=trace)
     router.effort, router.card, router.keep = config.effort, config.card, config.keep
-    model = ToolModel(router, tools, config.limit, policy, config.draft)
-    agent = KnowledgeAgent(model, ScopedTools(tools, execute, config.guard), **config.model_dump())
+    agent = KnowledgeAgent(
+        ToolModel(router, tools, config.limit, policy, config.draft),
+        ScopedTools(tools, execute, config.guard),
+        **config.model_dump(),
+    )
     return agent.run(prompt)["submission"]
