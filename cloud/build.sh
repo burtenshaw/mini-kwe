@@ -1,0 +1,20 @@
+#!/bin/bash
+# Prepare the exact Python runtime used by each suite in a private HF bucket.
+set -euo pipefail
+: "${BUCKET:?Set BUCKET to your private namespace/bucket}"
+python -c 'import os,huggingface_hub as h; assert h.bucket_info(os.environ["BUCKET"]).private, "Use a private bucket"'
+jobs=()
+for suite in "${@:-base office automation}"; do
+  for runtime in $suite; do
+    jobs+=("$(hf jobs run -q -d --name "kwe-build-$runtime" --timeout 15m -v "hf://buckets/$BUCKET:/out:rw" python:3.13-slim -- bash -ec '
+      pip install -q uv
+      echo "$1" > requirements.txt
+      uv pip install --target /tmp/lib -r requirements.txt
+      uv pip freeze --path /tmp/lib > "/out/$2.freeze"
+      tar -C /tmp -czf "/out/$2.tgz" lib
+    ' _ "$(cat "cloud/locks/$runtime.txt")" "$runtime")")
+  done
+done
+for id in "${jobs[@]}"; do
+  hf jobs wait "$id"
+done

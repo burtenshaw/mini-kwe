@@ -1,0 +1,190 @@
+# Running and interpreting the evaluations
+
+## Reproduce the setup
+
+Use the repository root and an active Python 3.13 environment. The local process
+packages code, submits Jobs, waits for completion and downloads de-identified
+summaries. The model, tools, graders, policy selection and paired analysis run in
+Hugging Face Jobs. The study uses the private bucket
+`burtenshaw/mini-kwe-20261216`. Make a fresh private bucket for an independent run.
+
+```bash
+uv venv --python 3.13
+source .venv/bin/activate
+uv pip install -e .
+hf auth login
+export BUCKET="YOUR_USERNAME/kwe-study"
+hf buckets create "$BUCKET" --private
+bash cloud/build.sh
+bash cloud/prepare.sh
+python cloud/test.py
+```
+
+[Dependency snapshots](../cloud/locks) fix the Python packages in each job.
+The Python 3.13 slim image tag and the hosted model deployment can change.
+The Python package on your workstation does not need the simulator. The workers
+load isolated dependency trees to keep AutomationBench and the office tools
+independent. Mount only trusted runtimes. Anyone who can replace them can change
+worker code. Keep the bucket private and control write access.
+
+The HF token is passed as a job secret. The agent gets a fixed tool list,
+no shell, no general network client and no access to the grading directory.
+JobBench tasks can include untrusted content. Do not treat model output,
+spreadsheet formulas or quoted links as verified. Review before downstream use.
+
+## Start a development generation
+
+```bash
+python cloud/loop.py develop round1
+```
+
+This launches 110 billed trials. Each alternative solves the same six public
+AutomationBench tasks, four JobBench Easy tasks, and twelve Mind2Web training
+tasks as the baseline. The [fixed split](../cloud/plan.json) holds back different
+task IDs. The [selector](../cloud/optimize.py) rejects missing, duplicate,
+unpaired and out-of-split observations. It ranks the automation policies by
+strict pass rate, breaking ties by mean partial credit. It uses mean score for
+the other suites. A remaining tie goes to the lower mean inference charge.
+
+The selection file names the best alternative and the best overall development
+policy separately. Compare the selected alternative against basic even if basic
+won development. Keep a weak result visible. Do not use the test set for another
+round of selection. To develop new candidates, add a policy in
+[agent.py](../src/minikwe/agent.py), pass a comma-separated list through
+`--candidates`, and use a new prefix. Use another unseen split for future claims.
+
+| Policy | Reasoning effort | Distinct behavior |
+|---|---|---|
+| basic | none | General task instructions and the same scoped tools |
+| verify | none | Explicit source, identity, policy, verification and reconciliation checks |
+| focus | none | Tool-specific instructions, empty-query hints and exact duplicate search suppression |
+| checkpoint | low | Tool-specific checklist, duplicate suppression, turn reminders and one opportunity to recover from an empty office submission |
+| deliver | low | A staged tool list narrows research after repeats or a fixed number of turns |
+
+The actual development campaign added alternatives incrementally. Its first
+two automation rows are in the pilot batch. The remaining generation manifests
+and hashes are under [results](../results/). To rerun selection on those completed
+jobs, use the original bucket and the following command.
+
+```bash
+python cloud/loop.py choose replayselection verify,focus,checkpoint,deliver \
+  pilot,autodev,webdev,deskdev,focusdesk,focusweb,focusauto,checkdesk,checkweb,checkauto,gendesk,genweb,genauto
+```
+
+## Confirm a frozen choice
+
+```bash
+python cloud/loop.py confirm newauto results/round1.json automation
+python cloud/loop.py confirm newdesk results/round1.json office
+python cloud/loop.py confirm newweb results/round1.json web
+python cloud/launch.py newreplay replay basic,checkpoint "$(python -c 'print(",".join(map(str,range(50))))')"
+PYTHONPATH=cloud python -c 'from loop import wait; wait(["newreplay"])'
+```
+
+Use the selected web policy in place of checkpoint if your generation selected
+a different one. Confirmation runs 302 trials plus 100 for the optional replay.
+Each trial is a separate cpu-basic job with a 30-minute timeout. Within a batch
+the launcher submits up to 40 jobs at a time. Multiple batches can run together.
+Use a fresh alphanumeric identifier for each batch, both locally and on the bucket.
+The launcher records HF job IDs and code archive hashes as it submits trials.
+An archive lives under `src/<sha256>.zip` in the private bucket.
+
+The study pinned `Qwen/Qwen4-35B-A3B:deepinfra` via HF Inference Providers.
+Temperature was zero. The output cap was 4,096 tokens per call. Automation
+used up to 50 agent turns, office and single-step web used 32, and replay allowed
+eight per decision. The inherited loop checks a 1,200-second limit and a $0.25
+agent inference limit before a new call. A final in-flight call can exceed a limit.
+Judging, retries, preparation, storage and CPU time have separate costs.
+The caps are per episode and do not impose a campaign-wide spending limit.
+
+## Scoring and scope
+
+- [AutomationBench 1.5.0.1](https://github.com/zapier/AutomationBench/tree/e1d85becb7390225abee492e154712c9a2566098)
+  uses the native public API simulator and state assertions. The adapter joins
+  the benchmark instructions and request in the first user message. The agent
+  sees no grader state. Index order cycles across the six domains. Development
+  uses the first example in each domain and confirmation uses the remaining four.
+  A task passes only when all applicable scored assertions pass. The adapter
+  also reports the per-task partial score. The number of applicable assertions
+  may vary with the actions. The private leaderboard and simple exercises are
+  outside this experiment.
+- [JobBench](https://huggingface.co/datasets/JobBench/job-bench/tree/63da70a21cd45caaa3fb0769701fe0c1bbff58de)
+  uses the Easy split. The office subset emphasizes text, administrative work
+  and tables that the workspace can handle. It is a purposive sample.
+  The agent receives instructions and reference files only. The evaluator
+  reads the weighted rubrics after the episode and extracts text from saved
+  outputs. It allocates 80,000 evidence characters across files, preserving
+  the beginning and end if needed. The Qwen judge receives up to three rubric
+  blocks per request. A block earns its weight only when every criterion passes.
+  Divide by total weight, round each task to four decimals and average across
+  tasks. Empty submissions get zero. This is a proxy for the
+  [reference evaluation](https://github.com/Job-Bench/job-bench-eval/tree/b6ccd87d5356570c829e75bdd0903c491f895d09).
+  The reference grader uses a different model and can inspect visual evidence.
+  Our judge sees neither screenshots nor recalculated spreadsheet values.
+- [Mind2Web](https://huggingface.co/datasets/osunlp/Mind2Web/tree/17ece8eb89862368edc0cc806acee6fca5163474)
+  uses the first twelve tasks from training shard 0 for development. For each
+  cross-domain test shard, shuffle with Python seed 42 plus shard number, then
+  take its first ten tasks for the first-action test. Replay takes the next
+  five per shard. The final shard has only two remaining, so three more come
+  from positions 15 through 17 of shuffled shard 0. No task appears twice.
+  The model sees a compact page-ordered list of candidates plus substring search.
+  Positive and negative candidates are pooled before rendering, without labels.
+  A correct prediction needs a positive element ID, the operation, and for
+  TYPE or SELECT the exact value. Empty positive sets count as failures.
+  The replay presents each recorded state independently with only the preceding
+  demonstrated actions. An error does not change the next state. Report
+  micro-averaged decision accuracy, mean per-task accuracy and the fraction
+  of tasks with every step correct. These are offline diagnostics, not live
+  browsing success rates or the published operation F1 metric.
+
+## Inspect, recover and audit
+
+Private paths have the form `<batch>/<suite>/<policy>/<index>/`. Each contains
+`trace.json`, `usage.json` and, on success, `result.json`. Office submissions
+also contain `files/` when files were created. Replay traces concatenate episodes
+with a new system message per decision. The shared summaries retain counts,
+task identifiers and failure categories. They omit prompts, generated files,
+judge explanations and model responses.
+
+The collector rejects incomplete sets. Inspect a failed job with
+`hf jobs logs JOB_ID`. If only a JobBench judgment failed to parse, use
+`python cloud/regrade.py BATCH POLICY INDEX`. This requires saved files and
+prior judge usage, refuses to replace an existing score, and reuses the first
+agent submission. The fallback splits a malformed batch into single rubric
+blocks after a retry. The grader writes extra usage separately. Then run
+`python cloud/collect.py BATCH` to validate all records against the manifest.
+Keep provider and grader failures separate from valid zero scores.
+
+For the original experiment, `python cloud/report.py` recomputes paired metrics
+on HF from the original bucket. The [analysis](../cloud/analysis.py) checks
+pair identities, contract hashes, source hashes and disjoint tasks. It resamples
+paired task differences 10,000 times with seed 20261216. Percentile intervals
+describe variation across those tasks. They do not account for model drift,
+repeated websites or judge error.
+
+## Follow-up experiments on the original bucket
+
+These diagnostics were designed after seeing the primary results and must stay
+separate from the held-out comparison.
+
+- `python cloud/judge_audit.py launch` and `python cloud/judge_audit.py collect`
+  run a second pass over the 54 fixed JobBench submissions in `testoffice` with
+  reversed rubric blocks. The script refuses to overwrite a local audit
+  manifest. A valid zero for missing work needs no judge call.
+- `python cloud/launch.py newbounds automation bounded "$(python -c 'print(",".join(map(str,range(30))))')"`
+  submits another 30 workflows. This policy allows 120 tool requests. It
+  blocks repeated identical reads until the next write attempt and blocks
+  repeated identical writes throughout the episode. Repeated direct requests
+  still count toward the budget. The model can ask for more, but they will
+  not execute. Blocking identical writes can prevent legitimate retries after
+  a failed request, so evaluate this trade-off before using it elsewhere.
+- `python cloud/launch.py newrecovery office recover 51,53,60` reruns just the
+  three truncated submissions. It starts with the checkpoint policy and allows
+  up to 8,192 output tokens per call after the first truncated response. If the
+  response contains no tool call, it reminds the model to write a short file.
+  A completed run can differ even before a recovery instruction is triggered.
+
+To wait for and export these last two example batches, use
+`PYTHONPATH=cloud python -c 'from loop import wait; wait(["newbounds","newrecovery"])'`.
+The original [report script](../cloud/report.py) expects the original batch
+names in its configuration. Change them and the selection path for a fresh study.

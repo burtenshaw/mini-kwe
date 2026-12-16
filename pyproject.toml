@@ -4,16 +4,15 @@ build-backend = "setuptools.build_meta"
 
 
 [project]
-name = "mini-swe-agent"
+name = "mini-kwe"
 dynamic = ["version"]
-description = "Mini SWE Agent - A simple AI software engineering agent"
+description = "Knowledge work with scoped tools and Hugging Face Jobs"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE.md"}
-keywords = ["nlp", "agents", "code"]
+keywords = ["nlp", "agents", "knowledge-work"]
 authors = [
-    {name = "Kilian Lieret", email = "kilian.lieret@posteo.de" },
-    {name = "Carlos E. Jimenez", email = "carlosej@princeton.edu" },
+    {name = "mini-kwe contributors"},
 ]
 
 # Classifiers help users find your project by categorizing it.
@@ -31,7 +30,12 @@ classifiers = [
 ]
 
 dependencies = [
+    "huggingface_hub==2.1.1",
     "pyyaml",
+    "lxml",
+    "openpyxl",
+    "python-docx",
+    "pypdf",
     "requests",
     "jinja2",
     "pydantic >= 2.0",  # v2 required for safe mutable default arguments
@@ -49,10 +53,10 @@ dependencies = [
 
 [project.optional-dependencies]
 full = [
-    "mini-swe-agent[dev]",
+    "mini-kwe[dev]",
     "swe-rex>=1.4.0",
-    "mini-swe-agent[modal]",
-    "mini-swe-agent[contree]",
+    "mini-kwe[modal]",
+    "mini-kwe[contree]",
 ]
 
 modal = [
@@ -82,11 +86,12 @@ contree = [
 ]
 
 [project.urls]
-Documentation = "https://mini-swe-agent.com/latest/"
-Repository = "https://github.com/SWE-agent/mini-swe-agent"
-"Bug Tracker" = "https://github.com/SWE-agent/mini-swe-agent/issues"
+Documentation = "https://github.com/burtenshaw/mini-kwe/tree/main/docs"
+Repository = "https://github.com/burtenshaw/mini-kwe"
+"Bug Tracker" = "https://github.com/burtenshaw/mini-kwe/issues"
 
 [project.scripts]
+mini-kwe = "minikwe.cli:app"
 mini = "minisweagent.run.mini:app"
 mini-swe-agent = "minisweagent.run.mini:app"
 mini-extra = "minisweagent.run.utilities.mini_extra:main"
@@ -96,11 +101,11 @@ mini-e= "minisweagent.run.utilities.mini_extra:main"
 include-package-data = true
 
 [tool.setuptools.dynamic]
-version = {attr = "minisweagent.__version__"}
+version = {attr = "minikwe.__version__"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["minisweagent*"]
+include = ["minisweagent*", "minikwe*"]
 
 [tool.setuptools.package-data]
 minisweagent = ["config/**/*"]
@@ -271,6 +276,7 @@ disable = [
 ]
 
 [tool.pytest.ini_options]
+pythonpath = ["cloud"]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
 markers = [

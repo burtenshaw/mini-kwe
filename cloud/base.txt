@@ -1,0 +1,9 @@
+jinja2==3.1.6
+python-dotenv
+rich
+platformdirs
+pydantic>=2
+requests
+lxml
+typer
+pytest
