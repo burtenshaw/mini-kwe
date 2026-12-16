@@ -10,8 +10,10 @@ for suite in "${@:-base office automation shell}"; do
       pip install -q uv
       echo "$1" > requirements.txt
       uv pip install --target /tmp/lib -r requirements.txt
-      uv pip freeze --path /tmp/lib > "/out/$2.freeze"
-      tar -C /tmp -czf "/out/$2.tgz" lib
+      name="$2"
+      if [ "$name" = office ]; then name=office-v2; fi
+      uv pip freeze --path /tmp/lib > "/out/$name.freeze"
+      tar -C /tmp -czf "/out/$name.tgz" lib
     ' _ "$(cat "cloud/locks/$runtime.txt")" "$runtime")")
   done
 done

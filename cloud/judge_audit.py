@@ -10,12 +10,12 @@ import huggingface_hub as hf
 def audit(index: int, policy: str, folder: Path) -> dict:
     from minikwe.agent import Router
     from minikwe.jobbench import _download, _manifest, _select, evaluate
-    from minikwe.office import extract
+    from minikwe.office import artifact_text
 
     router = Router()
     task = _select(_manifest(), "easy", index)
     rubrics = json.loads(_download(task + "/RUBRICS.json").read_bytes())["rubrics"]
-    evidence = {p.name: extract(p) for p in (folder / "files").iterdir()} if (folder / "files").exists() else {}
+    evidence = {p.name: artifact_text(p) for p in (folder / "files").iterdir()} if (folder / "files").exists() else {}
     first = json.loads((folder / "result.json").read_bytes())
     second = evaluate(list(reversed(rubrics)), evidence, router.judge)
     a = first["details"]["rubrics"]
@@ -47,7 +47,14 @@ def launch(batch: str) -> None:
 
     name = audit_name(batch)
     revision = upload()
-    indices = json.loads(Path("cloud/plan.json").read_text())["office"]["holdout"]
+    source = [json.loads(line) for line in Path(f"results/{batch}.jsonl").read_text().splitlines()]
+    pairs = [(r["index"], r["policy"]) for r in source]
+    if (
+        not source
+        or len(set(pairs)) != len(source)
+        or any(r["suite"] != "office" or r["batch"] != batch for r in source)
+    ):
+        raise ValueError("An audit requires a nonempty manifest of distinct office trials")
     script = COMMAND.split("python -m minikwe.evaluate")[0] + 'python cloud/judge_audit.py "$2" "$3" "$4"'
 
     def submit(pair: tuple[int, str]):
@@ -65,7 +72,6 @@ def launch(batch: str) -> None:
         return dict(job=job.id, batch=batch, index=i, policy=p, revision=revision)
 
     eligible = {f.path for f in hf.list_bucket_tree(BUCKET, prefix=f"{batch}/", recursive=True)}
-    pairs = [(i, p) for i in indices for p in ["basic" if batch == "testoffice" else "upstream", "checkpoint"]]
     if not all(f"{batch}/office/{p}/{i}/result.json" in eligible for i, p in pairs):
         raise ValueError("Incomplete primary judgments")
     with Path(f"results/{name}.jsonl").open("x") as f, ThreadPoolExecutor(4) as pool:
@@ -109,7 +115,7 @@ assert sorted((r["policy"],r["index"]) for r in rows) == sorted(map(tuple,json.l
 summary = {}
 for p in sorted({r['policy'] for r in rows}):
     cohort = [r for r in rows if r['policy']==p]
-    assert len(cohort)==27
+    assert len(cohort)==len({r["index"] for r in rows})
     summary[p] = dict(original=statistics.mean(r['original'] for r in cohort),reversed=statistics.mean(r['reversed'] for r in cohort),
         absolute_change=statistics.mean(abs(r['original']-r['reversed']) for r in cohort),changed=sum(r['changed'] for r in cohort),blocks=sum(r['blocks'] for r in cohort))
 Path('/out', name+'.json').write_text(json.dumps(dict(summary=summary,rows=rows,cost=sum(r['cost'] for r in rows)),indent=2))

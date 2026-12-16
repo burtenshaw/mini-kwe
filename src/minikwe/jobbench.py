@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 from huggingface_hub import hf_hub_download, list_repo_files
 from jinja2 import Template
 
-from minikwe.office import Workspace
+from minikwe.office import workspace_for
 
 REPO = "JobBench/job-bench"
 REVISION = "63da70a21cd45caaa3fb0769701fe0c1bbff58de"
@@ -180,7 +180,7 @@ def _save(outputs: Path, destination: Path) -> None:
             shutil.copyfile(path, target)
 
 
-def run(index: int, solve: Solver, judge: Judge, split: str = "easy") -> dict:
+def run(index: int, solve: Solver, judge: Judge, split: str = "easy", *, policy: str = "") -> dict:
     """Use the split's zero-based parquet row order. Keep rubric and search files out of the workspace."""
     folder = _select(_manifest(), split, index)
     with TemporaryDirectory() as work:
@@ -188,7 +188,7 @@ def run(index: int, solve: Solver, judge: Judge, split: str = "easy") -> dict:
         outputs = Path(work) / "outputs"
         outputs.mkdir()
         prompt = _stage(folder, inputs)
-        workspace = Workspace(inputs, outputs)
+        workspace = workspace_for(policy, inputs, outputs)
         try:
             solve(prompt, workspace.tools, workspace.execute)
         finally:

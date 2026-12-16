@@ -8,18 +8,23 @@ import sys
 import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from threading import BoundedSemaphore
 
 import huggingface_hub as hf
 import yaml
 
 BUCKET = os.environ["BUCKET"]
+SUBMISSIONS = BoundedSemaphore(12)
+RECOMMENDED = {"web": "guide", "replay": "guide", "office": "publisher", "automation": "deliberate"}
 COMMAND = """
 set -eu
 cd /tmp
 echo "$KWE_REV  /out/src/$KWE_REV.zip" | sha256sum -c -
 python -m zipfile -e "/out/src/$KWE_REV.zip" /tmp
-tar xzf "/out/$1.tgz"
-if [ "${3:-}" = upstream ] && [ "$1" != base ]; then
+runtime="$1"
+if [ "$runtime" = office ] && [ -f /out/office-v2.tgz ]; then runtime=office-v2; fi
+tar xzf "/out/$runtime.tgz"
+if [[ "${3:-}" == upstream* ]] && [ "$1" != base ]; then
     mkdir -p /tmp/extra
     tar xzf /out/shell.tgz -C /tmp/extra
 fi
@@ -32,6 +37,9 @@ def upload() -> str:
     content = io.BytesIO()
     with zipfile.ZipFile(content, "w", compression=zipfile.ZIP_DEFLATED) as z:
         z.writestr(zipfile.ZipInfo("cloud/plan.json"), Path("cloud/plan.json").read_bytes())
+        ranker = Path("src/minikwe/ranker.json")
+        if ranker.exists():
+            z.writestr(zipfile.ZipInfo(str(ranker)), ranker.read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
         z.writestr(
             zipfile.ZipInfo("mini.json"),
             json.dumps(yaml.safe_load(Path("src/minisweagent/config/mini.yaml").read_text())),
@@ -47,12 +55,11 @@ def upload() -> str:
 def launch(batch: str, suite: str, policies: str, indices: str, *, revision: str | None = None) -> None:
     manifest = Path("results") / f"{batch}.jsonl"
     manifest.parent.mkdir(exist_ok=True)
-    jobs = [(p, int(i)) for i in indices.split(",") if i for p in policies.split(",")]
-    if (
-        suite not in {"automation", "web", "office", "replay"}
-        or not jobs
-        or any(not p.isalnum() or i < 0 for p, i in jobs)
-    ):
+    if suite not in RECOMMENDED:
+        raise ValueError("Unknown suite")
+    arms = [RECOMMENDED[suite] if p == "recommended" else p for p in policies.split(",")]
+    jobs = [(p, int(i)) for i in indices.split(",") if i for p in arms]
+    if not jobs or any(not p.isalnum() or i < 0 for p, i in jobs):
         raise ValueError("Invalid trial configuration")
     if not batch.isalnum() or len(set(jobs)) != len(jobs) or manifest.exists():
         raise ValueError("Use a fresh alphanumeric batch ID and distinct trials")
@@ -65,26 +72,27 @@ def launch(batch: str, suite: str, policies: str, indices: str, *, revision: str
 
     def submit(pair: tuple[str, int]) -> dict:
         policy, index = pair
-        job = hf.run_job(
-            image="python:3.13-slim",
-            command=[
-                "bash",
-                "-ec",
-                COMMAND,
-                "_",
-                "base" if suite in ("web", "replay") else suite,
-                suite,
-                policy,
-                str(index),
-                batch,
-            ],
-            env={"KWE_REV": rev},
-            secrets={"HF_TOKEN": hf.get_token()},
-            flavor="cpu-basic",
-            timeout="30m",
-            name=f"kwe-{batch}-{suite}-{policy}-{index}",
-            volumes=[hf.Volume(type="bucket", source=BUCKET, mount_path="/out", read_only=False)],
-        )
+        with SUBMISSIONS:
+            job = hf.run_job(
+                image="python:3.13-slim",
+                command=[
+                    "bash",
+                    "-ec",
+                    COMMAND,
+                    "_",
+                    "base" if suite in ("web", "replay") else suite,
+                    suite,
+                    policy,
+                    str(index),
+                    batch,
+                ],
+                env={"KWE_REV": rev},
+                secrets={"HF_TOKEN": hf.get_token()},
+                flavor="cpu-basic",
+                timeout="30m",
+                name=f"kwe-{batch}-{suite}-{policy}-{index}",
+                volumes=[hf.Volume(type="bucket", source=BUCKET, mount_path="/out", read_only=False)],
+            )
         return dict(batch=batch, suite=suite, policy=policy, index=index, job=job.id, revision=rev)
 
     with manifest.open("x") as f, ThreadPoolExecutor(4) as pool:

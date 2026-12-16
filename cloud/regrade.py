@@ -10,17 +10,20 @@ def grade(row: dict) -> None:
     from minikwe.agent import Router
     from minikwe.evaluate import finalize
     from minikwe.jobbench import _manifest, _select, grade_artifacts
-    from minikwe.office import extract
+    from minikwe.office import artifact_text, invalid_package
 
     root = Path("/out") / row["batch"] / "office" / row["policy"] / str(row["index"])
     if (root / "result.json").exists():
         raise ValueError("This episode already has a score")
     usage = json.loads((root / "usage.json").read_bytes())
-    if not any(u["role"] == "judge" for u in usage):
+    paths = list((root / "files").iterdir()) if (root / "files").exists() else []
+    invalid = sum(invalid_package(p) for p in paths)
+    if not any(u["role"] == "judge" for u in usage) and not (invalid and (root / "trace.json").is_file() and usage):
         raise ValueError("Missing evidence of a completed agent episode")
-    files = {f.name: extract(f) for f in (root / "files").iterdir()}
+    files = {f.name: artifact_text(f) for f in paths}
     router = Router()
     result = grade_artifacts(_select(_manifest(), "easy", row["index"]), "easy", files, router.judge)
+    result["details"]["unreadable_packages"] = invalid
     result["details"]["regrade_revision"] = os.environ["KWE_REV"]
     (root / "regrade.json").write_text(json.dumps(router.usage))
     finalize(result, "office", row["policy"], row["index"], root, usage + router.usage, row["revision"])

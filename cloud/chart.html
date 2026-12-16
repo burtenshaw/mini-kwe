@@ -3,11 +3,12 @@
 <style>
 *{box-sizing:border-box}body{margin:0;color:var(--foreground,#202936);font:13px/1.45 var(--font-sans,system-ui);font-variant-numeric:tabular-nums}
 main{max-width:820px;margin:auto}header,.legend,.row,.pair{display:flex;align-items:center}header{justify-content:space-between;gap:8px;flex-wrap:wrap}
-.legend{gap:14px}.controls{display:flex;gap:4px}button{font:inherit;font-weight:500;cursor:pointer;background:transparent;color:inherit;padding:5px 10px;border:1px solid var(--border,#ddd);border-radius:6px}button[aria-pressed=true]{background:var(--secondary,#edf1f4);border-color:var(--muted-foreground,#666)}small,footer,.sub{color:var(--muted-foreground,#666);font-size:12px}
+.legend{gap:14px;flex-wrap:wrap}select{font:inherit;color:inherit;background:var(--background,#fff);border:1px solid var(--border,#ddd);border-radius:5px;padding:4px}.controls{display:flex;gap:4px}button{font:inherit;font-weight:500;cursor:pointer;background:transparent;color:inherit;padding:5px 10px;border:1px solid var(--border,#ddd);border-radius:6px}button[aria-pressed=true]{background:var(--secondary,#edf1f4);border-color:var(--muted-foreground,#666)}small,footer,.sub{color:var(--muted-foreground,#666);font-size:12px}
 .dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
 .row{display:grid;grid-template-columns: minmax(180px,1.05fr) 1.5fr 96px;gap:15px;padding:12px 0;border-bottom:1px solid var(--border,#ddd)}
 .row:first-child{margin-top:9px;border-top:1px solid var(--border,#ddd)}
 .name{font-weight:600}.pair{gap:6px;line-height:20px}.pair span{min-width:52px;text-align:right}
+.divider{padding:11px 0 0;font-weight:600;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted-foreground,#666)}
 .track{flex:1;background:var(--secondary,#edf1f4);height:8px;border-radius:2px;overflow:hidden}
 .bar{height:8px;border-radius:2px}.base{background:var(--muted-foreground,#8994a0)}.picked{background:var(--chart-2,#008879)}
 .diff{text-align:right;font-size:14px;font-weight:600}.diff small{display:block;font-weight:400;font-size:11px;white-space:nowrap}footer{margin-top:10px}
@@ -22,49 +23,69 @@ main{max-width:820px;margin:auto}header,.legend,.row,.pair{display:flex;align-it
     <button aria-pressed="false" data-mode="tokens">Tokens</button>
   </div>
 </header>
-<section id="plot" aria-label="Paired results on the same held-out tasks" aria-live="polite"></section>
+<div id="comparator" hidden style="margin-top:10px">
+  <label>Compare mini-kwe with
+    <select id="comparison"><option value="previous">Previous mini-kwe</option><option value="upstream">Original mini-SWE-agent</option></select>
+  </label>
+</div>
+<section id="plot" aria-label="Paired results on matched tasks" aria-live="polite"></section>
 <footer></footer>
 </main>
 <script>
-const data=__DATA__;
-const baseline=data.automation.upstream?'upstream':'basic';
+const study=__DATA__;
+const enhanced=!!study.previous;
+const selector=document.getElementById('comparison');
+document.getElementById('comparator').hidden=!enhanced;
+let mode='score';
 const pct=n=>(100*n).toFixed(1)+'%';
 const points=n=>(n>0?'+':n<0?'−':'')+Math.abs(n*100).toFixed(1);
-const repeats=data.automation.upstream?.runs?.length||1;
-const labels=baseline==='basic'?['Basic','Selected policy']:['mini-SWE-agent','mini-kwe'];
-document.getElementById('base').textContent=labels[0];
-document.getElementById('candidate').textContent=labels[1];
 const measures=[
- ['automation','AutomationBench','All checks passed','strict'],
- ['automation','AutomationBench','Partial credit','paired'],
+ ['automation',enhanced?'AutomationBench · helpers':'AutomationBench','All checks passed','strict'],
+ ['automation',enhanced?'AutomationBench · helpers':'AutomationBench','Partial credit','paired'],
  ['office','JobBench Easy','Weighted rubric score','paired'],
  ['web','Mind2Web','First action','paired'],
  ['replay','Mind2Web','Replay accuracy','paired']
 ];
-function render(mode){
+function render(nextMode){
+ mode=nextMode;
+ const data=enhanced?study[selector.value]:study;
+ const baseline=enhanced?'control':data.automation.upstream?'upstream':'basic';
+ const repeats=data.automation[baseline]?.runs?.length||1;
+ const labels=enhanced?[selector.value==='previous'?'Previous mini-kwe':'mini-SWE-agent','New mini-kwe']:baseline==='basic'?['Basic','Selected policy']:['mini-SWE-agent','mini-kwe'];
+ document.getElementById('base').textContent=labels[0];
+ document.getElementById('candidate').textContent=labels[1];
  const plot=document.getElementById('plot'), scores=mode==='score';
  const fmt=scores?pct:mode==='cost'?n=>'$'+n.toFixed(3):n=>(n/1e6).toFixed(2)+'M';
  const arms=[baseline,'candidate'];
- const rows=scores?measures:measures.slice(1);
+ const rows=scores?measures.slice():measures.slice(1);
+ if(data.followup)rows.push(['followup','AutomationBench · native API','All checks passed','strict']);
+ if(data.replication)rows.push(['replication','Mind2Web · fresh sample','Replay accuracy','paired']);
  const max=scores?1:Math.max(...rows.flatMap(([s])=>arms.map(k=>data[s][k][mode])));
  plot.replaceChildren();
  for(const [suite,title,measure,key] of rows){
    const row=data[suite], p=row[key];
+   if(suite==='followup'||(suite==='replication'&&!data.followup)){
+     const title=document.createElement('div'); title.className='divider'; title.textContent='Follow-up runs'; plot.append(title);
+   }
    const bars=arms.map((arm,i)=>{
      const x=row[arm], value=scores?(key==='strict'?x.pass_count/(x.trials||x.tasks):x.score):x[mode];
-     return '<div class="pair" aria-label="'+labels[i]+' '+fmt(value)+'"><div class="track"><div class="bar '+(i?'picked':'base')+'" style="width:'+pct(value/max)+'"></div></div><span>'+fmt(value)+'</span></div>';
+     const display=scores&&suite==='followup'?x.pass_count+'/'+x.tasks:fmt(value);
+     return '<div class="pair" aria-label="'+labels[i]+' '+fmt(value)+'"><div class="track"><div class="bar '+(i?'picked':'base')+'" style="width:'+pct(value/max)+'"></div></div><span>'+display+'</span></div>';
    }).join('');
-   const label=scores||suite==='web'||suite==='replay'?measure+' · ':'';
+   const label=scores||['web','replay','replication'].includes(suite)?measure+' · ':'';
+   const detail=suite==='followup'?(selector.value==='previous'?'Two runs on 24 tasks · none vs low':'24 tasks · both agents on low'):label+row[baseline].tasks+' tasks'+(enhanced&&suite==='automation'?' · retest':'');
    const diff=scores?points(p.delta)+' pp<small>['+p.interval.map(points).join(', ')+']</small>':points(row.candidate[mode]/row[baseline][mode]-1)+'%';
    const el=document.createElement('div'); el.className='row';
-   el.innerHTML='<div><div class="name">'+title+'</div><div class="sub">'+label+row[baseline].tasks+' tasks</div></div><div class="bars">'+bars+'</div><div class="diff">'+diff+'</div>';
+   el.innerHTML='<div><div class="name">'+title+'</div><div class="sub">'+detail+'</div></div><div class="bars">'+bars+'</div><div class="diff">'+diff+'</div>';
    plot.append(el);
  }
- document.querySelector('footer').textContent=scores?
+ const note=enhanced?'AutomationBench reuses public tasks. '+(scores&&data.followup?'The first run used custom workflow tools. The follow-up used the native API and low reasoning for mini-kwe. ':''):'';
+ document.querySelector('footer').textContent=note+(scores?
    (repeats>1?'Two runs per task. ':'')+'Changes are in percentage points with 95% paired bootstrap intervals. JobBench uses a text-only Qwen judge. Mind2Web uses recorded states and weights each task equally.':
-   (repeats>1?'Totals across both runs include JobBench judging.':'Totals across each task set include JobBench judging.')+' Changes are relative to '+labels[0]+'. HF Jobs compute and storage are excluded.';
+   (repeats>1?'Totals across both runs include JobBench judging.':'Totals across each task set include JobBench judging.')+' Changes are relative to '+labels[0]+'. HF Jobs compute and storage are excluded.');
  for(const button of document.querySelectorAll('button'))button.setAttribute('aria-pressed',String(button.dataset.mode===mode));
 }
 for(const button of document.querySelectorAll('button'))button.onclick=()=>render(button.dataset.mode);
+selector.onchange=()=>render(mode);
 render('score');
 </script></html>

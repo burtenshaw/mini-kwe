@@ -35,7 +35,7 @@ dependencies = [
     "lxml",
     "openpyxl",
     "python-docx",
-    "pypdf",
+    "pypdf[crypto]",
     "requests",
     "jinja2",
     "pydantic >= 2.0",  # v2 required for safe mutable default arguments
@@ -109,6 +109,7 @@ include = ["minisweagent*", "minikwe*"]
 
 [tool.setuptools.package-data]
 minisweagent = ["config/**/*"]
+minikwe = ["ranker.json"]
 
 [tool.ruff]
 # Exclude a variety of commonly ignored directories.

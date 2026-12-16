@@ -47,3 +47,51 @@ def test_all_public_tasks_keep_canonical_ids_and_unique_fingerprints():
     for index in (-1, 30):
         with pytest.raises(IndexError):
             run(index, lambda *_: "")
+
+
+def test_scoped_mail_and_history():
+    def exercise(prompt, tools, execute):
+        assert {t["function"]["name"] for t in tools} >= {"send_email", "write_cells", "recall"}
+        message = {"to": "receiver@example.com", "subject": "Quarterly update", "body": "Café costs 10 EUR"}
+        assert "single-line" in execute("send_email", dict(message, subject="Broken\nBcc: other@example.com"))
+        assert "rectangular" in execute(
+            "write_cells", dict(spreadsheet="ss", tab="Orders", start="A1", rows=[[1, 2], [3]])
+        )
+        assert "No matches" in execute("recall", {"term": ""})
+        sent = execute("send_email", message)
+        assert sent.startswith("Record 1") and "id" in json.loads(sent.split("\n", 1)[1])
+        assert "already sent" in execute("send_email", message)
+        assert "messages/send" in execute("recall", {"term": ""})
+        assert "1 …" in execute("recall", {"term": '"id"'})
+        return "Done"
+
+    assert not run(0, exercise, policy="ledger")["passed"]
+
+
+def test_failed_calls_blocked_until_state_changes():
+    def exercise(prompt, tools, execute):
+        bad = {"url": "https://example.invalid", "method": "GET"}
+        assert "404" in execute("api_fetch", bad)
+        assert "blocked" in execute("api_fetch", bad)
+        assert "No changes" in execute("changes", {})
+        url = "https://gmail.googleapis.com/gmail/v1/users/me/labels"
+        assert "KWE" in execute("api_fetch", dict(method="POST", url=url, body={"name": "KWE"}))
+        assert "KWE" in execute("changes", {})
+        assert "404" in execute("api_fetch", bad)
+        return "Done"
+
+    assert not run(0, exercise, policy="steward")["passed"]
+
+
+def test_repeated_lookups_resume_after_change():
+    def exercise(prompt, tools, execute):
+        url = "https://gmail.googleapis.com/gmail/v1/users/me/labels"
+        read = dict(method="GET", url=url)
+        assert "Record 1" in execute("api_fetch", read)
+        assert "Record 2" in execute("api_fetch", read)
+        assert "paused" in execute("api_fetch", dict(reversed(list(read.items()))))
+        assert "KWE" in execute("api_fetch", dict(method="POST", url=url, body={"name": "KWE"}))
+        assert "KWE" in execute("api_fetch", read)
+        return "Done"
+
+    assert not run(0, exercise, policy="dispatch")["passed"]

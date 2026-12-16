@@ -22,7 +22,7 @@ class _ApiEnv(AutomationBenchEnv):
         """Skip the standalone verifiers rollout hooks, which install process-wide signal handlers."""
 
 
-def run(index: int, solve: Solver) -> dict:
+def run(index: int, solve: Solver, *, policy: str = "") -> dict:
     """Interleave the six domains while preserving Zapier's canonical example IDs."""
     if not 0 <= index < N_TASKS:
         raise IndexError(f"AutomationBench public task index must be in [0, {N_TASKS})")
@@ -45,7 +45,20 @@ def run(index: int, solve: Solver) -> dict:
         messages = [AssistantMessage(tool_calls=[call])]
         return asyncio.run(env.env_response(messages, state))[0].content
 
-    solve("\n\n".join(message["content"] for message in state["prompt"]), env._all_oai_tools, execute)
+    prompt = "\n\n".join(message["content"] for message in state["prompt"])
+    if policy in ("clerk", "ledger", "steward", "coordinator", "dispatch", "specialist"):
+        from minikwe.workflow import Workflow
+
+        workflow = Workflow(
+            env._all_oai_tools,
+            execute,
+            ledger=policy not in ("clerk", "specialist"),
+            guard=policy == "steward",
+            watch=policy == "dispatch",
+        )
+        solve(prompt, workflow.tools, workflow.execute)
+    else:
+        solve(prompt, env._all_oai_tools, execute)
     score = partial_credit(state)
     checks = state["_assertion_results"]
     return {

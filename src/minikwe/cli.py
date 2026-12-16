@@ -15,7 +15,11 @@ WORKER = """
 set -eu
 cd /tmp
 python -m zipfile -e "/out/work/$RUN/input.zip" .
-tar xzf /out/office.tgz
+if [ -f /out/office-v2.tgz ]; then
+    tar xzf /out/office-v2.tgz
+else
+    tar xzf /out/office.tgz
+fi
 export PYTHONPATH=/tmp/lib:/tmp/src MSWEA_SILENT_STARTUP=1
 python -m minikwe.cli
 """
@@ -23,12 +27,12 @@ python -m minikwe.cli
 
 def work() -> None:
     from minikwe.agent import Router, solve
-    from minikwe.office import Workspace
+    from minikwe.office import workspace_for
 
     root = Path("/out/work") / os.environ["RUN"]
     source = Path("inputs")
     source.mkdir(exist_ok=True)
-    workspace = Workspace(source, Path("outputs"))
+    workspace = workspace_for(os.environ["POLICY"], source, Path("outputs"))
     trace = Path("trace.json")
     answer = solve(
         Path("task.txt").read_text(),
@@ -52,10 +56,22 @@ def run(
     inputs: Path,
     destination: Path,
     bucket: str = typer.Option(..., envvar="BUCKET"),
-    policy: str = "checkpoint",
+    policy: str = "publisher",
 ) -> None:
     """Send a task and a flat folder of reference files to a prepared private HF bucket."""
-    if policy not in ("basic", "verify", "focus", "checkpoint", "deliver", "bounded", "recover"):
+    if policy not in (
+        "basic",
+        "verify",
+        "focus",
+        "checkpoint",
+        "deliver",
+        "bounded",
+        "recover",
+        "analyst",
+        "editor",
+        "publisher",
+        "proof",
+    ):
         raise typer.BadParameter("Unknown policy")
     if destination.exists() or inputs.is_symlink() or not inputs.is_dir():
         raise typer.BadParameter("Supply an input directory and a new output directory")

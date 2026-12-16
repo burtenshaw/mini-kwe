@@ -9,6 +9,7 @@ from statistics import mean
 from lxml import html
 
 from minikwe.agent import tool
+from minikwe.navigation import Page
 
 
 def candidates(row: dict) -> dict[str, str]:
@@ -51,11 +52,24 @@ def grade(row: dict, answer: str) -> dict:
     )
 
 
-def run(index: int, solve) -> dict:
-    return predict(json.loads(Path(f"/out/web/{index}.json").read_bytes()), solve)
+def run(index: int, solve, *, policy: str = "") -> dict:
+    return predict(json.loads(Path(f"/out/web/{index}.json").read_bytes()), solve, policy=policy)
 
 
-def predict(row: dict, solve, history: list[str] | None = None) -> dict:
+def predict(row: dict, solve, history: list[str] | None = None, *, policy: str = "") -> dict:
+    if policy in ("navigator", "atlas", "guide", "scout"):
+        ids = {str(c["backend_node_id"]) for key in ("pos_candidates", "neg_candidates") for c in row[key]}
+        page = Page(row["cleaned_html"], ids)
+        prompt = page.prompt(
+            row["confirmed_task"],
+            row["website"],
+            history or [],
+            wide=policy == "atlas",
+            learned=policy if policy in ("guide", "scout") else "",
+        )
+        result = grade(row, solve(prompt, page.tools, page.execute))
+        result["details"]["rendered"] = any(str(c["backend_node_id"]) in page.nodes for c in row["pos_candidates"])
+        return result
     elements = candidates(row)
     lines = [f"{key} {desc}" for key, desc in elements.items()]
 
@@ -96,13 +110,13 @@ Page has {len(lines)} elements. First 100 shown below in page order, each begins
     return result
 
 
-def replay(index: int, solve) -> dict:
+def replay(index: int, solve, *, policy: str = "") -> dict:
     """Teacher-forced actions. Each prediction sees the gold past, never the future."""
     task = json.loads(gzip.decompress(Path(f"/out/replay/{index}.json.gz").read_bytes()))
     steps = []
     for i, step in enumerate(task["actions"]):
         row = {k: task[k] for k in ("website", "confirmed_task", "annotation_id")}
-        outcome = predict(row | step, solve, task["action_reprs"][:i])
+        outcome = predict(row | step, solve, task["action_reprs"][:i], policy=policy)
         steps.append(dict(outcome["details"], correct=outcome["passed"]))
     return dict(
         task_id=task["annotation_id"],

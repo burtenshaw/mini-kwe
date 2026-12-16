@@ -39,8 +39,8 @@ with open(__file__) as lock:
 
 
 class ShellModel(ToolModel):
-    def __init__(self, router: Router, config: dict):
-        super().__init__(router, [BASH_TOOL], 4096, "upstream")
+    def __init__(self, router: Router, config: dict, policy: str = "upstream"):
+        super().__init__(router, [BASH_TOOL], 4096, policy)
         self.config = config
 
     def query(self, messages: list[dict]) -> dict:
@@ -142,10 +142,18 @@ class Shell(LocalEnvironment):
 
 
 def solve(
-    prompt: str, tools: list[dict], execute: Callable, *, router: Router, trace: Path, suite: str, steps: int
+    prompt: str,
+    tools: list[dict],
+    execute: Callable,
+    *,
+    router: Router,
+    trace: Path,
+    suite: str,
+    steps: int,
+    policy: str = "upstream",
 ) -> str:
     config = json.loads(Path("/tmp/mini.json").read_bytes())
-    router.effort = "none" if suite == "automation" else "low"
+    router.effort = "none" if suite == "automation" and policy == "upstream" else "low"
     with TemporaryDirectory() as work:
         root = Path(work)
         env = Shell(root, ScopedTools([] if suite == "office" else tools, execute))
@@ -162,7 +170,7 @@ def solve(
             if suite in ("web", "replay"):
                 prompt += "\nSave the requested JSON in /outputs/answer.json before submitting."
         agent = DefaultAgent(
-            ShellModel(router, config["model"]),
+            ShellModel(router, config["model"], policy),
             env,
             **(
                 config["agent"]

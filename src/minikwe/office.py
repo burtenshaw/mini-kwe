@@ -6,6 +6,7 @@ import io
 import json
 import sqlite3
 import time
+import zipfile
 from functools import cached_property
 from pathlib import Path
 
@@ -49,11 +50,25 @@ def extract(path: Path) -> str:
             return path.read_text(encoding="utf-8-sig", errors="replace")
 
 
+def invalid_package(path: Path) -> bool:
+    if path.suffix.lower() not in (".xlsx", ".docx"):
+        return False
+    if not zipfile.is_zipfile(path):
+        return True
+    with zipfile.ZipFile(path) as archive:
+        return "[Content_Types].xml" not in archive.namelist()
+
+
+def artifact_text(path: Path) -> str:
+    return "" if invalid_package(path) else extract(path)
+
+
 def quote(identifier: str) -> str:
     return '"' + identifier.replace('"', '""') + '"'
 
 
 class Workspace:
+    allow_calculations = False
     tools = [
         tool("inventory", "List input and saved files with byte sizes and available SQL tables."),
         tool(
@@ -139,6 +154,12 @@ class Workspace:
         )
         return tables
 
+    def select(self, sql: str) -> sqlite3.Cursor:
+        _ = self.tables
+        deadline = time.monotonic() + 3
+        self.db.set_progress_handler(lambda: int(time.monotonic() > deadline), 10000)
+        return self.db.execute(sql)
+
     def execute(self, action: str, args: dict) -> str:
         try:
             return self._execute(action, args)
@@ -155,11 +176,9 @@ class Workspace:
                 )
             )
         if action == "query":
-            if not self.tables:
+            if not self.tables and not self.allow_calculations:
                 return "No tabular inputs."
-            deadline = time.monotonic() + 3
-            self.db.set_progress_handler(lambda: int(time.monotonic() > deadline), 10000)
-            cur = self.db.execute(args["sql"])
+            cur = self.select(args["sql"])
             rows = cur.fetchmany(201)
             return json.dumps(
                 dict(columns=[c[0] for c in cur.description], rows=rows[:200], more=len(rows) > 200), default=str
@@ -223,4 +242,12 @@ class Workspace:
         return f"Saved {name} ({path.stat().st_size} bytes)."
 
     def artifacts(self) -> dict[str, str]:
-        return {p.name: extract(p) for p in sorted(self.outputs.iterdir()) if p.is_file() and not p.is_symlink()}
+        return {p.name: artifact_text(p) for p in sorted(self.outputs.iterdir()) if p.is_file() and not p.is_symlink()}
+
+
+def workspace_for(policy: str, inputs: Path, outputs: Path) -> Workspace:
+    if policy in ("analyst", "editor", "publisher", "proof"):
+        from minikwe.analyst import Analyst
+
+        return Analyst(inputs, outputs)
+    return Workspace(inputs, outputs)

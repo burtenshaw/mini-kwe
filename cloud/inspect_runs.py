@@ -20,11 +20,12 @@ def summarize(root: Path, batch: str) -> list[dict]:
         writes = [
             i
             for i, m in enumerate(messages)
-            if any(c["function"]["name"] in ("write", "append") for c in m.get("tool_calls", []))
+            if any(c["function"]["name"] in ("write", "append", "export") for c in m.get("tool_calls", []))
         ]
         result.update(
             batch=batch,
             tools=dict(tools),
+            efforts=dict(Counter(u.get("effort", "unknown") for u in usage if u["role"] == "agent")),
             truncations=sum("[truncated;" in o for o in observations),
             errors=sum(
                 bool(re.search(r'^Tool error|^Invalid JSON|"error":\s*\{|^Unknown file', o)) for o in observations
