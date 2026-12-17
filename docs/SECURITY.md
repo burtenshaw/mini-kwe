@@ -1,5 +1,4 @@
 # Security Policy
 
-## Reporting a Vulnerability
-
-Please contact Kilian Lieret (kl5675@princeton.edu), John Yang (johnby@stanford.edu), Carlos E. Jimenez (carlosej@princeton.edu), and Ofir Press (ofirp@princeton.edu).
+Report vulnerabilities in mini-kwe through GitHub private vulnerability reporting on [burtenshaw/mini-kwe](https://github.com/burtenshaw/mini-kwe/security) (Security tab, Report a vulnerability).
+Report vulnerabilities in the vendored `src/minisweagent` package (a copy of mini-swe-agent kept in this repository) to [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent).
