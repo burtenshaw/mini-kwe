@@ -3,11 +3,12 @@
 from __future__ import annotations
 
 import re
+from pathlib import Path
 from typing import TYPE_CHECKING
 
 import pytest
 from browser_cases import launch, sandbox
-from todo_site import Checklist, ConditionalList
+from todo_site import CHECKSUM, Checklist, ConditionalList
 
 from minikwe import interaction, row_scope
 from minikwe.browser import Browser, Screen
@@ -18,6 +19,10 @@ if TYPE_CHECKING:
     from playwright.sync_api import Browser as Engine
 
 playwright = pytest.importorskip("playwright.sync_api")
+pytestmark = pytest.mark.skipif(
+    not Path(f"/out/browser/runtime/{CHECKSUM}.zip").is_file(),
+    reason="needs the TodoMVC runtime zip from the HF bucket",
+)
 
 
 @pytest.fixture(scope="module")

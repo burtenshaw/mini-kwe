@@ -1,10 +1,18 @@
 """The shell and the browser exchange visible UI actions only, inside an HF job."""
 
+import os
+import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+import pytest
+
 from minikwe.agent import ScopedTools, tool
 from minikwe.upstream import Shell
+
+pytestmark = pytest.mark.skipif(
+    sys.platform != "linux" or os.geteuid() != 0, reason="needs root on Linux, as in the HF job"
+)
 
 
 def test_isolated_browser_bridge() -> None:

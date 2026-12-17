@@ -5,7 +5,7 @@ from __future__ import annotations
 from typing import TYPE_CHECKING
 
 import pytest
-from browser_cases import MiniWoB, launch, sandbox
+from browser_cases import SITE, MiniWoB, launch, sandbox
 
 from minikwe.browser import Browser
 
@@ -15,6 +15,7 @@ if TYPE_CHECKING:
     from playwright.sync_api import Browser as Engine
 
 playwright = pytest.importorskip("playwright.sync_api")
+pytestmark = pytest.mark.skipif(not SITE.is_dir(), reason="needs the MiniWoB++ site from the HF browser runtime")
 
 
 @pytest.fixture(scope="module")
