@@ -13,8 +13,8 @@ body:
       Please also include your operating system where relevant.
       Markdown formatting is appreciated 😉
 
-      Hint: The full history of your last `mini` run is saved to your global config directory.
-      Including it helps us understand the issue.
+      Include the mini-kwe command you ran, the policy, the run's `trace.json` and the HF job ID that the command printed.
+      Remove sensitive content from `trace.json` before you attach it.
   validations:
     required: true
 - type: markdown
