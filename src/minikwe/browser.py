@@ -423,7 +423,7 @@ class Browser:
                 element.fill(value)
             else:
                 self.tab.mouse.click(*point)
-                self.tab.keyboard.press("Control+a")
+                self.tab.keyboard.press("ControlOrMeta+a")
                 self.tab.keyboard.press("Backspace")
                 self.tab.keyboard.type(value)
         self.tab.wait_for_timeout(550 if op == "HOVER" or (self.widgets and op == "TYPE") else 240)
