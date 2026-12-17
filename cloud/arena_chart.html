@@ -1,0 +1,137 @@
+{%- set X0, PW, H, STEP, PITCH, TOP, W = 96, 300, 12, 14, 60, 10, 460 -%}
+{%- macro bar(y, w) -%}
+{%- set r = [4, w] | min -%}
+M{{ X0 }},{{ y }} H{{ X0 + w - r }} A{{ r }},{{ r }} 0 0 1 {{ X0 + w }},{{ y + r }} V{{ y + H - r }} A{{ r }},{{ r }} 0 0 1 {{ X0 + w - r }},{{ y + H }} H{{ X0 }} Z
+{%- endmacro -%}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebArena-Verified results</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f7; --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+  --grid: #e1e0d9; --axis: #c3c2b7; --ring: rgba(11,11,11,0.10);
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,0.10);
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+  --grid: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,0.10);
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70;
+}
+{%- if embed %}
+:root, :root[data-theme] {
+  --page: transparent; --surface: var(--card); --ink: var(--foreground); --ink-2: var(--muted-foreground);
+  --muted: var(--muted-foreground); --grid: var(--border); --axis: var(--border); --ring: var(--border);
+  --s1: var(--chart-1); --s2: var(--chart-2); --s3: var(--chart-3);
+}
+body { background: none !important; }
+main { padding: 0 !important; }
+{%- endif %}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 16px 40px; }
+h1 { font-size: 22px; margin: 0 0 6px; font-weight: 650; }
+p.lede { color: var(--ink-2); margin: 0 0 18px; max-width: 70ch; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 16px; color: var(--ink-2); font-size: 13px; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 16px; }
+section { background: var(--surface); border: 1px solid var(--ring); border-radius: {{ "var(--radius)" if embed else "12px" }}; padding: 16px 16px 8px; min-width: 0; }
+h2 { font-size: 15px; margin: 0; font-weight: 620; }
+.sub { color: var(--ink-2); font-size: 13px; margin: 2px 0 8px; }
+svg { width: 100%; max-width: {{ W }}px; height: auto; display: block; }
+svg text { font-family: inherit; }
+.site { fill: var(--ink); font-size: 12.5px; font-weight: 560; }
+.count, .tick { fill: var(--muted); font-size: 11px; }
+.tip-label { fill: var(--ink-2); font-size: 11px; font-variant-numeric: tabular-nums; }
+.hit { fill: transparent; cursor: default; }
+.hit:hover + path { opacity: 0.85; }
+#tip { position: fixed; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--ring);
+  border-radius: 8px; padding: 6px 9px; font-size: 12.5px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); opacity: 0; transition: opacity .08s; }
+details { margin-top: 18px; background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 10px 16px; }
+summary { cursor: pointer; color: var(--ink-2); }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; margin: 10px 0 6px; font-variant-numeric: tabular-nums; font-size: 13px; }
+th, td { padding: 4px 12px 4px 0; text-align: right; white-space: nowrap; }
+th:first-child, td:first-child, th:nth-child(2), td:nth-child(2) { text-align: left; }
+th { color: var(--ink-2); font-weight: 560; border-bottom: 1px solid var(--grid); }
+.note { color: var(--muted); font-size: 12.5px; margin-top: 14px; max-width: 80ch; }
+</style>
+</head>
+<body>
+<main>
+{%- if not embed %}
+<h1>WebArena-Verified Hard split</h1>
+{%- endif %}
+<p class="lede">Tasks passed by site and agent on the 153 Hard tasks of three live applications. One run per agent and task, Qwen4-35B-A3B through HF Inference Providers, scored by the official evaluator.</p>
+<div class="legend" aria-label="Legend">
+{%- for arm in arms %}<span><i style="background: var(--s{{ loop.index }})"></i>{{ arm }}</span>{% endfor -%}
+</div>
+<div class="panels">
+{%- for panel in panels %}
+{%- set height = TOP + panel.rows | length * PITCH + 18 %}
+<section>
+<h2>{{ panel.title }} run</h2>
+<div class="sub">reviewkeep minus the original shell: {{ "%+.1f" | format(100 * panel.difference) }} points [{{ "%.1f" | format(100 * panel.interval[0]) }}, {{ "%.1f" | format(100 * panel.interval[1]) }}]</div>
+<svg viewBox="0 0 {{ W }} {{ height }}" role="img" aria-label="{{ panel.title }} run: tasks passed by site and agent">
+{%- for t in [0, 0.25, 0.5, 0.75, 1] %}
+<line x1="{{ X0 + PW * t }}" x2="{{ X0 + PW * t }}" y1="{{ TOP - 4 }}" y2="{{ height - 18 }}" stroke="{{ 'var(--axis)' if t == 0 else 'var(--grid)' }}" stroke-width="1"/>
+<text class="tick" x="{{ X0 + PW * t }}" y="{{ height - 4 }}" text-anchor="middle">{{ (100 * t) | int }}%</text>
+{%- endfor %}
+{%- for row in panel.rows %}
+{%- set y0 = TOP + loop.index0 * PITCH %}
+<text class="site" x="0" y="{{ y0 + 16 }}">{{ row.label }}</text>
+<text class="count" x="0" y="{{ y0 + 31 }}">{{ row.total }} tasks</text>
+{%- for b in row.bars %}
+{%- set y = y0 + loop.index0 * STEP %}
+{%- set w = PW * b.rate %}
+<rect class="hit" x="{{ X0 }}" y="{{ y - 1 }}" width="{{ PW + 50 }}" height="{{ STEP }}" data-tip="{{ b.arm }} · {{ row.label }}: {{ b.passed }} of {{ b.total }} ({{ '%.0f' | format(100 * b.rate) }}%)"/>
+{%- if w > 0 %}<path d="{{ bar(y, w) }}" fill="var(--s{{ b.slot }})" pointer-events="none"/>{% endif %}
+<text class="tip-label" x="{{ X0 + w + 6 }}" y="{{ y + 10 }}" pointer-events="none">{{ b.passed }}/{{ b.total }}</text>
+{%- endfor %}
+{%- endfor %}
+</svg>
+</section>
+{%- endfor %}
+</div>
+<details>
+<summary>Table view</summary>
+<div class="scroll"><table>
+<thead><tr><th>Run</th><th>Site</th><th>Tasks</th>{% for arm in arms %}<th>{{ arm }}</th>{% endfor %}</tr></thead>
+<tbody>
+{%- for panel in panels %}{% for row in panel.rows %}
+<tr><td>{{ panel.title }}</td><td>{{ row.label }}</td><td>{{ row.total }}</td>{% for b in row.bars %}<td>{{ b.passed }} ({{ '%.0f' | format(100 * b.rate) }}%)</td>{% endfor %}</tr>
+{%- endfor %}{% endfor %}
+</tbody>
+</table></div>
+</details>
+<p class="note">The preregistered run used a final-answer check that rejected responses encoded as JSON strings. The corrected run accepts them and is otherwise identical. Intervals are 95% paired bootstrap intervals over tasks.</p>
+</main>
+<div id="tip" role="status"></div>
+<script>
+const tip = document.getElementById("tip");
+for (const hit of document.querySelectorAll("[data-tip]")) {
+  hit.addEventListener("pointermove", e => {
+    tip.textContent = hit.dataset.tip;
+    tip.style.opacity = 1;
+    const x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8);
+    tip.style.left = x + "px";
+    tip.style.top = (e.clientY + 14) + "px";
+  });
+  hit.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+}
+</script>
+</body>
+</html>

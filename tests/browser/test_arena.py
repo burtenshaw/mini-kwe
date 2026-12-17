@@ -1,7 +1,9 @@
 import json
 
 import pytest
-from arena_traces import features, mode, near_misses, reply
+
+pytest.importorskip("huggingface_hub")
+from arena_traces import features, mode, near_misses, reply  # noqa: E402
 
 RESPONSE = {"task_type": "retrieve", "status": "SUCCESS", "retrieved_data": [9], "error_details": None}
 

@@ -356,17 +356,20 @@ def collect(batch: str) -> None:
 
 
 @app.command()
-def compare(name: str, batches: str, baseline: str = "reviewkeep", policies: str = "", exclude: str = "") -> None:
+def compare(
+    name: str, batches: str, baseline: str = "reviewkeep", policies: str = "", exclude: str = "", only: str = ""
+) -> None:
     """Pair arms by task, average repeats within a task, then bootstrap tasks against the baseline arm."""
     plans = [read(b + "_plan") for b in batches.split(",")]
     if len({p["environment"]["EVALUATOR"] for p in plans}) != 1 or len({p["catalog"] for p in plans}) != 1:
         raise ValueError("Compare batches with one evaluator and catalog")
     skip = {int(i) for i in exclude.split(",") if i}
+    keep = {int(i) for i in only.split(",") if i}
     rows = [
         r
         for b in batches.split(",")
         for r in read(b)
-        if (not policies or r["policy"] in policies.split(",")) and r["id"] not in skip
+        if (not policies or r["policy"] in policies.split(",")) and r["id"] not in skip and (not keep or r["id"] in keep)
     ]
     by = defaultdict(lambda: defaultdict(list))
     for r in rows:
@@ -375,7 +378,7 @@ def compare(name: str, batches: str, baseline: str = "reviewkeep", policies: str
     site = {r["id"]: r["site"] for r in rows}
     score = {p: {t: mean(r["verdict"]["passed"] for r in runs[t]) for t in tasks} for p, runs in by.items()}
     report = dict(batches=batches.split(","), revisions=sorted({p["environment"]["KWE_REV"] for p in plans}))
-    report["excluded"] = sorted(skip)
+    report.update(excluded=sorted(skip), only=sorted(keep))
     report.update(tasks=len(tasks), baseline=baseline, policies={})
     for policy, runs in sorted(by.items()):
         trials = [r for t in tasks for r in runs[t]]
@@ -401,6 +404,18 @@ def compare(name: str, batches: str, baseline: str = "reviewkeep", policies: str
     emit(name, report)
     for policy, row in report["policies"].items():
         print(policy, f"{row['passed']}/{row['trials']}", f"{row['difference']:+.3f}", row["interval"], row["sites"])
+
+
+@app.command()
+def exposure(name: str, batches: str, baseline: str = "upstreamkeep") -> None:
+    """Post hoc: compare separately on tasks whose intent template appeared in the baseline or develop splits."""
+    catalog = read("catalog")
+    template = {t["id"]: t["template"] for site in catalog.values() for split in site.values() for t in split}
+    seen = {t["template"] for site in catalog.values() for split in ("baseline", "develop") for t in site[split]}
+    ids = sorted({r["id"] for b in batches.split(",") for r in read(b)})
+    for label, group in (("seen", [i for i in ids if template[i] in seen]), ("unseen", [i for i in ids if template[i] not in seen])):
+        print(label, len(group), "tasks")
+        compare(name + label, batches, baseline, only=",".join(map(str, group)))
 
 
 if __name__ == "__main__":
