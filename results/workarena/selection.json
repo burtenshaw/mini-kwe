@@ -1,0 +1,15 @@
+{
+  "batch": "wSel1",
+  "instances": 17,
+  "arms": {
+    "reviewkeep": {
+      "passed": 9,
+      "cost": 0.228357732
+    },
+    "sitekeep": {
+      "passed": 7,
+      "cost": 0.268121436
+    }
+  },
+  "selected": "reviewkeep"
+}

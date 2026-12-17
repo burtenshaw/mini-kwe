@@ -1,0 +1,837 @@
+{
+  "batch": "wSel1",
+  "environment": {
+    "KWE_REV": "8224fe6ebb3d4e39093ac356dbf56ea6005f30a1e4911938237f52092d2c7a95",
+    "RUNTIME": "9c6d79c794fd895bf516b0fcd223c480a14571b2c231e49c3f26c106a226c794"
+  },
+  "scored": [
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 7,
+      "calls": 7,
+      "cost": 0.003963312,
+      "tokens": 126796,
+      "outcomes": {
+        "executed": 6,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 1,
+        "TYPE": 4,
+        "KEY": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 11,
+      "calls": 11,
+      "cost": 0.011455668,
+      "tokens": 260634,
+      "outcomes": {
+        "rejected": 3,
+        "executed": 7,
+        "finished": 1
+      },
+      "ops": {
+        "other": 1,
+        "CLICK": 4,
+        "TYPE": 4,
+        "KEY": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.knowledge-base-search",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 9,
+      "calls": 9,
+      "cost": 0.0050256,
+      "tokens": 102073,
+      "outcomes": {
+        "rejected": 2,
+        "executed": 6,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 5,
+        "TYPE": 2,
+        "KEY": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.knowledge-base-search",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 7,
+      "calls": 7,
+      "cost": 0.002698392,
+      "tokens": 73337,
+      "outcomes": {
+        "executed": 4,
+        "rejected": 2,
+        "finished": 1
+      },
+      "ops": {
+        "TYPE": 1,
+        "CLICK": 4,
+        "KEY": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.sort-hardware-list",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 3,
+      "calls": 3,
+      "cost": 0.001772304,
+      "tokens": 34053,
+      "outcomes": {
+        "executed": 2,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 2,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.sort-hardware-list",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 5,
+      "calls": 5,
+      "cost": 0.007377828,
+      "tokens": 108178,
+      "outcomes": {
+        "executed": 3,
+        "rejected": 1,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 4,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.filter-hardware-list",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 18,
+      "calls": 18,
+      "cost": 0.0339549,
+      "tokens": 606754,
+      "outcomes": {
+        "executed": 11,
+        "rejected": 6,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 12,
+        "TYPE": 2,
+        "DBLCLICK": 1,
+        "SELECT": 1,
+        "KEY": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.filter-hardware-list",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 18,
+      "calls": 18,
+      "cost": 0.04800465599999999,
+      "tokens": 788971,
+      "outcomes": {
+        "executed": 11,
+        "rejected": 6,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 13,
+        "SELECT": 1,
+        "TYPE": 1,
+        "HOVER": 1,
+        "DBLCLICK": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.create-change-request",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "validate",
+      "error": "Error",
+      "where": [
+        "workarena_trial.py:181:<module>",
+        "workarena_trial.py:162:run",
+        "_connection.py:514:wrap_api_call"
+      ],
+      "passed": false
+    },
+    {
+      "task": "workarena.servicenow.create-change-request",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "validate",
+      "error": "Error",
+      "where": [
+        "workarena_trial.py:181:<module>",
+        "workarena_trial.py:162:run",
+        "_connection.py:514:wrap_api_call"
+      ],
+      "passed": false
+    },
+    {
+      "task": "workarena.servicenow.order-development-laptop-p-c",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "actions",
+      "passed": false,
+      "answered": false,
+      "actions": 24,
+      "calls": 24,
+      "cost": 0.026393387999999997,
+      "tokens": 413409,
+      "outcomes": {
+        "executed": 19,
+        "rejected": 5
+      },
+      "ops": {
+        "TYPE": 3,
+        "CLICK": 16,
+        "SELECT": 2,
+        "KEY": 2,
+        "HOVER": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-development-laptop-p-c",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 10,
+      "calls": 10,
+      "cost": 0.006274116,
+      "tokens": 113391,
+      "outcomes": {
+        "executed": 7,
+        "rejected": 2,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 5,
+        "SELECT": 2,
+        "KEY": 2,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 5,
+      "calls": 5,
+      "cost": 0.00203964,
+      "tokens": 35786,
+      "outcomes": {
+        "executed": 3,
+        "rejected": 1,
+        "finished": 1
+      },
+      "ops": {
+        "TYPE": 2,
+        "CLICK": 2,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 4,
+      "calls": 4,
+      "cost": 0.0014384279999999998,
+      "tokens": 24012,
+      "outcomes": {
+        "executed": 3,
+        "finished": 1
+      },
+      "ops": {
+        "TYPE": 2,
+        "CLICK": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-ipad-pro",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 14,
+      "calls": 14,
+      "cost": 0.014850132,
+      "tokens": 215549,
+      "outcomes": {
+        "executed": 11,
+        "rejected": 2,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 9,
+        "SELECT": 4,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-ipad-pro",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 14,
+      "calls": 14,
+      "cost": 0.01293882,
+      "tokens": 200792,
+      "outcomes": {
+        "executed": 10,
+        "rejected": 3,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 11,
+        "SELECT": 2,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.sort-service-catalog-item-list",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 20,
+      "calls": 20,
+      "cost": 0.036395484,
+      "tokens": 572026,
+      "outcomes": {
+        "executed": 14,
+        "rejected": 5,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 13,
+        "HOVER": 3,
+        "SELECT": 2,
+        "KEY": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.sort-service-catalog-item-list",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 21,
+      "calls": 21,
+      "cost": 0.044335836,
+      "tokens": 685866,
+      "outcomes": {
+        "executed": 12,
+        "rejected": 7,
+        "no visible change": 1,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 12,
+        "SELECT": 2,
+        "HOVER": 5,
+        "TYPE": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.create-incident",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 9,
+      "calls": 9,
+      "cost": 0.004496568,
+      "tokens": 107128,
+      "outcomes": {
+        "executed": 7,
+        "rejected": 1,
+        "finished": 1
+      },
+      "ops": {
+        "TYPE": 3,
+        "CLICK": 4,
+        "SELECT": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.create-incident",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 9,
+      "calls": 9,
+      "cost": 0.005349827999999999,
+      "tokens": 109345,
+      "outcomes": {
+        "executed": 7,
+        "rejected": 1,
+        "finished": 1
+      },
+      "ops": {
+        "TYPE": 3,
+        "SELECT": 1,
+        "CLICK": 4,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.multi-chart-value-retrieval",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 4,
+      "calls": 4,
+      "cost": 0.001134876,
+      "tokens": 18184,
+      "outcomes": {
+        "executed": 3,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 3,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.multi-chart-value-retrieval",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 4,
+      "calls": 4,
+      "cost": 0.001221672,
+      "tokens": 17150,
+      "outcomes": {
+        "no visible change": 1,
+        "rejected": 1,
+        "executed": 1,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 2,
+        "HIGHLIGHT": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-apple-watch",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 6,
+      "calls": 6,
+      "cost": 0.002552316,
+      "tokens": 41512,
+      "outcomes": {
+        "executed": 4,
+        "rejected": 1,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 3,
+        "SELECT": 1,
+        "KEY": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-apple-watch",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 8,
+      "calls": 8,
+      "cost": 0.002192808,
+      "tokens": 59098,
+      "outcomes": {
+        "executed": 6,
+        "rejected": 1,
+        "finished": 1
+      },
+      "ops": {
+        "TYPE": 1,
+        "CLICK": 4,
+        "SELECT": 1,
+        "HIGHLIGHT": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.sort-asset-list",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 5,
+      "calls": 5,
+      "cost": 0.0023839919999999997,
+      "tokens": 77228,
+      "outcomes": {
+        "executed": 3,
+        "rejected": 1,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 4,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.sort-asset-list",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 6,
+      "calls": 6,
+      "cost": 0.00397146,
+      "tokens": 99642,
+      "outcomes": {
+        "executed": 2,
+        "rejected": 3,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 5,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 7,
+      "calls": 7,
+      "cost": 0.002110392,
+      "tokens": 55055,
+      "outcomes": {
+        "executed": 5,
+        "rejected": 1,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 4,
+        "TYPE": 1,
+        "SELECT": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 9,
+      "calls": 9,
+      "cost": 0.003939995999999999,
+      "tokens": 82206,
+      "outcomes": {
+        "executed": 5,
+        "rejected": 3,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 5,
+        "TYPE": 2,
+        "SELECT": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.filter-user-list",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 19,
+      "calls": 19,
+      "cost": 0.04710997200000001,
+      "tokens": 696971,
+      "outcomes": {
+        "executed": 11,
+        "rejected": 7,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 13,
+        "SELECT": 1,
+        "DBLCLICK": 1,
+        "HOVER": 2,
+        "TYPE": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.filter-user-list",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 23,
+      "calls": 23,
+      "cost": 0.058362816,
+      "tokens": 869078,
+      "outcomes": {
+        "executed": 13,
+        "rejected": 8,
+        "no visible change": 1,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 14,
+        "SELECT": 1,
+        "TYPE": 1,
+        "DBLCLICK": 1,
+        "HOVER": 4,
+        "KEY": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-ipad-mini",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 23,
+      "calls": 23,
+      "cost": 0.024541043999999998,
+      "tokens": 368771,
+      "outcomes": {
+        "executed": 12,
+        "rejected": 9,
+        "no visible change": 1,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 17,
+        "SELECT": 3,
+        "TYPE": 1,
+        "HIGHLIGHT": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-ipad-mini",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 20,
+      "calls": 20,
+      "cost": 0.022832472,
+      "tokens": 328011,
+      "outcomes": {
+        "executed": 12,
+        "rejected": 7,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 16,
+        "SELECT": 2,
+        "KEY": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 1,
+      "policy": "sitekeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 18,
+      "calls": 18,
+      "cost": 0.033806124,
+      "tokens": 415520,
+      "outcomes": {
+        "executed": 14,
+        "no visible change": 2,
+        "rejected": 1,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 11,
+        "KEY": 2,
+        "HOVER": 4,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 1,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 10,
+      "calls": 10,
+      "cost": 0.021554327999999998,
+      "tokens": 218935,
+      "outcomes": {
+        "executed": 6,
+        "rejected": 3,
+        "finished": 1
+      },
+      "ops": {
+        "HIGHLIGHT": 4,
+        "CLICK": 5,
+        "DONE": 1
+      }
+    }
+  ],
+  "unscored": []
+}

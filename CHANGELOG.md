@@ -2,6 +2,17 @@
 
 This file records the changes in each mini-kwe release.
 
+## Unreleased
+
+### Added
+
+- A matched WorkArena study. `cloud/workarena_study.py` fixes development, selection and test instances, runs at most three trials at once on the shared ServiceNow pool and compares arms with intervals over task types. The original mini-SWE-agent runs WorkArena tasks through the same browser command.
+- A WorkArena driver that waits for ServiceNow frames to load, rereads a frame that a navigation interrupts and rejects an action that loses its page. Trials export only fixed summary fields, never instance addresses, credentials or page content.
+
+### Evaluation
+
+- WorkArena L1: on 62 test instances from 31 task types, `reviewkeep` passed 27 against 25 for the original mini-SWE-agent, +3.2 points [−3.2, +9.7]. Both agents failed 23 of the 24 list filter and sort instances ([WorkArena study](docs/workarena.md)).
+
 ## 0.1.0 (2026-12-17)
 
 The first release forks [mini-SWE-agent 2.4.6](https://github.com/SWE-agent/mini-swe-agent/tree/04d809ceab9df28f9adaed044884180159172930) for knowledge work. It replaces the shell with scoped tools and runs the agent and its evaluations in Hugging Face Jobs.
@@ -34,4 +45,4 @@ These limits apply to the comparisons above and to the WorkArena adapter.
 - Every JobBench Easy and AutomationBench task in these comparisons was used during earlier development, so those results are retests ([model settings](results/harness.md)).
 - JobBench Easy scores come from a text-only judge running the same Qwen model. It is a proxy for the reference grader, which uses a different model and can inspect visual evidence.
 - The browser results depend on the budget all arms shared: 32 model calls and 24 browser actions per task. On WebArena-Verified the original agent ran out of calls on most of the admin tasks it lost, and a larger budget could narrow the gap.
-- The [WorkArena adapter](docs/workarena.md) has passed only its smoke checks. No WorkArena trials have run.
+- At release the [WorkArena adapter](docs/workarena.md) had passed only its smoke checks. The live WorkArena results are listed under Unreleased.

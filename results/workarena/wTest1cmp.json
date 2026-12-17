@@ -1,0 +1,92 @@
+{
+  "batches": [
+    "wTest1"
+  ],
+  "all": {
+    "baseline": "upstreamkeep",
+    "instances": 62,
+    "types": 31,
+    "policies": {
+      "reviewkeep": {
+        "passed": 27,
+        "rate": 0.43548387096774194,
+        "difference": 0.03225806451612903,
+        "interval": [
+          -0.03225806451612903,
+          0.0967741935483871
+        ],
+        "wins": 3,
+        "losses": 1
+      },
+      "upstreamkeep": {
+        "passed": 25,
+        "rate": 0.4032258064516129,
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "seen": {
+    "baseline": "upstreamkeep",
+    "instances": 34,
+    "types": 17,
+    "policies": {
+      "reviewkeep": {
+        "passed": 16,
+        "rate": 0.47058823529411764,
+        "difference": 0.029411764705882353,
+        "interval": [
+          -0.058823529411764705,
+          0.11764705882352941
+        ],
+        "wins": 2,
+        "losses": 1
+      },
+      "upstreamkeep": {
+        "passed": 15,
+        "rate": 0.4411764705882353,
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  },
+  "unseen": {
+    "baseline": "upstreamkeep",
+    "instances": 28,
+    "types": 14,
+    "policies": {
+      "reviewkeep": {
+        "passed": 11,
+        "rate": 0.39285714285714285,
+        "difference": 0.03571428571428571,
+        "interval": [
+          0.0,
+          0.10714285714285714
+        ],
+        "wins": 1,
+        "losses": 0
+      },
+      "upstreamkeep": {
+        "passed": 10,
+        "rate": 0.35714285714285715,
+        "difference": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    }
+  }
+}
