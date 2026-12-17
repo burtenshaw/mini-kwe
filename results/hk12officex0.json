@@ -1,0 +1,46 @@
+[
+  {
+    "score": 0.8169,
+    "passed": false,
+    "details": {
+      "protocol": "hf-text-batched-v1",
+      "total_score": 58,
+      "max_score": 71,
+      "truncated": 0,
+      "split": "easy",
+      "revision": "63da70a21cd45caaa3fb0769701fe0c1bbff58de",
+      "requires_search": false,
+      "blocks": 10,
+      "blocks_passed": 8,
+      "criteria": 40,
+      "criteria_passed": 38,
+      "files": 4
+    },
+    "task_id": "statisticians__task2",
+    "suite": "office",
+    "policy": "upstreamkeep",
+    "index": 56,
+    "status": "Submitted",
+    "steps": 14,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.010396464,
+    "tokens": 189772,
+    "revision": "7755e7bc0ec06d6ac77f9af7964d25fc612d5f90f932bb5fa3af44373f3c4328",
+    "batch": "hk12officex0",
+    "tools": {
+      "bash": 14
+    },
+    "efforts": {
+      "low": 14
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 5,
+    "prompt_tokens": 175780,
+    "generated_tokens": 13992,
+    "seconds": 78.9
+  }
+]

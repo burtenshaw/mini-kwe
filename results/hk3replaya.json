@@ -1,0 +1,513 @@
+[
+  {
+    "task_id": "f09c5fe6-0734-4c2d-b330-97aba7bae539",
+    "score": 0.25,
+    "passed": false,
+    "details": {
+      "website": "justice.gov",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "justice.gov",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "adaptive",
+    "index": 11084,
+    "status": "Submitted",
+    "steps": 8,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001270392,
+    "tokens": 20767,
+    "revision": "924abcb388ea98c7ad51ee10e10d8df43b128008daa52a96367a3128cab5b2ed",
+    "batch": "hk3replaya",
+    "tools": {
+      "inspect": 3,
+      "locate": 3
+    },
+    "efforts": {
+      "low": 8
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 20248,
+    "generated_tokens": 519,
+    "seconds": 5.67
+  },
+  {
+    "task_id": "4be07b2e-4011-412a-9a2c-2d4ae3f37db8",
+    "score": 0.6,
+    "passed": false,
+    "details": {
+      "website": "thumbtack",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "thumbtack",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "adaptive",
+    "index": 11085,
+    "status": "Submitted",
+    "steps": 6,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00074604,
+    "tokens": 14951,
+    "revision": "924abcb388ea98c7ad51ee10e10d8df43b128008daa52a96367a3128cab5b2ed",
+    "batch": "hk3replaya",
+    "tools": {
+      "inspect": 1
+    },
+    "efforts": {
+      "low": 6
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 14360,
+    "generated_tokens": 591,
+    "seconds": 8.21
+  },
+  {
+    "task_id": "e0b26822-f759-499f-b7e2-a934dc10a3b9",
+    "score": 0.3333333333333333,
+    "passed": false,
+    "details": {
+      "website": "reddit",
+      "actions": [
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "reddit",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "adaptive",
+    "index": 11087,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.0007403399999999999,
+    "tokens": 11034,
+    "revision": "924abcb388ea98c7ad51ee10e10d8df43b128008daa52a96367a3128cab5b2ed",
+    "batch": "hk3replaya",
+    "tools": {
+      "inspect": 3
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 10773,
+    "generated_tokens": 261,
+    "seconds": 2.54
+  },
+  {
+    "task_id": "f4333d7a-2278-404d-bb29-ff7fbabaf5d3",
+    "score": 0.7142857142857143,
+    "passed": false,
+    "details": {
+      "website": "finance.yahoo",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "finance.yahoo",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "finance.yahoo",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "finance.yahoo",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "finance.yahoo",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "finance.yahoo",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": false,
+          "website": "finance.yahoo",
+          "expected_op": "CLICK",
+          "rendered": false,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "finance.yahoo",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "adaptive",
+    "index": 11089,
+    "status": "Submitted",
+    "steps": 11,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00174018,
+    "tokens": 25448,
+    "revision": "924abcb388ea98c7ad51ee10e10d8df43b128008daa52a96367a3128cab5b2ed",
+    "batch": "hk3replaya",
+    "tools": {
+      "locate": 1,
+      "inspect": 5
+    },
+    "efforts": {
+      "low": 11
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 24737,
+    "generated_tokens": 711,
+    "seconds": 9.2
+  },
+  {
+    "task_id": "668f8097-7fde-4b9a-8a6c-040e35eae5c5",
+    "score": 0.5,
+    "passed": false,
+    "details": {
+      "website": "craigslist.org",
+      "actions": [
+        {
+          "element": false,
+          "operation": false,
+          "value": false,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": false,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "craigslist.org",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "adaptive",
+    "index": 11094,
+    "status": "Submitted",
+    "steps": 5,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.00066624,
+    "tokens": 9834,
+    "revision": "924abcb388ea98c7ad51ee10e10d8df43b128008daa52a96367a3128cab5b2ed",
+    "batch": "hk3replaya",
+    "tools": {
+      "inspect": 1
+    },
+    "efforts": {
+      "low": 5
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 9580,
+    "generated_tokens": 254,
+    "seconds": 3.15
+  },
+  {
+    "task_id": "3cad7a9a-41bd-4c0a-9fd2-0cc34eb8e836",
+    "score": 0.6666666666666666,
+    "passed": false,
+    "details": {
+      "website": "weather",
+      "actions": [
+        {
+          "element": true,
+          "operation": true,
+          "value": false,
+          "available": true,
+          "website": "weather",
+          "expected_op": "TYPE",
+          "rendered": true,
+          "correct": false
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        },
+        {
+          "element": true,
+          "operation": true,
+          "value": true,
+          "available": true,
+          "website": "weather",
+          "expected_op": "CLICK",
+          "rendered": true,
+          "correct": true
+        }
+      ],
+      "statuses": [
+        "Submitted",
+        "Submitted",
+        "Submitted"
+      ]
+    },
+    "suite": "replay",
+    "policy": "adaptive",
+    "index": 11099,
+    "status": "Submitted",
+    "steps": 7,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.001104816,
+    "tokens": 23670,
+    "revision": "924abcb388ea98c7ad51ee10e10d8df43b128008daa52a96367a3128cab5b2ed",
+    "batch": "hk3replaya",
+    "tools": {
+      "inspect": 2,
+      "locate": 3
+    },
+    "efforts": {
+      "low": 7
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 23408,
+    "generated_tokens": 262,
+    "seconds": 5.27
+  }
+]
