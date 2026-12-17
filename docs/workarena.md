@@ -78,7 +78,7 @@ The shell ran out of budget on 14 instances: 6 filter, 4 catalog and 4 sort. `re
 
 ## Provenance
 
-The protocol is a local file without an external timestamp. The private bucket recorded the frozen code archive, `8224fe6e…`, at 10:21:22 UTC on 17 December 2026. HF job IDs encode their launch time: the first selection job started at 10:21:52 and the first test job at 10:41:51. Commit `2f8f38b`, on local branch `workarena-frozen`, regenerates `8224fe6e…`. The `workarena` branch was later rebased onto the 0.1.0 release. Its tree differs from the frozen one only in files the release changed, such as the select-all key in `src/minikwe/browser.py`. The adapter tests pass in the pinned runtime with those changes.
+The protocol was a local file when written, so it carries no external timestamp. The private bucket recorded the frozen code archive, `8224fe6e…`, at 10:21:22 UTC on 17 December 2026. HF job IDs encode their launch time: the first selection job started at 10:21:52 and the first test job at 10:41:51. Commit [`2f8f38b`](https://github.com/burtenshaw/mini-kwe/commit/2f8f38b6773d54dc28c59b288b5e1ebe74ab63d8), on branch `workarena-frozen`, regenerates `8224fe6e…`. Commit [`2ffad53`](https://github.com/burtenshaw/mini-kwe/commit/2ffad53452557f978a781a00a8b8d0baaa2b8efa) on `main` is the same change rebased onto the 0.1.0 release. Its tree differs from the frozen one only in files the release changed, such as the select-all key in `src/minikwe/browser.py`. The adapter tests pass in the pinned runtime with those changes.
 
 ## Reproduce
 

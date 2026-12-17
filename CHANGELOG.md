@@ -45,4 +45,4 @@ These limits apply to the comparisons above and to the WorkArena adapter.
 - Every JobBench Easy and AutomationBench task in these comparisons was used during earlier development, so those results are retests ([model settings](results/harness.md)).
 - JobBench Easy scores come from a text-only judge running the same Qwen model. It is a proxy for the reference grader, which uses a different model and can inspect visual evidence.
 - The browser results depend on the budget all arms shared: 32 model calls and 24 browser actions per task. On WebArena-Verified the original agent ran out of calls on most of the admin tasks it lost, and a larger budget could narrow the gap.
-- At release the [WorkArena adapter](docs/workarena.md) had passed only its smoke checks. The live WorkArena results are listed under Unreleased.
+- The WorkArena results are not part of 0.1.0. The [WorkArena study](docs/workarena.md) ran the same day on a separate branch, and its results are listed under Unreleased.
