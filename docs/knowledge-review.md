@@ -132,6 +132,15 @@ execution. Search over archived pages tests retrieval and synthesis. A live web 
 also depends on the search service, page availability and date. Keep these results
 separate and distinguish finding the right page from answering correctly.
 
+[BrowserGym](https://arxiv.org/abs/2412.05467) makes the observation and action
+spaces explicit so researchers can compare agents on a shared browser interface.
+[WorkArena](https://arxiv.org/abs/2403.07718) grounds knowledge work in common
+ServiceNow operations. These suggest two separate checks. Can the agent locate
+and operate the controls, and does the resulting application state satisfy the
+request? In the [closed-loop study](../results/browser.md) we combined
+MiniWoB++ interactions with record updates in an isolated back office and
+two implementations of TodoMVC. We did not run WorkArena or WebArena.
+
 ## How to learn from the traces
 
 1. **Freeze the comparison.** Record task IDs, data revisions, prompts, tools,
@@ -213,3 +222,11 @@ The web study expanded to [recorded multi-step trajectories](../cloud/prepare_re
 Greater accuracy with a correct history does not establish that the agent
 can recover from its own earlier mistakes. That distinction matters when
 deciding how much real-world authority to grant a browser agent.
+
+The [browser experiments](../docs/browser-study.md) now give each controller
+its own page. A lost response can mean a successful save or no change. Both
+cases initially look the same, so retrying on every error creates duplicates.
+A later import can also invalidate an earlier success. For each task we record
+the end state and independently check what the model saw after its final
+change. A [settings-matched comparison](../results/fairness.md) separates
+model configuration from differences in the tools and controller.

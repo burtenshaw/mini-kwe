@@ -1,9 +1,18 @@
 # Running and interpreting the evaluations
 
+For closed-loop tasks, start with the [browser study](browser-study.md) and
+[verified results](../results/browser.md). The browser acts on a fresh page
+after each decision. Human demonstrations appear only in the earlier offline
+web studies. For the original mini-SWE-agent comparison, start with the
+[settings-matched audit](../results/fairness.md). The [JobBench](../results/office-keep.md)
+and [AutomationBench](../results/workflow-evidence.md) studies cover the
+separate office and workflow experiments.
+
 The [tool study](tool-study.md) covers the current office default, learned
 web index, workflow settings and instructions for running the new comparison.
-See the [results and trace analysis](../results/tools.md) for what changed.
-The original policy and upstream comparisons are documented below.
+The [historical tool comparison](../results/tools.md) and the original
+experiments below used temperature zero, 4,096 output tokens per call
+and no retained reasoning.
 
 ## Reproduce the setup
 

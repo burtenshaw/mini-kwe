@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>mini-kwe · Paired evaluations</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground,#20282e);font:14px/1.45 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+main{max-width:925px;margin:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding-bottom:12px}
+button{flex:auto;background:none;color:inherit;cursor:pointer;font:inherit;font-size:12px;font-weight:550;padding:6px;border-radius:6px;border:1px solid var(--border,#ccd2d6)}
+button[aria-pressed=true]{background:var(--foreground,#20282e);color:var(--background,#fff);border-color:transparent}
+@media(max-width:550px){nav{display:grid;grid-template-columns:1fr 1fr}}
+header,.head,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1,h2,p{margin:0}h1{font-size:17px;font-weight:650;letter-spacing:-.3px}h2{font-size:15px;letter-spacing:-.15px}
+select{color:inherit;background:var(--card,#f3f5f6);border:1px solid var(--border,#ccd2d6);border-radius:8px;padding:7px 8px;font:inherit;font-size:13px;max-width:55%}
+section{padding:18px 0 15px;border-bottom:1px solid var(--border,#d6dde0)}
+.sub,footer,.detail{font-size:12px;color:color-mix(in srgb,var(--muted-foreground,#606971) 72%,var(--foreground,#20282e))}
+.delta{font-weight:650;font-size:18px;white-space:nowrap;letter-spacing:-.35px}
+#summary:not(:empty){padding:16px;background:var(--card,#f3f5f6);border-radius:var(--radius,8px);margin-top:12px}
+#summary div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#summary b{font-size:15px}
+.line{display:grid;grid-template-columns:101px 1fr 54px 60px;gap:9px;margin:10px 0 0;font-size:13px}
+.track{overflow:hidden;height:13px;background:var(--muted,#eaf0f3);border-radius:4px}
+.bar{height:100%;border-radius:4px;background:var(--chart-3,#8393b0)}
+.line.new .bar{background:var(--chart-2,#008a76)}
+strong,.count{text-align:right}.count{font-size:12px;color:color-mix(in srgb,var(--muted-foreground,#606971) 72%,var(--foreground,#20282e))}
+.detail{margin-top:11px;display:flex;gap:6px;justify-content:space-between;flex-wrap:wrap}
+footer{padding:13px 0 0}label{display:contents} .notice{font-size:12px;color:color-mix(in srgb,var(--muted-foreground,#606971) 72%,var(--foreground,#20282e));margin-top:8px}
+.compact section{padding:8px 0}.compact .line,.compact .detail{margin-top:3px}
+.compact .head>div:first-child{display:flex;align-items:baseline;gap:12px}.compact .delta{font-size:15px}
+.compact .track{height:10px}
+@media(max-width:580px){.compact .head>div:first-child{display:block}.compact .detail{display:flex;font-size:11px}}
+@media(max-width:500px){header{display:grid;grid-template-columns:1fr}select{max-width:100%;width:100%}.line{grid-template-columns:91px 1fr 44px 48px;gap:6px;font-size:12px}.delta{font-size:16px}.count{font-size:11px}h2{font-size:14px}.detail{display:block}.detail span{display:block}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Evaluation series"></nav>
+<header><h1 id="heading">Verified browser completion</h1><select aria-label="Comparison" id="view"></select></header>
+<div id="summary"></div>
+<div id="chart" aria-live="polite"></div>
+<footer id="note"></footer>
+<p class="notice">Intervals are paired 95% bootstrap estimates in percentage points. Wins and losses count tasks after averaging repeats.</p>
+</main>
+<script>
+const sections={{ sections | tojson }};
+const select=document.querySelector('#view');
+const nav=document.querySelector('nav');
+let views;
+function choose(section){
+ views=sections[section];
+ for(const button of nav.children) button.setAttribute('aria-pressed',String(button.textContent===section));
+ select.replaceChildren(...Object.keys(views).map(name=>new Option(name,name)));
+ draw();
+}
+for(const name of Object.keys(sections)){
+ const button=document.createElement('button');
+ button.textContent=name;
+ button.addEventListener('click',()=>choose(name));
+ nav.append(button);
+}
+const number=x=>(x*100).toFixed(1);
+const signed=x=>(x>0?'+':x<0?'−':'')+number(Math.abs(x));
+const amount=(n,unit)=>n+' '+unit+(n===1?'':unit==='loss'?'es':'s');
+function draw(){
+ const view=views[select.value];
+ const compact=view.rows.length===6;
+ document.querySelector('#chart').classList.toggle('compact',compact);
+ document.querySelector('#heading').textContent=view.arms?'Verified browser completion':'Workflow and office retests';
+ document.querySelector('#note').textContent=view.note;
+ const s=view.summary;
+ document.querySelector('#summary').innerHTML=s?'<div><b>'+view.arms[0]+' '+number(s.baseline)+'% → '+view.arms[1]+' '+number(s.candidate)+'%</b><span class="delta">'+signed(s.paired.delta)+' pp</span></div>'+
+   '<div class="sub"><span>Mean across '+(compact?'six':'three')+' settings</span><span>95% interval &nbsp;'+signed(s.paired.interval[0])+' to '+signed(s.paired.interval[1])+'</span></div>':'';
+ document.querySelector('#chart').innerHTML=view.rows.map(row=>{
+  const p=row.paired,names=row.arms||view.arms;
+  const lines=row.rates.map((rate,i)=>'<div class="line '+(i?'new':'')+'"><span>'+names[i]+'</span><div class="track"><div class="bar" style="width:'+number(rate)+'%"></div></div><strong>'+number(rate)+'%</strong><span class="count">'+row.labels[i]+'</span></div>').join('');
+  return '<section><div class="head"><div><h2>'+row.title+'</h2><p class="sub">'+row.subtitle+'</p></div><div class="delta">'+signed(p.delta)+' pp</div></div>'+lines+
+    '<div class="detail"><span>95% interval &nbsp;'+signed(p.interval[0])+' to '+signed(p.interval[1])+'</span>'+
+    (p.wins===undefined?'':'<span>'+amount(p.wins,'win')+' &nbsp;·&nbsp; '+amount(p.ties,'tie')+' &nbsp;·&nbsp; '+amount(p.losses,'loss')+'</span>')+'</div></section>';
+ }).join('');
+}
+select.addEventListener('change',draw);
+choose(Object.keys(sections)[0]);
+</script>
+</body>
+</html>
