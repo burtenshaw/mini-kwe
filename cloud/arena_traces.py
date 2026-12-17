@@ -118,10 +118,18 @@ def near_misses(checks: list[dict], expected: list[dict], urls: list[str]) -> li
     for check, spec in zip(checks, expected, strict=True):
         wanted = spec.get("expected", {}).get("url", [])
         wanted = [wanted] if isinstance(wanted, str) else wanted
-        if check["evaluator"] != "NetworkEventEvaluator" or check["status"] == "success" or spec.get("should_not_exist"):
+        if (
+            check["evaluator"] != "NetworkEventEvaluator"
+            or check["status"] == "success"
+            or spec.get("should_not_exist")
+        ):
             continue
         for url in wanted:
-            if not url.startswith("^") and fold(url) in {fold(u) for u in urls} and path(url) not in {path(u) for u in urls}:
+            if (
+                not url.startswith("^")
+                and fold(url) in {fold(u) for u in urls}
+                and path(url) not in {path(u) for u in urls}
+            ):
                 found.append(url)
     return found
 
@@ -131,7 +139,11 @@ def audit(name: str, batches: str, dataset: Path) -> None:
     """Flag failed network checks where a recorded request differs from a literal reference URL only in spelling."""
     tasks = {t["task_id"]: t for t in json.loads(dataset.read_bytes())}
     rows = [r for b in batches.split(",") for r in json.loads((ROOT / f"{b}.json").read_bytes())]
-    rows = [r for r in rows if any(c["evaluator"] == "NetworkEventEvaluator" and c["status"] != "success" for c in r["verdict"]["checks"])]
+    rows = [
+        r
+        for r in rows
+        if any(c["evaluator"] == "NetworkEventEvaluator" and c["status"] != "success" for c in r["verdict"]["checks"])
+    ]
     with TemporaryDirectory() as work:
         paths = [
             (f"arena/trials/{r['batch']}/{r['policy']}/{r['id']}/network.har.gz", Path(work) / f"{i}.gz")
@@ -141,9 +153,13 @@ def audit(name: str, batches: str, dataset: Path) -> None:
         logs = [json.loads(gzip.decompress(p.read_bytes()))["log"]["entries"] for _, p in paths]
     flagged = []
     for row, entries in zip(rows, logs, strict=True):
-        if found := near_misses(row["verdict"]["checks"], tasks[row["id"]]["eval"], [e["request"]["url"] for e in entries]):
+        if found := near_misses(
+            row["verdict"]["checks"], tasks[row["id"]]["eval"], [e["request"]["url"] for e in entries]
+        ):
             flagged.append(dict(id=row["id"], policy=row["policy"], batch=row["batch"], expected=found))
-    report = dict(batches=batches.split(","), audited=len(rows), flagged=flagged, tasks=sorted({f["id"] for f in flagged}))
+    report = dict(
+        batches=batches.split(","), audited=len(rows), flagged=flagged, tasks=sorted({f["id"] for f in flagged})
+    )
     with (ROOT / f"{name}.json").open("x") as stream:
         print(json.dumps(report, indent=2), file=stream)
     print(len(rows), "failed network checks audited.", "Tasks with spelling-only near misses:", report["tasks"])

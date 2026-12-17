@@ -7,10 +7,10 @@ import secrets
 import time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
-from statistics import mean
-from threading import Lock
-from tempfile import TemporaryDirectory
 from pathlib import Path
+from statistics import mean
+from tempfile import TemporaryDirectory
+from threading import Lock
 
 import httpx
 import huggingface_hub as hf
@@ -369,7 +369,9 @@ def compare(
         r
         for b in batches.split(",")
         for r in read(b)
-        if (not policies or r["policy"] in policies.split(",")) and r["id"] not in skip and (not keep or r["id"] in keep)
+        if (not policies or r["policy"] in policies.split(","))
+        and r["id"] not in skip
+        and (not keep or r["id"] in keep)
     ]
     by = defaultdict(lambda: defaultdict(list))
     for r in rows:
@@ -413,7 +415,10 @@ def exposure(name: str, batches: str, baseline: str = "upstreamkeep") -> None:
     template = {t["id"]: t["template"] for site in catalog.values() for split in site.values() for t in split}
     seen = {t["template"] for site in catalog.values() for split in ("baseline", "develop") for t in site[split]}
     ids = sorted({r["id"] for b in batches.split(",") for r in read(b)})
-    for label, group in (("seen", [i for i in ids if template[i] in seen]), ("unseen", [i for i in ids if template[i] not in seen])):
+    for label, group in (
+        ("seen", [i for i in ids if template[i] in seen]),
+        ("unseen", [i for i in ids if template[i] not in seen]),
+    ):
         print(label, len(group), "tasks")
         compare(name + label, batches, baseline, only=",".join(map(str, group)))
 

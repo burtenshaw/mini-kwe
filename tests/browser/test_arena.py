@@ -53,7 +53,9 @@ def test_features_count_rejections_and_repeats_on_the_same_page_only():
         site="reddit",
         policy="sitekeep",
         status="done",
-        verdict=dict(passed=False, checks=[dict(assertions=[["missing_navigation_event", "failure"], ["x", "success"]])]),
+        verdict=dict(
+            passed=False, checks=[dict(assertions=[["missing_navigation_event", "failure"], ["x", "success"]])]
+        ),
     )
     got = features(trace, row)
     assert (got["rejected"], got["unchanged"], got["repeated"], got["pages"]) == (1, 1, 1, 2)
