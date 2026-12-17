@@ -1,6 +1,6 @@
 # Closed-loop browser evaluation
 
-[Results and failure analysis](../results/browser.md) · [Operations desk](desk-site.md) · [Earlier offline web study](tool-study.md)
+[Results and failure analysis](../results/browser.md) · [Operations desk](desk-site.md) · [Earlier offline web study](tool-study.md) · [Live sites in WebArena-Verified](webarena.md)
 
 The [browser controller](../src/minikwe/browser.py) works from the current page and the agent's own actions. Each turn is a fresh mini-kwe decision. Some policies also preserve previous model turns in memory. The model sees visible text, an index of rendered controls and the outcomes of earlier actions. A scoped executor applies one action to Chromium and observes the resulting page. Element numbers are local to the observation. The [experiment runner](../cloud/browser_trial.py) keeps the end-state verifier outside the controller. No recorded human actions, reference trajectory, reward, task seed, hidden state or answer key enter the prompt.
 

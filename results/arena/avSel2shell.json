@@ -1,0 +1,124 @@
+{
+  "batches": [
+    "avSel2"
+  ],
+  "revisions": [
+    "bac25c6ec3911a4eb1bdf56b9196f369666c10c0c33c7da96f90b451b03adcd7"
+  ],
+  "excluded": [],
+  "tasks": 48,
+  "baseline": "upstreamkeep",
+  "policies": {
+    "reviewkeep": {
+      "passed": 34,
+      "trials": 48,
+      "rate": 0.7083333333333334,
+      "sites": {
+        "reddit": 14,
+        "shopping": 8,
+        "shopping_admin": 12
+      },
+      "unfinished": 2,
+      "scorer_errors": 0,
+      "failed_checks": {
+        "agent_response.status_mismatch": 5,
+        "missing_navigation_event": 13,
+        "retrieved_data_array_values_mismatch": 2,
+        "agent_response.task_type_mismatch": 1,
+        "agent_response_none_mismatch": 2
+      },
+      "actions": 10.520833333333334,
+      "cost": 0.797170848,
+      "difference": 0.14583333333333334,
+      "interval": [
+        0.041666666666666664,
+        0.2708333333333333
+      ],
+      "wins": [
+        26,
+        228,
+        246,
+        288,
+        595,
+        606,
+        628,
+        705
+      ],
+      "losses": [
+        331
+      ]
+    },
+    "sitekeep": {
+      "passed": 32,
+      "trials": 48,
+      "rate": 0.6666666666666666,
+      "sites": {
+        "reddit": 13,
+        "shopping": 8,
+        "shopping_admin": 11
+      },
+      "unfinished": 0,
+      "scorer_errors": 0,
+      "failed_checks": {
+        "agent_response.status_mismatch": 6,
+        "missing_navigation_event": 16,
+        "retrieved_data_array_values_mismatch": 2,
+        "agent_response.task_type_mismatch": 1
+      },
+      "actions": 10.291666666666666,
+      "cost": 0.668663928,
+      "difference": 0.10416666666666667,
+      "interval": [
+        -0.020833333333333332,
+        0.22916666666666666
+      ],
+      "wins": [
+        26,
+        228,
+        246,
+        288,
+        532,
+        595,
+        606,
+        628
+      ],
+      "losses": [
+        264,
+        331,
+        600
+      ]
+    },
+    "upstreamkeep": {
+      "passed": 27,
+      "trials": 48,
+      "rate": 0.5625,
+      "sites": {
+        "reddit": 11,
+        "shopping": 7,
+        "shopping_admin": 9
+      },
+      "unfinished": 10,
+      "scorer_errors": 0,
+      "failed_checks": {
+        "retrieved_data_array_values_mismatch": 3,
+        "agent_response_none_mismatch": 10,
+        "missing_navigation_event": 18,
+        "agent_response.status_mismatch": 1
+      },
+      "actions": 12.520833333333334,
+      "cost": 0.384884652,
+      "difference": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "wins": [],
+      "losses": []
+    }
+  },
+  "sites": {
+    "reddit": 16,
+    "shopping": 16,
+    "shopping_admin": 16
+  }
+}

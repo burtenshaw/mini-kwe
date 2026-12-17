@@ -1,0 +1,2344 @@
+{
+  "batch": "avHard2",
+  "split": "hard",
+  "profiles": [
+    "reviewkeep",
+    "sitekeep",
+    "upstreamkeep"
+  ],
+  "trials": [
+    {
+      "id": 286,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 286,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 286,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 337,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 337,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 337,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 328,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 328,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 328,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 197,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 197,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 197,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 780,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 780,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 780,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 166,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 166,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 166,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 679,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 679,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 679,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 645,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 645,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 645,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 399,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 399,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 399,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 493,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 493,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 493,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 721,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 721,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 721,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 646,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 646,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 646,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 587,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 587,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 587,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 709,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 709,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 709,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 625,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 625,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 625,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 615,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 615,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 615,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 111,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 111,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 111,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 735,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 735,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 735,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 502,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 502,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 502,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 226,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 226,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 226,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 571,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 571,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 571,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 603,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 603,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 603,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 29,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 29,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 29,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 284,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 284,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 284,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 28,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 28,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 28,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 509,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 509,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 509,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 193,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 193,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 193,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 466,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 466,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 466,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 702,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 702,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 702,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 734,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 734,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 734,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 66,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 66,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 66,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 491,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 491,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 491,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 25,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 25,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 25,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 110,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 110,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 110,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 116,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 116,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 116,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 149,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 149,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 149,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 598,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 598,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 598,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 697,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 697,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 697,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 11,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 11,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 11,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 647,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 647,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 647,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 235,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 235,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 235,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 147,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 147,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 147,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 142,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 142,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 142,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 273,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 273,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 273,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 530,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 530,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 530,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 499,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 499,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 499,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 703,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 703,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 703,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 528,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 528,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 528,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 65,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 65,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 65,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 401,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 401,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 401,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 638,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 638,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 638,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 325,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 325,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 325,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 163,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 163,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 163,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 271,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 271,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 271,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 774,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 774,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 774,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 320,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 320,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 320,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 200,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 200,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 200,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 191,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 191,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 191,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 388,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 388,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 388,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 301,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 301,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 301,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 63,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 63,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 63,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 240,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 240,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 240,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 636,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 636,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 636,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 375,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 375,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 375,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 733,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 733,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 733,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 724,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 724,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 724,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 435,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 435,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 435,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 617,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 617,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 617,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 196,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 196,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 196,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 707,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 707,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 707,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 572,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 572,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 572,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 148,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 148,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 148,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 549,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 549,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 549,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 798,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 798,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 798,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 640,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 640,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 640,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 410,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 410,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 410,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 795,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 795,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 795,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 769,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 769,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 769,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 544,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 544,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 544,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 400,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 400,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 400,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 701,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 701,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 701,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 143,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 143,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 143,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 580,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 580,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 580,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 64,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 64,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 64,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 50,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 50,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 50,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 157,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 157,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 157,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 127,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 127,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 127,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 42,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 42,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 42,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 585,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 585,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 585,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 715,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 715,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 715,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 186,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 186,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 186,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 165,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 165,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 165,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 387,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 387,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 387,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 489,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 489,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 489,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 730,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 730,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 730,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 696,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 696,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 696,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 618,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 618,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 618,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 124,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 124,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 124,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 521,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 521,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 521,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 323,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 323,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 323,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 644,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 644,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 644,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 15,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 15,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 15,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 345,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 345,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 345,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 488,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 488,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 488,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 68,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 68,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 68,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 508,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 508,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 508,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 214,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 214,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 214,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 596,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 596,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 596,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 610,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 610,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 610,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 125,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 125,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 125,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 212,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 212,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 212,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 550,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 550,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 550,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 581,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 581,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 581,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 546,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 546,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 546,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 432,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 432,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 432,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 586,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 586,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 586,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 409,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 409,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 409,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 507,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 507,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 507,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 520,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 520,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 520,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 338,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 338,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 338,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 335,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 335,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 335,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 321,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 321,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 321,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 708,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 708,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 708,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 184,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 184,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 184,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 431,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 431,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 431,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 545,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 545,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 545,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 185,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 185,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 185,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 776,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 776,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 776,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 778,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 778,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 778,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 407,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 407,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 407,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 408,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 408,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 408,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 96,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 96,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 96,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 771,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 771,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 771,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 584,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 584,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 584,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 21,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 21,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 21,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 269,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 269,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 269,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 634,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 634,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 634,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 551,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 551,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 551,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 67,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 67,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 67,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 782,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 782,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 782,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 651,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 651,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 651,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 797,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 797,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 797,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 327,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 327,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 327,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 519,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 519,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 519,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 597,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 597,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 597,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 624,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 624,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 624,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 113,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 113,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 113,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 505,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 505,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 505,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 529,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 529,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 529,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 108,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 108,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 108,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 31,
+      "site": "reddit",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 31,
+      "site": "reddit",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 31,
+      "site": "reddit",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 694,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 694,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 694,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 204,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 204,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 204,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    }
+  ],
+  "catalog": "c9f9b4ea66080019c6f63499c658936c4d9e9a5c174ce2b8ef1a84035ec99df8",
+  "services": {
+    "shopping_admin": {
+      "ref": "am1n3e/webarena-verified-shopping_admin@sha256:d0531dd27ed98d0c459ff9e88118bf2ed8b660b0ed99c38837db46c065a5be13",
+      "entry": [
+        "/custom-entrypoint.sh",
+        "supervisord",
+        "-n",
+        "-j",
+        "/supervisord.pid"
+      ]
+    },
+    "shopping": {
+      "ref": "am1n3e/webarena-verified-shopping@sha256:3e8cb9b945ea9b1c94ab26dba53e8d12dd0406abbf4bf686fd3bb2b6a5908feb",
+      "entry": [
+        "/custom-entrypoint.sh",
+        "supervisord",
+        "-n",
+        "-j",
+        "/supervisord.pid"
+      ]
+    },
+    "reddit": {
+      "ref": "am1n3e/webarena-verified-reddit@sha256:0594908059a03e5f610005689440a95c05e776e734006197c7b1eba12734cb46",
+      "entry": [
+        "/docker-entrypoint.sh",
+        "supervisord",
+        "-n",
+        "-j",
+        "/supervisord.pid"
+      ]
+    }
+  },
+  "environment": {
+    "RUNTIME": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "EVALUATOR": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "KWE_REV": "bac25c6ec3911a4eb1bdf56b9196f369666c10c0c33c7da96f90b451b03adcd7"
+  }
+}

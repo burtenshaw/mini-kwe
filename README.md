@@ -11,7 +11,7 @@ It keeps the upstream loop, limits and trajectory writer. The knowledge-work
 entry point replaces the shell with task-specific tools. The original software
 engineering code remains under `src/minisweagent` with its [MIT license](LICENSE.md).
 
-[Research and design](docs/knowledge-review.md) · [Evaluation protocol](docs/evaluation.md) · [Results and trace analysis](results/report.md)
+[Research and design](docs/knowledge-review.md) · [Evaluation protocol](docs/evaluation.md) · [Results and trace analysis](results/report.md) · [WebArena-Verified](docs/webarena.md)
 
 ## Run an office task
 

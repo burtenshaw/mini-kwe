@@ -1,0 +1,3316 @@
+{
+  "batches": [
+    "avSel2"
+  ],
+  "policies": {
+    "reviewkeep": {
+      "trials": 48,
+      "modes": {
+        "passed": 34,
+        "reported failure": 5,
+        "wrong final response": 2,
+        "missing or wrong site request": 5,
+        "no final response": 2
+      },
+      "reported": {
+        "RETRIEVE SUCCESS": 9,
+        "NAVIGATE SUCCESS": 8,
+        "RETRIEVE NOT_FOUND_ERROR": 3,
+        "NAVIGATE ACTION_NOT_ALLOWED_ERROR": 1,
+        "MUTATE SUCCESS": 21,
+        "MUTATE ACTION_NOT_ALLOWED_ERROR": 2,
+        "MUTATE DATA_VALIDATION_ERROR": 1,
+        "MUTATE NOT_FOUND_ERROR": 1
+      },
+      "ops": {
+        "HOVER": 22,
+        "GOTO": 61,
+        "CLICK": 250,
+        "TYPE": 79,
+        "DONE": 46,
+        "None": 5,
+        "BACK": 13,
+        "KEY": 8,
+        "SELECT": 17,
+        "HIGHLIGHT": 1,
+        "SWITCH": 3
+      },
+      "rejected": 14,
+      "unchanged": 9,
+      "repeated": 16,
+      "sites": {
+        "reddit": {
+          "passed": 14,
+          "missing or wrong site request": 1,
+          "reported failure": 1
+        },
+        "shopping": {
+          "passed": 8,
+          "reported failure": 3,
+          "wrong final response": 2,
+          "missing or wrong site request": 1,
+          "no final response": 2
+        },
+        "shopping_admin": {
+          "passed": 12,
+          "missing or wrong site request": 3,
+          "reported failure": 1
+        }
+      }
+    },
+    "sitekeep": {
+      "trials": 48,
+      "modes": {
+        "passed": 32,
+        "reported failure": 6,
+        "wrong final response": 2,
+        "missing or wrong site request": 8
+      },
+      "reported": {
+        "RETRIEVE SUCCESS": 9,
+        "NAVIGATE SUCCESS": 8,
+        "RETRIEVE NOT_FOUND_ERROR": 3,
+        "NAVIGATE NOT_FOUND_ERROR": 1,
+        "NAVIGATE ACTION_NOT_ALLOWED_ERROR": 1,
+        "MUTATE SUCCESS": 22,
+        "MUTATE UNKNOWN_ERROR": 3,
+        "MUTATE ACTION_NOT_ALLOWED_ERROR": 1
+      },
+      "ops": {
+        "GOTO": 51,
+        "CLICK": 231,
+        "HOVER": 26,
+        "TYPE": 85,
+        "DONE": 48,
+        "KEY": 13,
+        "BACK": 17,
+        "SELECT": 19,
+        "None": 4
+      },
+      "rejected": 16,
+      "unchanged": 5,
+      "repeated": 14,
+      "sites": {
+        "reddit": {
+          "passed": 13,
+          "missing or wrong site request": 2,
+          "reported failure": 1
+        },
+        "shopping": {
+          "passed": 8,
+          "reported failure": 4,
+          "wrong final response": 2,
+          "missing or wrong site request": 2
+        },
+        "shopping_admin": {
+          "passed": 11,
+          "missing or wrong site request": 4,
+          "reported failure": 1
+        }
+      }
+    },
+    "upstreamkeep": {
+      "trials": 48,
+      "modes": {
+        "passed": 27,
+        "wrong final response": 3,
+        "no final response": 10,
+        "missing or wrong site request": 7,
+        "reported failure": 1
+      },
+      "reported": {
+        "RETRIEVE SUCCESS": 7,
+        "NAVIGATE SUCCESS": 7,
+        "RETRIEVE NOT_FOUND_ERROR": 2,
+        "MUTATE SUCCESS": 20,
+        "MUTATE UNKNOWN_ERROR": 1,
+        "MUTATE ACTION_NOT_ALLOWED_ERROR": 1
+      },
+      "ops": {
+        "CLICK": 237,
+        "TYPE": 72,
+        "DONE": 28,
+        "KEY": 25,
+        "BACK": 6,
+        "SELECT": 22,
+        "HIGHLIGHT": 34,
+        "None": 9,
+        "HOVER": 18,
+        "GOTO": 137,
+        "SCROLL": 13
+      },
+      "rejected": 104,
+      "unchanged": 25,
+      "repeated": 19,
+      "sites": {
+        "reddit": {
+          "passed": 11,
+          "no final response": 2,
+          "missing or wrong site request": 3
+        },
+        "shopping": {
+          "wrong final response": 3,
+          "passed": 7,
+          "no final response": 4,
+          "missing or wrong site request": 1,
+          "reported failure": 1
+        },
+        "shopping_admin": {
+          "passed": 9,
+          "no final response": 4,
+          "missing or wrong site request": 3
+        }
+      }
+    }
+  },
+  "trials": [
+    {
+      "id": 12,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "HOVER": 2,
+        "GOTO": 2,
+        "CLICK": 6,
+        "TYPE": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "passed"
+    },
+    {
+      "id": 26,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 1,
+      "mode": "passed"
+    },
+    {
+      "id": 95,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "None": 1,
+        "GOTO": 2,
+        "CLICK": 2,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 118,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "TYPE": 1,
+        "CLICK": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 225,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "NOT_FOUND_ERROR",
+      "failed": [],
+      "ops": {
+        "TYPE": 3,
+        "CLICK": 6,
+        "BACK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "passed"
+    },
+    {
+      "id": 228,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "TYPE": 1,
+        "CLICK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "passed"
+    },
+    {
+      "id": 246,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "HOVER": 1,
+        "CLICK": 7,
+        "TYPE": 2,
+        "GOTO": 1,
+        "KEY": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 7,
+      "mode": "passed"
+    },
+    {
+      "id": 264,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "HOVER": 8,
+        "CLICK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 1,
+      "pages": 2,
+      "mode": "passed"
+    },
+    {
+      "id": 272,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "ACTION_NOT_ALLOWED_ERROR",
+      "failed": [
+        "agent_response.status_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "HOVER": 6,
+        "CLICK": 3,
+        "TYPE": 1,
+        "KEY": 1,
+        "None": 1,
+        "GOTO": 1,
+        "BACK": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "reported failure"
+    },
+    {
+      "id": 282,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [
+        "retrieved_data_array_values_mismatch"
+      ],
+      "ops": {
+        "TYPE": 6,
+        "CLICK": 10,
+        "SELECT": 1,
+        "KEY": 1,
+        "GOTO": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 3,
+      "pages": 12,
+      "mode": "wrong final response"
+    },
+    {
+      "id": 283,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "NOT_FOUND_ERROR",
+      "failed": [
+        "agent_response.task_type_mismatch",
+        "agent_response.status_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "TYPE": 4,
+        "CLICK": 2,
+        "KEY": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "reported failure"
+    },
+    {
+      "id": 288,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 14,
+        "GOTO": 1,
+        "SELECT": 1,
+        "TYPE": 5,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 313,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "NOT_FOUND_ERROR",
+      "failed": [],
+      "ops": {
+        "CLICK": 10,
+        "GOTO": 8,
+        "HIGHLIGHT": 1,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 1,
+      "pages": 13,
+      "mode": "passed"
+    },
+    {
+      "id": 324,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "TYPE": 1,
+        "CLICK": 1,
+        "SELECT": 1,
+        "GOTO": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 331,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [
+        "retrieved_data_array_values_mismatch"
+      ],
+      "ops": {
+        "CLICK": 6,
+        "SELECT": 1,
+        "BACK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 7,
+      "mode": "wrong final response"
+    },
+    {
+      "id": 347,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "passed"
+    },
+    {
+      "id": 405,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 1,
+        "CLICK": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 474,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "HOVER": 1,
+        "GOTO": 2,
+        "CLICK": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 487,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 6,
+        "TYPE": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 494,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 9,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 510,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "actions",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch",
+        "missing_navigation_event",
+        "missing_navigation_event",
+        "missing_navigation_event",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "HOVER": 2,
+        "CLICK": 6,
+        "SELECT": 1,
+        "GOTO": 15
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 18,
+      "mode": "no final response"
+    },
+    {
+      "id": 532,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "actions",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch"
+      ],
+      "ops": {
+        "CLICK": 11,
+        "SELECT": 1,
+        "BACK": 7,
+        "GOTO": 5
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 14,
+      "mode": "no final response"
+    },
+    {
+      "id": 541,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "None": 1,
+        "GOTO": 1,
+        "CLICK": 8,
+        "TYPE": 8,
+        "SELECT": 2,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 7,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 573,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "None": 1,
+        "CLICK": 3,
+        "TYPE": 3,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 582,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "TYPE": 4,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 588,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "ACTION_NOT_ALLOWED_ERROR",
+      "failed": [
+        "agent_response.status_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 8,
+        "TYPE": 4,
+        "KEY": 1,
+        "GOTO": 7,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 13,
+      "mode": "reported failure"
+    },
+    {
+      "id": 595,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 3,
+        "CLICK": 4,
+        "BACK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 1,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 600,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 5,
+        "GOTO": 1,
+        "TYPE": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 7,
+      "mode": "passed"
+    },
+    {
+      "id": 606,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 5,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "passed"
+    },
+    {
+      "id": 611,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "GOTO": 1,
+        "CLICK": 3,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 616,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "DATA_VALIDATION_ERROR",
+      "failed": [
+        "agent_response.status_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 6,
+        "BACK": 2,
+        "GOTO": 5,
+        "HOVER": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 2,
+      "pages": 7,
+      "mode": "reported failure"
+    },
+    {
+      "id": 623,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 628,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 631,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "TYPE": 2,
+        "SELECT": 2,
+        "DONE": 1
+      },
+      "rejected": 2,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 639,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "None": 1,
+        "CLICK": 6,
+        "TYPE": 2,
+        "SELECT": 2,
+        "DONE": 1
+      },
+      "rejected": 3,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 642,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 5,
+        "TYPE": 2,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 649,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "TYPE": 1,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 677,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 8,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 680,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 8,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 705,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "HOVER": 1,
+        "CLICK": 3,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 711,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 3,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 712,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 3,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 716,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 9,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 725,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 2,
+        "CLICK": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 731,
+      "site": "reddit",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 3,
+        "TYPE": 2,
+        "KEY": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 770,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 7,
+        "SWITCH": 3,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 7,
+      "mode": "passed"
+    },
+    {
+      "id": 790,
+      "site": "shopping_admin",
+      "policy": "reviewkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "NOT_FOUND_ERROR",
+      "failed": [
+        "agent_response.status_mismatch"
+      ],
+      "ops": {
+        "CLICK": 12,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 1,
+      "pages": 8,
+      "mode": "reported failure"
+    },
+    {
+      "id": 794,
+      "site": "shopping",
+      "policy": "reviewkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "ACTION_NOT_ALLOWED_ERROR",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 12,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 2,
+        "CLICK": 7,
+        "HOVER": 1,
+        "TYPE": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 7,
+      "mode": "passed"
+    },
+    {
+      "id": 26,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 1,
+      "mode": "passed"
+    },
+    {
+      "id": 95,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 2,
+        "CLICK": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 118,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "TYPE": 1,
+        "CLICK": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 225,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "NOT_FOUND_ERROR",
+      "failed": [],
+      "ops": {
+        "TYPE": 3,
+        "CLICK": 3,
+        "KEY": 2,
+        "BACK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "passed"
+    },
+    {
+      "id": 228,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "TYPE": 1,
+        "CLICK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "passed"
+    },
+    {
+      "id": 246,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 10,
+        "TYPE": 1,
+        "GOTO": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 7,
+      "mode": "passed"
+    },
+    {
+      "id": 264,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "NOT_FOUND_ERROR",
+      "failed": [
+        "agent_response.status_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "HOVER": 18,
+        "CLICK": 2,
+        "TYPE": 1,
+        "KEY": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "reported failure"
+    },
+    {
+      "id": 272,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "ACTION_NOT_ALLOWED_ERROR",
+      "failed": [
+        "agent_response.status_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "HOVER": 3,
+        "CLICK": 4,
+        "GOTO": 1,
+        "BACK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "reported failure"
+    },
+    {
+      "id": 282,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [
+        "retrieved_data_array_values_mismatch"
+      ],
+      "ops": {
+        "TYPE": 9,
+        "CLICK": 11,
+        "KEY": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 5,
+      "pages": 13,
+      "mode": "wrong final response"
+    },
+    {
+      "id": 283,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "TYPE": 3,
+        "CLICK": 3,
+        "KEY": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 288,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 10,
+        "SELECT": 1,
+        "TYPE": 3,
+        "GOTO": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 313,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "NOT_FOUND_ERROR",
+      "failed": [],
+      "ops": {
+        "CLICK": 6,
+        "TYPE": 2,
+        "GOTO": 8,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 12,
+      "mode": "passed"
+    },
+    {
+      "id": 324,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "TYPE": 1,
+        "CLICK": 2,
+        "SELECT": 1,
+        "GOTO": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 331,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [
+        "retrieved_data_array_values_mismatch"
+      ],
+      "ops": {
+        "CLICK": 6,
+        "None": 1,
+        "SELECT": 1,
+        "BACK": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 7,
+      "mode": "wrong final response"
+    },
+    {
+      "id": 347,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "passed"
+    },
+    {
+      "id": 405,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 2,
+        "GOTO": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 474,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "HOVER": 1,
+        "GOTO": 1,
+        "CLICK": 4,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 487,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 5,
+        "TYPE": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 494,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 6,
+        "TYPE": 2,
+        "GOTO": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 510,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "UNKNOWN_ERROR",
+      "failed": [
+        "agent_response.status_mismatch",
+        "missing_navigation_event",
+        "missing_navigation_event",
+        "missing_navigation_event",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "HOVER": 2,
+        "CLICK": 5,
+        "SELECT": 1,
+        "GOTO": 15,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 18,
+      "mode": "reported failure"
+    },
+    {
+      "id": 532,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 12,
+        "SELECT": 1,
+        "BACK": 8,
+        "TYPE": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 1,
+      "pages": 13,
+      "mode": "passed"
+    },
+    {
+      "id": 541,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 1,
+        "CLICK": 8,
+        "TYPE": 8,
+        "SELECT": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 6,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 573,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "None": 1,
+        "CLICK": 3,
+        "TYPE": 3,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 582,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 1,
+        "TYPE": 4,
+        "CLICK": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 588,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "UNKNOWN_ERROR",
+      "failed": [
+        "agent_response.status_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "TYPE": 5,
+        "CLICK": 11,
+        "BACK": 3,
+        "KEY": 2,
+        "GOTO": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 9,
+      "mode": "reported failure"
+    },
+    {
+      "id": 595,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 2,
+        "CLICK": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 600,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 4,
+        "TYPE": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 606,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "TYPE": 2,
+        "KEY": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "passed"
+    },
+    {
+      "id": 611,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "GOTO": 2,
+        "CLICK": 5,
+        "TYPE": 2,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 616,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "UNKNOWN_ERROR",
+      "failed": [
+        "agent_response.status_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 6,
+        "BACK": 3,
+        "TYPE": 3,
+        "KEY": 3,
+        "GOTO": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 2,
+      "pages": 8,
+      "mode": "reported failure"
+    },
+    {
+      "id": 623,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 5,
+        "TYPE": 2,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 628,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 5,
+        "TYPE": 2,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 631,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "TYPE": 3,
+        "SELECT": 2,
+        "DONE": 1
+      },
+      "rejected": 3,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 639,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "None": 1,
+        "CLICK": 6,
+        "TYPE": 2,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 2,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 642,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 1,
+        "CLICK": 6,
+        "TYPE": 3,
+        "SELECT": 2,
+        "DONE": 1
+      },
+      "rejected": 2,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 649,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "TYPE": 1,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 677,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "GOTO": 1,
+        "CLICK": 2,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 680,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 4,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 705,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 3,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 711,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 3,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 712,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "HOVER": 1,
+        "CLICK": 3,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 716,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "None": 1,
+        "GOTO": 1,
+        "CLICK": 7,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 725,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 3,
+        "CLICK": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 731,
+      "site": "reddit",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 3,
+        "TYPE": 2,
+        "KEY": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 770,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 8,
+        "TYPE": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "passed"
+    },
+    {
+      "id": 790,
+      "site": "shopping_admin",
+      "policy": "sitekeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "NOT_FOUND_ERROR",
+      "failed": [
+        "agent_response.task_type_mismatch",
+        "agent_response.status_mismatch"
+      ],
+      "ops": {
+        "CLICK": 7,
+        "TYPE": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 7,
+      "mode": "reported failure"
+    },
+    {
+      "id": 794,
+      "site": "shopping",
+      "policy": "sitekeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "ACTION_NOT_ALLOWED_ERROR",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 12,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 5,
+        "TYPE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 26,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [
+        "retrieved_data_array_values_mismatch"
+      ],
+      "ops": {
+        "CLICK": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 1,
+      "mode": "wrong final response"
+    },
+    {
+      "id": 95,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 3
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 118,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "TYPE": 1,
+        "CLICK": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 225,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "NOT_FOUND_ERROR",
+      "failed": [],
+      "ops": {
+        "TYPE": 3,
+        "CLICK": 3,
+        "KEY": 2,
+        "BACK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "passed"
+    },
+    {
+      "id": 228,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [
+        "retrieved_data_array_values_mismatch"
+      ],
+      "ops": {
+        "TYPE": 1,
+        "KEY": 1,
+        "SELECT": 1,
+        "CLICK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "wrong final response"
+    },
+    {
+      "id": 246,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "LimitsExceeded",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch"
+      ],
+      "ops": {
+        "CLICK": 10,
+        "HIGHLIGHT": 2,
+        "None": 9,
+        "TYPE": 1,
+        "KEY": 1,
+        "SELECT": 1
+      },
+      "rejected": 13,
+      "unchanged": 0,
+      "repeated": 3,
+      "pages": 7,
+      "mode": "no final response"
+    },
+    {
+      "id": 264,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "HOVER": 12,
+        "CLICK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "passed"
+    },
+    {
+      "id": 272,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "LimitsExceeded",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "HOVER": 3,
+        "CLICK": 2,
+        "TYPE": 1,
+        "KEY": 2,
+        "GOTO": 13,
+        "HIGHLIGHT": 3
+      },
+      "rejected": 5,
+      "unchanged": 8,
+      "repeated": 1,
+      "pages": 14,
+      "mode": "no final response"
+    },
+    {
+      "id": 282,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [
+        "retrieved_data_array_values_mismatch"
+      ],
+      "ops": {
+        "TYPE": 4,
+        "CLICK": 3,
+        "KEY": 3,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "wrong final response"
+    },
+    {
+      "id": 283,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "LimitsExceeded",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "TYPE": 4,
+        "CLICK": 6,
+        "KEY": 3,
+        "HIGHLIGHT": 5,
+        "BACK": 2,
+        "GOTO": 3,
+        "HOVER": 1
+      },
+      "rejected": 6,
+      "unchanged": 0,
+      "repeated": 3,
+      "pages": 10,
+      "mode": "no final response"
+    },
+    {
+      "id": 288,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "LimitsExceeded",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch"
+      ],
+      "ops": {
+        "CLICK": 19,
+        "GOTO": 2,
+        "SCROLL": 1,
+        "HIGHLIGHT": 1,
+        "KEY": 1
+      },
+      "rejected": 3,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "no final response"
+    },
+    {
+      "id": 313,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "NOT_FOUND_ERROR",
+      "failed": [],
+      "ops": {
+        "GOTO": 13,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 4,
+      "repeated": 0,
+      "pages": 12,
+      "mode": "passed"
+    },
+    {
+      "id": 324,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "GOTO": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 331,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 7,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 7,
+      "mode": "passed"
+    },
+    {
+      "id": 347,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "RETRIEVE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 3,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "passed"
+    },
+    {
+      "id": 405,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 2,
+        "CLICK": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 474,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 1,
+        "CLICK": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 2,
+      "mode": "passed"
+    },
+    {
+      "id": 487,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 6,
+        "TYPE": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 494,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 8,
+        "TYPE": 2,
+        "CLICK": 4,
+        "SCROLL": 1,
+        "HIGHLIGHT": 2,
+        "DONE": 1
+      },
+      "rejected": 3,
+      "unchanged": 2,
+      "repeated": 1,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 510,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "UNKNOWN_ERROR",
+      "failed": [
+        "agent_response.status_mismatch",
+        "missing_navigation_event",
+        "missing_navigation_event",
+        "missing_navigation_event",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 5,
+        "SELECT": 2,
+        "KEY": 1,
+        "GOTO": 16
+      },
+      "rejected": 1,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 22,
+      "mode": "reported failure"
+    },
+    {
+      "id": 532,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "LimitsExceeded",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "GOTO": 9,
+        "CLICK": 13,
+        "TYPE": 1,
+        "KEY": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 1,
+      "pages": 14,
+      "mode": "no final response"
+    },
+    {
+      "id": 541,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 4,
+        "CLICK": 6,
+        "TYPE": 6,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 2,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 573,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 1,
+        "CLICK": 2,
+        "TYPE": 3,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 582,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 1,
+        "TYPE": 4,
+        "CLICK": 2
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 588,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "LimitsExceeded",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "TYPE": 5,
+        "KEY": 2,
+        "CLICK": 9,
+        "GOTO": 3,
+        "SCROLL": 4,
+        "HIGHLIGHT": 1
+      },
+      "rejected": 8,
+      "unchanged": 3,
+      "repeated": 2,
+      "pages": 4,
+      "mode": "no final response"
+    },
+    {
+      "id": 595,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "LimitsExceeded",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "GOTO": 3,
+        "CLICK": 13,
+        "HIGHLIGHT": 5,
+        "SCROLL": 3
+      },
+      "rejected": 14,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "no final response"
+    },
+    {
+      "id": 600,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 3,
+        "TYPE": 1,
+        "SELECT": 1,
+        "CLICK": 3,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 606,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "GOTO": 4,
+        "TYPE": 1,
+        "SELECT": 3,
+        "CLICK": 3
+      },
+      "rejected": 3,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 611,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "GOTO": 2,
+        "CLICK": 6,
+        "TYPE": 3,
+        "DONE": 1
+      },
+      "rejected": 2,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 7,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 616,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "LimitsExceeded",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 8,
+        "DONE": 1,
+        "HIGHLIGHT": 3,
+        "GOTO": 9,
+        "BACK": 2,
+        "SCROLL": 1
+      },
+      "rejected": 6,
+      "unchanged": 2,
+      "repeated": 1,
+      "pages": 10,
+      "mode": "no final response"
+    },
+    {
+      "id": 623,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 4,
+        "GOTO": 2,
+        "TYPE": 2,
+        "SELECT": 2,
+        "DONE": 1
+      },
+      "rejected": 2,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 628,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "GOTO": 2,
+        "TYPE": 3,
+        "SELECT": 2,
+        "CLICK": 3,
+        "DONE": 1
+      },
+      "rejected": 3,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 631,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 1,
+        "CLICK": 2,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 639,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 6,
+        "TYPE": 2,
+        "SELECT": 2,
+        "DONE": 1
+      },
+      "rejected": 2,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 642,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 2,
+        "TYPE": 2,
+        "SELECT": 2,
+        "CLICK": 3,
+        "DONE": 1
+      },
+      "rejected": 2,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 649,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 1,
+        "TYPE": 1,
+        "SELECT": 1,
+        "CLICK": 3
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "passed"
+    },
+    {
+      "id": 677,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "LimitsExceeded",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch",
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 15,
+        "HIGHLIGHT": 2,
+        "TYPE": 1,
+        "KEY": 5,
+        "SCROLL": 1
+      },
+      "rejected": 9,
+      "unchanged": 0,
+      "repeated": 2,
+      "pages": 2,
+      "mode": "no final response"
+    },
+    {
+      "id": 680,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 12,
+        "HIGHLIGHT": 7,
+        "KEY": 3,
+        "SELECT": 1,
+        "DONE": 1
+      },
+      "rejected": 10,
+      "unchanged": 0,
+      "repeated": 4,
+      "pages": 2,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 705,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 5,
+        "TYPE": 3,
+        "BACK": 1,
+        "DONE": 1
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 711,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [
+        "missing_navigation_event"
+      ],
+      "ops": {
+        "CLICK": 3,
+        "TYPE": 2
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 3,
+      "mode": "missing or wrong site request"
+    },
+    {
+      "id": 712,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "NAVIGATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 2,
+        "CLICK": 5,
+        "TYPE": 2,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    },
+    {
+      "id": 716,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 4,
+        "CLICK": 5,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 1,
+      "repeated": 0,
+      "pages": 5,
+      "mode": "passed"
+    },
+    {
+      "id": 725,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 5,
+        "CLICK": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "passed"
+    },
+    {
+      "id": 731,
+      "site": "reddit",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "GOTO": 8,
+        "SCROLL": 1,
+        "TYPE": 2,
+        "CLICK": 2
+      },
+      "rejected": 1,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 11,
+      "mode": "passed"
+    },
+    {
+      "id": 770,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "SUCCESS",
+      "failed": [],
+      "ops": {
+        "CLICK": 7,
+        "HIGHLIGHT": 1,
+        "TYPE": 3,
+        "SCROLL": 1,
+        "GOTO": 3
+      },
+      "rejected": 2,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 6,
+      "mode": "passed"
+    },
+    {
+      "id": 790,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "ended": "LimitsExceeded",
+      "task_type": "",
+      "reported": "",
+      "failed": [
+        "agent_response_none_mismatch"
+      ],
+      "ops": {
+        "GOTO": 6,
+        "CLICK": 9,
+        "HOVER": 2,
+        "HIGHLIGHT": 2,
+        "TYPE": 4,
+        "SELECT": 1
+      },
+      "rejected": 2,
+      "unchanged": 1,
+      "repeated": 1,
+      "pages": 8,
+      "mode": "no final response"
+    },
+    {
+      "id": 794,
+      "site": "shopping",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "ended": "done",
+      "task_type": "MUTATE",
+      "reported": "ACTION_NOT_ALLOWED_ERROR",
+      "failed": [],
+      "ops": {
+        "GOTO": 2,
+        "CLICK": 1,
+        "DONE": 1
+      },
+      "rejected": 0,
+      "unchanged": 0,
+      "repeated": 0,
+      "pages": 4,
+      "mode": "passed"
+    }
+  ]
+}

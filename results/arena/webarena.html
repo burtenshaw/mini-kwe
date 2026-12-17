@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebArena-Verified results</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f7; --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+  --grid: #e1e0d9; --axis: #c3c2b7; --ring: rgba(11,11,11,0.10);
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,0.10);
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+  --grid: #2c2c2a; --axis: #383835; --ring: rgba(255,255,255,0.10);
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 16px 40px; }
+h1 { font-size: 22px; margin: 0 0 6px; font-weight: 650; }
+p.lede { color: var(--ink-2); margin: 0 0 18px; max-width: 70ch; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 16px; color: var(--ink-2); font-size: 13px; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 16px; }
+section { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 16px 16px 8px; min-width: 0; }
+h2 { font-size: 15px; margin: 0; font-weight: 620; }
+.sub { color: var(--ink-2); font-size: 13px; margin: 2px 0 8px; }
+svg { width: 100%; max-width: 460px; height: auto; display: block; }
+svg text { font-family: inherit; }
+.site { fill: var(--ink); font-size: 12.5px; font-weight: 560; }
+.count, .tick { fill: var(--muted); font-size: 11px; }
+.tip-label { fill: var(--ink-2); font-size: 11px; font-variant-numeric: tabular-nums; }
+.hit { fill: transparent; cursor: default; }
+.hit:hover + path { opacity: 0.85; }
+#tip { position: fixed; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--ring);
+  border-radius: 8px; padding: 6px 9px; font-size: 12.5px; box-shadow: 0 4px 14px rgba(0,0,0,0.12); opacity: 0; transition: opacity .08s; }
+details { margin-top: 18px; background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 10px 16px; }
+summary { cursor: pointer; color: var(--ink-2); }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; margin: 10px 0 6px; font-variant-numeric: tabular-nums; font-size: 13px; }
+th, td { padding: 4px 12px 4px 0; text-align: right; white-space: nowrap; }
+th:first-child, td:first-child, th:nth-child(2), td:nth-child(2) { text-align: left; }
+th { color: var(--ink-2); font-weight: 560; border-bottom: 1px solid var(--grid); }
+.note { color: var(--muted); font-size: 12.5px; margin-top: 14px; max-width: 80ch; }
+</style>
+</head>
+<body>
+<main>
+<h1>WebArena-Verified Hard split</h1>
+<p class="lede">Tasks passed by site and agent on the 153 Hard tasks of three live applications. One run per agent and task, Qwen4-35B-A3B through HF Inference Providers, scored by the official evaluator.</p>
+<div class="legend" aria-label="Legend"><span><i style="background: var(--s1)"></i>reviewkeep (selected)</span><span><i style="background: var(--s2)"></i>sitekeep</span><span><i style="background: var(--s3)"></i>Original mini-SWE-agent</span></div>
+<div class="panels">
+<section>
+<h2>Preregistered run</h2>
+<div class="sub">reviewkeep minus the original shell: +7.8 points [2.0, 14.4]</div>
+<svg viewBox="0 0 460 268" role="img" aria-label="Preregistered run: tasks passed by site and agent">
+<line x1="96" x2="96" y1="6" y2="250" stroke="var(--axis)" stroke-width="1"/>
+<text class="tick" x="96" y="264" text-anchor="middle">0%</text>
+<line x1="171.0" x2="171.0" y1="6" y2="250" stroke="var(--grid)" stroke-width="1"/>
+<text class="tick" x="171.0" y="264" text-anchor="middle">25%</text>
+<line x1="246.0" x2="246.0" y1="6" y2="250" stroke="var(--grid)" stroke-width="1"/>
+<text class="tick" x="246.0" y="264" text-anchor="middle">50%</text>
+<line x1="321.0" x2="321.0" y1="6" y2="250" stroke="var(--grid)" stroke-width="1"/>
+<text class="tick" x="321.0" y="264" text-anchor="middle">75%</text>
+<line x1="396" x2="396" y1="6" y2="250" stroke="var(--grid)" stroke-width="1"/>
+<text class="tick" x="396" y="264" text-anchor="middle">100%</text>
+<text class="site" x="0" y="26">Admin</text>
+<text class="count" x="0" y="41">55 tasks</text>
+<rect class="hit" x="96" y="9" width="350" height="14" data-tip="reviewkeep (selected) · Admin: 33 of 55 (60%)"/><path d="M96,10 H272.0 A4,4 0 0 1 276.0,14 V18 A4,4 0 0 1 272.0,22 H96 Z" fill="var(--s1)" pointer-events="none"/>
+<text class="tip-label" x="282.0" y="20" pointer-events="none">33/55</text>
+<rect class="hit" x="96" y="23" width="350" height="14" data-tip="sitekeep · Admin: 33 of 55 (60%)"/><path d="M96,24 H272.0 A4,4 0 0 1 276.0,28 V32 A4,4 0 0 1 272.0,36 H96 Z" fill="var(--s2)" pointer-events="none"/>
+<text class="tip-label" x="282.0" y="34" pointer-events="none">33/55</text>
+<rect class="hit" x="96" y="37" width="350" height="14" data-tip="Original mini-SWE-agent · Admin: 20 of 55 (36%)"/><path d="M96,38 H201.0909090909091 A4,4 0 0 1 205.0909090909091,42 V46 A4,4 0 0 1 201.0909090909091,50 H96 Z" fill="var(--s3)" pointer-events="none"/>
+<text class="tip-label" x="211.0909090909091" y="48" pointer-events="none">20/55</text>
+<text class="site" x="0" y="86">Storefront</text>
+<text class="count" x="0" y="101">56 tasks</text>
+<rect class="hit" x="96" y="69" width="350" height="14" data-tip="reviewkeep (selected) · Storefront: 28 of 56 (50%)"/><path d="M96,70 H242.0 A4,4 0 0 1 246.0,74 V78 A4,4 0 0 1 242.0,82 H96 Z" fill="var(--s1)" pointer-events="none"/>
+<text class="tip-label" x="252.0" y="80" pointer-events="none">28/56</text>
+<rect class="hit" x="96" y="83" width="350" height="14" data-tip="sitekeep · Storefront: 29 of 56 (52%)"/><path d="M96,84 H247.35714285714286 A4,4 0 0 1 251.35714285714286,88 V92 A4,4 0 0 1 247.35714285714286,96 H96 Z" fill="var(--s2)" pointer-events="none"/>
+<text class="tip-label" x="257.3571428571429" y="94" pointer-events="none">29/56</text>
+<rect class="hit" x="96" y="97" width="350" height="14" data-tip="Original mini-SWE-agent · Storefront: 27 of 56 (48%)"/><path d="M96,98 H236.64285714285714 A4,4 0 0 1 240.64285714285714,102 V106 A4,4 0 0 1 236.64285714285714,110 H96 Z" fill="var(--s3)" pointer-events="none"/>
+<text class="tip-label" x="246.64285714285714" y="108" pointer-events="none">27/56</text>
+<text class="site" x="0" y="146">Forum</text>
+<text class="count" x="0" y="161">42 tasks</text>
+<rect class="hit" x="96" y="129" width="350" height="14" data-tip="reviewkeep (selected) · Forum: 33 of 42 (79%)"/><path d="M96,130 H327.7142857142857 A4,4 0 0 1 331.7142857142857,134 V138 A4,4 0 0 1 327.7142857142857,142 H96 Z" fill="var(--s1)" pointer-events="none"/>
+<text class="tip-label" x="337.7142857142857" y="140" pointer-events="none">33/42</text>
+<rect class="hit" x="96" y="143" width="350" height="14" data-tip="sitekeep · Forum: 34 of 42 (81%)"/><path d="M96,144 H334.8571428571429 A4,4 0 0 1 338.8571428571429,148 V152 A4,4 0 0 1 334.8571428571429,156 H96 Z" fill="var(--s2)" pointer-events="none"/>
+<text class="tip-label" x="344.8571428571429" y="154" pointer-events="none">34/42</text>
+<rect class="hit" x="96" y="157" width="350" height="14" data-tip="Original mini-SWE-agent · Forum: 35 of 42 (83%)"/><path d="M96,158 H342.0 A4,4 0 0 1 346.0,162 V166 A4,4 0 0 1 342.0,170 H96 Z" fill="var(--s3)" pointer-events="none"/>
+<text class="tip-label" x="352.0" y="168" pointer-events="none">35/42</text>
+<text class="site" x="0" y="206">All sites</text>
+<text class="count" x="0" y="221">153 tasks</text>
+<rect class="hit" x="96" y="189" width="350" height="14" data-tip="reviewkeep (selected) · All sites: 94 of 153 (61%)"/><path d="M96,190 H276.3137254901961 A4,4 0 0 1 280.3137254901961,194 V198 A4,4 0 0 1 276.3137254901961,202 H96 Z" fill="var(--s1)" pointer-events="none"/>
+<text class="tip-label" x="286.3137254901961" y="200" pointer-events="none">94/153</text>
+<rect class="hit" x="96" y="203" width="350" height="14" data-tip="sitekeep · All sites: 96 of 153 (63%)"/><path d="M96,204 H280.2352941176471 A4,4 0 0 1 284.2352941176471,208 V212 A4,4 0 0 1 280.2352941176471,216 H96 Z" fill="var(--s2)" pointer-events="none"/>
+<text class="tip-label" x="290.2352941176471" y="214" pointer-events="none">96/153</text>
+<rect class="hit" x="96" y="217" width="350" height="14" data-tip="Original mini-SWE-agent · All sites: 82 of 153 (54%)"/><path d="M96,218 H252.78431372549016 A4,4 0 0 1 256.78431372549016,222 V226 A4,4 0 0 1 252.78431372549016,230 H96 Z" fill="var(--s3)" pointer-events="none"/>
+<text class="tip-label" x="262.78431372549016" y="228" pointer-events="none">82/153</text>
+</svg>
+</section>
+<section>
+<h2>Corrected run</h2>
+<div class="sub">reviewkeep minus the original shell: +9.8 points [2.6, 17.0]</div>
+<svg viewBox="0 0 460 268" role="img" aria-label="Corrected run: tasks passed by site and agent">
+<line x1="96" x2="96" y1="6" y2="250" stroke="var(--axis)" stroke-width="1"/>
+<text class="tick" x="96" y="264" text-anchor="middle">0%</text>
+<line x1="171.0" x2="171.0" y1="6" y2="250" stroke="var(--grid)" stroke-width="1"/>
+<text class="tick" x="171.0" y="264" text-anchor="middle">25%</text>
+<line x1="246.0" x2="246.0" y1="6" y2="250" stroke="var(--grid)" stroke-width="1"/>
+<text class="tick" x="246.0" y="264" text-anchor="middle">50%</text>
+<line x1="321.0" x2="321.0" y1="6" y2="250" stroke="var(--grid)" stroke-width="1"/>
+<text class="tick" x="321.0" y="264" text-anchor="middle">75%</text>
+<line x1="396" x2="396" y1="6" y2="250" stroke="var(--grid)" stroke-width="1"/>
+<text class="tick" x="396" y="264" text-anchor="middle">100%</text>
+<text class="site" x="0" y="26">Admin</text>
+<text class="count" x="0" y="41">55 tasks</text>
+<rect class="hit" x="96" y="9" width="350" height="14" data-tip="reviewkeep (selected) · Admin: 37 of 55 (67%)"/><path d="M96,10 H293.8181818181818 A4,4 0 0 1 297.8181818181818,14 V18 A4,4 0 0 1 293.8181818181818,22 H96 Z" fill="var(--s1)" pointer-events="none"/>
+<text class="tip-label" x="303.8181818181818" y="20" pointer-events="none">37/55</text>
+<rect class="hit" x="96" y="23" width="350" height="14" data-tip="sitekeep · Admin: 32 of 55 (58%)"/><path d="M96,24 H266.5454545454545 A4,4 0 0 1 270.5454545454545,28 V32 A4,4 0 0 1 266.5454545454545,36 H96 Z" fill="var(--s2)" pointer-events="none"/>
+<text class="tip-label" x="276.5454545454545" y="34" pointer-events="none">32/55</text>
+<rect class="hit" x="96" y="37" width="350" height="14" data-tip="Original mini-SWE-agent · Admin: 22 of 55 (40%)"/><path d="M96,38 H212.0 A4,4 0 0 1 216.0,42 V46 A4,4 0 0 1 212.0,50 H96 Z" fill="var(--s3)" pointer-events="none"/>
+<text class="tip-label" x="222.0" y="48" pointer-events="none">22/55</text>
+<text class="site" x="0" y="86">Storefront</text>
+<text class="count" x="0" y="101">56 tasks</text>
+<rect class="hit" x="96" y="69" width="350" height="14" data-tip="reviewkeep (selected) · Storefront: 27 of 56 (48%)"/><path d="M96,70 H236.64285714285714 A4,4 0 0 1 240.64285714285714,74 V78 A4,4 0 0 1 236.64285714285714,82 H96 Z" fill="var(--s1)" pointer-events="none"/>
+<text class="tip-label" x="246.64285714285714" y="80" pointer-events="none">27/56</text>
+<rect class="hit" x="96" y="83" width="350" height="14" data-tip="sitekeep · Storefront: 24 of 56 (43%)"/><path d="M96,84 H220.57142857142856 A4,4 0 0 1 224.57142857142856,88 V92 A4,4 0 0 1 220.57142857142856,96 H96 Z" fill="var(--s2)" pointer-events="none"/>
+<text class="tip-label" x="230.57142857142856" y="94" pointer-events="none">24/56</text>
+<rect class="hit" x="96" y="97" width="350" height="14" data-tip="Original mini-SWE-agent · Storefront: 26 of 56 (46%)"/><path d="M96,98 H231.28571428571428 A4,4 0 0 1 235.28571428571428,102 V106 A4,4 0 0 1 231.28571428571428,110 H96 Z" fill="var(--s3)" pointer-events="none"/>
+<text class="tip-label" x="241.28571428571428" y="108" pointer-events="none">26/56</text>
+<text class="site" x="0" y="146">Forum</text>
+<text class="count" x="0" y="161">42 tasks</text>
+<rect class="hit" x="96" y="129" width="350" height="14" data-tip="reviewkeep (selected) · Forum: 34 of 42 (81%)"/><path d="M96,130 H334.8571428571429 A4,4 0 0 1 338.8571428571429,134 V138 A4,4 0 0 1 334.8571428571429,142 H96 Z" fill="var(--s1)" pointer-events="none"/>
+<text class="tip-label" x="344.8571428571429" y="140" pointer-events="none">34/42</text>
+<rect class="hit" x="96" y="143" width="350" height="14" data-tip="sitekeep · Forum: 33 of 42 (79%)"/><path d="M96,144 H327.7142857142857 A4,4 0 0 1 331.7142857142857,148 V152 A4,4 0 0 1 327.7142857142857,156 H96 Z" fill="var(--s2)" pointer-events="none"/>
+<text class="tip-label" x="337.7142857142857" y="154" pointer-events="none">33/42</text>
+<rect class="hit" x="96" y="157" width="350" height="14" data-tip="Original mini-SWE-agent · Forum: 35 of 42 (83%)"/><path d="M96,158 H342.0 A4,4 0 0 1 346.0,162 V166 A4,4 0 0 1 342.0,170 H96 Z" fill="var(--s3)" pointer-events="none"/>
+<text class="tip-label" x="352.0" y="168" pointer-events="none">35/42</text>
+<text class="site" x="0" y="206">All sites</text>
+<text class="count" x="0" y="221">153 tasks</text>
+<rect class="hit" x="96" y="189" width="350" height="14" data-tip="reviewkeep (selected) · All sites: 98 of 153 (64%)"/><path d="M96,190 H284.156862745098 A4,4 0 0 1 288.156862745098,194 V198 A4,4 0 0 1 284.156862745098,202 H96 Z" fill="var(--s1)" pointer-events="none"/>
+<text class="tip-label" x="294.156862745098" y="200" pointer-events="none">98/153</text>
+<rect class="hit" x="96" y="203" width="350" height="14" data-tip="sitekeep · All sites: 89 of 153 (58%)"/><path d="M96,204 H266.5098039215686 A4,4 0 0 1 270.5098039215686,208 V212 A4,4 0 0 1 266.5098039215686,216 H96 Z" fill="var(--s2)" pointer-events="none"/>
+<text class="tip-label" x="276.5098039215686" y="214" pointer-events="none">89/153</text>
+<rect class="hit" x="96" y="217" width="350" height="14" data-tip="Original mini-SWE-agent · All sites: 83 of 153 (54%)"/><path d="M96,218 H254.7450980392157 A4,4 0 0 1 258.7450980392157,222 V226 A4,4 0 0 1 254.7450980392157,230 H96 Z" fill="var(--s3)" pointer-events="none"/>
+<text class="tip-label" x="264.7450980392157" y="228" pointer-events="none">83/153</text>
+</svg>
+</section>
+</div>
+<details>
+<summary>Table view</summary>
+<div class="scroll"><table>
+<thead><tr><th>Run</th><th>Site</th><th>Tasks</th><th>reviewkeep (selected)</th><th>sitekeep</th><th>Original mini-SWE-agent</th></tr></thead>
+<tbody>
+<tr><td>Preregistered</td><td>Admin</td><td>55</td><td>33 (60%)</td><td>33 (60%)</td><td>20 (36%)</td></tr>
+<tr><td>Preregistered</td><td>Storefront</td><td>56</td><td>28 (50%)</td><td>29 (52%)</td><td>27 (48%)</td></tr>
+<tr><td>Preregistered</td><td>Forum</td><td>42</td><td>33 (79%)</td><td>34 (81%)</td><td>35 (83%)</td></tr>
+<tr><td>Preregistered</td><td>All sites</td><td>153</td><td>94 (61%)</td><td>96 (63%)</td><td>82 (54%)</td></tr>
+<tr><td>Corrected</td><td>Admin</td><td>55</td><td>37 (67%)</td><td>32 (58%)</td><td>22 (40%)</td></tr>
+<tr><td>Corrected</td><td>Storefront</td><td>56</td><td>27 (48%)</td><td>24 (43%)</td><td>26 (46%)</td></tr>
+<tr><td>Corrected</td><td>Forum</td><td>42</td><td>34 (81%)</td><td>33 (79%)</td><td>35 (83%)</td></tr>
+<tr><td>Corrected</td><td>All sites</td><td>153</td><td>98 (64%)</td><td>89 (58%)</td><td>83 (54%)</td></tr>
+</tbody>
+</table></div>
+</details>
+<p class="note">The preregistered run used a final-answer check that rejected responses encoded as JSON strings. The corrected run accepts them and is otherwise identical. Intervals are 95% paired bootstrap intervals over tasks.</p>
+</main>
+<div id="tip" role="status"></div>
+<script>
+const tip = document.getElementById("tip");
+for (const hit of document.querySelectorAll("[data-tip]")) {
+  hit.addEventListener("pointermove", e => {
+    tip.textContent = hit.dataset.tip;
+    tip.style.opacity = 1;
+    const x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8);
+    tip.style.left = x + "px";
+    tip.style.top = (e.clientY + 14) + "px";
+  });
+  hit.addEventListener("pointerleave", () => { tip.style.opacity = 0; });
+}
+</script>
+</body>
+</html>

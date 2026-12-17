@@ -1,0 +1,101 @@
+{
+  "batches": [
+    "avHard2"
+  ],
+  "revisions": [
+    "bac25c6ec3911a4eb1bdf56b9196f369666c10c0c33c7da96f90b451b03adcd7"
+  ],
+  "excluded": [],
+  "only": [],
+  "tasks": 153,
+  "baseline": "reviewkeep",
+  "policies": {
+    "reviewkeep": {
+      "passed": 98,
+      "trials": 153,
+      "rate": 0.6405228758169934,
+      "sites": {
+        "reddit": 34,
+        "shopping": 27,
+        "shopping_admin": 37
+      },
+      "unfinished": 4,
+      "scorer_errors": 1,
+      "failed_checks": {
+        "retrieved_data_array_values_mismatch": 12,
+        "retrieved_data_missing_or_null": 4,
+        "agent_response.status_mismatch": 18,
+        "missing_navigation_event": 55,
+        "agent_response_none_mismatch": 4,
+        "agent_response.task_type_mismatch": 1
+      },
+      "actions": 11.411764705882353,
+      "cost": 3.345086988,
+      "difference": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "wins": [],
+      "losses": []
+    },
+    "sitekeep": {
+      "passed": 89,
+      "trials": 153,
+      "rate": 0.5816993464052288,
+      "sites": {
+        "reddit": 33,
+        "shopping": 24,
+        "shopping_admin": 32
+      },
+      "unfinished": 5,
+      "scorer_errors": 1,
+      "failed_checks": {
+        "retrieved_data_array_values_mismatch": 16,
+        "agent_response.status_mismatch": 18,
+        "retrieved_data_missing_or_null": 2,
+        "agent_response_none_mismatch": 5,
+        "missing_navigation_event": 56
+      },
+      "actions": 12.359477124183007,
+      "cost": 3.73461276,
+      "difference": -0.058823529411764705,
+      "interval": [
+        -0.11764705882352941,
+        0.0
+      ],
+      "wins": [
+        143,
+        148,
+        337,
+        708,
+        715,
+        776,
+        782
+      ],
+      "losses": [
+        42,
+        96,
+        214,
+        226,
+        271,
+        323,
+        338,
+        387,
+        491,
+        502,
+        505,
+        551,
+        644,
+        702,
+        709,
+        735
+      ]
+    }
+  },
+  "sites": {
+    "reddit": 42,
+    "shopping": 56,
+    "shopping_admin": 55
+  }
+}

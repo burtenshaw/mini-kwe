@@ -1,0 +1,208 @@
+{
+  "batches": [
+    "avHard2"
+  ],
+  "revisions": [
+    "bac25c6ec3911a4eb1bdf56b9196f369666c10c0c33c7da96f90b451b03adcd7"
+  ],
+  "excluded": [],
+  "only": [
+    28,
+    29,
+    31,
+    66,
+    67,
+    68,
+    108,
+    110,
+    111,
+    142,
+    143,
+    163,
+    165,
+    166,
+    191,
+    200,
+    204,
+    212,
+    240,
+    284,
+    286,
+    301,
+    375,
+    399,
+    400,
+    401,
+    407,
+    408,
+    409,
+    410,
+    466,
+    499,
+    502,
+    505,
+    507,
+    508,
+    519,
+    520,
+    544,
+    545,
+    546,
+    549,
+    550,
+    551,
+    580,
+    581,
+    584,
+    596,
+    597,
+    598,
+    610,
+    615,
+    617,
+    618,
+    625,
+    634,
+    636,
+    638,
+    651,
+    679,
+    707,
+    708,
+    709,
+    715,
+    721,
+    724,
+    730,
+    778,
+    780,
+    782
+  ],
+  "tasks": 70,
+  "baseline": "upstreamkeep",
+  "policies": {
+    "reviewkeep": {
+      "passed": 47,
+      "trials": 70,
+      "rate": 0.6714285714285714,
+      "sites": {
+        "reddit": 24,
+        "shopping": 8,
+        "shopping_admin": 15
+      },
+      "unfinished": 2,
+      "scorer_errors": 0,
+      "failed_checks": {
+        "retrieved_data_array_values_mismatch": 3,
+        "retrieved_data_missing_or_null": 1,
+        "agent_response.status_mismatch": 8,
+        "agent_response_none_mismatch": 2,
+        "missing_navigation_event": 25,
+        "agent_response.task_type_mismatch": 1
+      },
+      "actions": 10.942857142857143,
+      "cost": 1.531113696,
+      "difference": 0.08571428571428572,
+      "interval": [
+        -0.014285714285714285,
+        0.2
+      ],
+      "wins": [
+        108,
+        110,
+        111,
+        212,
+        240,
+        375,
+        502,
+        505,
+        520,
+        551,
+        778
+      ],
+      "losses": [
+        67,
+        142,
+        143,
+        284,
+        715
+      ]
+    },
+    "sitekeep": {
+      "passed": 47,
+      "trials": 70,
+      "rate": 0.6714285714285714,
+      "sites": {
+        "reddit": 25,
+        "shopping": 9,
+        "shopping_admin": 13
+      },
+      "unfinished": 3,
+      "scorer_errors": 0,
+      "failed_checks": {
+        "retrieved_data_array_values_mismatch": 3,
+        "agent_response.status_mismatch": 8,
+        "missing_navigation_event": 25,
+        "agent_response_none_mismatch": 3
+      },
+      "actions": 11.857142857142858,
+      "cost": 1.741330956,
+      "difference": 0.08571428571428572,
+      "interval": [
+        -0.014285714285714285,
+        0.18571428571428572
+      ],
+      "wins": [
+        108,
+        110,
+        111,
+        212,
+        240,
+        375,
+        520,
+        708,
+        778,
+        782
+      ],
+      "losses": [
+        67,
+        142,
+        284,
+        709
+      ]
+    },
+    "upstreamkeep": {
+      "passed": 41,
+      "trials": 70,
+      "rate": 0.5857142857142857,
+      "sites": {
+        "reddit": 26,
+        "shopping": 9,
+        "shopping_admin": 6
+      },
+      "unfinished": 16,
+      "scorer_errors": 0,
+      "failed_checks": {
+        "retrieved_data_missing_or_null": 2,
+        "agent_response_none_mismatch": 16,
+        "agent_response.status_mismatch": 6,
+        "agent_response.task_type_mismatch": 2,
+        "missing_navigation_event": 29
+      },
+      "actions": 13.585714285714285,
+      "cost": 0.539410404,
+      "difference": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "wins": [],
+      "losses": []
+    }
+  },
+  "sites": {
+    "reddit": 32,
+    "shopping": 15,
+    "shopping_admin": 23
+  }
+}

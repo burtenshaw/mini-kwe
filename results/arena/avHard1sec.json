@@ -1,0 +1,96 @@
+{
+  "batches": [
+    "avHard1"
+  ],
+  "revisions": [
+    "deda3848108607550ed35c65449af2da959177545a6e55ce7d7fbd53cc83ad49"
+  ],
+  "excluded": [],
+  "tasks": 153,
+  "baseline": "reviewkeep",
+  "policies": {
+    "reviewkeep": {
+      "passed": 94,
+      "trials": 153,
+      "rate": 0.6143790849673203,
+      "sites": {
+        "reddit": 33,
+        "shopping": 28,
+        "shopping_admin": 33
+      },
+      "unfinished": 7,
+      "scorer_errors": 1,
+      "failed_checks": {
+        "retrieved_data_array_values_mismatch": 11,
+        "agent_response_none_mismatch": 7,
+        "agent_response.status_mismatch": 18,
+        "retrieved_data_missing_or_null": 1,
+        "missing_navigation_event": 60
+      },
+      "actions": 12.444444444444445,
+      "cost": 3.778277136,
+      "difference": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "wins": [],
+      "losses": []
+    },
+    "sitekeep": {
+      "passed": 96,
+      "trials": 153,
+      "rate": 0.6274509803921569,
+      "sites": {
+        "reddit": 34,
+        "shopping": 29,
+        "shopping_admin": 33
+      },
+      "unfinished": 8,
+      "scorer_errors": 1,
+      "failed_checks": {
+        "retrieved_data_array_values_mismatch": 11,
+        "retrieved_data_missing_or_null": 5,
+        "agent_response.status_mismatch": 19,
+        "missing_navigation_event": 47,
+        "agent_response_none_mismatch": 8
+      },
+      "actions": 12.320261437908497,
+      "cost": 3.637510896,
+      "difference": 0.013071895424836602,
+      "interval": [
+        -0.0457516339869281,
+        0.0718954248366013
+      ],
+      "wins": [
+        63,
+        226,
+        284,
+        286,
+        488,
+        508,
+        644,
+        703,
+        735,
+        782,
+        798
+      ],
+      "losses": [
+        64,
+        113,
+        143,
+        323,
+        335,
+        338,
+        502,
+        701,
+        724
+      ]
+    }
+  },
+  "sites": {
+    "reddit": 42,
+    "shopping": 56,
+    "shopping_admin": 55
+  }
+}

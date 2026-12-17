@@ -8,6 +8,9 @@ web studies. For the original mini-SWE-agent comparison, start with the
 and [AutomationBench](../results/workflow-evidence.md) studies cover the
 separate office and workflow experiments.
 
+The [WebArena-Verified study](webarena.md) runs the browser policies on three live
+web applications with the benchmark's own evaluator.
+
 The [tool study](tool-study.md) covers the current office default, learned
 web index, workflow settings and instructions for running the new comparison.
 The [historical tool comparison](../results/tools.md) and the original
