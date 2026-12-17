@@ -325,13 +325,29 @@ def verify(prefix: str) -> dict:
         for p, suites in after["counts"].items():
             for s, summary in suites.items():
                 assert set(readback["counts"][p][s]["missing"]) <= set(summary["missing"])
-    fresh = {}
+    fresh, early_done = {}, {}
     if protocol["split"] == "linked_test":
         unseen = {sha for arm in after["counts"].values() for suite in arm.values() for sha in suite["unrevisited"]}
         observed = [[dict(r, passed=r["passed"] and r["sha256"] not in unseen) for r in g] for g in groups]
         for arm in protocol["policies"]:
             if arm != candidate:
                 fresh[arm] = compare(observed, arm, candidate)["mean"]
+        # Post hoc ceiling on the effect of closing the browser before making an edit.
+        early = {
+            r["sha256"]
+            for group in groups
+            for r in group
+            if r["policy"] == "upstreamkeep"
+            and not r["passed"]
+            and not r["changed"]
+            and 1 <= len(r["operations"]) <= 2
+            and r["operations"][-1] == "DONE/"
+        }
+        credited = [[dict(r, passed=r["passed"] or r["sha256"] in early) for r in g] for g in groups]
+        early_done = dict(
+            traces=sorted(early),
+            hypothetical_shell_ceiling=compare(credited, "upstreamkeep", candidate)["mean"],
+        )
     stats = sensitivity(prefix, protocol, groups, retried)
     conservative = {}
     if "stratified" in report and after:
@@ -357,6 +373,7 @@ def verify(prefix: str) -> dict:
         readback_sha256=digest(readback) if readback else None,
         after_sha256=digest(after) if after else None,
         fresh_readback=fresh,
+        early_done=early_done,
         confirmation={p: summarize([r for g in groups for r in g if r["policy"] == p]) for p in protocol["policies"]},
     )
 
