@@ -1,0 +1,359 @@
+{
+  "develop": [
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 0
+    },
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 0
+    },
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 0
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 0
+    }
+  ],
+  "select": [
+    {
+      "task": "workarena.servicenow.create-change-request",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.create-incident",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.filter-hardware-list",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.filter-user-list",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.knowledge-base-search",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.multi-chart-value-retrieval",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.order-apple-watch",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.order-development-laptop-p-c",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.order-ipad-mini",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.order-ipad-pro",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.sort-asset-list",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.sort-hardware-list",
+      "seed": 1
+    },
+    {
+      "task": "workarena.servicenow.sort-service-catalog-item-list",
+      "seed": 1
+    }
+  ],
+  "test": [
+    {
+      "task": "workarena.servicenow.create-change-request",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.create-change-request",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.create-hardware-asset",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.create-hardware-asset",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.create-incident",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.create-incident",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.create-user",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.create-user",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.filter-asset-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.filter-asset-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.filter-change-request-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.filter-change-request-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.filter-hardware-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.filter-hardware-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.filter-incident-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.filter-incident-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.filter-user-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.filter-user-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.knowledge-base-search",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.knowledge-base-search",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.multi-chart-min-max-retrieval",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.multi-chart-min-max-retrieval",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.multi-chart-value-retrieval",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.multi-chart-value-retrieval",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.order-apple-mac-book-pro15",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.order-apple-mac-book-pro15",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.order-apple-watch",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.order-apple-watch",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.order-developer-laptop",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.order-developer-laptop",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.order-development-laptop-p-c",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.order-development-laptop-p-c",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.order-ipad-mini",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.order-ipad-mini",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.order-ipad-pro",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.order-ipad-pro",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.order-sales-laptop",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.order-sales-laptop",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.order-standard-laptop",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.order-standard-laptop",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.single-chart-min-max-retrieval",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.single-chart-min-max-retrieval",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.sort-asset-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.sort-asset-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.sort-change-request-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.sort-change-request-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.sort-hardware-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.sort-hardware-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.sort-incident-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.sort-incident-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.sort-service-catalog-item-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.sort-service-catalog-item-list",
+      "seed": 3
+    },
+    {
+      "task": "workarena.servicenow.sort-user-list",
+      "seed": 2
+    },
+    {
+      "task": "workarena.servicenow.sort-user-list",
+      "seed": 3
+    }
+  ],
+  "seen": [
+    "workarena.servicenow.create-change-request",
+    "workarena.servicenow.create-incident",
+    "workarena.servicenow.create-problem",
+    "workarena.servicenow.filter-hardware-list",
+    "workarena.servicenow.filter-service-catalog-item-list",
+    "workarena.servicenow.filter-user-list",
+    "workarena.servicenow.knowledge-base-search",
+    "workarena.servicenow.multi-chart-value-retrieval",
+    "workarena.servicenow.order-apple-watch",
+    "workarena.servicenow.order-development-laptop-p-c",
+    "workarena.servicenow.order-ipad-mini",
+    "workarena.servicenow.order-ipad-pro",
+    "workarena.servicenow.order-loaner-laptop",
+    "workarena.servicenow.single-chart-value-retrieval",
+    "workarena.servicenow.sort-asset-list",
+    "workarena.servicenow.sort-hardware-list",
+    "workarena.servicenow.sort-service-catalog-item-list"
+  ]
+}

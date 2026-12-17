@@ -1,0 +1,55 @@
+{
+  "batch": "wDev2",
+  "split": "develop",
+  "policies": [
+    "reviewkeep",
+    "upstreamkeep"
+  ],
+  "trials": [
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 0,
+      "policy": "reviewkeep"
+    },
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 0,
+      "policy": "upstreamkeep"
+    },
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 0,
+      "policy": "upstreamkeep"
+    },
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 0,
+      "policy": "reviewkeep"
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 0,
+      "policy": "reviewkeep"
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 0,
+      "policy": "upstreamkeep"
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 0,
+      "policy": "reviewkeep"
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 0,
+      "policy": "upstreamkeep"
+    }
+  ],
+  "splits": "fa8f676076fc0fce64e4161f067a2c4b59a7f31d8b6aabee491130e8a335f88c",
+  "environment": {
+    "KWE_REV": "58b5125cdb09ae0da5cb256b87a1600e766b27bb49b3669c381c5244baa6b6e9",
+    "RUNTIME": "9c6d79c794fd895bf516b0fcd223c480a14571b2c231e49c3f26c106a226c794"
+  }
+}

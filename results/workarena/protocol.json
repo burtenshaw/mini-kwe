@@ -1,0 +1,74 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "reasoning_effort": "low",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "keep": true,
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 16384
+  },
+  "benchmark": {
+    "name": "WorkArena L1",
+    "package": "browsergym-workarena 0.5.3",
+    "core": "browsergym-core 0.14.3",
+    "tasks": 31,
+    "excluded": "workarena.servicenow.all-menu and impersonation, which use the top-level menu"
+  },
+  "runtime": {
+    "image": "mcr.microsoft.com/playwright/python:v1.44.0-jammy",
+    "digest": "9c6d79c794fd895bf516b0fcd223c480a14571b2c231e49c3f26c106a226c794"
+  },
+  "revision": "8224fe6ebb3d4e39093ac356dbf56ea6005f30a1e4911938237f52092d2c7a95",
+  "splits": "fa8f676076fc0fce64e4161f067a2c4b59a7f31d8b6aabee491130e8a335f88c",
+  "pool": "The package picks a random instance from the gated ServiceNow/WorkArena-Instances pool inside the job, using the HF token passed as a Job secret. At most three trials run at once.",
+  "harness": [
+    "One CPU Basic Job per trial, with Chromium restricted to the allocated instance origin",
+    "The controller reads only the visible gsft_main frame and maps pointer input into it",
+    "Before each read the frame must finish loading. A read interrupted by navigation is retried. An action that loses its page is rejected and the episode continues",
+    "Every arm gets the official goal plus one instruction to finish with a DONE object whose value is the answer",
+    "The answer is the accepted DONE value, else the DONE object or text the shell saved in /outputs/answer.json",
+    "The official task.validate scores the final page and answer. A pass requires terminal reward 1",
+    "Only fixed summary fields leave the job: no instance URL, credential, page text, typed value or model output"
+  ],
+  "arms": {
+    "incumbent": "reviewkeep",
+    "challenger": "sitekeep",
+    "reference": "upstreamkeep"
+  },
+  "selection": {
+    "split": "select",
+    "instances": 17,
+    "seed": 1,
+    "arms": [
+      "reviewkeep",
+      "sitekeep"
+    ],
+    "rule": "More passed instances among those scored for both arms. Ties go to the lower total inference cost."
+  },
+  "test": {
+    "split": "test",
+    "instances": 62,
+    "seeds": [
+      2,
+      3
+    ],
+    "arms": [
+      "selected",
+      "upstreamkeep"
+    ],
+    "primary": "Pass rate of the selected mini-kwe policy minus upstreamkeep on every test instance scored for both arms.",
+    "secondary": [
+      "The same difference on the 17 task types used in selection and on the 14 types never run before the test",
+      "Passes by task group, failure labels from outcome and action counts, cost, calls and tokens"
+    ]
+  },
+  "uncertainty": "Average the two seeds within each task type, resample the 31 task types with replacement 10000 times, and report the 95% percentile interval of the mean difference.",
+  "retry": "Replace a trial once when it failed before its episode began. Errors after the episode began count as failures. An instance whose setup fails twice is excluded for every arm and reported.",
+  "development": "wDev1 to wDev3 ran the four development instances with reviewkeep and upstreamkeep to fix the harness. They are diagnostics only and are not part of selection or test."
+}

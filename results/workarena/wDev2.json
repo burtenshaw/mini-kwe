@@ -1,0 +1,168 @@
+{
+  "batch": "wDev2",
+  "environment": {
+    "KWE_REV": "58b5125cdb09ae0da5cb256b87a1600e766b27bb49b3669c381c5244baa6b6e9",
+    "RUNTIME": "9c6d79c794fd895bf516b0fcd223c480a14571b2c231e49c3f26c106a226c794"
+  },
+  "scored": [
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 0,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 7,
+      "calls": 7,
+      "cost": 0.002206932,
+      "tokens": 53217,
+      "outcomes": {
+        "executed": 6,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 3,
+        "TYPE": 1,
+        "SELECT": 2,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 0,
+      "policy": "upstreamkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 7,
+      "calls": 9,
+      "cost": 0.00228492,
+      "tokens": 61747,
+      "outcomes": {
+        "executed": 6,
+        "rejected": 1
+      },
+      "ops": {
+        "CLICK": 3,
+        "SELECT": 2,
+        "TYPE": 1,
+        "SCROLL": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 0,
+      "policy": "upstreamkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 24,
+      "calls": 31,
+      "cost": 0.01593418799999999,
+      "tokens": 899167,
+      "outcomes": {
+        "executed": 6,
+        "rejected": 17,
+        "no visible change": 1
+      },
+      "ops": {
+        "CLICK": 8,
+        "HIGHLIGHT": 8,
+        "TYPE": 3,
+        "KEY": 5
+      }
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 0,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 3,
+      "calls": 3,
+      "cost": 0.000507996,
+      "tokens": 6436,
+      "outcomes": {
+        "no visible change": 1,
+        "executed": 1,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 2,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 0,
+      "policy": "upstreamkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 8,
+      "calls": 10,
+      "cost": 0.0017895360000000002,
+      "tokens": 32667,
+      "outcomes": {
+        "rejected": 6,
+        "executed": 2
+      },
+      "ops": {
+        "SCROLL": 3,
+        "HIGHLIGHT": 2,
+        "CLICK": 1,
+        "KEY": 1,
+        "HOVER": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 0,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "episode",
+      "error": "Error",
+      "where": [
+        "_sync_base.py:115:_sync",
+        "_js_handle.py:82:evaluate_handle",
+        "_connection.py:59:send",
+        "_connection.py:514:wrap_api_call"
+      ],
+      "passed": false
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 0,
+      "policy": "upstreamkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "episode",
+      "error": "Error",
+      "where": [
+        "_sync_base.py:115:_sync",
+        "_js_handle.py:82:evaluate_handle",
+        "_connection.py:59:send",
+        "_connection.py:514:wrap_api_call"
+      ],
+      "passed": false
+    }
+  ],
+  "unscored": [
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 0,
+      "policy": "reviewkeep",
+      "error": "KeyError"
+    }
+  ]
+}

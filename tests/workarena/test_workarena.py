@@ -51,9 +51,21 @@ def test_frame_pointer_keyboard_and_credential_guard():
             driver.observe()
 
 
-def test_only_completed_answers_reach_the_validator():
-    final = {"status": "done", "steps": [{"action": {"op": "DONE", "value": "Eight hours"}}]}
-    assert trial.messages(final) == [{"role": "assistant", "message": "Eight hours"}]
-    assert trial.messages({"status": "done", "steps": [{"action": {"op": "TYPE", "value": "search"}}]}) == []
-    assert trial.messages({**final, "status": "budget"}) == []
-    assert trial.messages({"status": "actions", "steps": []}) == []
+def test_only_accepted_or_saved_answers_reach_the_validator():
+    done = {"action": {"op": "DONE", "value": " Eight hours "}, "outcome": "finished"}
+    assert trial.reply({"steps": [done]}) == "Eight hours"
+    assert trial.reply({"steps": [{**done, "outcome": "invalid action or ID"}]}) == ""
+    assert trial.reply({"steps": [{"action": {"op": "TYPE", "value": "search"}, "outcome": "executed"}]}) == ""
+    assert trial.reply({"steps": [], "answer": '{"op":"DONE","value":"Eight hours"}\n'}) == "Eight hours"
+    assert trial.reply({"steps": [], "answer": "Eight hours\n"}) == "Eight hours"
+    assert trial.reply({"steps": [{"action": {"op": "DONE", "value": [3, 4]}, "outcome": "finished"}]}) == "[3, 4]"
+
+
+def test_exported_labels_use_fixed_vocabularies():
+    steps = [
+        {"action": {"op": "TYPE", "value": "a secret record"}, "outcome": "executed"},
+        {"action": {"op": "CLICK"}, "outcome": "control obscured or stale"},
+        {"action": {"op": "drop table; DONE"}, "outcome": "finished"},
+    ]
+    got = trial.labels({"steps": steps})
+    assert got == {"outcomes": {"executed": 1, "rejected": 1, "finished": 1}, "ops": {"TYPE": 1, "CLICK": 1, "other": 1}}

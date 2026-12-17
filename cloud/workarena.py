@@ -14,6 +14,7 @@ app = typer.Typer()
 IMAGE = "mcr.microsoft.com/playwright/python:v1.44.0-jammy"
 POOL = "ServiceNow/WorkArena-Instances"
 MANIFEST = Path("results/workarena_runtime.json")
+POLICIES = ("reviewkeep", "sitekeep", "upstreamkeep")
 BOOT = """set -eu
 cd /tmp
 echo "$KWE_REV  /out/src/$KWE_REV.zip" | sha256sum -c -
@@ -34,13 +35,18 @@ mkdir -p /out/workarena/runtime
 cp workarena.tgz "/out/workarena/runtime/$digest.tgz"
 echo "Runtime $digest"
 """
-TRIAL = """
+UNPACK = """
 cp "/out/workarena/runtime/$RUNTIME.tgz" workarena.tgz
 echo "$RUNTIME  workarena.tgz" | sha256sum -c -
 tar xzf workarena.tgz
+"""
+TRIAL = (
+    UNPACK
+    + """
 python cloud/workarena_trial.py "$@" > /tmp/episode.log 2>&1
 cat /tmp/summary.json
 """
+)
 
 
 @app.command()
@@ -74,6 +80,23 @@ def check(manifest: Path = MANIFEST) -> None:
 
 
 @app.command()
+def test() -> None:
+    """Run the adapter tests in the checked runtime without rebuilding it."""
+    private()
+    runtime = json.loads(MANIFEST.read_bytes())["runtime"]
+    job = hf.run_job(
+        image=IMAGE,
+        command=["bash", "-ec", BOOT + UNPACK + 'printf "%s" "$TEST_SOURCE" > test_workarena.py\npython -m pytest -q -rs test_workarena.py'],
+        env={"KWE_REV": upload(), "RUNTIME": runtime, "TEST_SOURCE": Path("tests/workarena/test_workarena.py").read_text()},
+        name="kwe-workarena-test",
+        flavor="cpu-basic",
+        timeout="15m",
+        volumes=[volume()],
+    )
+    wait(job.id)
+
+
+@app.command()
 def access() -> None:
     """Check HF gate authorization without fetching instance details or starting a job."""
     hf.auth_check(repo_id=POOL, repo_type="dataset")
@@ -92,8 +115,8 @@ def run(
     runtime = json.loads(manifest.read_bytes())
     if task not in runtime["tasks"] or not 0 <= seed < 2**32:
         raise ValueError("Choose a task in the manifest and a nonnegative 32-bit seed")
-    if policy not in ("reviewkeep", "pointmemorykeep") or output.exists():
-        raise ValueError("Choose reviewkeep or pointmemorykeep and a fresh output file")
+    if policy not in POLICIES or output.exists():
+        raise ValueError(f"Choose one of {POLICIES} and a fresh output file")
     if runtime["image"] != IMAGE or not re.fullmatch("[a-f0-9]{64}", runtime["runtime"]):
         raise ValueError("Run the matching WorkArena check")
     access()

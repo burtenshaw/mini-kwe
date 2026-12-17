@@ -2,22 +2,31 @@
 
 import json
 import os
+import re
 import sys
+import traceback
+from collections import Counter
 from contextlib import ExitStack
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from urllib.parse import quote, urlsplit
 
+import browser_upstream
 from browsergym.workarena import ATOMIC_TASKS, TASK_CATEGORY_MAP
 from browsergym.workarena.instance import SNowInstance
 from browsergym.workarena.tasks.base import AbstractServiceNowTask
+from playwright.sync_api import Error as PageError
 from playwright.sync_api import JSHandle, Page, Route, sync_playwright
 
 from minikwe.agent import MODEL
-from minikwe.browser import interact
+from minikwe.browser import Browser, Screen, interact
+from minikwe.web import prediction_from
 
 TASKS = {cls.get_task_id(): cls for cls in ATOMIC_TASKS if TASK_CATEGORY_MAP[cls.get_task_id()] != "menu"}
+FINISH = '\nFinish with {"op":"DONE","value":"..."}. For a question, value is only the answer. Otherwise it is a short note.'
+MOVED = ("executed", "no visible change", "finished")
+SECRETS: list[str] = []
 
 
 class ServiceNowFrame:
@@ -55,26 +64,71 @@ class ServiceNowFrame:
             raise ValueError("A credential appeared in task content")
 
     def wait_for_function(self, expression: str, *, arg: str | bool) -> JSHandle:
-        self.element = self.page.wait_for_selector('iframe[name="gsft_main"]:visible')
-        frame = self.element.content_frame()
-        if not frame:
-            raise RuntimeError("Missing WorkArena frame")
-        handle = frame.wait_for_function(expression, arg=arg)
+        for attempt in range(4):
+            self.element = self.page.wait_for_selector('iframe[name="gsft_main"]:visible')
+            frame = self.element.content_frame()
+            if not frame:
+                raise RuntimeError("Missing WorkArena frame")
+            try:
+                frame.wait_for_load_state("load")
+                handle = frame.wait_for_function(expression, arg=arg)
+                break
+            except PageError:
+                # A navigation can replace the frame or its document while it is being read.
+                if attempt == 3:
+                    raise
+                self.page.wait_for_timeout(1500)
         self.check(json.dumps(handle.evaluate("s => s.view"), ensure_ascii=False))
         return handle
 
 
-def messages(trajectory: dict) -> list[dict]:
-    if trajectory["status"] == "done" and trajectory["steps"][-1]["action"].get("op") == "DONE":
-        answer = trajectory["steps"][-1]["action"].get("value")
-        if isinstance(answer, str) and answer.strip():
-            return [{"role": "assistant", "message": answer}]
-    return []
+class ServiceNowBrowser(Browser):
+    """ServiceNow forms can reload their frame after a read. Reread, and reject an action that lost its page."""
+
+    def observe(self) -> Screen:
+        for attempt in range(3):
+            try:
+                return super().observe()
+            except PageError:
+                if attempt == 2:
+                    raise
+                self.tab.wait_for_timeout(1500)
+
+    def perform(self, action: dict) -> str:
+        try:
+            return super().perform(action)
+        except PageError as error:
+            if "context was destroyed" not in str(error) and "detached" not in str(error):
+                raise
+            return "the page changed before the action. Check the current page"
 
 
-def run(task_id: str, seed: int, policy: str) -> dict:
+def reply(trajectory: dict) -> str:
+    """The accepted DONE value as message text. The shell may instead save a DONE object or plain text."""
+    done = [s["action"] for s in trajectory["steps"] if s["outcome"] == "finished"]
+    text = trajectory.get("answer") or ""
+    if done:
+        value = done[-1].get("value", "")
+    elif (saved := prediction_from(text)).get("op") == "DONE":
+        value = saved.get("value", "")
+    else:
+        value = text
+    return value.strip() if isinstance(value, str) else json.dumps(value, ensure_ascii=False)
+
+
+def labels(trajectory: dict) -> dict:
+    """Counts over fixed vocabularies only. Values, page text and model output never leave the job."""
+    steps = trajectory["steps"]
+    return dict(
+        outcomes=Counter(s["outcome"] if s["outcome"] in MOVED else "rejected" for s in steps),
+        ops=Counter(op if re.fullmatch("[A-Z]{1,12}", op := str(s["action"].get("op"))) else "other" for s in steps),
+    )
+
+
+def run(task_id: str, seed: int, policy: str, state: dict) -> None:
     cls = TASKS[task_id]
     instance = SNowInstance()
+    SECRETS.extend([instance.snow_url, *instance.snow_credentials, os.environ["HF_TOKEN"]])
     task = cls(seed=seed, instance=instance)
 
     def restrict(route: Route) -> None:
@@ -97,21 +151,42 @@ def run(task_id: str, seed: int, policy: str) -> dict:
                 page, (instance.snow_credentials[1], task.instance.snow_credentials[1], os.environ["HF_TOKEN"])
             )
             frame.check(goal)
-            trace = interact(frame, goal + "\nFor questions, give the answer in DONE.value.", policy, Path(work))
-            reward, terminal, _, _ = task.validate(page, messages(trace))
-            return dict(
-                task=task_id,
-                seed=seed,
-                policy=policy,
-                model=MODEL,
+            state["stage"] = "episode"
+            driver = ServiceNowBrowser(frame)
+            if policy == "upstreamkeep":
+                trace = browser_upstream.run(frame, goal + FINISH, Path(work), policy=policy, driver=driver, suite="arena")
+            else:
+                trace = interact(frame, goal + FINISH, policy, Path(work), driver=driver)
+            state["stage"] = "validate"
+            answer = reply(trace)
+            reward, terminal, _, _ = task.validate(page, [{"role": "assistant", "message": answer}] if answer else [])
+            state.update(
                 status=trace["status"],
                 passed=bool(terminal and reward == 1),
+                answered=bool(answer),
                 actions=len(trace["steps"]),
                 calls=len(trace["usage"]),
                 cost=sum(turn["cost"] for turn in trace["usage"]),
-                unchanged=sum(step["outcome"] == "no visible change" for step in trace["steps"]),
+                tokens=sum(turn["total_tokens"] for turn in trace["usage"]),
+                stage="teardown",
+                **labels(trace),
             )
+    state["stage"] = "done"
 
 
 if __name__ == "__main__":
-    Path("/tmp/summary.json").write_text(json.dumps(run(sys.argv[1], int(sys.argv[2]), sys.argv[3])))
+    task_id, seed, policy = sys.argv[1], int(sys.argv[2]), sys.argv[3]
+    state = dict(task=task_id, seed=seed, policy=policy, model=MODEL, stage="setup")
+    try:
+        run(task_id, seed, policy, state)
+    except Exception as error:  # Only the class and code location are kept. Messages can name the instance.
+        state["error"] = type(error).__name__
+        frames = traceback.extract_tb(error.__traceback__)
+        ours = [f for f in frames if "/tmp/cloud/" in f.filename or "/tmp/src/" in f.filename]
+        state["where"] = [f"{Path(f.filename).name}:{f.lineno}:{f.name}" for f in ours[-3:] + frames[-1:]]
+        detail = str(error)
+        for secret in SECRETS:
+            detail = detail.replace(secret, "<redacted>") if secret else detail
+        # Printed in this job's log for diagnosis only. The study runner never stores it.
+        state["detail"] = re.sub(r"https?://\S+", "<url>", detail)[:300]
+    Path("/tmp/summary.json").write_text(json.dumps(state))

@@ -1,0 +1,204 @@
+{
+  "batch": "wDev3",
+  "environment": {
+    "KWE_REV": "91e7dc3489567d74df3db0db3fb044c13de791880111d11f5861136401d86a2c",
+    "RUNTIME": "9c6d79c794fd895bf516b0fcd223c480a14571b2c231e49c3f26c106a226c794"
+  },
+  "scored": [
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 0,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 19,
+      "calls": 19,
+      "cost": 0.036674663999999996,
+      "tokens": 629722,
+      "outcomes": {
+        "executed": 12,
+        "rejected": 6,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 12,
+        "HOVER": 4,
+        "SELECT": 1,
+        "DBLCLICK": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.filter-service-catalog-item-list",
+      "seed": 0,
+      "policy": "upstreamkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": false,
+      "answered": true,
+      "actions": 24,
+      "calls": 28,
+      "cost": 0.008057508000000001,
+      "tokens": 436630,
+      "outcomes": {
+        "executed": 8,
+        "rejected": 16
+      },
+      "ops": {
+        "CLICK": 5,
+        "HIGHLIGHT": 8,
+        "TYPE": 5,
+        "KEY": 5,
+        "SELECT": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 0,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 10,
+      "calls": 10,
+      "cost": 0.00387,
+      "tokens": 88775,
+      "outcomes": {
+        "executed": 6,
+        "rejected": 3,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 5,
+        "TYPE": 1,
+        "SELECT": 2,
+        "KEY": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.order-loaner-laptop",
+      "seed": 0,
+      "policy": "upstreamkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 7,
+      "calls": 9,
+      "cost": 0.002061048,
+      "tokens": 60874,
+      "outcomes": {
+        "executed": 6,
+        "rejected": 1
+      },
+      "ops": {
+        "CLICK": 3,
+        "SELECT": 2,
+        "TYPE": 1,
+        "SCROLL": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 0,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 5,
+      "calls": 5,
+      "cost": 0.001218432,
+      "tokens": 18081,
+      "outcomes": {
+        "executed": 4,
+        "finished": 1
+      },
+      "ops": {
+        "CLICK": 2,
+        "HIGHLIGHT": 1,
+        "HOVER": 1,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.single-chart-value-retrieval",
+      "seed": 0,
+      "policy": "upstreamkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 3,
+      "calls": 6,
+      "cost": 0.0008500199999999999,
+      "tokens": 16859,
+      "outcomes": {
+        "rejected": 2,
+        "executed": 1
+      },
+      "ops": {
+        "HIGHLIGHT": 2,
+        "HOVER": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 0,
+      "policy": "reviewkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 6,
+      "calls": 6,
+      "cost": 0.002100792,
+      "tokens": 46071,
+      "outcomes": {
+        "executed": 4,
+        "rejected": 1,
+        "finished": 1
+      },
+      "ops": {
+        "TYPE": 2,
+        "SELECT": 1,
+        "CLICK": 2,
+        "DONE": 1
+      }
+    },
+    {
+      "task": "workarena.servicenow.create-problem",
+      "seed": 0,
+      "policy": "upstreamkeep",
+      "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+      "stage": "done",
+      "status": "done",
+      "passed": true,
+      "answered": true,
+      "actions": 4,
+      "calls": 6,
+      "cost": 0.001619424,
+      "tokens": 39082,
+      "outcomes": {
+        "executed": 4
+      },
+      "ops": {
+        "SELECT": 1,
+        "TYPE": 2,
+        "CLICK": 1
+      }
+    }
+  ],
+  "unscored": []
+}
