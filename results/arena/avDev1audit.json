@@ -1,0 +1,35 @@
+{
+  "batches": [
+    "avDev1"
+  ],
+  "audited": 23,
+  "flagged": [
+    {
+      "id": 599,
+      "policy": "reviewkeep",
+      "batch": "avDev1",
+      "expected": [
+        "__REDDIT__/f/machine learning/subscribe.json"
+      ]
+    },
+    {
+      "id": 599,
+      "policy": "sitekeep",
+      "batch": "avDev1",
+      "expected": [
+        "__REDDIT__/f/machine learning/subscribe.json"
+      ]
+    },
+    {
+      "id": 599,
+      "policy": "upstreamkeep",
+      "batch": "avDev1",
+      "expected": [
+        "__REDDIT__/f/machine learning/subscribe.json"
+      ]
+    }
+  ],
+  "tasks": [
+    599
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "rule": "Choose between reviewkeep and sitekeep by passed tasks. Ties go to the lower total inference cost. Development runs are diagnostics only.",
+  "batch": "avSel1",
+  "revision": [
+    "deda3848108607550ed35c65449af2da959177545a6e55ce7d7fbd53cc83ad49"
+  ],
+  "tasks": 48,
+  "candidates": {
+    "reviewkeep": {
+      "passed": 33,
+      "cost": 0.851077
+    },
+    "sitekeep": {
+      "passed": 32,
+      "cost": 0.808481
+    }
+  },
+  "reference": {
+    "upstreamkeep": {
+      "passed": 27,
+      "cost": 0.383138
+    }
+  },
+  "selected": "reviewkeep",
+  "recorded_before_hard_results": true
+}

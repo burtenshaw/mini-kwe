@@ -1,0 +1,18 @@
+{
+  "amends": "protocol.json",
+  "original_revision": "deda3848108607550ed35c65449af2da959177545a6e55ce7d7fbd53cc83ad49",
+  "revision": "bac25c6ec3911a4eb1bdf56b9196f369666c10c0c33c7da96f90b451b03adcd7",
+  "status": "Post hoc. The preregistered runs avSel1 and avHard1 stand as recorded.",
+  "reason": "The frozen DONE check accepted only a JSON object. In avSel1 the model often sent the same object encoded as a JSON string. The check rejected 44 reviewkeep, 52 sitekeep and 24 upstreamkeep DONE actions. Three sitekeep and two upstreamkeep trials ended at their action limit after a rejection, and 20 of 39 reviewkeep trials with a rejection later submitted a different response.",
+  "changes": [
+    "A DONE value that is a string encoding a JSON object is parsed and checked as that object",
+    "A response with an invalid status is rejected with the list of valid status codes",
+    "The submitted response is the parsed object"
+  ],
+  "unchanged": "Model, sampling, limits, arms, rules, task splits, evaluator, services, runtime and analysis",
+  "runs": {
+    "select": "avSel2",
+    "hard": "avHard2"
+  },
+  "analysis": "Report the corrected selection outcome. Keep reviewkeep, the preregistered selection, as the primary arm against upstreamkeep on the corrected Hard run, and report sitekeep as secondary."
+}

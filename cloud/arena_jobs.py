@@ -12,6 +12,7 @@ from threading import Lock
 from tempfile import TemporaryDirectory
 from pathlib import Path
 
+import httpx
 import huggingface_hub as hf
 import typer
 from browser_jobs import BOOT, IMAGE, private, runtime, volume, wait
@@ -106,6 +107,39 @@ PYTHONPATH=/tmp/evaluator python cloud/arena_eval.py split "/out/$1"
     wait(job.id)
     hf.download_bucket_files(BUCKET, [(remote, path)], raise_on_missing_files=True)
     (ROOT / "catalog_run.json").write_text(json.dumps(dict(job=job.id, revision=revision), indent=2) + "\n")
+
+
+MEDIA = (
+    "application/vnd.oci.image.index.v1+json",
+    "application/vnd.oci.image.manifest.v1+json",
+    "application/vnd.docker.distribution.manifest.list.v2+json",
+    "application/vnd.docker.distribution.manifest.v2+json",
+)
+
+
+@app.command()
+def services(tag: str = "latest") -> None:
+    """Pin each published site image by digest with the entrypoint its application Job runs."""
+    path = ROOT / "services.json"
+    if path.exists():
+        raise FileExistsError(path)
+    pinned = {}
+    with httpx.Client(follow_redirects=True, timeout=60) as client:
+        for site in ("shopping_admin", "shopping", "reddit", "gitlab"):
+            repo = "am1n3e/webarena-verified-" + site
+            scope = dict(service="registry.docker.io", scope=f"repository:{repo}:pull")
+            token = client.get("https://auth.docker.io/token", params=scope).raise_for_status().json()["token"]
+            headers = {"Authorization": "Bearer " + token, "Accept": ",".join(MEDIA)}
+            url = "https://registry-1.docker.io/v2/" + repo
+            reply = client.get(f"{url}/manifests/{tag}", headers=headers).raise_for_status()
+            if "manifests" in (manifest := reply.json()):
+                amd64 = next(m["digest"] for m in manifest["manifests"] if m["platform"]["architecture"] == "amd64")
+                reply = client.get(f"{url}/manifests/{amd64}", headers=headers).raise_for_status()
+            blob = client.get(f"{url}/blobs/{reply.json()['config']['digest']}", headers=headers).raise_for_status()
+            config = blob.json()["config"]
+            ref = f"{repo}@{reply.headers['docker-content-digest']}"
+            pinned[site] = dict(ref=ref, entry=config["Entrypoint"] + (config.get("Cmd") or []))
+    path.write_text(json.dumps(pinned, indent=2) + "\n")
 
 
 SITES = "shopping_admin,shopping,reddit"
@@ -322,12 +356,18 @@ def collect(batch: str) -> None:
 
 
 @app.command()
-def compare(name: str, batches: str, baseline: str = "reviewkeep", policies: str = "") -> None:
+def compare(name: str, batches: str, baseline: str = "reviewkeep", policies: str = "", exclude: str = "") -> None:
     """Pair arms by task, average repeats within a task, then bootstrap tasks against the baseline arm."""
     plans = [read(b + "_plan") for b in batches.split(",")]
     if len({p["environment"]["EVALUATOR"] for p in plans}) != 1 or len({p["catalog"] for p in plans}) != 1:
         raise ValueError("Compare batches with one evaluator and catalog")
-    rows = [r for b in batches.split(",") for r in read(b) if not policies or r["policy"] in policies.split(",")]
+    skip = {int(i) for i in exclude.split(",") if i}
+    rows = [
+        r
+        for b in batches.split(",")
+        for r in read(b)
+        if (not policies or r["policy"] in policies.split(",")) and r["id"] not in skip
+    ]
     by = defaultdict(lambda: defaultdict(list))
     for r in rows:
         by[r["policy"]][r["id"]].append(r)
@@ -335,6 +375,7 @@ def compare(name: str, batches: str, baseline: str = "reviewkeep", policies: str
     site = {r["id"]: r["site"] for r in rows}
     score = {p: {t: mean(r["verdict"]["passed"] for r in runs[t]) for t in tasks} for p, runs in by.items()}
     report = dict(batches=batches.split(","), revisions=sorted({p["environment"]["KWE_REV"] for p in plans}))
+    report["excluded"] = sorted(skip)
     report.update(tasks=len(tasks), baseline=baseline, policies={})
     for policy, runs in sorted(by.items()):
         trials = [r for t in tasks for r in runs[t]]

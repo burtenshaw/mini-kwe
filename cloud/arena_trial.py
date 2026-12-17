@@ -11,7 +11,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import browser_upstream
-from arena_site import SITES, ArenaBrowser
+from arena_site import SITES, ArenaBrowser, response
 from playwright.sync_api import sync_playwright
 
 from minikwe.agent import MODEL
@@ -49,7 +49,7 @@ def evaluate(command: str, task_id: int, *args: str) -> dict:
 
 
 def unwrap(action: dict) -> object:
-    return {k: v for k, v in action.items() if k != "op"} if "task_type" in action else action.get("value")
+    return {k: v for k, v in action.items() if k != "op"} if "task_type" in action else response(action)
 
 
 def answer(trial: dict) -> object:

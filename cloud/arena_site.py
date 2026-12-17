@@ -10,6 +10,7 @@ from playwright.sync_api import BrowserContext, Page, Playwright, Request
 from playwright.sync_api import Error as PageError
 
 from minikwe.browser import Browser, Screen
+from minikwe.web import prediction_from
 
 
 @dataclass(frozen=True)
@@ -76,7 +77,9 @@ STATUSES = {
 
 
 def response(action: dict) -> object:
-    return action if "task_type" in action else action.get("value")
+    """The response object in DONE, also when the model encoded it as a JSON string."""
+    value = action if "task_type" in action else action.get("value")
+    return prediction_from(value) or value if isinstance(value, str) else value
 
 
 class ArenaBrowser(Browser):
@@ -124,8 +127,10 @@ class ArenaBrowser(Browser):
     def perform(self, action: dict) -> str:
         if action.get("op") == "DONE":
             value = response(action)
-            if not isinstance(value, dict) or value.get("status") not in STATUSES:
+            if not isinstance(value, dict):
                 return "invalid final response. Put the RESPONSE JSON object in value"
+            if value.get("status") not in STATUSES:
+                return "invalid status. Use one of " + ", ".join(sorted(STATUSES))
             if str(value.get("task_type")).upper() not in ("RETRIEVE", "MUTATE", "NAVIGATE"):
                 return "invalid task_type. Use RETRIEVE, MUTATE or NAVIGATE"
         if action.get("op") == "GOTO":
