@@ -131,7 +131,7 @@ The scored traces recorded 159,419 provider calls, 632,720,257 model tokens and 
 
 ## The 16K settings retests
 
-These are repeat experiments on previously tested requests. Both agents used low effort, temperature 1, top-p 0.95, top-k 20, a 16,384-token response cap and retained reasoning. The shell follows the `upstreamkeep` adapter in `49212cb`. Each retest uses a [limited patch](../cloud/browser_profile.py) to the archived worker. Results apply to the particular browser bridge available to the shell in that experiment.
+These are repeat experiments on previously tested requests. Both agents used low effort, temperature 1, top-p 0.95, top-k 20, a 16,384-token response cap and retained reasoning. The shell follows the `upstreamkeep` adapter in `49212cb` on branch `harness-knobs`. Each retest uses a [limited patch](../cloud/browser_profile.py) to the archived worker. Results apply to the particular browser bridge available to the shell in that experiment.
 
 ### One policy across six settings
 

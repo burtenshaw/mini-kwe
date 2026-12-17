@@ -43,7 +43,7 @@ the policy list. Base names such as `publisher`, `deliberate` and `discuss`
 keep the original 4,096-token setting.
 
 The `keep` suffix follows the supplied harness experiment in commit
-`050b204`. It reuses the base policy's tools and instructions, sends prior
+`050b204` on branch `harness-knobs`. It reuses the base policy's tools and instructions, sends prior
 completed reasoning fields back to the provider, increases the maximum
 response to 16,384 tokens, and asks for a smaller step after a blank cut-off
 when another turn remains. Publisher retains its specific recovery for

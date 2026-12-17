@@ -8,10 +8,11 @@ The command returns the files, an answer, and a private record of the tool calls
 
 This is a fork of [mini-SWE-agent 2.4.6](https://github.com/SWE-agent/mini-swe-agent/tree/04d809ceab9df28f9adaed044884180159172930).
 It keeps the upstream loop, limits and trajectory writer. The knowledge-work
-entry point replaces the shell with task-specific tools. The original software
-engineering code remains under `src/minisweagent` with its [MIT license](LICENSE.md).
+entry point replaces the shell with task-specific tools. mini-kwe, including the
+vendored copy of mini-SWE-agent (kept unchanged in `src/minisweagent`), is
+released under the [MIT license](LICENSE.md).
 
-[Research and design](docs/knowledge-review.md) · [Evaluation protocol](docs/evaluation.md) · [Results and trace analysis](results/report.md) · [WebArena-Verified](docs/webarena.md)
+[Research and design](docs/knowledge-review.md) · [Evaluations and results](docs/evaluation.md) · [Model settings](results/harness.md) · [WebArena-Verified](docs/webarena.md)
 
 ## Run an office task
 
@@ -21,6 +22,8 @@ that only you can write to. The input folder and trace may contain sensitive
 information. The agent sends task text and tool observations to the model provider.
 
 ```bash
+git clone https://github.com/burtenshaw/mini-kwe
+cd mini-kwe
 uv venv --python 3.13
 source .venv/bin/activate
 uv pip install -e .
@@ -42,7 +45,8 @@ Markdown and text files. It rejects hidden files, links and subdirectories.
 Use only files you are authorized to process. Inputs and results stay in the
 private HF bucket under `work/<run id>` until you delete them. The worker uses
 Qwen/Qwen4-35B-A3B through the HF router with DeepInfra selected explicitly.
-There is no local inference fallback.
+There is no local inference fallback. The default policy is `publisherkeep`.
+`--policy` selects another ([tool study](docs/tool-study.md)).
 
 ## Scope
 
@@ -50,9 +54,13 @@ The office workspace reads text, including PDF page numbers and workbook tabs.
 It writes text, CSV, Markdown, JSON, simple DOCX files and XLSX workbooks.
 It cannot OCR scanned pages, recalculate formulas, verify visual layout or send
 messages. Review artifacts before opening or acting on them. The AutomationBench
-adapter uses simulated applications. The web adapter works on recorded pages.
+adapter uses simulated applications. The offline web adapter scores actions on
+recorded Mind2Web pages. The browser controller acts on live, isolated sites
+inside HF Jobs ([browser study](docs/browser-study.md),
+[WebArena-Verified](docs/webarena.md)).
 
 For the reproducible development and evaluation commands, see the
 [evaluation guide](docs/evaluation.md). Agent behavior lives in
-[agent.py](src/minikwe/agent.py), file tools in [office.py](src/minikwe/office.py)
-and the experiment controller in [loop.py](cloud/loop.py).
+[agent.py](src/minikwe/agent.py), policies in [config.py](src/minikwe/config.py),
+file tools in [office.py](src/minikwe/office.py) and the experiment controller
+in [loop.py](cloud/loop.py).

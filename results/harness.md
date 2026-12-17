@@ -12,8 +12,9 @@ all-check passes from 21/60 to 45/60 and the JobBench Easy rubric score from
 65.6% to 72.6% on matched tasks. Web replay accuracy showed no detectable change. The same
 settings lift the original mini-SWE-agent even more, which shrinks
 mini-kwe's measured JobBench lead over it to a few points. The report
-then describes a lean core that makes these settings the default, replaces
-22 named policies with option sets and cuts `agent.py` from 480 to 207 lines.
+then describes a lean core, built on branch `harness-knobs`, that makes these
+settings the default, replaces 22 named policies with option sets and cuts
+`agent.py` from 480 to 207 lines.
 It ends with the failures that remain, and the JobBench section reports a
 set of ablations that test which office safeguards still matter.
 
@@ -201,7 +202,9 @@ tasks, and its AutomationBench lead is not significant. On JobBench, the
 earlier leads of about 20 points mostly measured the baseline's settings
 rather than what mini-kwe's tools and prompts add. On AutomationBench the lead
 changed little, from 13.3 to 10.0 points, and is not significant under either
-setting.
+setting. These figures use `deliberate` and `deliberatekeep`. With discussion
+lookup, `discusskeep` led the original agent by 28.33 points [+13.33, +43.33]
+on the same 30 tasks ([settings-matched audit](fairness.md)).
 
 ## Why kept reasoning matters
 
@@ -231,8 +234,10 @@ policies from earlier rounds stayed in the code because every comparison
 needed them by name. The lean core keeps one agent and moves every mini-kwe
 variation into data. This section describes the core as built on branch
 `harness-knobs` (commit 7360274) and how it was checked against the old code.
-`main` carries a port of it (9259286 and 7a684ec) that adds the browser arms and
-keeps reasoning out of saved traces.
+`main` did not adopt the lean core. It moved prompts and options into
+`config.py` (9259286) and keeps reasoning out of saved traces (7a684ec), but
+it keeps every policy name. Run this section's arms from 7360274 on branch
+`harness-knobs`.
 
 ### One agent, option arms
 
@@ -394,6 +399,6 @@ AutomationBench from 21/60 to 45/60 passes and JobBench Easy from 65.6% to
 72.6%, at about 15% more cost. With the same settings, the original
 mini-SWE-agent comes within a few points of mini-kwe on JobBench, and
 mini-kwe's 6-pass AutomationBench lead is not significant. The
-lean core makes these settings the default and expresses every mini-kwe
-experiment as data. The next step is the remaining
+lean core, built on branch `harness-knobs`, makes these settings the default
+and expresses every mini-kwe experiment as data. The next step is the remaining
 office failure: facts the agent reads but leaves out of its deliverables.

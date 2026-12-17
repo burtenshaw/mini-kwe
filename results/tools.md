@@ -193,7 +193,8 @@ after checking its missing package manifest. The agent got no extra attempt.
 A failed HTTP 520 request in the first workflow follow-up was retried without
 changing the task or configuration. Its previous job ID remains in the manifest.
 
-The CLI default now points to the tested publisher policy. After the office
+The CLI default now points to the tested publisher policy. The default later
+became `publisherkeep` ([tool study](../docs/tool-study.md)). After the office
 run we also changed long-line search excerpts to keep the matched text in
 view. A regression test covers this fix. The reported office scores predate
 that adjustment.

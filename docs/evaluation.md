@@ -15,7 +15,8 @@ The [tool study](tool-study.md) covers the current office default, learned
 web index, workflow settings and instructions for running the new comparison.
 The [historical tool comparison](../results/tools.md) and the original
 experiments below used temperature zero, 4,096 output tokens per call
-and no retained reasoning.
+and no retained reasoning. The [model-settings study](../results/harness.md)
+measures the effect of sampling, the output cap and retained reasoning.
 
 ## Reproduce the setup
 
@@ -68,7 +69,7 @@ The selection file names the best alternative and the best overall development
 policy separately. Compare the selected alternative against basic even if basic
 won development. Keep a weak result visible. Do not use the test set for another
 round of selection. To develop new candidates, add a policy in
-[agent.py](../src/minikwe/agent.py), pass a comma-separated list through
+[config.py](../src/minikwe/config.py), pass a comma-separated list through
 `--candidates`, and use a new prefix. Use another unseen split for future claims.
 
 | Policy | Reasoning effort | Distinct behavior |

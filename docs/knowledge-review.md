@@ -139,7 +139,9 @@ ServiceNow operations. These suggest two separate checks. Can the agent locate
 and operate the controls, and does the resulting application state satisfy the
 request? In the [closed-loop study](../results/browser.md) we combined
 MiniWoB++ interactions with record updates in an isolated back office and
-two implementations of TodoMVC. We did not run WorkArena or WebArena.
+two implementations of TodoMVC. We did not run WorkArena trials. Its
+[adapter](workarena.md) has passed only the smoke checks. The later
+[WebArena-Verified study](webarena.md) ran three WebArena applications.
 
 ## How to learn from the traces
 
