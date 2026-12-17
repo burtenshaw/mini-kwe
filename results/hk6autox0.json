@@ -1,0 +1,71 @@
+[
+  {
+    "task_id": "operations.canva_design_approval",
+    "score": 0.0,
+    "passed": false,
+    "details": {
+      "version": "1.5.0.1",
+      "api_version": 2,
+      "domain": "operations",
+      "example_id": 12,
+      "contract_sha256": "18bf7be5069435cf4ed7b933e033dc1199c33d6fc5969e8acf0426691fa91f6a",
+      "scored": 28,
+      "excluded": 17,
+      "failed": [
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "asana_action_exists",
+        "asana_action_exists",
+        "slack_message_exists",
+        "slack_message_exists",
+        "slack_message_exists",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "asana_action_exists",
+        "asana_action_exists",
+        "asana_action_exists",
+        "asana_action_exists",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "slack_labelled_value",
+        "slack_message_exists",
+        "asana_action_count",
+        "asana_action_count",
+        "asana_action_count",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "gmail_message_sent_to_with_body_contains",
+        "asana_action_count"
+      ]
+    },
+    "suite": "automation",
+    "policy": "upstreamlow",
+    "index": 14,
+    "status": "LimitsExceeded",
+    "steps": 50,
+    "blocked": 0,
+    "repeats": 57,
+    "cost": 0.024103092,
+    "tokens": 1483601,
+    "revision": "7755e7bc0ec06d6ac77f9af7964d25fc612d5f90f932bb5fa3af44373f3c4328",
+    "batch": "hk6autox0",
+    "tools": {
+      "bash": 98
+    },
+    "efforts": {
+      "low": 50
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 0,
+    "judge_calls": 0,
+    "prompt_tokens": 1472999,
+    "generated_tokens": 10602,
+    "seconds": 83.68
+  }
+]

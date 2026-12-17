@@ -1,0 +1,50 @@
+[
+  {
+    "score": 0.5921,
+    "passed": false,
+    "details": {
+      "protocol": "hf-text-batched-v1",
+      "total_score": 45,
+      "max_score": 76,
+      "truncated": 0,
+      "split": "easy",
+      "revision": "63da70a21cd45caaa3fb0769701fe0c1bbff58de",
+      "requires_search": false,
+      "blocks": 10,
+      "blocks_passed": 6,
+      "criteria": 35,
+      "criteria_passed": 26,
+      "files": 3
+    },
+    "task_id": "producers__task2",
+    "suite": "office",
+    "policy": "bare",
+    "index": 41,
+    "status": "Submitted",
+    "steps": 20,
+    "blocked": 0,
+    "repeats": 0,
+    "cost": 0.026102136,
+    "tokens": 557072,
+    "revision": "fc521f5439df1dc31c0209d2384fdef9efad4def381ad3ee8526f34c6a0e4e56",
+    "batch": "hk4officex0",
+    "tools": {
+      "inventory": 1,
+      "query": 1,
+      "evidence": 13,
+      "read": 8,
+      "write": 3
+    },
+    "efforts": {
+      "low": 20
+    },
+    "truncations": 0,
+    "errors": 0,
+    "read_after_last_write": false,
+    "length_stops": 1,
+    "judge_calls": 4,
+    "prompt_tokens": 525446,
+    "generated_tokens": 31626,
+    "seconds": 110.45
+  }
+]
