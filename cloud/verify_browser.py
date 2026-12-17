@@ -8,7 +8,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-from browser_metrics import check_cohort, compare, confirmation, digest, select, summarize
+from browser_metrics import check_cohort, compare, confirmation, diagnosis, digest, select, stratified, summarize
 from browser_profile import CONTROLLERS, overlay
 
 if __name__ == "__main__" and sys.argv[1] != "--worker":
@@ -17,6 +17,7 @@ if __name__ == "__main__" and sys.argv[1] != "--worker":
     from launch import BUCKET
 
 ROOT = Path("results")
+REGISTERED = ("fresh_test", "scope_test", "target_test", "linked_test", "filtered_test")
 
 
 def load(name: str) -> dict | list:
@@ -99,6 +100,44 @@ def verify_profile(protocol: dict, fixtures: dict) -> None:
             assert all(a.read(k) == b.read(k) for k in a.namelist())
 
 
+def check_readback(report: dict, groups: list[list[dict]]) -> None:
+    saved = [r for g in groups for r in g if r["passed"] and r["suite"] not in ("wob", "draft")]
+    assert set(report["counts"]) == {r["policy"] for r in saved}
+    for policy, suites in report["counts"].items():
+        assert set(suites) == {r["suite"] for r in saved if r["policy"] == policy}
+        for suite, summary in suites.items():
+            rows = [r for r in saved if r["policy"] == policy and r["suite"] == suite]
+            missing = set(summary["missing"])
+            assert missing <= {r["sha256"] for r in rows}
+            assert len(rows) == summary["verified"] == summary["observed"] + len(missing)
+            assert 0 <= summary["revisited"] <= summary["observed"]
+            if "unrevisited" in summary:
+                unseen = set(summary["unrevisited"])
+                assert missing <= unseen <= {r["sha256"] for r in rows}
+                assert summary["revisited"] + len(unseen) == len(rows)
+            assert 0 <= summary["last_page"] <= summary["observed"]
+            assert summary["observed_and_done"] == sum(
+                r["status"] == "done" and r["sha256"] not in missing for r in rows
+            )
+
+
+def strict_comparison(groups: list[list[dict]], stats: dict, candidate: str) -> dict:
+    indexed = {
+        p: {
+            (r["batch"], r["key"]): dict(r, passed=r["passed"] and r["sha256"] not in s["strict_exclusions"])
+            for g in groups
+            for r in g
+            if r["policy"] == p
+        }
+        for p, s in stats.items()
+    }
+    return {
+        p: stratified([(r, indexed[candidate][k]) for k, r in sorted(rows.items())])
+        for p, rows in indexed.items()
+        if p != candidate
+    }
+
+
 def verify(prefix: str) -> dict:
     protocol = load(prefix + "protocol")
     retest = prefix.startswith("bk")
@@ -121,6 +160,11 @@ def verify(prefix: str) -> dict:
     assert sum(protocol["tasks"].values()) == len(expected)
     if not retest:
         dev = [load(name) for name in choice["batches"]]
+        if protocol["split"] in REGISTERED:
+            assert load(prefix + "design") | {"policies": protocol["policies"]} == protocol
+            assert protocol["development"] == choice["batches"]
+            assert set(choice["scores"]) == {protocol["baseline"], *protocol["candidates"]}
+            assert protocol["catalog_digest"] == choice["catalog"]
         candidates = ",".join(p for p in choice["scores"] if p != choice["baseline"])
         rebuilt = select(dev, choice["baseline"], candidates, fixtures)
         for k in ("batches", "catalog", "runtime", "revision", "baseline", "challenger", "best"):
@@ -165,12 +209,25 @@ def verify(prefix: str) -> dict:
             report["upstream"] = compare(groups, "upstreamkeep", candidate)
             report["incumbent"] = compare(groups, "upstreamkeep", baseline)
             report["visual"] = compare(groups, "layoutkeep", "reviewkeep")
-        if protocol["split"] == "scope_test":
+        if protocol["split"] in ("scope_test", "filtered_test"):
             assert protocol["application"] == load("todo_runtime")
             assert protocol["limits"] == fixtures["limits"]
             assert [protocol[k] for k in ("temperature", "top_p", "top_k", "keep")] == [1, 0.95, 20, True]
             report["upstream"] = compare(groups, "upstreamkeep", candidate)
-            report["preview"] = compare(groups, "tabularkeep", "scopekeep")
+            if protocol["split"] == "scope_test":
+                report["preview"] = compare(groups, "tabularkeep", "scopekeep")
+            else:
+                report["table"] = compare(groups, "tabularkeep", candidate)
+        if protocol["split"] == "target_test":
+            assert protocol["limits"] == fixtures["limits"]
+            assert [protocol[k] for k in ("temperature", "top_p", "top_k", "keep")] == [1, 0.95, 20, True]
+            report["upstream"] = compare(groups, "upstreamkeep", candidate)
+            report["observation"] = compare(groups, "stablekeep", "geometrykeep")
+        if protocol["split"] == "linked_test":
+            assert protocol["limits"] == fixtures["limits"]
+            assert [protocol[k] for k in ("temperature", "top_p", "top_k", "keep")] == [1, 0.95, 20, True]
+            report["upstream"] = compare(groups, "upstreamkeep", candidate)
+            report["checks"] = compare(groups, "inspectkeep", "crosscheckkeep")
         if protocol["split"] == "pointer_test":
             report["memory"] = compare(groups, "point", "pointmemory")
         if protocol["split"] == "layout_test":
@@ -185,6 +242,8 @@ def verify(prefix: str) -> dict:
             assert protocol["application"] == load("todo_runtime")
     report.update(batches=protocol["batches"], revision=protocol["revision"], catalog=digest(fixtures))
     assert report == load(prefix + "comparison")
+    if protocol["split"] in REGISTERED:
+        assert digest(diagnosis(groups, baseline)) == digest(load(prefix + "diagnosis"))
 
     for plan_path in sorted(ROOT.glob(f"{prefix}*_plan.json")):
         name = plan_path.stem.removesuffix("_plan")
@@ -218,7 +277,7 @@ def verify(prefix: str) -> dict:
             hashes.add(row["sha256"])
             assert 0 < row["calls"] <= fixtures["limits"]["calls"] and len(row["operations"]) <= 24
             assert row["operations"] or row["policy"].removesuffix("keep") == "upstream"
-            if retest or protocol["split"] in ("fresh_test", "scope_test"):
+            if retest or protocol["split"] in REGISTERED:
                 if retest or name in protocol["batches"]:
                     assert row["revision"] == protocol["revision"]
                 assert row["counts"]["profile_calls"] == row["calls"]
@@ -251,30 +310,36 @@ def verify(prefix: str) -> dict:
             identical=sum(not row["paced"]["differences"] for row in drift["rows"]),
             same_verdict=sum(row["paced"]["same_verdict"] for row in drift["rows"]),
         )
-    readback = None
+    readback = after = None
     if set(protocol["tasks"]) - {"wob"}:
         readback = load(prefix + "readback")
         assert readback["batches"] == protocol["batches"]
-        assert set(readback["counts"]) == {
-            r["policy"] for group in groups for r in group if r["passed"] and r["suite"] not in ("wob", "draft")
-        }
-    for policy, suites in (readback["counts"] if readback else {}).items():
-        assert set(suites) == {
-            r["suite"]
-            for group in groups
-            for r in group
-            if r["passed"] and r["policy"] == policy and r["suite"] not in ("wob", "draft")
-        }
-        for suite, summary in suites.items():
-            saved = [r for g in groups for r in g if r["policy"] == policy and r["suite"] == suite and r["passed"]]
-            missing = set(summary["missing"])
-            assert missing <= {r["sha256"] for r in saved}
-            assert len(saved) == summary["verified"] == summary["observed"] + len(missing)
-            assert 0 <= summary["revisited"] <= summary["observed"]
-            assert 0 <= summary["last_page"] <= summary["observed"]
-            assert summary["observed_and_done"] == sum(
-                r["status"] == "done" and r["sha256"] not in missing for r in saved
-            )
+        check_readback(readback, groups)
+    if protocol["split"] in ("fresh_test", "scope_test", "linked_test", "filtered_test") or prefix == "bk14":
+        after = load(prefix + "after")
+        timeline = load(after["changes"])
+        assert after["batches"] == timeline["batches"] == protocol["batches"]
+        check_readback(after, groups)
+        for r in (r for g in groups for r in g if r["passed"] and r["suite"] not in ("wob", "draft")):
+            assert 0 < timeline["last_change"][r["sha256"]] <= len(r["operations"])
+        for p, suites in after["counts"].items():
+            for s, summary in suites.items():
+                assert set(readback["counts"][p][s]["missing"]) <= set(summary["missing"])
+    fresh = {}
+    if protocol["split"] == "linked_test":
+        unseen = {sha for arm in after["counts"].values() for suite in arm.values() for sha in suite["unrevisited"]}
+        observed = [[dict(r, passed=r["passed"] and r["sha256"] not in unseen) for r in g] for g in groups]
+        for arm in protocol["policies"]:
+            if arm != candidate:
+                fresh[arm] = compare(observed, arm, candidate)["mean"]
+    stats = sensitivity(prefix, protocol, groups, retried)
+    conservative = {}
+    if "stratified" in report and after:
+        rejected = {sha for suites in after["counts"].values() for suite in suites.values() for sha in suite["missing"]}
+        if checks["divergent"]:
+            rejected.update(r["sha256"] for r in drift["rows"] if r["passed"] and not r["paced"]["passed"])
+        cautious = {p: {"strict_exclusions": rejected.union(s["strict_exclusions"])} for p, s in stats.items()}
+        conservative = strict_comparison(groups, cautious, candidate)
     return dict(
         selection=candidate,
         comparison_sha256=digest(report),
@@ -286,8 +351,12 @@ def verify(prefix: str) -> dict:
         rechecked=checks["checked"],
         divergent=len(checks["divergent"]),
         paced=paced,
-        sensitivity=sensitivity(prefix, protocol, groups, retried),
+        sensitivity=stats,
+        strict_weighted=strict_comparison(groups, stats, candidate) if "stratified" in report else None,
+        conservative_weighted=conservative,
         readback_sha256=digest(readback) if readback else None,
+        after_sha256=digest(after) if after else None,
+        fresh_readback=fresh,
         confirmation={p: summarize([r for g in groups for r in g if r["policy"] == p]) for p in protocol["policies"]},
     )
 
@@ -300,8 +369,8 @@ def verify_all(prefixes: list[str]) -> dict:
         keys = set()
         for case in catalog.values():
             fixture = case["fixture"]
-            if case["suite"] in ("dropped", "reverted"):
-                partner = {"dropped": "accepted", "reverted": "synced"}[case["suite"]]
+            if case["suite"] in ("dropped", "reverted", "imported"):
+                partner = {"dropped": "accepted", "reverted": "synced", "imported": "steady"}[case["suite"]]
                 other = catalog[f"{partner}-{case['family']}-{case['seed']}"]
                 assert other["fixture"] == fixture and other["split"] == case["split"]
             else:
@@ -339,14 +408,15 @@ def submit(name: str, prefixes: list[str]) -> None:
     data = io.BytesIO()
     with zipfile.ZipFile(data, "w") as archive:
         for path in sorted(
-            [
+            {
                 *Path("cloud").glob("*.py"),
+                *(ROOT / (load(prefix + "protocol")["catalog"] + ".json") for prefix in prefixes),
                 ROOT / "browser_runtime.json",
                 *ROOT.glob("browserhours.json"),
                 *ROOT.glob("browsersuggestions.json"),
                 *ROOT.glob("todo_runtime.json"),
                 *(p for prefix in prefixes for p in ROOT.glob(f"{prefix}*.json*") if p.suffix in (".json", ".jsonl")),
-            ]
+            }
         ):
             archive.writestr(zipfile.ZipInfo(str(path)), path.read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
     revision = hashlib.sha256(data.getvalue()).hexdigest()

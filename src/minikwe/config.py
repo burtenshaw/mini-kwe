@@ -147,6 +147,8 @@ including exclusions. Confirm changes with narrow readbacks and stop once confir
 
 POLICIES["deliberate"] = POLICIES["specialist"] = POLICIES["verify"]
 POLICIES["coordinator"] = POLICIES["dispatch"] = POLICIES["ledger"]
+if overlap := BROWSER_PROMPTS.keys() & (POLICIES.keys() | OFFICE_PROMPTS.keys() | WORKFLOW_POLICIES.keys()):
+    raise ValueError(f"Browser policies must have unique names: {sorted(overlap)}")
 POLICIES.update({name: BASE + "\n" + instructions for name, instructions in BROWSER_PROMPTS.items()})
 POLICIES.update({name: PUBLISH + "\n" + instructions for name, instructions in OFFICE_PROMPTS.items()})
 POLICIES.update(

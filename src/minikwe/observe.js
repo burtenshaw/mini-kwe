@@ -216,5 +216,10 @@ rich => {
       options:tag === 'select' ? [...el.options].map(o => o.label) : []
     };
   });
-  return {nodes, preview, view:{body:document.body.innerText.trim().slice(0,12000), items}};
+  const canvases = visual ? [...document.querySelectorAll('canvas')].filter(el=>shown(el) && !clipped(el) &&
+    !['fixed','absolute'].includes(getComputedStyle(el).position)).map(el=>el.getBoundingClientRect())
+    .filter(r=>r.x>=0 && r.y>=0 && r.right<=innerWidth && r.bottom<=innerHeight &&
+      r.width>=12 && r.height>=12 && r.width*r.height<=250000).slice(0,3)
+    .map(({x,y,width,height})=>({x,y,width,height})) : [];
+  return {nodes, preview, canvases, view:{body:document.body.innerText.trim().slice(0,12000), items}};
 }

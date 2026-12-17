@@ -58,7 +58,7 @@ def audit(path: Path) -> dict:
     proof = False
     calls = 0
     if shell:
-        assert row["case"]["suite"] in ("vanillajs", "jquery") or row["driver_mode"] in ("pointer", "visual")
+        assert row["case"]["suite"] in ("vanillajs", "jquery") or row["driver_mode"] in ("pointer", "visual", "focus")
         if row.get("driver_mode"):
             assert all(1 <= s["call"] <= len(usage) for s in steps)
             assert all(a["call"] <= b["call"] for a, b in zip(steps, steps[1:]))
@@ -129,6 +129,12 @@ def audit(path: Path) -> dict:
                 counts["format"] += 1
             if result == "control obscured or stale":
                 counts["obscured"] += 1
+            if result.startswith("target changed on hover"):
+                counts["moved"] += 1
+            if result.startswith("Filtered list."):
+                counts["filtered_preview"] += 1
+            if result.startswith("Check the removal plan."):
+                counts["remaining_preview"] += 1
             counts["blocked"] += result not in ("executed", "no visible change") and not result.startswith(
                 "Removal preview only."
             )
@@ -182,6 +188,12 @@ def audit(path: Path) -> dict:
         assert verdict.get("conflict_injected", False) == ("conflict" in row["events"])
         if row["case"]["suite"] in ("synced", "reverted"):
             assert ("defaulted" in row["events"]) == ("pending" in row["events"] and row["case"]["suite"] == "reverted")
+        if row["case"]["suite"] in ("steady", "imported"):
+            assert row["events"].count("import") <= 1
+            if "restored" in row["events"]:
+                assert row["case"]["suite"] == "imported" and "import" in row["events"]
+            if verdict["passed"]:
+                assert "import" in row["events"]
     else:
         assert verdict["passed"] == (verdict["terminal"] and verdict["raw_reward"] == 1)
     return dict(
@@ -358,6 +370,9 @@ def select(groups: list[list[dict]], baseline: str, candidates: str, catalog: di
         "records_dev",
         "fresh_dev",
         "scope_dev",
+        "target_dev",
+        "linked_dev",
+        "filtered_dev",
     )
     check_cohort(groups, policies, catalog, split)
     scores = {}
@@ -432,6 +447,12 @@ def confirmation(selection: dict) -> tuple[str, list[str]]:
         policies.extend(p for p in ("layoutkeep", "reviewkeep", "upstreamkeep") if p not in policies)
     elif split == "scope_test":
         policies.extend(p for p in ("tabularkeep", "scopekeep", "upstreamkeep") if p not in policies)
+    elif split == "target_test":
+        policies.extend(p for p in ("stablekeep", "geometrykeep", "upstreamkeep") if p not in policies)
+    elif split == "linked_test":
+        policies.extend(p for p in ("inspectkeep", "crosscheckkeep", "upstreamkeep") if p not in policies)
+    elif split == "filtered_test":
+        policies.extend(["tabularkeep", "upstreamkeep"])
     elif split == "pointer_test":
         policies.extend(p for p in ("point", "pointmemory") if p not in policies)
     elif split == "layout_test":
@@ -507,6 +528,8 @@ def compare(groups: list[list[dict]], baseline: str, candidate: str) -> dict:
         branches = {"draft", "commit"}
     if "jquery" in result:
         branches = {"vanillajs", "jquery"}
+    if "steady" in result:
+        branches = {"steady", "imported"}
     if branches & result.keys():
 
         def request_key(r: dict) -> str:
@@ -537,6 +560,56 @@ def compare(groups: list[list[dict]], baseline: str, candidate: str) -> dict:
     return report
 
 
+def diagnosis(groups: list[list[dict]], baseline: str) -> dict:
+    """Keep matched regressions, repeat instability and browser claims separate."""
+    indexed = [{(r["policy"], r["key"]): r for r in group} for group in groups]
+    reference = indexed[0]
+    policies = sorted({p for p, _ in reference})
+    keys = sorted(k for p, k in reference if p == baseline)
+    assert keys and len(keys) * len(policies) == len(reference)
+    assert all(
+        len(table) == len(group) and table.keys() == reference.keys()
+        for table, group in zip(indexed, groups, strict=True)
+    )
+    assert len({r["sha256"] for group in groups for r in group}) == len(reference) * len(groups)
+    output = {}
+    for policy in policies:
+        pairs = [(table[baseline, k], table[policy, k]) for table in indexed for k in keys]
+        assert all(a["fixture"] == b["fixture"] and a["revision"] == b["revision"] for a, b in pairs)
+        rows = [b for _, b in pairs]
+        misses = [r for r in rows if not r["passed"]]
+        families = {r["family"] for r in rows}
+        stable = Counter(sum(table[policy, k]["passed"] for table in indexed) for k in keys)
+        output[policy] = dict(
+            trials=len(rows),
+            passed=len(rows) - len(misses),
+            repeat_histogram={str(n): stable[n] for n in range(len(groups) + 1)},
+            gains=sum(not a["passed"] and b["passed"] for a, b in pairs),
+            regressions=[(b["batch"], b["key"]) for a, b in pairs if a["passed"] and not b["passed"]],
+            families={
+                family: dict(
+                    trials=sum(r["family"] == family for r in rows),
+                    misses=sum(r["family"] == family for r in misses),
+                )
+                for family in sorted(families)
+            },
+            failed_at_submission=sum(r["status"] == "done" for r in misses),
+            failed_at_browser_done=sum(bool(r["counts"].get("claim")) for r in misses),
+            failed_after_budget=sum(r["status"] in ("LimitsExceeded", "budget", "actions") for r in misses),
+            failed_checks=dict(Counter(k for r in misses for k, ok in r.get("checks", {}).items() if not ok)),
+            affected_records=sum(r.get("collateral", 0) for r in rows),
+            lost_originals=sum(r.get("lost", 0) for r in rows),
+            episodes_with={
+                event: dict(
+                    trials=sum(bool(r["counts"].get(event)) for r in rows),
+                    passed=sum(bool(r["counts"].get(event)) and r["passed"] for r in rows),
+                )
+                for event in ("cutoff", "row_rejections", "scope_rejections", "previews", "cycles", "repeats")
+            },
+        )
+    return dict(baseline=baseline, batches=[g[0]["batch"] for g in groups], arms=output)
+
+
 if __name__ == "__main__":
     name, mode, batch, *args = sys.argv[1:]
     reports = ROOT / "reports"
@@ -555,7 +628,9 @@ if __name__ == "__main__":
             return json.loads((reports / f"{label}.json").read_bytes())
 
         groups = [load(b) for b in batch.split(",")]
-        if mode == "suggestions":
+        if mode == "diagnose":
+            output = diagnosis(groups, args[0])
+        elif mode == "suggestions":
             source = Path("/tmp/site/common/ui_utils.js").read_text()
             choices = set(json.loads(re.search(r"ui_utils\.COUNTRIES = (\[.*\]);", source)[1]))
             rows = [r for g in groups for r in g if r["family"] in ("use-autocomplete", "use-autocomplete-nodelay")]
@@ -643,6 +718,15 @@ if __name__ == "__main__":
             if split == "scope_test":
                 output["upstream"] = compare(groups, "upstreamkeep", selection["challenger"])
                 output["preview"] = compare(groups, "tabularkeep", "scopekeep")
+            if split == "target_test":
+                output["upstream"] = compare(groups, "upstreamkeep", selection["challenger"])
+                output["observation"] = compare(groups, "stablekeep", "geometrykeep")
+            if split == "linked_test":
+                output["upstream"] = compare(groups, "upstreamkeep", selection["challenger"])
+                output["checks"] = compare(groups, "inspectkeep", "crosscheckkeep")
+            if split == "filtered_test":
+                output["upstream"] = compare(groups, "upstreamkeep", selection["challenger"])
+                output["table"] = compare(groups, "tabularkeep", selection["challenger"])
             if split == "pointer_test":
                 output["memory"] = compare(groups, "point", "pointmemory")
             if split == "layout_test":

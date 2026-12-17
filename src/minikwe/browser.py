@@ -18,6 +18,7 @@ from minikwe import interaction
 from minikwe.agent import Router, solve
 from minikwe.navigation import Page
 from minikwe.web import prediction_from
+from minikwe.write_checks import WriteChecks
 from minisweagent.exceptions import LimitsExceeded
 
 if TYPE_CHECKING:
@@ -25,11 +26,25 @@ if TYPE_CHECKING:
     from playwright.sync_api import Page as Tab
 
 OBSERVE = Path(__file__).with_name("observe.js").read_text()
-BRIGHTNESS = r"""async ({image,rows,columns,side}) => {
+PIXELS = r"""async ({image,rows,columns,side}) => {
   const blob = new Blob([Uint8Array.from(atob(image), x=>x.charCodeAt(0))], {type:'image/png'});
   const bitmap=await createImageBitmap(blob);
   const c=new OffscreenCanvas(bitmap.width,bitmap.height).getContext('2d',{willReadFrequently:true});
   c.drawImage(bitmap,0,0);
+  if (!rows) {
+    const {width:w, height:h}=bitmap;
+    bitmap.close();
+    const data=c.getImageData(0,0,w,h).data;
+    const ink=i=>Math.max(...[0,1,2].map(k=>Math.abs(data[i+k]-data[k])))>64;
+    const points=[];
+    for (let y=0;y<h;y++) {
+      let a=0, b=w-1;
+      while (a<w && !ink((y*w+a)*4)) a++;
+      while (b>a && !ink((y*w+b)*4)) b--;
+      if (a<w) points.push([a,y],[b,y]);
+    }
+    return points;
+  }
   const w=bitmap.width/columns, h=bitmap.height/rows;
   const matrix=Array.from({length:rows},(_,y)=>Array.from({length:columns},(_,x)=>{
     const data=c.getImageData(x*w,y*h,w,h).data;
@@ -40,6 +55,11 @@ BRIGHTNESS = r"""async ({image,rows,columns,side}) => {
   bitmap.close();
   return 'Visible image on the '+side+'. Mean brightness by grid cell (0 black, 255 white), top to bottom:\n'+
     matrix.map(row=>row.join(' ')).join('\n');
+}"""
+SETTLED = """async (el, [x,y]) => {
+  await new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done)));
+  return el.isConnected && !el.matches(':disabled,[aria-disabled=true]') &&
+    el.contains(document.elementFromPoint(x,y));
 }"""
 HIT = """el => {
   if (!el.isConnected) return null;
@@ -165,6 +185,22 @@ def digest(value: object) -> str:
     return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
 
+def outline(points: list[list[int]]) -> list[list[int]]:
+    """Approximate the outer convex boundary, ignoring small rasterization errors."""
+    if len(points) < 3:
+        return []
+
+    def edge(a: list[int], b: list[int]) -> list[list[int]]:
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        area, tip = max((dx * (y - a[1]) - dy * (x - a[0]), [x, y]) for x, y in points)
+        if area <= 2 * (dx**2 + dy**2) ** 0.5:
+            return [a]
+        return edge(a, tip) + edge(tip, b)
+
+    left, right = min(points), max(points)
+    return edge(left, right) + edge(right, left)
+
+
 @dataclass
 class Screen:
     body: str
@@ -211,7 +247,12 @@ class Browser:
         pointer: bool = False,
         layout: bool = False,
         visual: bool = False,
+        stable: bool = False,
+        focus: bool = False,
     ):
+        self.focus = focus
+        self.stable = stable or focus
+        visual = visual or self.stable
         self.visual = visual
         self.layout = layout = layout or visual
         self.pointer = pointer or layout
@@ -223,6 +264,7 @@ class Browser:
         self.handle: JSHandle | None = None
         self.reviewed = ""
         self.removal_plan: dict[str, bool] = {}
+        self.checks = WriteChecks()
 
     def observe(self) -> Screen:
         if self.handle is not None:
@@ -248,7 +290,15 @@ class Browser:
             # Sample only the pixels Chromium painted, including any occlusion.
             pixels = self.tab.screenshot(clip=preview.pop("clip"))
             preview["image"] = base64.b64encode(pixels).decode()
-            self.screen.body += "\n" + self.tab.evaluate(BRIGHTNESS, preview)
+            self.screen.body += "\n" + self.tab.evaluate(PIXELS, preview)
+        if self.focus:
+            for clip in self.handle.evaluate("s => s.canvases"):
+                image = base64.b64encode(self.tab.screenshot(clip=clip)).decode()
+                boundary = outline(self.tab.evaluate(PIXELS, {"image": image}))
+                if 3 <= len(boundary) <= 32:
+                    self.screen.body += (
+                        f"\nCanvas at {clip}. Approximate outer convex boundary in local pixels: {boundary}"
+                    )
         return self.screen
 
     def drag(self, first: dict, end: object) -> str:
@@ -348,6 +398,11 @@ class Browser:
         elif op == "HOVER":
             self.tab.mouse.move(*point)
         elif op == "CLICK":
+            if self.stable:
+                # Hover can replace the icon or reveal a different control at the original point.
+                self.tab.mouse.move(*point)
+                if not element.evaluate(SETTLED, point):
+                    return "target changed on hover, inspect the page before clicking"
             self.tab.mouse.click(*point)
         elif op == "SELECT":
             choices = value if multiple else [value]
@@ -430,6 +485,8 @@ def interact(
     driver.pointer = policy in interaction.POINTER
     driver.layout = policy in interaction.LAYOUT
     driver.visual = policy in interaction.VISUAL
+    driver.stable = policy in interaction.STABLE
+    driver.focus = policy == "geometry"
     screen = driver.observe() if driver.rich else first
     history = []
     pending = {}
@@ -462,6 +519,8 @@ def interact(
             history[-1] += interaction.visible_changes(screen, after)
         if policy in interaction.READ_BACK:
             history[-1] += interaction.compare_receipt(screen, after, pending)
+        if policy == "crosscheck":
+            history[-1] += driver.checks.update(screen, after)
         screen = after
         if terminal and terminal():
             status = "terminal"

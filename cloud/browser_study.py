@@ -14,7 +14,9 @@ from browser_cases import Case, cases, frozen_cases
 from browser_jobs import BOOT, IMAGE, private, runtime, volume, wait
 from browser_metrics import confirmation, digest
 from launch import BUCKET, upload
+from linked_desk import LINKED, PAIRS, RELATED
 
+from minikwe.config import OPTIONS, THINK
 from minikwe.interaction import BROWSER_PROMPTS, REASONING
 
 app = typer.Typer()
@@ -139,23 +141,39 @@ def demo(
     batch: str,
     family: str,
     seed: int = 17011,
-    policy: str = "operator",
+    policy: str = "reviewkeep",
     interruption: str = "",
     implementation: str = "",
 ) -> None:
     """Run a single seeded sandbox task on HF and show only a redacted action timeline."""
     suites = {
         c.family: c.suite
-        for split in ("mixed_test", "controls_test", "widgets_test", "pointer_test", "cross_test", "layout_test")
+        for split in (
+            "mixed_test",
+            "controls_test",
+            "widgets_test",
+            "pointer_test",
+            "fresh_test",
+            "layout_test",
+            "target_test",
+        )
         for c in cases(split)
         if c.suite in ("desk", "wob")
     }
     if implementation:
-        suites = {c.family: c.suite for c in cases("todo_test") + cases("records_test") if c.suite == implementation}
+        suites = {
+            c.family: c.suite
+            for split in ("todo_test", "records_test", "scope_test")
+            for c in cases(split)
+            if c.suite == implementation
+        }
+    if not implementation and family in PAIRS + RELATED:
+        suites[family] = "steady"
     if family not in suites:
         raise ValueError("Choose a supported browser task family")
-    if interruption and (suites[family] != "desk" or interruption not in ("accepted", "dropped", "synced", "reverted")):
-        raise ValueError("Desk tasks support accepted, dropped, synced and reverted interruptions")
+    branches = {"desk": ("accepted", "dropped", "synced", "reverted"), "steady": LINKED}
+    if interruption and interruption not in branches.get(suites[family], ()):
+        raise ValueError("Choose an interruption supported by the selected task")
     if not 0 <= seed < 2**31:
         raise ValueError("Seed must be between 0 and 2147483647")
     case = Case(interruption or suites[family], family, seed, False)
@@ -175,6 +193,8 @@ def submit_batch(batch: str, arms: list[str], split: str, cohort: list[Case], pa
         raise ValueError("Distinct policies and 1 to 120 concurrent jobs required")
     allowed = {"guide", "upstream", *BROWSER_PROMPTS}
     if all(p.endswith("keep") for p in arms):
+        if any(OPTIONS.get(p.removesuffix("keep")) != THINK for p in arms if p != "upstreamkeep"):
+            raise ValueError("Browser keep policies require the low-effort model profile")
         allowed = {p + "keep" for p in ("upstream", *REASONING)}
     if not arms or not set(arms) <= allowed:
         raise ValueError("Unknown browser policy")
@@ -416,7 +436,15 @@ def readback(name: str, batches: str, changes: str = "") -> None:
         require_name(batch)
     if changes:
         require_name(changes)
-    analyze(name, ["readback", batches, changes])
+    analyze(name, ["readback", batches, changes] if changes else ["readback", batches])
+
+
+@app.command()
+def diagnose(name: str, batches: str, baseline: str) -> None:
+    """Locate matched regressions and recurring failures in audited trials without new inference."""
+    for batch in batches.split(","):
+        require_name(batch)
+    analyze(name, ["diagnose", batches, baseline])
 
 
 @app.command()
@@ -431,6 +459,73 @@ def collect(batch: str) -> None:
 def select(name: str, batches: str, candidates: str, catalog: str, baseline: str = "guide") -> None:
     """Choose one challenger using matched development episodes only."""
     analyze(name, ["select", batches, baseline, candidates, catalog])
+
+
+@app.command()
+def develop(prefix: str, template: Path, catalog: str, parallel: int = 36) -> None:
+    """Run two development repeats from an experiment design, then freeze the HF selection."""
+    require_name(prefix)
+    require_name(catalog)
+    if parallel not in range(1, 121):
+        raise ValueError("Choose 1 to 120 concurrent jobs across both repeats")
+    private()
+    inventory = json.loads((ROOT / f"{catalog}.json").read_bytes())
+    design = json.loads(template.read_bytes())
+    split = design["split"]
+    if (
+        split not in ("fresh_test", "scope_test", "target_test", "linked_test", "filtered_test")
+        or design["limits"] != inventory["limits"]
+    ):
+        raise ValueError("Choose a compatible 16K browser design and preflight inventory")
+    assert design["runtime"] == runtime() == inventory["runtime"]
+    assert {s: sum(c.suite == s for c in frozen_cases(split, inventory)) for s in design["tasks"]} == design["tasks"]
+    design.update(
+        catalog=catalog,
+        catalog_digest=digest(inventory),
+        revision=upload(),
+        selection=prefix + "selection",
+        development=[prefix + "dev1", prefix + "dev2"],
+        batches=[prefix + "test1", prefix + "test2"],
+    )
+    with (ROOT / f"{prefix}design.json").open("x") as stream:
+        print(json.dumps(design, indent=2), file=stream)
+    candidates = ",".join(design["candidates"])
+    baseline = design["baseline"]
+
+    def screen(batch: str) -> None:
+        run(
+            batch,
+            f"{baseline},{candidates}",
+            split.replace("_test", "_dev"),
+            max(1, parallel // 2),
+            design["revision"],
+            catalog,
+        )
+
+    with ThreadPoolExecutor(min(parallel, 2)) as pool:
+        list(pool.map(screen, design["development"]))
+    select(design["selection"], ",".join(design["development"]), candidates, catalog, baseline)
+    freeze(prefix)
+
+
+@app.command()
+def freeze(prefix: str) -> None:
+    """Bind the development choice to its design before launching any confirmation episodes."""
+    require_name(prefix)
+    design = json.loads((ROOT / f"{prefix}design.json").read_bytes())
+    chosen = json.loads((ROOT / f"{prefix}selection.json").read_bytes())
+    inventory = json.loads((ROOT / f"{design['catalog']}.json").read_bytes())
+    split, arms = confirmation(chosen)
+    assert chosen["catalog"] == design["catalog_digest"] == digest(inventory)
+    assert chosen["runtime"] == design["runtime"] == inventory["runtime"]
+    assert chosen["revision"] == design["revision"] and chosen["batches"] == design["development"]
+    assert chosen["baseline"] == design["baseline"] and split == design["split"]
+    assert set(chosen["scores"]) == {design["baseline"], *design["candidates"]}
+    assert set(arms) == {*chosen["scores"], *design["references"]}
+    assert not any((ROOT / f"{name}_plan.json").exists() for name in design["batches"])
+    with (ROOT / f"{prefix}protocol.json").open("x") as stream:
+        print(json.dumps(dict(design, policies=arms), indent=2), file=stream)
+    print(arms)
 
 
 @app.command()
@@ -450,6 +545,66 @@ def confirm(batch: str, selection: str, catalog: str, parallel: int = 40) -> Non
 def compare(name: str, batches: str, selection: str, catalog: str) -> None:
     """Compute task-paired completion rates, uncertainty, costs and failure categories on HF."""
     analyze(name, ["compare", batches, catalog, selection])
+
+
+@app.command()
+def evaluate(prefix: str, parallel: int = 48, shards: int = 32, dry_run: bool = False) -> None:
+    """Run a frozen pair once, reconstruct its browser actions and audit the outcomes on HF."""
+    require_name(prefix)
+    if parallel not in range(1, 121) or shards not in range(1, 65):
+        raise ValueError("Choose 1 to 120 concurrent trials and 1 to 64 reconstruction shards")
+
+    def read(name: str) -> dict:
+        require_name(name)
+        return json.loads((ROOT / f"{name}.json").read_bytes())
+
+    protocol = read(prefix + "protocol")
+    selection, catalog = protocol["selection"], protocol["catalog"]
+    chosen, inventory = read(selection), read(catalog)
+    split, policies = confirmation(chosen)
+    if (
+        protocol != read(prefix + "design") | {"policies": policies}
+        or split != protocol["split"]
+        or chosen["revision"] != protocol["revision"]
+        or chosen["batches"] != protocol["development"]
+        or chosen["catalog"] != digest(inventory)
+        or chosen["catalog"] != protocol["catalog_digest"]
+        or chosen["baseline"] != protocol["baseline"]
+        or chosen["runtime"] != protocol["runtime"]
+        or protocol["batches"] != [prefix + "test1", prefix + "test2"]
+    ):
+        raise ValueError("The selection or inventory no longer matches the frozen design")
+    names = protocol["batches"]
+    cases_to_run = frozen_cases(split, inventory)
+    trials = len(names) * len(policies) * len(cases_to_run)
+    print(f"{trials} HF trials. {len(cases_to_run)} starts × {len(policies)} policies × {len(names)} repeats.")
+    if dry_run:
+        return
+    if any((ROOT / f"{batch}_plan.json").exists() for batch in names):
+        raise FileExistsError("This comparison already started. Use resume or collect on the individual batches.")
+
+    def repeat(batch: str) -> None:
+        confirm(batch, selection, catalog, max(1, parallel // 2))
+
+    with ThreadPoolExecutor(min(parallel, 2)) as pool:
+        list(pool.map(repeat, names))
+    batches = ",".join(names)
+    compare(prefix + "comparison", batches, selection, catalog)
+    diagnose(prefix + "diagnosis", batches, chosen["baseline"])
+    check = prefix + "checked"
+    recheck(check, batches, shards)
+    if read(check)["divergent"]:
+        drift(prefix + "drift", check)
+    if any(case.suite != "wob" for case in cases_to_run):
+        readback(prefix + "readback", batches)
+        readback(prefix + "after", batches, check)
+    families = {case.family for case in cases_to_run}
+    if "form-sequence-2" in families:
+        forms(prefix + "forms", batches)
+    if "daily-calendar" in families:
+        calendar(prefix + "calendar", batches)
+    if families & {"use-autocomplete", "use-autocomplete-nodelay"}:
+        suggestions(prefix + "suggestions", batches)
 
 
 if __name__ == "__main__":

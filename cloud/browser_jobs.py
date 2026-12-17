@@ -140,6 +140,9 @@ def preflight(
     records: bool = False,
     fresh: bool = False,
     scope: bool = False,
+    target: bool = False,
+    linked: bool = False,
+    filtered: bool = False,
     previous: str = "",
 ) -> None:
     """Check all starting states and publish only their fingerprints."""
@@ -148,7 +151,27 @@ def preflight(
     if not name.isalnum() or path.exists():
         raise ValueError("Choose a fresh preflight name")
     if (
-        sum((recovery, mixed, sync, controls, widgets, intent, todo, pointer, cross, layout, records, fresh, scope)) > 1
+        sum(
+            (
+                recovery,
+                mixed,
+                sync,
+                controls,
+                widgets,
+                intent,
+                todo,
+                pointer,
+                cross,
+                layout,
+                records,
+                fresh,
+                scope,
+                target,
+                linked,
+                filtered,
+            )
+        )
+        > 1
         or previous
         and any(not part.isalnum() for part in previous.split(","))
     ):
@@ -174,6 +197,9 @@ def preflight(
             "RECORDS": str(int(records)),
             "FRESH": str(int(fresh)),
             "SCOPE": str(int(scope)),
+            "TARGET": str(int(target)),
+            "LINKED": str(int(linked)),
+            "FILTERED": str(int(filtered)),
             "PREVIOUS": previous,
         },
         name="kwe-browser-preflight",

@@ -48,7 +48,7 @@ def run(
     driver = Browser(tab)
     first = driver.observe()
     driver.rich = driver.structured = driver.widgets = driver.keyboard = driver.pointer = True
-    driver.layout = driver.visual = policy == "upstreamkeep"
+    driver.layout = driver.visual = driver.stable = driver.focus = policy == "upstreamkeep"
     initial = driver.observe()
     steps = []
 
@@ -81,7 +81,7 @@ def run(
     shell = json.loads(path.read_bytes())
     return dict(
         policy=policy,
-        driver_mode="visual" if driver.visual else "pointer",
+        driver_mode="focus" if driver.focus else "pointer",
         goal=goal,
         initial_screen=asdict(first),
         initial_controls=asdict(initial),

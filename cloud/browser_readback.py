@@ -162,6 +162,7 @@ def report(batches: str, changes: str = "") -> dict:
                     revisited=sum(i["revisited"] for i in items),
                     last_page=sum(i["last_page"] for i in items),
                     missing=[i["sha256"] for i in items if not i["observed"]],
+                    unrevisited=[i["sha256"] for i in items if not i["revisited"]],
                 )
                 for suite, items in suites.items()
             }

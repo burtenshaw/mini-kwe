@@ -46,9 +46,15 @@ def inventory() -> dict:
         splits = ("fresh_dev", "fresh_test")
     if os.environ.get("SCOPE") == "1":
         splits = ("scope_dev", "scope_test")
-    partners = {"dropped": "accepted", "reverted": "synced"}
+    if os.environ.get("TARGET") == "1":
+        splits = ("target_dev", "target_test")
+    if os.environ.get("LINKED") == "1":
+        splits = ("linked_dev", "linked_test")
+    if os.environ.get("FILTERED") == "1":
+        splits = ("filtered_dev", "filtered_test")
+    partners = {"dropped": "accepted", "reverted": "synced", "imported": "steady"}
     with sync_playwright() as pw, launch(pw) as engine:
-        if splits[0] == "fresh_dev":
+        if splits[0] in ("fresh_dev", "target_dev"):
             # Include the manually inspected development screens in duplicate detection.
             for family, seeds in (
                 ("number-checkboxes", (641032, 641034, 641051, 641052, 641053)),
@@ -72,6 +78,8 @@ def inventory() -> dict:
                     case = replace(case, seed=case.seed + 1)
                 while True:
                     task = case.make()
+                    if split.startswith("filtered_"):
+                        assert task.filter in ("active", "completed")
                     with sandbox(engine) as tab:
                         task.start(tab)
                         state = Browser(tab).observe()
@@ -108,7 +116,11 @@ def inventory() -> dict:
             revision=os.environ["KWE_REV"],
             runtime=os.environ["RUNTIME"],
             chromium=engine.version,
-            limits=asdict(Limits(tokens=16384) if dev in ("fresh_dev", "scope_dev") else Limits()),
+            limits=asdict(
+                Limits(tokens=16384)
+                if dev in ("fresh_dev", "scope_dev", "target_dev", "linked_dev", "filtered_dev")
+                else Limits()
+            ),
             entries=entries,
         )
 

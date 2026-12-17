@@ -90,7 +90,10 @@ row, including repeated names. Avoid toggling an active choice off. If a necessa
 is missing or blocked, do not claim success or repeat an action that has no effect."""
 BROWSER_PROMPTS.update(dict.fromkeys(sorted(WIDGETS), LANDMARKS + PRACTICE))
 LIVE = {"live", "brief"}
-VISUAL = {"review", "tabular", "scope"}
+STABLE = {"stable", "geometry"}
+VERIFY_WRITES = {"inspect", "crosscheck"}
+PREVIEW = {"scope", "coverage"}
+VISUAL = {"review", "tabular", *PREVIEW, *STABLE, *VERIFY_WRITES}
 LAYOUT = {"layout", "spatial", *VISUAL}
 ROWS = {"rows", "guarded", *VISUAL}
 POINTER = {"point", "pointmemory", *LIVE, *LAYOUT}
@@ -290,9 +293,26 @@ Check that every qualifying word matches. A shared prefix, number or one word is
             extra += """
 Compare the reference pattern with the current checkbox grid by row and column. Identify the
 foreground and background. After each change, check what still differs. Preserve matching cells."""
-    if policy in {"tabular", "scope"}:
-        extra += row_scope.instructions(screen, policy == "scope")
-    if policy == "spatial":
+    if policy in {"tabular", *PREVIEW}:
+        extra += row_scope.instructions(screen, policy in PREVIEW)
+    if policy in VERIFY_WRITES:
+        extra += """
+After the last save, reopen every affected list. Check all changed rows against the user's
+requirements in those fresh views. An earlier check can become stale. Correct only discrepancies,
+then verify the entire result again. Use the original values for exchanges. If a change cannot
+be verified, say what remains uncertain instead of claiming success."""
+    if policy == "geometry":
+        if any("position" in i for i in items):
+            extra += """
+Read the visible coordinates. Group by row or column and compare every matching item, including
+letters, digits and shapes. For a question with answer buttons, select the answer on the page."""
+        if any("highlight" in i for i in items):
+            extra += """
+Select the exact requested text, preserving its punctuation. Verify the selected span and the
+requested style before submitting. If the selection is wrong, select again before changing styles."""
+        if history and (finish := final_button(screen)):
+            extra += f" A final control is visible: {finish}. Check whether the user requested submission or a draft."
+    if policy in ("spatial", "geometry"):
         if any("position" in i for i in items):
             extra += """
 Read items by position, not ID. Screen x increases rightward and y downward. On a labeled chart
@@ -404,12 +424,23 @@ def compare_receipt(before: Screen, after: Screen, pending: dict[str, dict[str, 
 
 
 def perform(driver: Browser, action: dict, policy: str) -> str:
-    if policy == "scope" and action.get("op") == "PREVIEW":
-        return row_scope.preview(driver, action)
+    if policy == "crosscheck" and action.get("op") == "DONE" and not driver.checks.warned:
+        if gaps := driver.checks.gaps():
+            driver.checks.warned = True
+            return "unverified DONE. " + gaps + " If verification is impossible, finish explaining the gap."
+    if policy in PREVIEW and action.get("op") == "PREVIEW":
+        return row_scope.preview(driver, action, require_full=policy == "coverage")
+    if policy == "coverage" and action.get("op") == "DONE" and driver.reviewed != driver.screen.fingerprint:
+        if pending := row_scope.remaining(driver):
+            driver.reviewed = driver.screen.fingerprint
+            return (
+                "Check the removal plan. " + pending + " Review the original request before any edit. "
+                "If the plan was wrong or incomplete, replace the preview or finish explaining the discrepancy."
+            )
     if policy in {"guarded", *VISUAL} and action.get("op") == "CLICK":
         ref = str(action.get("id"))
         removals = row_removals(driver.screen)
-        if policy == "scope" and (blocked := row_scope.guard(driver, action, removals.get(ref))):
+        if policy in PREVIEW and (blocked := row_scope.guard(driver, action, removals.get(ref))):
             return blocked
         if ref in removals or "row" in action:
             row = removals.get(ref)

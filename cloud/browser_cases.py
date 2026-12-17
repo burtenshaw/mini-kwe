@@ -14,6 +14,7 @@ from urllib.parse import urlsplit
 from desk_site import FAMILIES, HELD_OUT, Desk
 from intent_desk import INTENTS, SINGLE_FORM, IntentDesk
 from interrupted_desk import BRANCHES, RECOVERY_DEV, InterruptedDesk
+from linked_desk import LINKED, PAIRS, RELATED, LinkedDesk
 from sync_desk import SYNC, SyncDesk
 from todo_assets import APPS
 from todo_site import BULK, CONDITIONS, SELECTION, TASKS, Checklist, ConditionalList
@@ -147,6 +148,24 @@ UNSEEN_VISUAL = (
     "visual-addition",
     "click-pie",
 )
+TARGETING = (
+    "social-media",
+    "social-media-some",
+    "social-media-all",
+    "count-sides",
+    "count-shape",
+    "click-shape",
+    "drag-items-grid",
+    "grid-coordinate",
+    "ascending-numbers",
+    "text-editor",
+    "form-sequence-2",
+    "email-inbox-star-reply",
+    "use-autocomplete",
+    "highlight-text-2",
+    "click-menu-2",
+)
+NEW_TARGETING = ("click-widget", "click-tab-2-medium", "click-collapsible-2", "choose-date-easy", "click-option")
 DUPLICATE_SEEDS = {("form-sequence-3", s) for s in (36782, 36785, 112780, 132780)}
 SITE = Path("/tmp/site")
 
@@ -171,12 +190,39 @@ class Case:
             return IntentDesk(self.family, self.seed, self.suite)
         if self.suite in SYNC:
             return SyncDesk(self.family, self.seed, self.suite)
+        if self.suite in LINKED:
+            return LinkedDesk(self.family, self.seed, self.suite)
         if self.suite in BRANCHES:
             return InterruptedDesk(self.family, self.seed, self.suite)
         return {"desk": Desk, "wob": MiniWoB}[self.suite](self.family, self.seed)
 
 
 def cases(split: str) -> list[Case]:
+    if split in ("filtered_dev", "filtered_test"):
+        dev = split == "filtered_dev"
+        selected = []
+        workflows = ("cancel", "intersection") if dev else ("cancel", "intersection", "refresh", "retag")
+        for i, family in enumerate(workflows):
+            start = (802000 if dev else 822000) + 60 * i
+            seeds = [s for s in range(start, start + 60) if Case("vanillajs", family, s, False).make().filter != "all"]
+            for seed in seeds[: 2 if dev else 6]:
+                selected.extend(Case(app, family, seed, i >= 2) for app in APPS)
+        return selected
+    if split in ("linked_dev", "linked_test"):
+        dev = split == "linked_dev"
+        return [
+            Case(suite, family, (752000 if dev else 772000) + 60 * i + j, family in RELATED)
+            for i, family in enumerate(PAIRS if dev else PAIRS + RELATED)
+            for j in range(3 if dev else 5)
+            for suite in LINKED
+        ]
+    if split in ("target_dev", "target_test"):
+        dev = split == "target_dev"
+        return [
+            Case("wob", family, (712000 if dev else 732000) + 60 * i + j, family in NEW_TARGETING)
+            for i, family in enumerate(TARGETING if dev else TARGETING + NEW_TARGETING)
+            for j in range(2 if dev else 4)
+        ]
     if split in ("scope_dev", "scope_test"):
         dev = split == "scope_dev"
         return [
@@ -331,7 +377,7 @@ def frozen_cases(split: str, inventory: dict) -> list[Case]:
         assert trial.key == key
         if trial != planned:
             assert (
-                split.startswith(("controls_", "widgets_", "pointer_", "cross_", "layout_", "fresh_"))
+                split.startswith(("controls_", "widgets_", "pointer_", "cross_", "layout_", "fresh_", "target_"))
                 and trial.suite == planned.suite == "wob"
             )
             assert trial.family == planned.family and trial.transfer == planned.transfer
@@ -368,7 +414,7 @@ def sandbox(browser: Browser) -> Iterator[Page]:
 class MiniWoB:
     def __init__(self, family: str, seed: int):
         known = DEVELOPMENT + TRANSFER + EXTRA + EXTENSION + NEW_WIDGETS + POINTER + NEW_POINTER + NEW_CROSS
-        if family not in known + LAYOUT + NEW_LAYOUT + UNSEEN_VISUAL:
+        if family not in known + LAYOUT + NEW_LAYOUT + UNSEEN_VISUAL + NEW_TARGETING:
             raise ValueError("Unknown browser task")
         self.family, self.seed = family, seed
         self.events: list[str] = []

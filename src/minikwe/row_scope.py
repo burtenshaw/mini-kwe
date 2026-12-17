@@ -45,8 +45,28 @@ and remove one selected row at a time. No preview is needed for other edits."""
     )
 
 
-def preview(driver: Browser, action: dict) -> str:
+def partial_list(screen: Screen) -> bool:
+    links = {item["text"].casefold(): item.get("current", False) for item in screen.items if item["tag"] == "a"}
+    return links.get("all") is False and any(links.get(k) for k in ("active", "completed", "open", "closed"))
+
+
+def remaining(driver: Browser) -> str:
+    if not driver.removal_plan:
+        return ""
+    if partial_list(driver.screen):
+        return "Open All before checking the remaining entries."
+    visible = rows(driver.screen)
+    if pending := [title for title in driver.removal_plan if title in visible]:
+        return "Still visible from the preview: " + json.dumps(pending, ensure_ascii=False)[:800]
+    return ""
+
+
+def preview(driver: Browser, action: dict, *, require_full: bool = False) -> str:
     driver.removal_plan.clear()
+    if require_full:
+        driver.reviewed = ""
+        if partial_list(driver.screen):
+            return "Filtered list. Open All and check the full set before previewing. No entries selected."
     items = rows(driver.screen)
     only, exclude = action.get("only", []), action.get("except", [])
     phrase = action.get("contains", "")

@@ -10,6 +10,7 @@ from browser_cases import cases, launch, sandbox
 from browser_readback import coverage
 from intent_desk import IntentDesk
 from interrupted_desk import BRANCHES, InterruptedDesk
+from linked_desk import LINKED, PAIRS, RELATED, LinkedDesk
 from sync_desk import NOTICE, SYNC, SyncDesk
 
 from minikwe import interaction
@@ -28,6 +29,65 @@ playwright = pytest.importorskip("playwright.sync_api")
 def engine() -> Iterator[Engine]:
     with playwright.sync_playwright() as pw, launch(pw) as browser:
         yield browser
+
+
+@pytest.mark.parametrize(
+    ("family", "reverse"), [(family, reverse) for family in PAIRS + RELATED for reverse in (True, False)]
+)
+def test_linked_import_is_invisible_on_receipts_and_repairable(family: str, reverse: bool) -> None:
+    clean, imported = (LinkedDesk(family, 850121, branch) for branch in LINKED)
+    assert clean.state_digest() == imported.state_digest() and not imported.verify()["passed"]
+    edits = [
+        (area, ref, row)
+        for area, table in clean._wanted.items()
+        for ref, row in table.items()
+        if row != clean._initial[area][ref]
+    ]
+    assert len(edits) == (3 if family == "rotate_owners" else 2)
+    if reverse:
+        edits.reverse()
+    for version, (area, ref, row) in enumerate(edits):
+        args = f"/{area}/{ref}/edit", {"v": str(version)}, row
+        assert clean._render(*args) == imported._render(*args)
+    assert clean.verify()["passed"] and not imported.verify()["passed"]
+    assert "restored" not in clean.events and imported.events.count("restored") == 1
+    area, ref, row = edits[0]
+    imported._render(f"/{area}/{ref}/edit", {"v": str(len(edits))}, row)
+    assert imported.verify()["passed"] and imported.state_digest() == clean.state_digest()
+
+
+def test_recheck_invalidates_earlier_evidence_and_detects_a_restored_field(engine: Engine) -> None:
+    with sandbox(engine) as page:
+        desk = LinkedDesk("approve_pair", 850122, "imported")
+        desk.start(page)
+        driver = Browser(page, visual=True)
+        a, b = re.findall(r"E-\d+", desk.goal)
+
+        def reopen() -> str:
+            page.get_by_role("link", name="Expenses", exact=True).click()
+            return driver.checks.update(driver.screen, driver.observe())
+
+        def approve(ref: str) -> None:
+            page.get_by_role("link", name=ref).click()
+            page.get_by_role("link", name="Edit expense").click()
+            page.get_by_label("Status").select_option(label="Approved")
+            form = driver.observe()
+            page.get_by_role("button", name="Save expense").click()
+            assert ref in driver.checks.update(form, driver.observe())
+
+        driver.observe()
+        reopen()
+        approve(a)
+        assert "All submitted fields" in reopen()
+        approve(b)
+        assert not driver.checks.observed and not desk.verify()["passed"]
+        warning = interaction.perform(driver, {"op": "DONE"}, "crosscheck")
+        assert warning.startswith("unverified DONE") and a in warning and b in warning
+        diff = reopen()
+        assert a in diff and b not in diff and '["Approved", "Pending"]' in diff
+        approve(a)
+        assert "All submitted fields" in reopen() and desk.verify()["passed"]
+        assert interaction.perform(driver, {"op": "DONE"}, "crosscheck") == "finished"
 
 
 def file(page: Page, desk: InterruptedDesk | SyncDesk) -> str:

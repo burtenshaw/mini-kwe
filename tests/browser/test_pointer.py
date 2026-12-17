@@ -171,3 +171,48 @@ def test_visible_grid_uses_painted_pixels_and_survives_changes(engine: Engine) -
         assert screen.body == driver.screen.body
         tab.add_style_tag(content="img {opacity:0}")
         assert "Mean brightness" not in driver.observe().body
+
+
+def test_hover_reflow_cannot_send_a_click_to_a_neighbor(engine: Engine) -> None:
+    with sandbox(engine) as tab:
+        tab.set_content(
+            """<style>button { width:100px; height:40px }</style>
+            <button onpointerenter="this.parentNode.append(this)" onclick="this.textContent='Used'">Move</button>
+            <button onclick="this.textContent='Lost'">Keep</button>"""
+        )
+        driver = Browser(tab, stable=True)
+        first = driver.observe().items[0]
+        assert driver.perform({"op": "CLICK", "id": first["ref"]}).startswith("target changed")
+        keep, moved = driver.observe().items
+        assert keep["text"] == "Keep" and moved["text"] == "Move"
+        click(driver, moved["ref"])
+        assert [i["text"] for i in driver.screen.items] == ["Keep", "Used"]
+
+
+def test_icon_with_a_transient_hover_image(engine: Engine) -> None:
+    with sandbox(engine) as tab:
+        task = MiniWoB("social-media", 592900)
+        task.start(tab)
+        driver = Browser(tab, stable=True)
+        target = next(i for i in driver.observe().items if i["label"] == "like" and "@ignacio" in i["context"])
+        click(driver, target["ref"])
+        assert task.verify()["passed"]
+
+
+def test_canvas_outline_uses_composited_pixels(engine: Engine) -> None:
+    with sandbox(engine) as tab:
+        tab.set_content(
+            """<canvas width="96" height="80"></canvas>
+            <script>
+            const ctx=document.querySelector('canvas').getContext('2d');
+            ctx.beginPath(); ctx.moveTo(48,6); ctx.lineTo(7,70); ctx.lineTo(89,70); ctx.fill();
+            </script>"""
+        )
+        assert not Browser(tab, visual=True).observe().body
+        driver = Browser(tab, focus=True)
+        body = driver.observe().body
+        assert "convex boundary" in body and body.count("], [") == 2
+        tab.add_style_tag(content="body::after {content:'';position:fixed;inset:0;background:white}")
+        assert not driver.observe().body
+        tab.add_style_tag(content="body::after {display:none} canvas {opacity:0}")
+        assert not driver.observe().body

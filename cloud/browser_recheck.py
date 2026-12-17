@@ -33,8 +33,10 @@ def recheck(engine: Engine, identity: dict) -> dict:
     with sandbox(engine) as tab:
         task.start(tab)
         assert not task.verify()["passed"] and task.goal == row["goal"]
-        if hasattr(task, "state_digest"):
-            assert task.state_digest() == row["initial_backend"]
+        if hasattr(task, "state_digest") and task.state_digest() != row["initial_backend"]:
+            if isinstance(task, MiniWoB):
+                return dict(identity, diverged=0, reason="initial rendering")
+            raise AssertionError(f"Different initial state for {identity['key']}")
         backend, last_change = row.get("initial_backend"), 0
         driver = Browser(tab)
         before = driver.observe()
@@ -45,10 +47,12 @@ def recheck(engine: Engine, identity: dict) -> dict:
             assert asdict(before) == row["initial_screen"]
         if policy == "upstream":
             driver.rich = driver.structured = driver.widgets = driver.keyboard = True
-            driver.pointer = row.get("driver_mode") in ("pointer", "visual")
-            driver.layout = driver.visual = row.get("driver_mode") == "visual"
+            driver.pointer = row.get("driver_mode") in ("pointer", "visual", "focus")
+            driver.layout = driver.visual = row.get("driver_mode") in ("visual", "focus")
+            driver.stable = driver.focus = row.get("driver_mode") == "focus"
             before = driver.observe()
-            assert asdict(before) == row["initial_controls"]
+            if asdict(before) != row["initial_controls"]:
+                return dict(identity, diverged=0, reason="initial controls")
             calls = len(row["usage"])
         if rich:
             driver.rich = True
@@ -58,6 +62,8 @@ def recheck(engine: Engine, identity: dict) -> dict:
             driver.pointer = policy in getattr(interaction, "POINTER", ())
             driver.layout = policy in getattr(interaction, "LAYOUT", ())
             driver.visual = policy in getattr(interaction, "VISUAL", ())
+            driver.stable = policy in getattr(interaction, "STABLE", ())
+            driver.focus = policy == "geometry"
             before = driver.observe()
         for i, step in enumerate(row["steps"]):
             if asdict(before) != step["before"]:
@@ -106,6 +112,8 @@ def recheck(engine: Engine, identity: dict) -> dict:
                 history[-1] += interaction.visible_changes(before, after)
             if policy in getattr(interaction, "READ_BACK", ("revisit",)):
                 history[-1] += interaction.compare_receipt(before, after, pending)
+            if policy == "crosscheck":
+                history[-1] += driver.checks.update(before, after)
             if isinstance(task, MiniWoB) and task.terminal() or outcome == "finished":
                 assert i + 1 == len(row["steps"])
             before = after

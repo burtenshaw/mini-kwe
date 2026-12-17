@@ -31,10 +31,13 @@ def reproduce(engine: Engine, trial: dict, paced: bool) -> dict:
         driver.pointer = policy in getattr(interaction, "POINTER", ())
         driver.layout = policy in getattr(interaction, "LAYOUT", ())
         driver.visual = policy in getattr(interaction, "VISUAL", ())
+        driver.stable = policy in getattr(interaction, "STABLE", ())
+        driver.focus = policy == "geometry"
         if policy == "upstream":
             driver.rich = driver.structured = driver.widgets = driver.keyboard = True
-            driver.pointer = trial.get("driver_mode") in ("pointer", "visual")
-            driver.layout = driver.visual = trial.get("driver_mode") == "visual"
+            driver.pointer = trial.get("driver_mode") in ("pointer", "visual", "focus")
+            driver.layout = driver.visual = trial.get("driver_mode") in ("visual", "focus")
+            driver.stable = driver.focus = trial.get("driver_mode") == "focus"
         view = driver.observe()
         different = []
         steps = trial["steps"]
@@ -54,6 +57,8 @@ def reproduce(engine: Engine, trial: dict, paced: bool) -> dict:
             outcome = interaction.perform(driver, step["action"], mode)
             applied += 1
             after = driver.observe()
+            if policy == "crosscheck":
+                driver.checks.update(view, after)
             if outcome == "executed" and view.fingerprint == after.fingerprint:
                 outcome = "no visible change"
             if not identical or after.fingerprint != step["after"] or outcome != step["outcome"]:

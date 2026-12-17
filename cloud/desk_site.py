@@ -237,13 +237,15 @@ label { display: inline-block; width: 10rem }
 
 
 class Desk:
+    request = staticmethod(_request)
+
     def __init__(self, family: str, seed: int):
         rng = Random(seed)
         self._initial = _fixture(rng)
         self._wanted = deepcopy(self._initial)
         self._rows = deepcopy(self._initial)
         self.goal = (
-            _request(family, rng, self._wanted) + " Leave everything else unchanged and verify the saved result."
+            self.request(family, rng, self._wanted) + " Leave everything else unchanged and verify the saved result."
         )
         self._version = 0
         self._next = 900

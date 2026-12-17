@@ -183,3 +183,35 @@ def test_preview_rejects_bad_conditions_and_blocks_a_bulk_delete(engine: Engine)
             assert not driver.removal_plan
         assert "preview only" in interaction.perform(driver, dict(op="PREVIEW", only=keep), "scope")
         assert driver.removal_plan == dict.fromkeys(keep, True) and task.saved() == task.starting
+
+
+@pytest.mark.parametrize(("app", "seed"), [("vanillajs", 692180), ("jquery", 692180)])
+def test_filtered_preview_and_premature_finish_do_not_edit_the_list(engine: Engine, app: str, seed: int):
+    with sandbox(engine) as page:
+        task = ConditionalList("intersection", seed, app)
+        task.start(page)
+        driver = Browser(page, visual=True)
+        view = driver.observe()
+        completed = list(row_scope.rows(view))
+        assert row_scope.partial_list(view) and len(completed) == 5
+        wrong = dict(op="PREVIEW", only=completed[:2])
+        assert interaction.perform(driver, wrong, "coverage").startswith("Filtered list.")
+        assert not driver.removal_plan
+        view = act(driver, "CLICK", next(i for i in view.items if i["text"] == "All"))
+        preview = dict(op="PREVIEW", contains="booked", checked=False)
+        assert interaction.perform(driver, preview, "coverage").startswith("Removal preview only.")
+        titles = sorted(driver.removal_plan)
+        assert len(titles) == 3 and not set(titles).intersection(completed)
+        for title in titles:
+            view = act(driver, "HOVER", next(i for i in view.items if i.get("inline") and i["text"] == title))
+            (ref,) = interaction.row_removals(view)
+            if title == titles[-1]:
+                before = task.state_digest()
+                assert title in interaction.perform(driver, {"op": "DONE"}, "coverage")
+                assert task.state_digest() == before and not task.verify()["passed"]
+            action = dict(op="CLICK", id=ref, row=title, checked=False)
+            assert interaction.perform(driver, action, "coverage") == "executed"
+            view = driver.observe()
+        assert not row_scope.remaining(driver)
+        assert interaction.perform(driver, {"op": "DONE"}, "coverage") == "finished"
+        assert task.verify()["passed"]
