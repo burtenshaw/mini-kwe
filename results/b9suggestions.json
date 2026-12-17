@@ -1,0 +1,296 @@
+{
+  "batches": [
+    "b9test1",
+    "b9test2"
+  ],
+  "suggestions": [
+    {
+      "sha256": "a0a78119cb3892f55aba628f397e25659a129e15cbde3fd8fef267f081b7e108",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "1504903c6595b65a2f9a1b5be08fdcdc93709fe3d93e15686f30406f30ee33f5",
+      "policy": "guide",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "913b24ed269c8d6e3d95ba131b0f8e8a00e705ab14cf86394604b66310545729",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "b2a5b68cea094f1ada57742d76946bf44b24636b1f14012ce57af8062b118ebc",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "b016ec191fe242f5300ed388b7800aabd24974aa49fae39fb6226e9fc12bf861",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "2ba5f72ba3693ff1c1b9eb288a9d266a0148ede12adb79331720b323c8a013d8",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "a94e620f8defc7303f3044f8311ae0bc151a257f7c222e09ea66cc150bfeb471",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "20f863d98f39edb352c3de13267092a48015faea084e627420ad7c9a15e0283f",
+      "policy": "guide",
+      "passed": false,
+      "listed": false
+    },
+    {
+      "sha256": "f613f78026b21d36d891f0ef75f57c9a9d7f69c6a6cb2ac267f4b03acf0db8f2",
+      "policy": "landmarks",
+      "passed": false,
+      "listed": true
+    },
+    {
+      "sha256": "9078c67b828ae911d2e57d6fc6903a33594d3edc66f63afa002a0522456c391f",
+      "policy": "landmarks",
+      "passed": false,
+      "listed": false
+    },
+    {
+      "sha256": "37b94df1d595e83dec472915f833c234cacc5d7430b94c565658a7bbf62bb5b9",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "1264c23bae106afee60acfc611446a26d1df3721820cab29bf9f7f02feb18aea",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "208df158f844fbf74b65d31a8b0edc58843f730b836b41b67de9d617741cf34a",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "0d80b9e3faab212b1a280729736391a6bda2b7efd5ee81edf9d2d72301ba08c1",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "8583669bff583dd9de60f27fdb1ef79b6d2bef250c3d907e7e873faeefbdf405",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "1ce947bcea51a69b80ead67ac7bca96b297449118ad08726e87340f71ba78bbb",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "d0e9a5a9b741dc42502b5fc681cf21688fe42d0fc1b2789180b6b610151d966b",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "f76e5c8a0602b426f94fef5b7d71519c2d51b010bed3d11849a69dc4eaee23d3",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "ebc5d9db7acdf6fde3a1760fa8720d4b236915eebaea99e6ff3d2e9787e6fe4d",
+      "policy": "operator",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "bf2c117128611486b2e845011bb10c8087ba43cb84805ea89891fd2fe6fa1a4c",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "0eaa2a8354aa25980641d8e80d947cad6a09e8542798445306009c3c6e6fb46c",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "a2b01ba1ec8d2bd447a279fb62c8d1e02dd351b1f199450826599b35e758f18c",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "2c12b27d56162600ef0411af947be94af517f1b136d4c04336f9488de2ca0872",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "a9b6d5d6669655d956466c2d948b9115335b2bcbeac535ae5553e4dfc01811b3",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "3ad08a31f47b129bab68e579b2d3caaff22ce3695edbe838b1c6ad76de6b9bc5",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "be34e8ff2f7de606cbf4d5f2626b4cbe3dadbf3cd98faf73f7dfd27955bcc1d6",
+      "policy": "guide",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "175991fbe97c3083be58479cfd9a76fcf90027aa2e7c1dc15c4bff56bcafec00",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "7d9feb3e51c66e764becbfbe12129ff021ef2d2c5fe7af68c5077c131baf52a1",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "1e9c6e5a1bb46e5cfac0e2493de88431db5ec3e476bb2cd651adfe836b12f991",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "65a0258d90343ee06a51a72b5087d29407327a01c1ad2e3f952f04c3c881eeba",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "f07c4b2eb2ec45796fba6bd1ac206b7ae7caeb612c888238cb02eed43ca2d17b",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "c5509dc0f05f0779d5f185993dbc0807dc4f921a3f81ddee71e38c967ddce806",
+      "policy": "guide",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "1c9ed2669b0d53763db71ee0406249eaa82bc5a551236a95cd7192135c397cbe",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "d5fcbcb6bcd22ad85d4c49196ddee403a8ef13be12a39e03c92aa4f0bfef95e6",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "e5079604b56cbe9e6cd2f45cfe456a8b1035388cdc642ce5249f94c1c43d8a70",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "94c6f0f36f2c425fc469cd8a26c96e90178c54bcd31c7b035220ac13cde868f5",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "227548289a4a0b0c03f472f1a183401c53449823bb1d89d7a5ff3abe432e0e1a",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "280d8cc52a581548f3f4949e846fc2c489fe996021b3e44a0b91f6dbc55b20fd",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "b40ac92ff1de15ecedfb4b5ceda9381c78aa4cd09525f5d7223d5f6100940367",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "66dec5d1fae4862ed720569545a9829f22db60b7a4e804731284b896e5c54dbd",
+      "policy": "landmarks",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "00599e27bf6e634bb2b7a6ec35a5edf7d0e57dedf09aac1e2137a6eeb9bee7b8",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "7b585d47b4ed601c5302723e04aafa9f50321eba9418a85428c72f9c916958a6",
+      "policy": "operator",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "6d186e9dd02c8257f826a5c4b99c3a979e19fef737d761e12ac1edae0c8e8ebb",
+      "policy": "operator",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "224a61313e2893203a52e03818ef1339706cd3131b5381ade990dbbc419cbfe6",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "e892f3cea43cd5857ff5560453461aa5a8e1e6302b6cb782676824fee403a674",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "785c2e7ddd35f46d9a4e4e10ac2ceaeadaf9164a1d49d214890e1583bead824c",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "50a603dcfa2aee5ef31e699452d77c5de7c83b62b42a6b27ef8fa7ce74eecf6a",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "1fe0ad108d3cb723a7556e9f1b317b04bc49ea4a0faf7ff78e0916e46e579256",
+      "policy": "operator",
+      "passed": true,
+      "listed": true
+    }
+  ]
+}

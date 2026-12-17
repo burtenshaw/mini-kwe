@@ -1,0 +1,43 @@
+[
+  {
+    "batch": "b13example",
+    "split": "demo",
+    "policy": "pointmemory",
+    "revision": "e423910e4327e7eb83810bc33251c38db04aaff35701fea63c5dde982b7004cc",
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "chromium": "141.0.7390.37",
+    "key": "wob-highlight-text-2-81184",
+    "status": "terminal",
+    "events": [],
+    "suite": "wob",
+    "family": "highlight-text-2",
+    "seed": 81184,
+    "transfer": false,
+    "passed": true,
+    "raw_reward": 1,
+    "terminal": true,
+    "fixture": "00bdeba1726fe597120dffa7a506cd0cf8da1d99ce84cf8ba77ac7efdcae943f",
+    "final": "a9f9ab174dc92279281aff52def6a213ba861e09c7b513d01f2183bd8d4039ca",
+    "sha256": "f2ee895e7bda9cc68c8f317b8c09cad50abc42f3e06631ad8af2fa432fd1945d",
+    "calls": 2,
+    "tokens": 3227,
+    "cost": 0.00021012,
+    "operations": [
+      "HIGHLIGHT/p",
+      "CLICK/button"
+    ],
+    "quoted": false,
+    "model_seconds": 1.243,
+    "unique_states": 3,
+    "counts": {
+      "blocked": 0,
+      "unchanged": 0,
+      "repeats": 0,
+      "cycles": 0,
+      "inspections": 0,
+      "with_context": 1,
+      "with_reasoning": 1,
+      "reasoning_characters": 53
+    }
+  }
+]

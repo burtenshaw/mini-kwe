@@ -1,0 +1,222 @@
+{
+  "batches": [
+    "b16dev1",
+    "b16dev2"
+  ],
+  "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116",
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "catalog": "fb2cf78352a57bd5ee77c5125ff5735008b7750c34b68fd627c274fcf0bf64e6",
+  "baseline": "keymemory",
+  "challenger": "guarded",
+  "split": "records_dev",
+  "best": "guarded",
+  "scores": {
+    "keymemory": {
+      "completion": 0.9444444444444444,
+      "blind_retries": 0,
+      "collateral": 2,
+      "false_done": 2,
+      "cost": 0.112909416,
+      "suites": {
+        "jquery": {
+          "trials": 18,
+          "completed": 17,
+          "rate": 0.9444444444444444,
+          "statuses": {
+            "done": 18
+          },
+          "calls": 171,
+          "tokens": 995293,
+          "cost": 0.053412012,
+          "decisions": 171,
+          "actions": 153,
+          "counts": {
+            "claim": 18,
+            "with_context": 153,
+            "with_reasoning": 153,
+            "reasoning_characters": 274314,
+            "unchanged": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 195.574,
+          "false_done": 1,
+          "collateral": 1,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "vanillajs": {
+          "trials": 18,
+          "completed": 17,
+          "rate": 0.9444444444444444,
+          "statuses": {
+            "done": 18
+          },
+          "calls": 176,
+          "tokens": 1064819,
+          "cost": 0.059497404,
+          "decisions": 176,
+          "actions": 158,
+          "counts": {
+            "claim": 18,
+            "with_context": 158,
+            "with_reasoning": 158,
+            "reasoning_characters": 362196,
+            "blocked": 4,
+            "cutoff": 2,
+            "without_tool": 2,
+            "reasoning_only": 2,
+            "unchanged": 2,
+            "repeats": 1
+          },
+          "cutoff_tasks": 2,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 233.353,
+          "false_done": 1,
+          "collateral": 1,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    },
+    "rows": {
+      "completion": 0.9722222222222222,
+      "blind_retries": 0,
+      "collateral": 1,
+      "false_done": 1,
+      "cost": 0.11484291599999999,
+      "suites": {
+        "jquery": {
+          "trials": 18,
+          "completed": 17,
+          "rate": 0.9444444444444444,
+          "statuses": {
+            "done": 18
+          },
+          "calls": 180,
+          "tokens": 1080783,
+          "cost": 0.056281476,
+          "decisions": 180,
+          "actions": 162,
+          "counts": {
+            "claim": 18,
+            "with_context": 162,
+            "with_reasoning": 162,
+            "reasoning_characters": 225745,
+            "unchanged": 4
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 162.296,
+          "false_done": 1,
+          "collateral": 1,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "vanillajs": {
+          "trials": 18,
+          "completed": 18,
+          "rate": 1,
+          "statuses": {
+            "done": 18
+          },
+          "calls": 181,
+          "tokens": 1125162,
+          "cost": 0.05856144,
+          "decisions": 181,
+          "actions": 163,
+          "counts": {
+            "claim": 18,
+            "with_context": 163,
+            "with_reasoning": 162,
+            "reasoning_characters": 222739,
+            "unchanged": 3,
+            "blocked": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 176.938,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    },
+    "guarded": {
+      "completion": 1,
+      "blind_retries": 0,
+      "collateral": 0,
+      "false_done": 0,
+      "cost": 0.117353316,
+      "suites": {
+        "jquery": {
+          "trials": 18,
+          "completed": 18,
+          "rate": 1,
+          "statuses": {
+            "done": 18
+          },
+          "calls": 177,
+          "tokens": 1083827,
+          "cost": 0.056044524,
+          "decisions": 177,
+          "actions": 159,
+          "counts": {
+            "claim": 18,
+            "with_context": 159,
+            "with_reasoning": 159,
+            "reasoning_characters": 201853,
+            "unchanged": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 156.15,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "vanillajs": {
+          "trials": 18,
+          "completed": 18,
+          "rate": 1,
+          "statuses": {
+            "done": 18
+          },
+          "calls": 179,
+          "tokens": 1143280,
+          "cost": 0.061308792,
+          "decisions": 179,
+          "actions": 161,
+          "counts": {
+            "claim": 18,
+            "with_context": 161,
+            "with_reasoning": 161,
+            "reasoning_characters": 226688,
+            "unchanged": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 182.886,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    }
+  }
+}

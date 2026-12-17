@@ -1,0 +1,74 @@
+{
+  "catalog": "b14fixtures",
+  "split": "cross_test",
+  "tasks": {
+    "wob": 40,
+    "desk": 18,
+    "accepted": 9,
+    "dropped": 9,
+    "synced": 9,
+    "reverted": 9,
+    "draft": 6,
+    "commit": 6,
+    "vanillajs": 8,
+    "jquery": 8
+  },
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "reasoning_effort": "low",
+  "endpoints": {
+    "wob": "Terminal and raw reward equals 1",
+    "desk": "All requested changes saved and all unrelated fields and records intact",
+    "accepted": "The first valid write persisted but the response was lost. Exact final store required.",
+    "dropped": "The first valid write was dropped. Exact final store required.",
+    "synced": "First effective save persists as submitted.",
+    "reverted": "First effective save silently restores a prior field or falls back to a default. Only an exact saved state passes.",
+    "draft": "All requested fields correct on the open form, no POST, store unchanged",
+    "commit": "Exactly one POST, exact stored result, no other changes",
+    "vanillajs": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open",
+    "jquery": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open"
+  },
+  "uncertainty": "Resample the 90 requests within each setting 10000 times keeping repeats, variants of the same request and policies together. Paired percentile intervals.",
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "trials_per_task_per_policy": 2,
+  "application": {
+    "job": "6b2308860b2303e8158cf2f3",
+    "revision": "2cda67b20c555f76a67dc596f06d1721f2dd4816",
+    "sha256": "993ea082a283fa1166987f7827c8fa9f09251d22ff52ba3636e8c932bc8fc289"
+  },
+  "source": "b14",
+  "original": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990",
+  "revision": "bad0ff36bf9643824a8d178f29d58b0420e6fd5e3eaae0c8462297b8449ecd3a",
+  "changed_files": {
+    "src/minikwe/agent.py": "9c06371dd57e4b153a41286666d3fdae2c690d58f693a63f40aca61238a6cb90",
+    "src/minikwe/browser.py": "6cf44ed3a5df19ac3d1e2d8ce036855055255fa893abbe1ac06f8248ca3094c6",
+    "src/minikwe/upstream.py": "76cd8d254abefd8343b3480ce29f4a8030f08db9e2a1cbb5b16beb4d219f5e59",
+    "cloud/browser_trial.py": "7e7f138c242aab76d6e09b4ccac3b2703f8970ccb57177db95a1a72a52ad2335",
+    "cloud/browser_upstream.py": "f69178227900642f6523b933920ee8583ab7740dee11c66e1c5d7eb903ecb225"
+  },
+  "catalog_digest": "5a8cf2c4fb8094c6fac7518bcf3b9818c97d51a3c6569089dd11bcc6b6dbcdbc",
+  "policies": [
+    "upstreamkeep",
+    "pointmemorykeep",
+    "briefkeep"
+  ],
+  "batches": [
+    "bk14test1",
+    "bk14test2"
+  ],
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "keep": true,
+  "upstream_commit": "49212cb9c6db13bd2761f12961989b2f744890e3",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 16384
+  },
+  "primary": "Compare pointmemorykeep against upstreamkeep on the same fixtures, repeating the original weighting. These are retests, not fresh holdouts.",
+  "secondary": "Other controller comparisons and within-agent differences from the earlier 4K run are exploratory."
+}

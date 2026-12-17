@@ -1,0 +1,56 @@
+{
+  "batches": [
+    "b12dev1",
+    "b12dev2",
+    "b12shell"
+  ],
+  "digest": "8d424c7c43d43da7f8aa4e79a4042b77e7b7be50d384e6ace64d9fd72930e597",
+  "counts": {
+    "continuity": {
+      "vanillajs": {
+        "verified": 5,
+        "observed": 0,
+        "observed_and_done": 0,
+        "revisited": 0,
+        "last_page": 0,
+        "missing": [
+          "7c55070b22a28e0ebb4762bfd0012b9299b2b09c35fc41da8fb90755dd0eb48e",
+          "07b5e1fdc8356a26a178051989574ed8b8b46fd3b68bb457da1c7dd189c3d887",
+          "ed1086ffbf36e35fad2afc38f314caa5f5c22336c2e3a3ef9073e0c678c6aec5",
+          "da6c8d9715c13b4818e144a8244d62a898472364eaea5868b1ac093933a4def9",
+          "21b7afdac4269efdc5a325d9bf5acfc244e60e75442e4ab559569d8459530836"
+        ]
+      }
+    },
+    "keyboard": {
+      "vanillajs": {
+        "verified": 23,
+        "observed": 23,
+        "observed_and_done": 23,
+        "revisited": 0,
+        "last_page": 23,
+        "missing": []
+      }
+    },
+    "keymemory": {
+      "vanillajs": {
+        "verified": 24,
+        "observed": 24,
+        "observed_and_done": 24,
+        "revisited": 0,
+        "last_page": 24,
+        "missing": []
+      }
+    },
+    "upstream": {
+      "vanillajs": {
+        "verified": 11,
+        "observed": 11,
+        "observed_and_done": 11,
+        "revisited": 0,
+        "last_page": 11,
+        "missing": []
+      }
+    }
+  }
+}

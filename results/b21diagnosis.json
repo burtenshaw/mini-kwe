@@ -1,0 +1,449 @@
+{
+  "baseline": "scopekeep",
+  "batches": [
+    "b21test1",
+    "b21test2"
+  ],
+  "arms": {
+    "coveragekeep": {
+      "trials": 96,
+      "passed": 96,
+      "repeat_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 48
+      },
+      "gains": 1,
+      "regressions": [],
+      "families": {
+        "cancel": {
+          "trials": 24,
+          "misses": 0
+        },
+        "intersection": {
+          "trials": 24,
+          "misses": 0
+        },
+        "refresh": {
+          "trials": 24,
+          "misses": 0
+        },
+        "retag": {
+          "trials": 24,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 0,
+      "failed_at_browser_done": 0,
+      "failed_after_budget": 0,
+      "failed_checks": {},
+      "affected_records": 0,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 96,
+          "passed": 96
+        },
+        "cycles": {
+          "trials": 0,
+          "passed": 0
+        },
+        "repeats": {
+          "trials": 3,
+          "passed": 3
+        }
+      }
+    },
+    "scopekeep": {
+      "trials": 96,
+      "passed": 95,
+      "repeat_histogram": {
+        "0": 0,
+        "1": 1,
+        "2": 47
+      },
+      "gains": 0,
+      "regressions": [],
+      "families": {
+        "cancel": {
+          "trials": 24,
+          "misses": 0
+        },
+        "intersection": {
+          "trials": 24,
+          "misses": 0
+        },
+        "refresh": {
+          "trials": 24,
+          "misses": 1
+        },
+        "retag": {
+          "trials": 24,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 1,
+      "failed_at_browser_done": 1,
+      "failed_after_budget": 0,
+      "failed_checks": {
+        "records": 1,
+        "reloaded": 1,
+        "visible": 1
+      },
+      "affected_records": 2,
+      "lost_originals": 1,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 4,
+          "passed": 4
+        },
+        "previews": {
+          "trials": 96,
+          "passed": 95
+        },
+        "cycles": {
+          "trials": 0,
+          "passed": 0
+        },
+        "repeats": {
+          "trials": 12,
+          "passed": 11
+        }
+      }
+    },
+    "tabularkeep": {
+      "trials": 96,
+      "passed": 95,
+      "repeat_histogram": {
+        "0": 0,
+        "1": 1,
+        "2": 47
+      },
+      "gains": 1,
+      "regressions": [
+        [
+          "b21test2",
+          "vanillajs-refresh-822121"
+        ]
+      ],
+      "families": {
+        "cancel": {
+          "trials": 24,
+          "misses": 0
+        },
+        "intersection": {
+          "trials": 24,
+          "misses": 0
+        },
+        "refresh": {
+          "trials": 24,
+          "misses": 1
+        },
+        "retag": {
+          "trials": 24,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 1,
+      "failed_at_browser_done": 1,
+      "failed_after_budget": 0,
+      "failed_checks": {
+        "records": 1
+      },
+      "affected_records": 2,
+      "lost_originals": 1,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 3,
+          "passed": 3
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 0,
+          "passed": 0
+        },
+        "repeats": {
+          "trials": 2,
+          "passed": 2
+        }
+      }
+    },
+    "upstreamkeep": {
+      "trials": 96,
+      "passed": 50,
+      "repeat_histogram": {
+        "0": 14,
+        "1": 18,
+        "2": 16
+      },
+      "gains": 0,
+      "regressions": [
+        [
+          "b21test1",
+          "jquery-cancel-822000"
+        ],
+        [
+          "b21test1",
+          "jquery-cancel-822001"
+        ],
+        [
+          "b21test1",
+          "jquery-cancel-822002"
+        ],
+        [
+          "b21test1",
+          "jquery-cancel-822003"
+        ],
+        [
+          "b21test1",
+          "jquery-cancel-822005"
+        ],
+        [
+          "b21test1",
+          "jquery-intersection-822067"
+        ],
+        [
+          "b21test1",
+          "jquery-refresh-822121"
+        ],
+        [
+          "b21test1",
+          "jquery-refresh-822123"
+        ],
+        [
+          "b21test1",
+          "jquery-refresh-822125"
+        ],
+        [
+          "b21test1",
+          "jquery-retag-822180"
+        ],
+        [
+          "b21test1",
+          "jquery-retag-822182"
+        ],
+        [
+          "b21test1",
+          "vanillajs-cancel-822000"
+        ],
+        [
+          "b21test1",
+          "vanillajs-cancel-822001"
+        ],
+        [
+          "b21test1",
+          "vanillajs-cancel-822002"
+        ],
+        [
+          "b21test1",
+          "vanillajs-cancel-822005"
+        ],
+        [
+          "b21test1",
+          "vanillajs-intersection-822061"
+        ],
+        [
+          "b21test1",
+          "vanillajs-intersection-822067"
+        ],
+        [
+          "b21test1",
+          "vanillajs-intersection-822072"
+        ],
+        [
+          "b21test1",
+          "vanillajs-refresh-822120"
+        ],
+        [
+          "b21test1",
+          "vanillajs-refresh-822121"
+        ],
+        [
+          "b21test1",
+          "vanillajs-refresh-822123"
+        ],
+        [
+          "b21test1",
+          "vanillajs-refresh-822126"
+        ],
+        [
+          "b21test1",
+          "vanillajs-refresh-822127"
+        ],
+        [
+          "b21test2",
+          "jquery-cancel-822001"
+        ],
+        [
+          "b21test2",
+          "jquery-cancel-822002"
+        ],
+        [
+          "b21test2",
+          "jquery-cancel-822003"
+        ],
+        [
+          "b21test2",
+          "jquery-cancel-822005"
+        ],
+        [
+          "b21test2",
+          "jquery-intersection-822061"
+        ],
+        [
+          "b21test2",
+          "jquery-intersection-822067"
+        ],
+        [
+          "b21test2",
+          "jquery-intersection-822072"
+        ],
+        [
+          "b21test2",
+          "jquery-refresh-822120"
+        ],
+        [
+          "b21test2",
+          "jquery-refresh-822121"
+        ],
+        [
+          "b21test2",
+          "jquery-refresh-822123"
+        ],
+        [
+          "b21test2",
+          "jquery-refresh-822125"
+        ],
+        [
+          "b21test2",
+          "jquery-refresh-822126"
+        ],
+        [
+          "b21test2",
+          "jquery-refresh-822127"
+        ],
+        [
+          "b21test2",
+          "vanillajs-cancel-822000"
+        ],
+        [
+          "b21test2",
+          "vanillajs-cancel-822002"
+        ],
+        [
+          "b21test2",
+          "vanillajs-cancel-822003"
+        ],
+        [
+          "b21test2",
+          "vanillajs-cancel-822004"
+        ],
+        [
+          "b21test2",
+          "vanillajs-refresh-822120"
+        ],
+        [
+          "b21test2",
+          "vanillajs-refresh-822121"
+        ],
+        [
+          "b21test2",
+          "vanillajs-refresh-822125"
+        ],
+        [
+          "b21test2",
+          "vanillajs-refresh-822127"
+        ],
+        [
+          "b21test2",
+          "vanillajs-retag-822180"
+        ]
+      ],
+      "families": {
+        "cancel": {
+          "trials": 24,
+          "misses": 17
+        },
+        "intersection": {
+          "trials": 24,
+          "misses": 7
+        },
+        "refresh": {
+          "trials": 24,
+          "misses": 19
+        },
+        "retag": {
+          "trials": 24,
+          "misses": 3
+        }
+      },
+      "failed_at_submission": 44,
+      "failed_at_browser_done": 26,
+      "failed_after_budget": 2,
+      "failed_checks": {
+        "records": 46,
+        "reloaded": 46,
+        "visible": 46
+      },
+      "affected_records": 142,
+      "lost_originals": 59,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 0,
+          "passed": 0
+        },
+        "repeats": {
+          "trials": 5,
+          "passed": 3
+        }
+      }
+    }
+  }
+}

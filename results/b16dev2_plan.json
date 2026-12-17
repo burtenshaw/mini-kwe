@@ -1,0 +1,758 @@
+[
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "jquery",
+      "family": "cancel",
+      "seed": 512062,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "jquery",
+      "family": "cancel",
+      "seed": 512062,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "jquery",
+      "family": "cancel",
+      "seed": 512062,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "jquery",
+      "family": "rotate",
+      "seed": 512121,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "jquery",
+      "family": "rotate",
+      "seed": 512121,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "jquery",
+      "family": "rotate",
+      "seed": 512121,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512001,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512001,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512001,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rotate",
+      "seed": 512122,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rotate",
+      "seed": 512122,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rotate",
+      "seed": 512122,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "jquery",
+      "family": "cancel",
+      "seed": 512061,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "jquery",
+      "family": "cancel",
+      "seed": 512061,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "jquery",
+      "family": "cancel",
+      "seed": 512061,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "vanillajs",
+      "family": "cancel",
+      "seed": 512061,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "vanillajs",
+      "family": "cancel",
+      "seed": 512061,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "cancel",
+      "seed": 512061,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "vanillajs",
+      "family": "cancel",
+      "seed": 512062,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "vanillajs",
+      "family": "cancel",
+      "seed": 512062,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "cancel",
+      "seed": 512062,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "jquery",
+      "family": "cancel",
+      "seed": 512060,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "jquery",
+      "family": "cancel",
+      "seed": 512060,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "jquery",
+      "family": "cancel",
+      "seed": 512060,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512002,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512002,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512002,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "jquery",
+      "family": "rotate",
+      "seed": 512120,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "jquery",
+      "family": "rotate",
+      "seed": 512120,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "jquery",
+      "family": "rotate",
+      "seed": 512120,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rotate",
+      "seed": 512120,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rotate",
+      "seed": 512120,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rotate",
+      "seed": 512120,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512002,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512002,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512002,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "vanillajs",
+      "family": "cancel",
+      "seed": 512060,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "vanillajs",
+      "family": "cancel",
+      "seed": 512060,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "cancel",
+      "seed": 512060,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rotate",
+      "seed": 512121,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rotate",
+      "seed": 512121,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rotate",
+      "seed": 512121,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512001,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512001,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512001,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "keymemory",
+    "case": {
+      "suite": "jquery",
+      "family": "rotate",
+      "seed": 512122,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "rows",
+    "case": {
+      "suite": "jquery",
+      "family": "rotate",
+      "seed": 512122,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  },
+  {
+    "batch": "b16dev2",
+    "split": "records_dev",
+    "policy": "guarded",
+    "case": {
+      "suite": "jquery",
+      "family": "rotate",
+      "seed": 512122,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116"
+  }
+]

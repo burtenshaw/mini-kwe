@@ -1,0 +1,11 @@
+{
+  "job": "6b231d250b2303e8158d4ef0",
+  "revision": "e1e7d682ed7782e0c9a5d1c712b1bc336d720862fbf4f3be310e99b74e927c6d",
+  "args": [
+    "select",
+    "b17dev1,b17dev2",
+    "pointmemorykeep",
+    "layoutkeep,reviewkeep",
+    "b17fixtures"
+  ]
+}

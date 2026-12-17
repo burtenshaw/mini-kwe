@@ -1,0 +1,81 @@
+{
+  "batches": [
+    "b14test1",
+    "b14test2"
+  ],
+  "checked": 976,
+  "decisions": 7326,
+  "divergent": [
+    {
+      "batch": "b14test1",
+      "policy": "guide",
+      "key": "wob-book-flight-412360",
+      "sha256": "fdbb685fe571c26cdc2d30dfcb6ab018edc3a7ff28b1308287e7f1733fab454d",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b14test1",
+      "policy": "guide",
+      "key": "wob-book-flight-412361",
+      "sha256": "afa8a098b6a53a96dc63701627e03040cf3abd2018ff393bc7c73ffdc642fd8f",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b14test2",
+      "policy": "guide",
+      "key": "wob-use-autocomplete-412300",
+      "sha256": "8cc259ad6995baec6b10c5cc2d6ea98353fdf1718e472c3ea9fd46a9383a88d4",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b14test2",
+      "policy": "guide",
+      "key": "wob-use-autocomplete-412301",
+      "sha256": "5c0e96ae234ed467ffb040c33abed15604642c48ff921efb4294ad55bb0decaf",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b14test1",
+      "policy": "guide",
+      "key": "wob-use-autocomplete-412300",
+      "sha256": "1bedcf8a193a01b29cdf15734268c64c2e02ceeac75402e6f09032861eaefa04",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b14test1",
+      "policy": "guide",
+      "key": "wob-use-autocomplete-412301",
+      "sha256": "a702969da9554bd1482443f10c0d0dcae5b534ffcb7a052b0fb7554f1ed4c5fc",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b14test2",
+      "policy": "guide",
+      "key": "wob-book-flight-412360",
+      "sha256": "884089889c8fdb146c37bed33baf689a93da1bbe714dd982caab6b7a214ee00d",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b14test2",
+      "policy": "guide",
+      "key": "wob-book-flight-412361",
+      "sha256": "ce9f16fb7f2331b167dd0a2448f0f067c3080977925dcfd90c468856f1045cfd",
+      "diverged": 1,
+      "reason": "transition"
+    }
+  ],
+  "receipts": {
+    "brief": 106,
+    "guide": 117,
+    "pointmemory": 106,
+    "upstream": 0
+  },
+  "digest": "23125da6c75d84248c04bdec16c4e5209bd90b9408fb4c067bcb183789b390a0"
+}

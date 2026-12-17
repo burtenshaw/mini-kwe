@@ -1,0 +1,224 @@
+{
+  "batches": [
+    "b13test1",
+    "b13test2"
+  ],
+  "suggestions": [
+    {
+      "sha256": "fb4da1a9b46c5786307b2af98de0992041379c9732bfd7fe78c9e96e6e9c1bcd",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "bf9fa949a0216aa08f534a23759ae73d5b20471159387c6e58052b674fc3c486",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "19e98134189397169e0590de39faf329afbc626a8da8fcb1fd7571684675678a",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "d86171835a2a26c3a71b03f64ef10ed06379793ce2046ed520887fd7b397e899",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "72ef51b50186ae7f5989fa192c09b75b86f40bc781958ceee6fc40b80fcb80a7",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "5f9b280c74f2f75f28ae7a77908be63c01638e25f55b447d906cb878ee89c42d",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "e1fb7399c2c74823852359883cafa16346ae1840642679e5d277431f5ffb4efe",
+      "policy": "point",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "ce489b6407bff6c6bfbeabeeced31948c4222dcf793ece89801d5f6d64b39436",
+      "policy": "point",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "196e8df6de21de7a351b7ec6cbf8afd107998c5d1339d8c344e628bafff236ee",
+      "policy": "point",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "4be30e8b3113ffa60405af0392c2cf3de91c35b545db0575fe2436dcc456cb98",
+      "policy": "point",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "d2edffd51f84ff2f3a9218dda492bfdd8489d1634d5625eb92010b63278dd4c4",
+      "policy": "point",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "50d5135f06659a4abbcfea94129ce0d512802d70a4a3ca8ee1884fd6d2b3de8a",
+      "policy": "point",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "a820cc577ed651d77d5a6b4940257a0ce74ade8e6316994d0fcc43eac7970f37",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "ad551bee5964b3d35e41da84a382c4df8594dd80d9b7803463f5164b7e8f99ee",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "b5db3659d7a8aa3bb240de7a6d002fc6a9bc0fa86238392e0b52d4c8f30b35ae",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "758a238fd3d1cd6c2a6f0d9b49650b47d95cb455943a0289052a9b701d2609cb",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "eefcd92be892c05eb9c98bde93ef75f9a13af98ecbe9d4409e5bcea8ea466216",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "665a7cb4dd2af70989b69958fe912d60162c75ce5aca23314b1c0f2a1f3b6023",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "fb8b9fef32fb1022852728d5b580656337a81918cf52764e0b2140c658ed428c",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "6b003fec9af71066f8f234544501d82872fefce6b97f464fd2eb18acc47e7015",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "27df260eff9f7e6e2ca126c3bc355022009b3b3b3b590f51972229465d867f83",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "7cf62c3d4a54ebf8f229aeec16ea7df470ad729484cd0f6193a5938c89db4e80",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "4309553ff7c7ff5525a14678f8a66e65f03ba51eaf515d7f43b1f8a3118739cd",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "f8e4aec8e6f6cd2f1fdc35b959d9b1585ab0bc6e9a1fa0af9597911f35d699f5",
+      "policy": "continuity",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "226cc1e51a38cf433e07357af7cb7506f32f2710864396a3c201ccaee3154aff",
+      "policy": "point",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "b5351a56097001b674c99fbfb1226966b6783d16fb52c5ae637db4bae5b92d11",
+      "policy": "point",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "01c440b50620a59f1d886a6a2b245a86484f663d2ae2b4c80cbfae579e5ffcd7",
+      "policy": "point",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "0a4da72d75d6aedf08d05a3dd0383a10a82ecde5af162c1dba56e54421ceb7ba",
+      "policy": "point",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "a1ab1b749389cf7ba52dc0402d1afb8b8d63a2362f9db5fd707cf8c637ffe75a",
+      "policy": "point",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "26a66d9173c375cff832af8f58a090018881c2784180defe65bcab085d439a3a",
+      "policy": "point",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "510841df4b513349b8c79588a48cdba8a76273c3d794afe66aea6c8f54f8a70a",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "15bd47463392285b2e705b3e018aad8be31ff6a5ce4fbd473eb20a20be347225",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "189440ee534bb4a5582a3f9ec056cd85af561ec4da31ef48b93bb951616c487d",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "412d6da604ef4aac3439a300677e04769936ebd654af80aa6fa184aa55b7f895",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "e7053e242d4d915496bcf8161e53ba380a78e2b7d8c39e1bf3a3acc19cc01463",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "597f6d498fd84c981c2a412515634ef2f97a01935bc5629d52171673f209b24a",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    }
+  ]
+}

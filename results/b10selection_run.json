@@ -1,0 +1,11 @@
+{
+  "job": "6b230797ecc075d8acb6a76d",
+  "revision": "2de0989344fd560845303524664bb0b6401b5199d6fdf9fc3be460e14c100439",
+  "args": [
+    "select",
+    "b10dev1,b10dev2",
+    "landmarks",
+    "gestures,conversation,continuity",
+    "b10fixtures"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "job": "6b233d50ecc075d8acb78881",
+  "revision": "f7e62df2afab30df5528c9a4b17c5234ee1e54ab4b6c8171d1b85e28b189008c",
+  "args": [
+    "select",
+    "b21dev1,b21dev2",
+    "scopekeep",
+    "coveragekeep",
+    "b21fixtures"
+  ]
+}

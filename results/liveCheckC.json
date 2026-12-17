@@ -1,0 +1,61 @@
+[
+  {
+    "batch": "liveCheckC",
+    "split": "demo",
+    "policy": "scopekeep",
+    "revision": "193af57545a8fbef7a1a84df94c43769bbd96205e3a094d293ece411690d0fe6",
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "chromium": "141.0.7390.37",
+    "key": "jquery-intersection-887420",
+    "status": "done",
+    "events": [],
+    "suite": "jquery",
+    "family": "intersection",
+    "seed": 887420,
+    "transfer": false,
+    "passed": true,
+    "checks": {
+      "records": true,
+      "unique": true,
+      "reloaded": true,
+      "visible": true,
+      "no_draft": true
+    },
+    "changed": 3,
+    "collateral": 0,
+    "lost": 0,
+    "fixture": "e9a9342553ee57f7f5c1fb6ab6ca78c497b125b74303414032c82826007cde76",
+    "final": "a8c7cd4501f8a37d45f42cfff244b6f28c2fa10e4dd71e570fcbf008a6fbba18",
+    "sha256": "e640f36c0bc9eca1cacfbe0b3689f51d2e312fe59411ae5ccd1a36a031c6116b",
+    "calls": 9,
+    "tokens": 91764,
+    "cost": 0.004074312,
+    "operations": [
+      "CLICK/a",
+      "PREVIEW/",
+      "HOVER/label",
+      "CLICK/button",
+      "HOVER/label",
+      "CLICK/button",
+      "HOVER/label",
+      "CLICK/button",
+      "DONE/"
+    ],
+    "quoted": false,
+    "model_seconds": 9.288,
+    "unique_states": 8,
+    "counts": {
+      "blocked": 0,
+      "unchanged": 0,
+      "repeats": 0,
+      "cycles": 0,
+      "inspections": 0,
+      "previews": 1,
+      "claim": 1,
+      "with_context": 8,
+      "with_reasoning": 8,
+      "reasoning_characters": 13923,
+      "profile_calls": 9
+    }
+  }
+]

@@ -1,0 +1,206 @@
+{
+  "batches": [
+    "b5dev3",
+    "b5dev4"
+  ],
+  "revision": "d1a3f1d0717bc550c25e75f78b7226fa6e127b769b1fb5e67c60542b54f88b0c",
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "catalog": "bfa9523c22fdd9765b3fd995dde271e761cd9937a140a12ecc0a44836c851064",
+  "baseline": "guide",
+  "challenger": "direct",
+  "best": "direct",
+  "scores": {
+    "guide": {
+      "completion": 0.85,
+      "collateral": 0,
+      "false_done": 0,
+      "cost": 0.048661656,
+      "suites": {
+        "desk": {
+          "trials": 36,
+          "completed": 36,
+          "rate": 1,
+          "statuses": {
+            "done": 36
+          },
+          "calls": 504,
+          "tokens": 506239,
+          "cost": 0.036336756,
+          "decisions": 302,
+          "actions": 266,
+          "counts": {
+            "inspections": 204,
+            "claim": 36,
+            "repeats": 1,
+            "cycles": 2,
+            "unchanged": 1,
+            "blocked": 1
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 392.412,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 12,
+          "conflicts": 12,
+          "recovered": 12
+        },
+        "wob": {
+          "trials": 40,
+          "completed": 28,
+          "rate": 0.7,
+          "statuses": {
+            "terminal": 40
+          },
+          "calls": 177,
+          "tokens": 157955,
+          "cost": 0.0123249,
+          "decisions": 113,
+          "actions": 113,
+          "counts": {
+            "inspections": 77,
+            "format": 4,
+            "blocked": 4,
+            "unchanged": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 169.117,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    },
+    "direct": {
+      "completion": 0.975,
+      "collateral": 0,
+      "false_done": 0,
+      "cost": 0.02105124,
+      "suites": {
+        "desk": {
+          "trials": 36,
+          "completed": 36,
+          "rate": 1,
+          "statuses": {
+            "done": 36
+          },
+          "calls": 272,
+          "tokens": 186403,
+          "cost": 0.01505838,
+          "decisions": 272,
+          "actions": 236,
+          "counts": {
+            "claim": 36
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 243.403,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 12,
+          "conflicts": 12,
+          "recovered": 12
+        },
+        "wob": {
+          "trials": 40,
+          "completed": 38,
+          "rate": 0.95,
+          "statuses": {
+            "terminal": 40
+          },
+          "calls": 121,
+          "tokens": 65096,
+          "cost": 0.00599286,
+          "decisions": 121,
+          "actions": 121,
+          "counts": {
+            "unchanged": 1,
+            "repeats": 1,
+            "cycles": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 121.055,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    },
+    "readback": {
+      "completion": 0.975,
+      "collateral": 0,
+      "false_done": 0,
+      "cost": 0.038393028,
+      "suites": {
+        "desk": {
+          "trials": 36,
+          "completed": 36,
+          "rate": 1,
+          "statuses": {
+            "done": 36
+          },
+          "calls": 344,
+          "tokens": 402646,
+          "cost": 0.029808048,
+          "decisions": 344,
+          "actions": 308,
+          "counts": {
+            "claim": 36,
+            "blocked": 65,
+            "repeats": 22,
+            "unverified": 55
+          },
+          "cutoff_tasks": 0,
+          "quoted": 36,
+          "confirmed": 36,
+          "model_seconds": 342.354,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 12,
+          "conflicts": 12,
+          "recovered": 12
+        },
+        "wob": {
+          "trials": 40,
+          "completed": 38,
+          "rate": 0.95,
+          "statuses": {
+            "terminal": 40
+          },
+          "calls": 137,
+          "tokens": 103913,
+          "cost": 0.00858498,
+          "decisions": 137,
+          "actions": 137,
+          "counts": {
+            "copy": 7,
+            "unchanged": 6,
+            "repeats": 13,
+            "cycles": 14,
+            "format": 1,
+            "blocked": 1
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 147.488,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    }
+  }
+}

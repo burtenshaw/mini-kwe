@@ -1,0 +1,53 @@
+{
+  "endpoints": {
+    "vanillajs": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open",
+    "jquery": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open"
+  },
+  "split": "todo_test",
+  "catalog": "b12fixtures",
+  "selection": "b12selection",
+  "batches": [
+    "b12test1",
+    "b12test2"
+  ],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "bcdc6801b5a1188ff1c3583c923e5e1491b5fc4763f6b5182a52190d3e212a1c",
+  "policies": [
+    "continuity",
+    "keymemory",
+    "operator",
+    "upstream"
+  ],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {
+    "vanillajs": 40,
+    "jquery": 40
+  },
+  "primary": "Mean verified completion over two TodoMVC implementations of each request. Compare the selected controller with continuity. Operator and upstream are additional references.",
+  "uncertainty": "Resample changes 10000 times keeping both implementations, all policies and both repeats together. Use percentile intervals.",
+  "secondary": [
+    "success on both implementations",
+    "unchanged unrelated items",
+    "first-seen workflows",
+    "mini-SWE-agent with the same rendered controls via isolated shell",
+    "calls",
+    "cost"
+  ],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 4096
+  },
+  "application": {
+    "job": "6b2308860b2303e8158cf2f3",
+    "revision": "2cda67b20c555f76a67dc596f06d1721f2dd4816",
+    "sha256": "993ea082a283fa1166987f7827c8fa9f09251d22ff52ba3636e8c932bc8fc289"
+  }
+}

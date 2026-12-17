@@ -1,0 +1,63 @@
+{
+  "batches": [
+    "bk16test1",
+    "bk16test2"
+  ],
+  "digest": "f120ad04769559fb09b811a3085e1c44a0e5da58ae675ccecb5b9494e268d2ce",
+  "counts": {
+    "guardedkeep": {
+      "jquery": {
+        "verified": 58,
+        "observed": 58,
+        "observed_and_done": 58,
+        "revisited": 0,
+        "last_page": 58,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 58,
+        "observed": 58,
+        "observed_and_done": 58,
+        "revisited": 0,
+        "last_page": 58,
+        "missing": []
+      }
+    },
+    "keymemorykeep": {
+      "jquery": {
+        "verified": 59,
+        "observed": 59,
+        "observed_and_done": 59,
+        "revisited": 0,
+        "last_page": 59,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 54,
+        "observed": 54,
+        "observed_and_done": 54,
+        "revisited": 0,
+        "last_page": 54,
+        "missing": []
+      }
+    },
+    "upstreamkeep": {
+      "jquery": {
+        "verified": 35,
+        "observed": 35,
+        "observed_and_done": 35,
+        "revisited": 0,
+        "last_page": 35,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 43,
+        "observed": 43,
+        "observed_and_done": 43,
+        "revisited": 0,
+        "last_page": 43,
+        "missing": []
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "batch": "b7smoke",
+    "split": "demo",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 148374,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cf0bf76490a4755eb89eca83f79af8abde9e0ea2af2ce154992c3c720d75ef43"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "batches": [
+    "b7test1",
+    "b7test2"
+  ],
+  "checked": 1824,
+  "decisions": 13501,
+  "divergent": [],
+  "receipts": {
+    "direct": 147,
+    "guide": 212,
+    "journal": 174,
+    "operator": 174
+  },
+  "digest": "f0859ad37e7203c6c97d5514bebb8825987fa25dcc8635e7fdb271177d08e9a1"
+}

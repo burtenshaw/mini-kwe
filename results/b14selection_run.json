@@ -1,0 +1,11 @@
+{
+  "job": "6b23116e0b2303e8158d14f7",
+  "revision": "f48b9fc536e0d9796e727a6b8fe4183958358692debdd7f1cc7b8dce59552661",
+  "args": [
+    "select",
+    "b14dev1,b14dev2",
+    "pointmemory",
+    "brief,live",
+    "b14fixtures"
+  ]
+}

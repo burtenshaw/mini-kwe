@@ -1,0 +1,11 @@
+{
+  "job": "6b22f7f70b2303e8158c9c84",
+  "revision": "5679470e8fc6081e5bdbc2b37cbd8fa059147d9c3c4f41e3ff89ce96aa9c6634",
+  "args": [
+    "select",
+    "b5dev3,b5dev4",
+    "guide",
+    "direct,readback",
+    "b5fixtures"
+  ]
+}

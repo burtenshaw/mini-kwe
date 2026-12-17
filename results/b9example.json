@@ -1,0 +1,39 @@
+[
+  {
+    "batch": "b9example",
+    "split": "demo",
+    "policy": "landmarks",
+    "revision": "f1266d03622f7dab8053ed0f611a3de8e79ed299ff0ab39fc2e79de2fb663a05",
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "chromium": "141.0.7390.37",
+    "key": "wob-navigate-tree-28292",
+    "status": "terminal",
+    "events": [],
+    "suite": "wob",
+    "family": "navigate-tree",
+    "seed": 28292,
+    "transfer": false,
+    "passed": true,
+    "raw_reward": 1,
+    "terminal": true,
+    "fixture": "a196df8c99e7ca8e94c15faf37c3fab1e3a2fb69df4e7695396ee5c00f31d62a",
+    "final": "27ac23daf86a3d9d522b2b68aa628622e2d93663136420aa42ab67eaacd79e23",
+    "sha256": "247017b585cb8085a0e38d9e2fdaf24412bcf2e299b48c6a28ab3aa33d7655e4",
+    "calls": 1,
+    "tokens": 887,
+    "cost": 6.672e-05,
+    "operations": [
+      "CLICK/span"
+    ],
+    "quoted": false,
+    "model_seconds": 0.661,
+    "unique_states": 2,
+    "counts": {
+      "blocked": 0,
+      "unchanged": 0,
+      "repeats": 0,
+      "cycles": 0,
+      "inspections": 0
+    }
+  }
+]

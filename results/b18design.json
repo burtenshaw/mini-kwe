@@ -1,0 +1,65 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "application": {
+    "job": "6b2308860b2303e8158cf2f3",
+    "revision": "2cda67b20c555f76a67dc596f06d1721f2dd4816",
+    "sha256": "993ea082a283fa1166987f7827c8fa9f09251d22ff52ba3636e8c932bc8fc289"
+  },
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "keep": true,
+  "endpoints": {
+    "vanillajs": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open",
+    "jquery": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open"
+  },
+  "split": "scope_test",
+  "catalog": "b18fixtures",
+  "catalog_digest": "4b08e6ecabccc6a094f29617984c56862e11e62588d68076cf66ce1e740557a5",
+  "selection": "b18selection",
+  "batches": [
+    "b18test1",
+    "b18test2"
+  ],
+  "development": [
+    "b18dev1",
+    "b18dev2"
+  ],
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 16384
+  },
+  "tasks": {
+    "vanillajs": 48,
+    "jquery": 48
+  },
+  "requests": 48,
+  "baseline": "reviewkeep",
+  "candidates": [
+    "tabularkeep",
+    "scopekeep"
+  ],
+  "references": [
+    "upstreamkeep"
+  ],
+  "revision": "f2f30178a855152a15c2e312a9b943c90249394d18bc94bf1f49e988aec5590b",
+  "primary": "How much does the development-selected challenger change verified completion versus reviewkeep across both implementations? Freeze selection before test. Include all attempts.",
+  "ranking": "Choose one challenger by mean development completion across implementations. Break ties by fewer episodes with collateral changes, false completions, blind retries, then lower inference cost and name.",
+  "secondary": [
+    "Selected challenger vs the original mini-SWE-agent with the same model profile and richest browser controls",
+    "Removal preview vs status table alone",
+    "Five new workflows combining confusable tags, status, exclusions and mixed edits",
+    "Collateral changes and preserved row identities",
+    "Readback after the last stored change",
+    "Tokens and cost"
+  ],
+  "uncertainty": "Resample 48 requests 10000 times keeping repeats, both apps and agents together. Use 95% paired percentile intervals. Secondary analyses are exploratory."
+}

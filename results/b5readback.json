@@ -1,0 +1,31 @@
+{
+  "batches": [
+    "b5test1",
+    "b5test2"
+  ],
+  "digest": "d8fc983364eed9baf34df833a7a9f5af37e4d1de57f1de5080fde19b2295c860",
+  "counts": {
+    "direct": {
+      "desk": {
+        "verified": 168,
+        "observed": 168,
+        "observed_and_done": 168,
+        "revisited": 28,
+        "last_page": 160,
+        "missing": []
+      }
+    },
+    "guide": {
+      "desk": {
+        "verified": 174,
+        "observed": 173,
+        "observed_and_done": 172,
+        "revisited": 63,
+        "last_page": 154,
+        "missing": [
+          "6d69bb357387f3f1f16e4b207401c7af6a7e97f9be0e423cfbbc89a086a2c385"
+        ]
+      }
+    }
+  }
+}

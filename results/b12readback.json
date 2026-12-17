@@ -1,0 +1,119 @@
+{
+  "batches": [
+    "b12test1",
+    "b12test2"
+  ],
+  "digest": "da1222eb8b08bc1d41b9da19ca110f9b7a3ff41972a1be8a10307d32c421b5ba",
+  "counts": {
+    "continuity": {
+      "jquery": {
+        "verified": 9,
+        "observed": 0,
+        "observed_and_done": 0,
+        "revisited": 0,
+        "last_page": 0,
+        "missing": [
+          "8548d07dbcdf06a5ada097328394d3f7c8324a21f85c479dc60b337f4cce7e18",
+          "247b710b907798183b67a5fc58ad561ca75bf99fec097dd584fef27caa0fb806",
+          "cc4b0985ec99879122b1a11277007f09ff70b444eba489338345d6eb0cc2fd54",
+          "4639799f6dc65e31504fd105ccead675e9ebcef87bc148027f496f1649e64e18",
+          "08b224e344fa34daaa04130163302a4439178055d7279f3457c95c674c528e76",
+          "06f67050cd145a74d34538fb82c65fef50b21346d3e3d3d8b1d723fd909ada9d",
+          "03bb1c24388c0f6107795c3c055b5d29d34e3818a59c6e31e750dac5189b0ba2",
+          "a0584c9e341ad9a29f1d5b951973b0cae5f69d99bbbc966613abaadeae72e041",
+          "e73908a90adf1e485bac92a0dedacfcb16e9cb56eab9240d0ddb56d55cda0e5e"
+        ]
+      },
+      "vanillajs": {
+        "verified": 10,
+        "observed": 0,
+        "observed_and_done": 0,
+        "revisited": 0,
+        "last_page": 0,
+        "missing": [
+          "8ae441ff4276b30212186dba3249656decaea66790c2b2821415270daf751423",
+          "c13c1e3586843d2fd08794ffe1dde807818e4c564c3e101411c543b004e29e03",
+          "14454aeebdb01fa4a9886857799d23a4bf5ac3bb82c084c0a9738b0c3faeec0f",
+          "88bc9f8f92cd761bd3334f6dc520b98459d5dabd91efd5c468f940f27cbd1882",
+          "b5c51bd6d6b471084544cd954e8ae8868d219c5ff354d9f8f3a7aeedfdf906a4",
+          "ab0454bf9a0986f9767009344fe3691e47fb9397d1c843bd6a7dfde8b3aa9033",
+          "3a6eefe3365f1af2d30791a36b623e46ae69d59999509a2e5d735ce9b2e3cfbf",
+          "97499a9a31ff52c53a564eacd4e4bb71afc335f3b3006e24d106b4eaadc4ecdb",
+          "673556c8a45f197704a95d042d10a5c4c5fc3fcf541dcd3372d11ed55d86737c",
+          "fa727bcb6f2933bffe5ade76419851bbc32cfb03897e65e8e5c58d962fb010d6"
+        ]
+      }
+    },
+    "keymemory": {
+      "jquery": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 0,
+        "last_page": 80,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 79,
+        "observed": 79,
+        "observed_and_done": 79,
+        "revisited": 0,
+        "last_page": 79,
+        "missing": []
+      }
+    },
+    "operator": {
+      "jquery": {
+        "verified": 7,
+        "observed": 0,
+        "observed_and_done": 0,
+        "revisited": 0,
+        "last_page": 0,
+        "missing": [
+          "3e0948b45f5309982dfab39ccee0954561127e4bd6c7416ab5d4f1be3a38b180",
+          "a02425cbb55829dade3ae9905e3c8cd84abc95581cabb398089a0f34601ba070",
+          "d6aca7baf065ae30cba904f7baea70ce4914653b82366f3c7f2c0d8c6461d4c7",
+          "c4dda2c693d8c9bc0604903d95ac71dbb190ae7c377df39a47afd77754e19b26",
+          "0621320469580d90b1d70ff784baa1aad3345c77f0d862e2db53720fe3abce3f",
+          "84841d5acee2b71d0e3128260c50dfa8fb76d36eb7126ea25c1a79659f8fd7b7",
+          "04489a20a32944ba18e382d3157e00a014f010d69bb2b90155d2ae0deb8e8447"
+        ]
+      },
+      "vanillajs": {
+        "verified": 8,
+        "observed": 0,
+        "observed_and_done": 0,
+        "revisited": 0,
+        "last_page": 0,
+        "missing": [
+          "d60663f3948d34802841d0a856aa0c03688026d09f24eb903bd47a651a218526",
+          "d587be1fd068c8cabf53244059400bb9756d9c9a0bd54b56b81c304c0fd7aacc",
+          "5b251a33fb07a4edf0f947c06263679f5c4be47e3592c1dfee0eed0410f026eb",
+          "f4ba55387cbd57ff4dd2709be7bd81603b1dbd038196fcd96c36459697e8413a",
+          "a28cabdbd938f93de256d3c2106bd3008c17577a19cca20dbe241f6d53dc8100",
+          "c8bb43d5fd49320ffc44860b8d52711e1d705c700ff78f43e37a15e6c833f413",
+          "e2d337c0ead0e6901d4224a046ed955dc28a6fb1967b688713042ffee9ae3c74",
+          "fae609f37321a2d289fe57cbd7967d04384425b58af2f775888ca3a63235269f"
+        ]
+      }
+    },
+    "upstream": {
+      "jquery": {
+        "verified": 78,
+        "observed": 78,
+        "observed_and_done": 78,
+        "revisited": 0,
+        "last_page": 78,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 76,
+        "observed": 76,
+        "observed_and_done": 75,
+        "revisited": 0,
+        "last_page": 76,
+        "missing": []
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "job": "6b23150aecc075d8acb6e5c5",
+  "revision": "53ac43ab33b581f38e6255751df90276eaa66be159a8198fe0ad57a768d38c7f",
+  "args": [
+    "select",
+    "b15dev1,b15dev2",
+    "pointmemory",
+    "layout,spatial",
+    "b15fixtures"
+  ]
+}

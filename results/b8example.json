@@ -1,0 +1,65 @@
+[
+  {
+    "batch": "b8example",
+    "split": "demo",
+    "policy": "revisit",
+    "revision": "34c2af2fd9e1da6a6ab7822d2eda1f85d68664e52241ae104c3f49802f78c851",
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "chromium": "141.0.7390.37",
+    "key": "reverted-file_expense-26325",
+    "status": "done",
+    "events": [
+      "save",
+      "pending",
+      "defaulted",
+      "review",
+      "save"
+    ],
+    "suite": "reverted",
+    "family": "file_expense",
+    "seed": 26325,
+    "transfer": false,
+    "passed": true,
+    "changed": 1,
+    "collateral": 0,
+    "checks": {
+      "updates": true,
+      "additions": true,
+      "preserved": true
+    },
+    "conflict_planned": false,
+    "conflict_injected": false,
+    "fixture": "588342fcd52572930d0b1bc4eb9372c0140ac0b05b23abef2ea51bc817e06e91",
+    "final": "1d006580df21a6f04b879c04fd739632ddd936c44a38a600b9a116e46b31064e",
+    "sha256": "8ba3087ee21e890a9484a6d5bc30d637081fda3c4ab686d78edb49f99ae9470a",
+    "calls": 13,
+    "tokens": 19375,
+    "cost": 0.0013311,
+    "operations": [
+      "CLICK/a",
+      "CLICK/a",
+      "TYPE/text",
+      "TYPE/text",
+      "SELECT/select",
+      "CLICK/button",
+      "CLICK/a",
+      "CLICK/a",
+      "CLICK/a",
+      "SELECT/select",
+      "CLICK/button",
+      "CLICK/a",
+      "DONE/"
+    ],
+    "quoted": false,
+    "model_seconds": 12.698,
+    "unique_states": 13,
+    "counts": {
+      "blocked": 0,
+      "unchanged": 0,
+      "repeats": 0,
+      "cycles": 0,
+      "inspections": 0,
+      "claim": 1
+    }
+  }
+]

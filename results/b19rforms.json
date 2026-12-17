@@ -1,0 +1,232 @@
+{
+  "batches": [
+    "b19rtest1",
+    "b19rtest2"
+  ],
+  "forms": [
+    {
+      "sha256": "02c6944c0b4edd1a050de3232a8146a64e431d9f4157cb353b2720783bff0a36",
+      "policy": "geometrykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "c1a93c0ba61465520411887cfc939395dff072cac6675691d833ee7096d72928",
+      "policy": "geometrykeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "11fb9c9c64fdc63b0375084beba490071563288d6ab0107af5bc2e04c95ee6d9",
+      "policy": "geometrykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "efbe57e511395fa62aadaa46e9557b2bb79391653ecae82636a9383be73939d1",
+      "policy": "geometrykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "de82e1ee7a3f2b2f13cf4aed53485679e4ce7a97e638b84e84c6a29c7887c86d",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "7add6e9eb5ef5813b759998dbc22596b7216f55192d2f9a535bba3b40c2a5a1f",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "14f2aad41a70365331845812791c603e10aefb4cebbc4cab438b1812dfa049b7",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "e496b3206fd137eae8802b59c2d1aa07dc921d9046e6a570b74a8d4c9ed54a0a",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "92c4418cddfbbd7d7941aa9df4026999963b382ab95fc72c9f2b74024d384dee",
+      "policy": "stablekeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "3661fa16d065182a4dd51e4a26fb0a0025f6fcb1f1b21b8f66079f283be6bb04",
+      "policy": "stablekeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "82f5b0689f486c3e317a786b1e2f5d60fbf1eccf7ea3feea36fbe87c1dd99a2e",
+      "policy": "stablekeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "84e375a17cf34aac049cbb311fc62d09e08d5fb20275988511ed046218687796",
+      "policy": "stablekeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "a8f878e34cd0e259270e1cc956646456082afc7422643920677496205e785885",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "b97eba78c871070643722a94b1bf1a945a6cc2455c262c165ae6864c9215a928",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "68695b5fc72c3f52b9f6a51c86ad6c638cceae2a165a228e6f610bbca00769f9",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "3f94b65ec0c66e54cb57fa0e5254d2f6ab08679d326e657fe2b7f57857a9f01b",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "19e1c4fe6286c457e7426a8a537142f6fdb26656013171256cd9414f70bd8652",
+      "policy": "geometrykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "36a7df0d5f481f9e8fe37fcc30dd2063ec323835d541b65f9f308474761dacc1",
+      "policy": "geometrykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "d2a0330c76872ca42cf633fd596901293b86573073fb06598687ae208cd93aae",
+      "policy": "geometrykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "434753c5cb9c86a7348aba1e0f872ad305d3f2d15d7658470719b9407dde0f93",
+      "policy": "geometrykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "de856813df57b9a1a24c4a8b34e6503f0553cce55b168e20580e28f9c53c2830",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "c7f4ec39c232e8415dfff53e1954c1b5e2bfaf116b029f1b9c7a548520bc467a",
+      "policy": "reviewkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "040f78ed227833a106c71d261ca927b3c524723df30d465fd8f072efd1d17397",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "e7f1422267106f0d729e17f41ef2c5aa3ea4c4be65b0d20c22bab83548b93b4c",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "e83eabdb4aeb620ef436f7a134858971e03026c0767ab19fd69b6b68565a8216",
+      "policy": "stablekeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "e7540f1a72f1dcb2ff8b1134a72d0dd4ee78097359f0b6194eedf0da590fc336",
+      "policy": "stablekeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "3e208193b7d40fee4fba04e796a27d5909612ca5aad06a14ef6cf77da221194d",
+      "policy": "stablekeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "927a1eb41c5c2a7ed048273b7a5c728814dae51d7be8605082b6a17bad35c88d",
+      "policy": "stablekeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "a554f0fd77fce6c4b80bf476e26a0c4b4d72b73074ebb773767c0398484d2f90",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "feed6c5204aaa263ab4c424cc95e102c63f7bdbc4644bdcbcb915bb2056ff69d",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "e9fec05cbc7c20aa46b67681bc8a2ab388603b26b9afbb9ad72e084dd4947e21",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "09205ef408e2e31d60258389a7d1f981bd3325c2bff8733e4f16a660f3bccb80",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    }
+  ]
+}

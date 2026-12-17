@@ -1,0 +1,39 @@
+{
+  "batches": [
+    "b11test1",
+    "b11test2"
+  ],
+  "digest": "3dc40244fe668ee31b311513916b37a78ba1b67c2e71622f3628ab60e74c4722",
+  "counts": {
+    "continuity": {
+      "commit": {
+        "verified": 72,
+        "observed": 72,
+        "observed_and_done": 72,
+        "revisited": 11,
+        "last_page": 72,
+        "missing": []
+      }
+    },
+    "gestures": {
+      "commit": {
+        "verified": 72,
+        "observed": 72,
+        "observed_and_done": 72,
+        "revisited": 4,
+        "last_page": 72,
+        "missing": []
+      }
+    },
+    "operator": {
+      "commit": {
+        "verified": 72,
+        "observed": 72,
+        "observed_and_done": 72,
+        "revisited": 3,
+        "last_page": 72,
+        "missing": []
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "batch": "liveCheckA",
+    "split": "demo",
+    "policy": "reviewkeep",
+    "case": {
+      "suite": "dropped",
+      "family": "handoff_tickets",
+      "seed": 887410,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "193af57545a8fbef7a1a84df94c43769bbd96205e3a094d293ece411690d0fe6"
+  }
+]

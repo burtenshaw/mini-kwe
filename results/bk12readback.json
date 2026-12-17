@@ -1,0 +1,45 @@
+{
+  "batches": [
+    "bk12test1",
+    "bk12test2"
+  ],
+  "digest": "47181dedec183112f19d8fe297c6d20d1b0137fad04b169ba9249507af70b025",
+  "counts": {
+    "keymemorykeep": {
+      "jquery": {
+        "verified": 79,
+        "observed": 79,
+        "observed_and_done": 79,
+        "revisited": 0,
+        "last_page": 79,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 0,
+        "last_page": 80,
+        "missing": []
+      }
+    },
+    "upstreamkeep": {
+      "jquery": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 0,
+        "last_page": 80,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 78,
+        "observed": 78,
+        "observed_and_done": 78,
+        "revisited": 0,
+        "last_page": 78,
+        "missing": []
+      }
+    }
+  }
+}

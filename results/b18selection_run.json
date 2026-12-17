@@ -1,0 +1,11 @@
+{
+  "job": "6b2320abecc075d8acb72297",
+  "revision": "193af57545a8fbef7a1a84df94c43769bbd96205e3a094d293ece411690d0fe6",
+  "args": [
+    "select",
+    "b18dev1,b18dev2",
+    "reviewkeep",
+    "tabularkeep,scopekeep",
+    "b18fixtures"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "batches": [
+    "bk16test1",
+    "bk16test2"
+  ],
+  "checked": 360,
+  "decisions": 3714,
+  "divergent": [],
+  "receipts": {
+    "guardedkeep": 0,
+    "keymemorykeep": 0,
+    "upstreamkeep": 0
+  },
+  "digest": "f90f9042b7b05384d7a353d7d89ad63ea714a032ffcd09b22b1a9f02c2ec4d1d"
+}

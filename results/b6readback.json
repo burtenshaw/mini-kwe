@@ -1,0 +1,68 @@
+{
+  "batches": [
+    "b6test1",
+    "b6test2"
+  ],
+  "digest": "c8295d98feb269da215c8af84aded1cb735fd784441e0bed417215187a51a477",
+  "counts": {
+    "direct": {
+      "accepted": {
+        "verified": 81,
+        "observed": 81,
+        "observed_and_done": 80,
+        "revisited": 43,
+        "last_page": 81,
+        "missing": []
+      },
+      "dropped": {
+        "verified": 70,
+        "observed": 69,
+        "observed_and_done": 69,
+        "revisited": 16,
+        "last_page": 67,
+        "missing": [
+          "e78203c6a6c112a7b9aefc44deba45b4b4d42293961fb219e3e31ffc7aecd927"
+        ]
+      }
+    },
+    "guide": {
+      "accepted": {
+        "verified": 61,
+        "observed": 61,
+        "observed_and_done": 61,
+        "revisited": 18,
+        "last_page": 49,
+        "missing": []
+      },
+      "dropped": {
+        "verified": 82,
+        "observed": 82,
+        "observed_and_done": 82,
+        "revisited": 34,
+        "last_page": 74,
+        "missing": []
+      }
+    },
+    "journal": {
+      "accepted": {
+        "verified": 105,
+        "observed": 105,
+        "observed_and_done": 105,
+        "revisited": 101,
+        "last_page": 101,
+        "missing": []
+      },
+      "dropped": {
+        "verified": 105,
+        "observed": 103,
+        "observed_and_done": 101,
+        "revisited": 28,
+        "last_page": 93,
+        "missing": [
+          "eeb04eae3407a0a2101d699998f104f4799ec3d405fe5065cb38ba19f7483589",
+          "012c87642bb67c591148ac8ea431c99481848cb94e3e1fe13cf79ec1cc717a74"
+        ]
+      }
+    }
+  }
+}

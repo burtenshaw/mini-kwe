@@ -1,0 +1,86 @@
+[
+  {
+    "batch": "bk16pilot",
+    "split": "records_dev",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "8e4781c6f169a1f8c4db4015bcd62ab6e6b046cc8f81e68a1298a463d36b2f38"
+  },
+  {
+    "batch": "bk16pilot",
+    "split": "records_dev",
+    "policy": "guardedkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "8e4781c6f169a1f8c4db4015bcd62ab6e6b046cc8f81e68a1298a463d36b2f38"
+  },
+  {
+    "batch": "bk16pilot",
+    "split": "records_dev",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "8e4781c6f169a1f8c4db4015bcd62ab6e6b046cc8f81e68a1298a463d36b2f38"
+  },
+  {
+    "batch": "bk16pilot",
+    "split": "records_dev",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "8e4781c6f169a1f8c4db4015bcd62ab6e6b046cc8f81e68a1298a463d36b2f38"
+  },
+  {
+    "batch": "bk16pilot",
+    "split": "records_dev",
+    "policy": "guardedkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "8e4781c6f169a1f8c4db4015bcd62ab6e6b046cc8f81e68a1298a463d36b2f38"
+  },
+  {
+    "batch": "bk16pilot",
+    "split": "records_dev",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "prune",
+      "seed": 512000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "8e4781c6f169a1f8c4db4015bcd62ab6e6b046cc8f81e68a1298a463d36b2f38"
+  }
+]

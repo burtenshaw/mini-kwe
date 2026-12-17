@@ -1,0 +1,9 @@
+{
+  "image": "mcr.microsoft.com/playwright/python:v1.56.0-noble",
+  "version": "Chromium 141.0.7390.37 Python 3.12.3",
+  "assets": "63ef788082fc5f51bd8f134ff8135831f6621457",
+  "assets_sha256": "c63ad37532010a44ab430f2de91642f5e90112d9d403839273fd7a26a73d26a3",
+  "requirements_sha256": "8850bb0379bf1c0af1848d652e8999a3a077e4c00192eb907a92f99861a9dfcc",
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "job": "6b22f3e90b2303e8158c8a9f"
+}

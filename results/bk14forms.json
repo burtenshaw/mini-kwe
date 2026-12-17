@@ -1,0 +1,92 @@
+{
+  "batches": [
+    "bk14test1",
+    "bk14test2"
+  ],
+  "forms": [
+    {
+      "sha256": "79542b9be2308137d811015e51dc39ffe3fb2e8de06f0288d57d8a04915071f4",
+      "policy": "briefkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "5c1981278e9bb1e2a160b5256638542c5f1159f1d687368ace1f4fe7d92ec85b",
+      "policy": "briefkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "a8989c466bf2ec33bd6327a2ac68f92ed0028db21b7fcfb24941476c3d8cd75b",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "bb6ddfc209ff0c9e4021773ec3da988be0a25eb6a12cce3cb6c45ad83ebfc959",
+      "policy": "pointmemorykeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "e191c75562fef156f365d2dccabb01aef8af4cc325a9f05c428af4aa514df2c1",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "2b34669b8f6ae794b6445ea8a30ab4d4f1962e1fa2503b63687992b51db70d7a",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "3821cdf86a93e1cb0970c105e8b3706a9397eb8b7e8befd84a3e277916250fc1",
+      "policy": "briefkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "a80cf8010cf9cc0aaa703a53a7a277becfbbfe6f84a5236bbb8e85e53324d511",
+      "policy": "briefkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "a076d8ef69c47f48a57a8b3f728040495b6179fc088027130fd88b9aff29a7ef",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "a2f8aec6e73403e4e454cd9f77da79798bc54a782ea5cba73668be49f4c15f38",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "222dd63a3dc70b2ee9f752cef5ec09d891da6dad80111b6e322548d3f18ed8d8",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "23e0f30045253d6cbd4a619cd4e186b2621ed1ba3ff1b7c84d1c3dab52245229",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "batch": "liveCheckA",
+    "split": "demo",
+    "policy": "reviewkeep",
+    "revision": "193af57545a8fbef7a1a84df94c43769bbd96205e3a094d293ece411690d0fe6",
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "chromium": "141.0.7390.37",
+    "key": "dropped-handoff_tickets-887410",
+    "status": "done",
+    "events": [
+      "interruption",
+      "review",
+      "save",
+      "save"
+    ],
+    "suite": "dropped",
+    "family": "handoff_tickets",
+    "seed": 887410,
+    "transfer": false,
+    "passed": true,
+    "changed": 2,
+    "collateral": 0,
+    "checks": {
+      "updates": true,
+      "additions": true,
+      "preserved": true
+    },
+    "conflict_planned": false,
+    "conflict_injected": false,
+    "fixture": "d46f1172d67784dcf480be56f890596b61cef778a42db744ff68b10c042e2f5d",
+    "final": "6fb09ab29dc5ae160f9b37a2885717bf62d6bf0efcde07041198f58c4352379e",
+    "sha256": "05016750dad95c357107f489342ec526810825ee90f1913d2dac409e1ec59b77",
+    "calls": 17,
+    "tokens": 132414,
+    "cost": 0.00799992,
+    "operations": [
+      "CLICK/a",
+      "CLICK/a",
+      "CLICK/a",
+      "SELECT/select",
+      "CLICK/button",
+      "CLICK/a",
+      "CLICK/a",
+      "CLICK/a",
+      "SELECT/select",
+      "CLICK/button",
+      "CLICK/a",
+      "CLICK/a",
+      "CLICK/a",
+      "SELECT/select",
+      "CLICK/button",
+      "CLICK/a",
+      "DONE/"
+    ],
+    "quoted": false,
+    "model_seconds": 16.881,
+    "unique_states": 13,
+    "counts": {
+      "blocked": 0,
+      "unchanged": 0,
+      "repeats": 4,
+      "cycles": 4,
+      "inspections": 0,
+      "claim": 1,
+      "with_context": 16,
+      "with_reasoning": 16,
+      "reasoning_characters": 20198,
+      "profile_calls": 17
+    }
+  }
+]

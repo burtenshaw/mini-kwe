@@ -1,0 +1,11 @@
+{
+  "job": "6b233b2fecc075d8acb779ad",
+  "revision": "903f11313b10736982fb6c92148ddf5a3fd3950dc7fd9153e90e5f89ed02af11",
+  "args": [
+    "select",
+    "b19rdev1,b19rdev2",
+    "reviewkeep",
+    "stablekeep,geometrykeep",
+    "b19fixtures"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "endpoints": {
+    "accepted": "The first valid write persisted but the response was lost. Exact final store required.",
+    "dropped": "The first valid write was dropped. Exact final store required."
+  },
+  "split": "recovery_test",
+  "catalog": "b6fixtures",
+  "selection": "b6selection",
+  "batches": [
+    "b6test1",
+    "b6test2"
+  ],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "03b56898309a357e49c28331e424388571d07dba546a7215b81796e6b79a3cb9",
+  "policies": [
+    "direct",
+    "journal",
+    "guide"
+  ],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {
+    "accepted": 54,
+    "dropped": 54
+  },
+  "primary": "Mean of both verified outcomes per request across repeats. Compare journal to direct with guide as an additional reference.",
+  "uncertainty": "Paired 10000-draw percentile bootstrap across requests. Keep both worlds and both repeats together.",
+  "secondary": [
+    "verified on both branches",
+    "family transfer",
+    "blind retries",
+    "unrelated changes",
+    "false claims",
+    "cost",
+    "calls"
+  ],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes."
+}

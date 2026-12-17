@@ -1,0 +1,88 @@
+{
+  "endpoints": {
+    "wob": "Terminal and raw reward equals 1",
+    "desk": "All requested changes saved and all unrelated fields and records intact",
+    "accepted": "The first valid write persisted but the response was lost. Exact final store required.",
+    "dropped": "The first valid write was dropped. Exact final store required.",
+    "synced": "First effective save persists as submitted.",
+    "reverted": "First effective save silently restores a prior field or falls back to a default. Only an exact saved state passes.",
+    "draft": "All requested fields correct on the open form, no POST, store unchanged",
+    "commit": "Exactly one POST, exact stored result, no other changes",
+    "vanillajs": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open",
+    "jquery": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open"
+  },
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "application": {
+    "job": "6b2308860b2303e8158cf2f3",
+    "revision": "2cda67b20c555f76a67dc596f06d1721f2dd4816",
+    "sha256": "993ea082a283fa1166987f7827c8fa9f09251d22ff52ba3636e8c932bc8fc289"
+  },
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "split": "fresh_test",
+  "catalog": "b17fixtures",
+  "catalog_digest": "4d6c89b69b8f129ca13167c03f1e71d1ff17e1aa4732d3b53305c7da3c7c439e",
+  "selection": "b17selection",
+  "batches": [
+    "b17test1",
+    "b17test2"
+  ],
+  "development": [
+    "b17dev1",
+    "b17dev2"
+  ],
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 16384
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "keep": true,
+  "tasks": {
+    "wob": 60,
+    "desk": 18,
+    "accepted": 9,
+    "dropped": 9,
+    "synced": 9,
+    "reverted": 9,
+    "draft": 6,
+    "commit": 6,
+    "vanillajs": 14,
+    "jquery": 14
+  },
+  "requests": 116,
+  "baseline": "pointmemorykeep",
+  "candidates": [
+    "layoutkeep",
+    "reviewkeep"
+  ],
+  "references": [
+    "upstreamkeep"
+  ],
+  "revision": "cc31e9667464787c34bdc0fddb15c5208863ed4a00bb283fb5dccd028dfa8ea7",
+  "primary": "How much does the development-selected challenger change verified completion versus pointmemorykeep across six equally weighted settings? Freeze before using any test result. Include all attempts.",
+  "ranking": "Choose one challenger by mean development completion across settings. Break ties by fewer episodes with collateral changes, false completions, blind retries, then lower inference cost and name. Report the other challenger separately.",
+  "secondary": [
+    "Selected challenger vs the original mini-SWE-agent with the same model profile and the richest browser controls",
+    "Review vs Layout",
+    "Eight new MiniWoB++ families",
+    "Collateral changes and preserved row identities",
+    "Readback and false completion",
+    "Native reward sensitivity to form, autocomplete and calendar checks",
+    "Tokens and cost"
+  ],
+  "uncertainty": "Within each setting, resample requests 10000 times keeping repeats, sibling variants and agents together. Use 95% paired percentile intervals. Secondary analyses are exploratory.",
+  "policies": [
+    "pointmemorykeep",
+    "reviewkeep",
+    "layoutkeep",
+    "upstreamkeep"
+  ]
+}

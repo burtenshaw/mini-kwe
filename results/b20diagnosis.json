@@ -1,0 +1,444 @@
+{
+  "baseline": "reviewkeep",
+  "batches": [
+    "b20test1",
+    "b20test2"
+  ],
+  "arms": {
+    "crosscheckkeep": {
+      "trials": 160,
+      "passed": 160,
+      "repeat_histogram": {
+        "0": 0,
+        "1": 0,
+        "2": 80
+      },
+      "gains": 2,
+      "regressions": [],
+      "families": {
+        "approve_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "audit_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "delegate": {
+          "trials": 20,
+          "misses": 0
+        },
+        "exchange": {
+          "trials": 20,
+          "misses": 0
+        },
+        "reschedule_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "rotate_owners": {
+          "trials": 20,
+          "misses": 0
+        },
+        "route_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "staff_pair": {
+          "trials": 20,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 0,
+      "failed_at_browser_done": 0,
+      "failed_after_budget": 0,
+      "failed_checks": {},
+      "affected_records": 0,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 111,
+          "passed": 111
+        },
+        "repeats": {
+          "trials": 81,
+          "passed": 81
+        }
+      }
+    },
+    "inspectkeep": {
+      "trials": 160,
+      "passed": 159,
+      "repeat_histogram": {
+        "0": 0,
+        "1": 1,
+        "2": 79
+      },
+      "gains": 2,
+      "regressions": [
+        [
+          "b20test2",
+          "imported-rotate_owners-772240"
+        ]
+      ],
+      "families": {
+        "approve_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "audit_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "delegate": {
+          "trials": 20,
+          "misses": 0
+        },
+        "exchange": {
+          "trials": 20,
+          "misses": 0
+        },
+        "reschedule_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "rotate_owners": {
+          "trials": 20,
+          "misses": 1
+        },
+        "route_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "staff_pair": {
+          "trials": 20,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 1,
+      "failed_at_browser_done": 1,
+      "failed_after_budget": 0,
+      "failed_checks": {
+        "updates": 1,
+        "preserved": 1
+      },
+      "affected_records": 2,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 108,
+          "passed": 107
+        },
+        "repeats": {
+          "trials": 82,
+          "passed": 81
+        }
+      }
+    },
+    "reviewkeep": {
+      "trials": 160,
+      "passed": 158,
+      "repeat_histogram": {
+        "0": 0,
+        "1": 2,
+        "2": 78
+      },
+      "gains": 0,
+      "regressions": [],
+      "families": {
+        "approve_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "audit_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "delegate": {
+          "trials": 20,
+          "misses": 0
+        },
+        "exchange": {
+          "trials": 20,
+          "misses": 0
+        },
+        "reschedule_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "rotate_owners": {
+          "trials": 20,
+          "misses": 2
+        },
+        "route_pair": {
+          "trials": 20,
+          "misses": 0
+        },
+        "staff_pair": {
+          "trials": 20,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 1,
+      "failed_at_browser_done": 1,
+      "failed_after_budget": 1,
+      "failed_checks": {
+        "updates": 2,
+        "preserved": 2
+      },
+      "affected_records": 2,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 107,
+          "passed": 105
+        },
+        "repeats": {
+          "trials": 82,
+          "passed": 81
+        }
+      }
+    },
+    "upstreamkeep": {
+      "trials": 160,
+      "passed": 132,
+      "repeat_histogram": {
+        "0": 5,
+        "1": 18,
+        "2": 57
+      },
+      "gains": 2,
+      "regressions": [
+        [
+          "b20test1",
+          "imported-delegate-772360"
+        ],
+        [
+          "b20test1",
+          "imported-delegate-772361"
+        ],
+        [
+          "b20test1",
+          "imported-delegate-772362"
+        ],
+        [
+          "b20test1",
+          "imported-exchange-772121"
+        ],
+        [
+          "b20test1",
+          "imported-rotate_owners-772241"
+        ],
+        [
+          "b20test1",
+          "imported-route_pair-772002"
+        ],
+        [
+          "b20test1",
+          "imported-staff_pair-772421"
+        ],
+        [
+          "b20test1",
+          "steady-approve_pair-772060"
+        ],
+        [
+          "b20test1",
+          "steady-delegate-772360"
+        ],
+        [
+          "b20test1",
+          "steady-exchange-772121"
+        ],
+        [
+          "b20test1",
+          "steady-exchange-772124"
+        ],
+        [
+          "b20test1",
+          "steady-reschedule_pair-772184"
+        ],
+        [
+          "b20test1",
+          "steady-rotate_owners-772240"
+        ],
+        [
+          "b20test2",
+          "imported-approve_pair-772060"
+        ],
+        [
+          "b20test2",
+          "imported-audit_pair-772302"
+        ],
+        [
+          "b20test2",
+          "imported-delegate-772362"
+        ],
+        [
+          "b20test2",
+          "imported-exchange-772124"
+        ],
+        [
+          "b20test2",
+          "imported-reschedule_pair-772184"
+        ],
+        [
+          "b20test2",
+          "imported-rotate_owners-772241"
+        ],
+        [
+          "b20test2",
+          "imported-route_pair-772002"
+        ],
+        [
+          "b20test2",
+          "imported-staff_pair-772420"
+        ],
+        [
+          "b20test2",
+          "steady-exchange-772124"
+        ],
+        [
+          "b20test2",
+          "steady-reschedule_pair-772181"
+        ],
+        [
+          "b20test2",
+          "steady-rotate_owners-772240"
+        ],
+        [
+          "b20test2",
+          "steady-rotate_owners-772244"
+        ],
+        [
+          "b20test2",
+          "steady-route_pair-772002"
+        ],
+        [
+          "b20test2",
+          "steady-route_pair-772003"
+        ],
+        [
+          "b20test2",
+          "steady-staff_pair-772421"
+        ]
+      ],
+      "families": {
+        "approve_pair": {
+          "trials": 20,
+          "misses": 2
+        },
+        "audit_pair": {
+          "trials": 20,
+          "misses": 1
+        },
+        "delegate": {
+          "trials": 20,
+          "misses": 5
+        },
+        "exchange": {
+          "trials": 20,
+          "misses": 5
+        },
+        "reschedule_pair": {
+          "trials": 20,
+          "misses": 3
+        },
+        "rotate_owners": {
+          "trials": 20,
+          "misses": 5
+        },
+        "route_pair": {
+          "trials": 20,
+          "misses": 4
+        },
+        "staff_pair": {
+          "trials": 20,
+          "misses": 3
+        }
+      },
+      "failed_at_submission": 5,
+      "failed_at_browser_done": 25,
+      "failed_after_budget": 23,
+      "failed_checks": {
+        "updates": 28,
+        "preserved": 4
+      },
+      "affected_records": 12,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 136,
+          "passed": 132
+        },
+        "repeats": {
+          "trials": 79,
+          "passed": 78
+        }
+      }
+    }
+  }
+}

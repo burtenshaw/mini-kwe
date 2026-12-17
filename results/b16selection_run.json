@@ -1,0 +1,11 @@
+{
+  "job": "6b2315cd0b2303e8158d2b88",
+  "revision": "4ef09f1af356217505f868e85992236046749738102925b2ad7cad46c4d1ae2e",
+  "args": [
+    "select",
+    "b16dev1,b16dev2",
+    "keymemory",
+    "rows,guarded",
+    "b16fixtures"
+  ]
+}

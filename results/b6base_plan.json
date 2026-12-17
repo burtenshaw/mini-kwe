@@ -1,0 +1,674 @@
+[
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 82180,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 82180,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 82120,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 82120,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 82061,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 82061,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 82122,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 82122,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 82182,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 82182,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 82062,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 82062,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 82181,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 82181,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 82061,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 82061,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 82000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 82000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 82060,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 82060,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 82002,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 82002,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 82121,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 82121,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 82060,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 82060,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 82000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 82000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 82002,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 82002,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 82062,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 82062,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 82120,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 82120,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 82001,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 82001,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 82121,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 82121,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 82180,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 82180,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 82001,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 82001,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 82181,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 82181,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 82122,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 82122,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 82182,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  },
+  {
+    "batch": "b6base",
+    "split": "recovery_dev",
+    "policy": "guide",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 82182,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "a840e556d6d1ccf3d8554e5a4fd077a32accac3ac64279044b2301f77955f3bc"
+  }
+]

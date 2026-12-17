@@ -1,0 +1,544 @@
+{
+  "audit": "b9checked",
+  "rows": [
+    {
+      "sha256": "f613f78026b21d36d891f0ef75f57c9a9d7f69c6a6cb2ac267f4b03acf0db8f2",
+      "family": "use-autocomplete",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 15,
+        "differences": [
+          1
+        ],
+        "same_verdict": false,
+        "passed": true
+      },
+      "paced": {
+        "applied": 15,
+        "total": 15,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "9078c67b828ae911d2e57d6fc6903a33594d3edc66f63afa002a0522456c391f",
+      "family": "use-autocomplete",
+      "passed": false,
+      "fast": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 3,
+        "total": 3,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "d5fcbcb6bcd22ad85d4c49196ddee403a8ef13be12a39e03c92aa4f0bfef95e6",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "37b94df1d595e83dec472915f833c234cacc5d7430b94c565658a7bbf62bb5b9",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "e5079604b56cbe9e6cd2f45cfe456a8b1035388cdc642ce5249f94c1c43d8a70",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "1264c23bae106afee60acfc611446a26d1df3721820cab29bf9f7f02feb18aea",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "94c6f0f36f2c425fc469cd8a26c96e90178c54bcd31c7b035220ac13cde868f5",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "24967a40a1953f528e33b2d67cc4de06ba046c098b59d17cffbda4dd6165d659",
+      "family": "click-menu-2",
+      "passed": false,
+      "fast": {
+        "applied": 11,
+        "total": 12,
+        "differences": [
+          9,
+          10
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 12,
+        "total": 12,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "a0a78119cb3892f55aba628f397e25659a129e15cbde3fd8fef267f081b7e108",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "3ad08a31f47b129bab68e579b2d3caaff22ce3695edbe838b1c6ad76de6b9bc5",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "1504903c6595b65a2f9a1b5be08fdcdc93709fe3d93e15686f30406f30ee33f5",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "be34e8ff2f7de606cbf4d5f2626b4cbe3dadbf3cd98faf73f7dfd27955bcc1d6",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "913b24ed269c8d6e3d95ba131b0f8e8a00e705ab14cf86394604b66310545729",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "175991fbe97c3083be58479cfd9a76fcf90027aa2e7c1dc15c4bff56bcafec00",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "b2a5b68cea094f1ada57742d76946bf44b24636b1f14012ce57af8062b118ebc",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "7d9feb3e51c66e764becbfbe12129ff021ef2d2c5fe7af68c5077c131baf52a1",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "33c051eb5ade2f7591cc1442f37ce17ad4ffde9b7b4f721a7140f8e244a885e3",
+      "family": "click-menu-2",
+      "passed": false,
+      "fast": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 3,
+        "total": 3,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "d0e9a5a9b741dc42502b5fc681cf21688fe42d0fc1b2789180b6b610151d966b",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "00599e27bf6e634bb2b7a6ec35a5edf7d0e57dedf09aac1e2137a6eeb9bee7b8",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "f76e5c8a0602b426f94fef5b7d71519c2d51b010bed3d11849a69dc4eaee23d3",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 8,
+        "total": 8,
+        "differences": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 8,
+        "total": 8,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "7b585d47b4ed601c5302723e04aafa9f50321eba9418a85428c72f9c916958a6",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 4,
+        "total": 4,
+        "differences": [
+          1,
+          2,
+          3
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "ebc5d9db7acdf6fde3a1760fa8720d4b236915eebaea99e6ff3d2e9787e6fe4d",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "bf2c117128611486b2e845011bb10c8087ba43cb84805ea89891fd2fe6fa1a4c",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "224a61313e2893203a52e03818ef1339706cd3131b5381ade990dbbc419cbfe6",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "75c021908d03e2589cffd583b44655f7d62fbc136a6c331022333f06b373c99e",
+      "family": "click-menu-2",
+      "passed": false,
+      "fast": {
+        "applied": 20,
+        "total": 21,
+        "differences": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 21,
+        "total": 21,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    }
+  ]
+}

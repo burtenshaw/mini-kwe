@@ -1,0 +1,168 @@
+{
+  "batches": [
+    "b10dev1",
+    "b10dev2"
+  ],
+  "revision": "b9de98f1724311a03e5fea3569a84b029af98a20b8842816419f6bc5b01c4e37",
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "catalog": "82e9f66b6c7067981238d4e7266fe2df8693b031a412de073188c53ce828c00b",
+  "baseline": "landmarks",
+  "challenger": "continuity",
+  "split": "widgets_dev",
+  "best": "continuity",
+  "scores": {
+    "landmarks": {
+      "completion": 0.55,
+      "blind_retries": 0,
+      "collateral": 0,
+      "false_done": 14,
+      "cost": 0.030830304,
+      "suites": {
+        "wob": {
+          "trials": 40,
+          "completed": 22,
+          "rate": 0.55,
+          "statuses": {
+            "terminal": 26,
+            "done": 14
+          },
+          "calls": 124,
+          "tokens": 186286,
+          "cost": 0.030830304,
+          "decisions": 124,
+          "actions": 110,
+          "counts": {
+            "blocked": 26,
+            "claim": 14,
+            "unchanged": 21,
+            "repeats": 13,
+            "cutoff": 4,
+            "without_tool": 4,
+            "reasoning_only": 4,
+            "obscured": 3
+          },
+          "cutoff_tasks": 3,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 698.983,
+          "false_done": 14,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    },
+    "gestures": {
+      "completion": 0.95,
+      "blind_retries": 0,
+      "collateral": 0,
+      "false_done": 1,
+      "cost": 0.015484464,
+      "suites": {
+        "wob": {
+          "trials": 40,
+          "completed": 38,
+          "rate": 0.95,
+          "statuses": {
+            "terminal": 38,
+            "done": 1,
+            "actions": 1
+          },
+          "calls": 135,
+          "tokens": 213901,
+          "cost": 0.015484464,
+          "decisions": 135,
+          "actions": 134,
+          "counts": {
+            "cycles": 19,
+            "claim": 1,
+            "repeats": 15
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 217.715,
+          "false_done": 1,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    },
+    "conversation": {
+      "completion": 0.95,
+      "blind_retries": 0,
+      "collateral": 0,
+      "false_done": 1,
+      "cost": 0.015011856,
+      "suites": {
+        "wob": {
+          "trials": 40,
+          "completed": 38,
+          "rate": 0.95,
+          "statuses": {
+            "terminal": 39,
+            "done": 1
+          },
+          "calls": 114,
+          "tokens": 304387,
+          "cost": 0.015011856,
+          "decisions": 114,
+          "actions": 113,
+          "counts": {
+            "with_context": 74,
+            "unchanged": 3,
+            "claim": 1
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 127.195,
+          "false_done": 1,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    },
+    "continuity": {
+      "completion": 1,
+      "blind_retries": 0,
+      "collateral": 0,
+      "false_done": 0,
+      "cost": 0.0153528,
+      "suites": {
+        "wob": {
+          "trials": 40,
+          "completed": 40,
+          "rate": 1,
+          "statuses": {
+            "terminal": 40
+          },
+          "calls": 112,
+          "tokens": 292687,
+          "cost": 0.0153528,
+          "decisions": 112,
+          "actions": 112,
+          "counts": {
+            "with_context": 72,
+            "with_reasoning": 71,
+            "reasoning_characters": 19015
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 110.688,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    }
+  }
+}

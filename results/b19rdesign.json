@@ -1,0 +1,58 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 16384
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "keep": true,
+  "ranking": "Choose one challenger by mean development completion. Break ties by fewer episodes with collateral changes, false completions, blind retries, then lower inference cost and name.",
+  "endpoints": {
+    "wob": "Terminal and raw reward equals 1"
+  },
+  "split": "target_test",
+  "tasks": {
+    "wob": 80
+  },
+  "requests": 80,
+  "baseline": "reviewkeep",
+  "candidates": [
+    "stablekeep",
+    "geometrykeep"
+  ],
+  "references": [
+    "upstreamkeep"
+  ],
+  "primary": "How much does the development-selected challenger change verified completion versus reviewkeep on fresh MiniWoB++ tasks? Freeze before using any test result. Include all attempts.",
+  "secondary": [
+    "Selected challenger vs the original mini-SWE-agent with the same model profile and richest controls",
+    "Effect of adding visible canvas geometry and targeting instructions beyond waiting and rechecking before a click",
+    "Five previously untested task families",
+    "Task-family bootstrap",
+    "Native reward sensitivity to form and autocomplete checks",
+    "Tokens and cost"
+  ],
+  "uncertainty": "Resample 80 matched task IDs with replacement 10000 times, keeping agents and repeats together. Use 95% paired percentile intervals. Secondary analyses are exploratory.",
+  "catalog": "b19fixtures",
+  "catalog_digest": "5550e4462ad130342997d044220ea0258c72717116a5bf4b318e0d2c9ccca60c",
+  "revision": "ec16198f6e339277a0c5004b36648f66ccccbf689bd9ba9fa14e00abe389fb0a",
+  "selection": "b19rselection",
+  "development": [
+    "b19rdev1",
+    "b19rdev2"
+  ],
+  "batches": [
+    "b19rtest1",
+    "b19rtest2"
+  ]
+}

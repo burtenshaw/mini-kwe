@@ -1,0 +1,36 @@
+{
+  "batch": "b19dev1",
+  "exclusion": "Settings audit rejected all development trials before selection. No confirmation launched for this revision.",
+  "audit": "6b23246aecc075d8acb7325c",
+  "usage_job": "6b233a68ecc075d8acb7738d",
+  "arms": {
+    "focuskeep": {
+      "trials": 30,
+      "calls": 73,
+      "cost": 0.012932484,
+      "tokens": 252960,
+      "effort": {
+        "none": 73
+      }
+    },
+    "reviewkeep": {
+      "trials": 30,
+      "calls": 104,
+      "cost": 0.039660875999999984,
+      "tokens": 577235,
+      "effort": {
+        "low": 104
+      }
+    },
+    "stablekeep": {
+      "trials": 30,
+      "calls": 81,
+      "cost": 0.015075552000000002,
+      "tokens": 273918,
+      "effort": {
+        "low": 81
+      }
+    }
+  },
+  "running_minutes": 91
+}

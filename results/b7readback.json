@@ -1,0 +1,113 @@
+{
+  "batches": [
+    "b7test1",
+    "b7test2"
+  ],
+  "digest": "faf9d44c0bd11eb3fd8ea1ccaec8ccbe30f0c2e9f74b0cb0625112c08943696d",
+  "counts": {
+    "direct": {
+      "accepted": {
+        "verified": 39,
+        "observed": 39,
+        "observed_and_done": 38,
+        "revisited": 21,
+        "last_page": 38,
+        "missing": []
+      },
+      "desk": {
+        "verified": 84,
+        "observed": 84,
+        "observed_and_done": 84,
+        "revisited": 14,
+        "last_page": 82,
+        "missing": []
+      },
+      "dropped": {
+        "verified": 35,
+        "observed": 35,
+        "observed_and_done": 34,
+        "revisited": 7,
+        "last_page": 35,
+        "missing": []
+      }
+    },
+    "guide": {
+      "accepted": {
+        "verified": 31,
+        "observed": 31,
+        "observed_and_done": 30,
+        "revisited": 9,
+        "last_page": 26,
+        "missing": []
+      },
+      "desk": {
+        "verified": 87,
+        "observed": 87,
+        "observed_and_done": 87,
+        "revisited": 29,
+        "last_page": 77,
+        "missing": []
+      },
+      "dropped": {
+        "verified": 39,
+        "observed": 39,
+        "observed_and_done": 39,
+        "revisited": 14,
+        "last_page": 36,
+        "missing": []
+      }
+    },
+    "journal": {
+      "accepted": {
+        "verified": 54,
+        "observed": 54,
+        "observed_and_done": 54,
+        "revisited": 51,
+        "last_page": 47,
+        "missing": []
+      },
+      "desk": {
+        "verified": 108,
+        "observed": 108,
+        "observed_and_done": 108,
+        "revisited": 21,
+        "last_page": 99,
+        "missing": []
+      },
+      "dropped": {
+        "verified": 54,
+        "observed": 54,
+        "observed_and_done": 54,
+        "revisited": 12,
+        "last_page": 49,
+        "missing": []
+      }
+    },
+    "operator": {
+      "accepted": {
+        "verified": 54,
+        "observed": 54,
+        "observed_and_done": 54,
+        "revisited": 51,
+        "last_page": 50,
+        "missing": []
+      },
+      "desk": {
+        "verified": 107,
+        "observed": 107,
+        "observed_and_done": 107,
+        "revisited": 22,
+        "last_page": 98,
+        "missing": []
+      },
+      "dropped": {
+        "verified": 54,
+        "observed": 54,
+        "observed_and_done": 54,
+        "revisited": 11,
+        "last_page": 44,
+        "missing": []
+      }
+    }
+  }
+}

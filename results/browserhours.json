@@ -1,0 +1,699 @@
+{
+  "flavor": "cpu-basic",
+  "source": "https://huggingface.co/docs/hub/en/jobs-pricing",
+  "hourly_usd": 0.01,
+  "total": {
+    "jobs": 18373,
+    "replacements": 35,
+    "running_seconds": 549228,
+    "rounded_running_minutes": 20429
+  },
+  "batches": {
+    "b5base": {
+      "jobs": 38,
+      "replacements": 0,
+      "running_seconds": 645,
+      "rounded_running_minutes": 38,
+      "timing_sha256": "65ec4af33011b565c133b7e8b59b3081044a32e00b075d493bc01df4f944ec73"
+    },
+    "b5dev1": {
+      "jobs": 114,
+      "replacements": 0,
+      "running_seconds": 3380,
+      "rounded_running_minutes": 115,
+      "timing_sha256": "1ead9b6b0939eff34f10a3e251afbe29261620839e1264aae00b7a29b4b02482"
+    },
+    "b5dev2": {
+      "jobs": 114,
+      "replacements": 0,
+      "running_seconds": 3435,
+      "rounded_running_minutes": 117,
+      "timing_sha256": "3f7931f0ca17b10eefe85f6b7354afeecb8cd7fe3cf9df96933a84d24a6164dd"
+    },
+    "b5dev3": {
+      "jobs": 114,
+      "replacements": 0,
+      "running_seconds": 1857,
+      "rounded_running_minutes": 114,
+      "timing_sha256": "21feae05ab8347a1f8c04c9efd028a448d1f270971e81efdc9b0aa59af73a814"
+    },
+    "b5dev4": {
+      "jobs": 114,
+      "replacements": 0,
+      "running_seconds": 1771,
+      "rounded_running_minutes": 114,
+      "timing_sha256": "1da92f6e25b0c4735730f07344e64aadc418dcb0ccbd33c84a4d7a2e897e6ab5"
+    },
+    "b5test1": {
+      "jobs": 416,
+      "replacements": 0,
+      "running_seconds": 10107,
+      "rounded_running_minutes": 437,
+      "timing_sha256": "8d80b9a2933979f060049ed40ad8c446ddaffd07a5052ad19bf95df2ce407050"
+    },
+    "b5test2": {
+      "jobs": 416,
+      "replacements": 0,
+      "running_seconds": 10242,
+      "rounded_running_minutes": 441,
+      "timing_sha256": "0840125f14acfc665b9de057a8b70d9ecbd9dc36676cb7a9c3d238cf41d21b3e"
+    },
+    "b6base": {
+      "jobs": 48,
+      "replacements": 0,
+      "running_seconds": 1110,
+      "rounded_running_minutes": 48,
+      "timing_sha256": "944210cd4f221117e4b4b3ee1e0ec5560f39d8798d3c2c0dd27a5f50215a37e2"
+    },
+    "b6dev1": {
+      "jobs": 72,
+      "replacements": 0,
+      "running_seconds": 1833,
+      "rounded_running_minutes": 73,
+      "timing_sha256": "3fc7e789a41c021092bfc873a5feb845e627927cef56521f81b46d5590ab2739"
+    },
+    "b6dev2": {
+      "jobs": 72,
+      "replacements": 0,
+      "running_seconds": 1693,
+      "rounded_running_minutes": 72,
+      "timing_sha256": "a5011dec5b1e8b517968cd9d0be88d62eb9ebd61c88c649fc9d95317ce501924"
+    },
+    "b6example": {
+      "jobs": 1,
+      "replacements": 0,
+      "running_seconds": 20,
+      "rounded_running_minutes": 1,
+      "timing_sha256": "7bb58365e4fa0297e81519f242634edf5bbb4ed0f0d59a2c5a4b7ecdfecf3e83"
+    },
+    "b6test1": {
+      "jobs": 324,
+      "replacements": 0,
+      "running_seconds": 11826,
+      "rounded_running_minutes": 367,
+      "timing_sha256": "64baf1b64ac054c608f1d29a287ce57a666cdb2bac4fd9c3a0935dcc87fbc454"
+    },
+    "b6test2": {
+      "jobs": 324,
+      "replacements": 0,
+      "running_seconds": 11373,
+      "rounded_running_minutes": 364,
+      "timing_sha256": "9a1a59fb51ff2dc3243cce28c4cb92a2e47096c60bef80fe24ef82cc3beedf2a"
+    },
+    "b7dev1": {
+      "jobs": 280,
+      "replacements": 0,
+      "running_seconds": 5851,
+      "rounded_running_minutes": 283,
+      "timing_sha256": "00e240311520a53b944892598af872b92b917f6cc5cc9f7ba8483d23ec27c80d"
+    },
+    "b7dev2": {
+      "jobs": 280,
+      "replacements": 0,
+      "running_seconds": 5898,
+      "rounded_running_minutes": 283,
+      "timing_sha256": "8534f8332f20b740cbca11c5e4e23b4eb22faa487b1463e807ecce1564aa4fa9"
+    },
+    "b7smoke": {
+      "jobs": 1,
+      "replacements": 0,
+      "running_seconds": 27,
+      "rounded_running_minutes": 1,
+      "timing_sha256": "c8326373bc6200e845e75d26135b307aed008c342065bed7393732c64eedfed2"
+    },
+    "b7test1": {
+      "jobs": 912,
+      "replacements": 0,
+      "running_seconds": 18275,
+      "rounded_running_minutes": 926,
+      "timing_sha256": "49c57d5a7c8c49db27a3c0477f8ae2c85c43925eb623fa2bd184fd068851a19b"
+    },
+    "b7test2": {
+      "jobs": 913,
+      "replacements": 1,
+      "running_seconds": 18549,
+      "rounded_running_minutes": 927,
+      "timing_sha256": "9df9f64dfb3b1f8011809dc31e3eb7a08213b075b8545fca9aa25491845f92aa"
+    },
+    "b8base": {
+      "jobs": 24,
+      "replacements": 0,
+      "running_seconds": 486,
+      "rounded_running_minutes": 24,
+      "timing_sha256": "afc8ff97ffe889ed2708532f0e7f19152c776e294e4e462c139f4a475c105737"
+    },
+    "b8dev1": {
+      "jobs": 96,
+      "replacements": 0,
+      "running_seconds": 2020,
+      "rounded_running_minutes": 96,
+      "timing_sha256": "74d56bf8ceb783e00cc5f54a2dabf01d556bbfedfb3458831c5f158622126851"
+    },
+    "b8dev2": {
+      "jobs": 96,
+      "replacements": 0,
+      "running_seconds": 2080,
+      "rounded_running_minutes": 96,
+      "timing_sha256": "71996fafe9d2d9fca9eb4d3fa64eb4d0e5bf900ac885f96446309a97caf0aa8a"
+    },
+    "b8example": {
+      "jobs": 1,
+      "replacements": 0,
+      "running_seconds": 28,
+      "rounded_running_minutes": 1,
+      "timing_sha256": "f7675919bfe9eb424e9bde684bb8472bb7ee0562c9e94e5ba20dd3ce46b26551"
+    },
+    "b8test1": {
+      "jobs": 432,
+      "replacements": 0,
+      "running_seconds": 11025,
+      "rounded_running_minutes": 432,
+      "timing_sha256": "65258bacc6d2ceae33757788cf5d49cd2fd90a9f4d5ab4a9d704e619e84ce172"
+    },
+    "b8test2": {
+      "jobs": 432,
+      "replacements": 0,
+      "running_seconds": 10798,
+      "rounded_running_minutes": 432,
+      "timing_sha256": "86326cc04528f05d945d3488a392121038d1b0b3dc174d3c6bd54c485dfe0f88"
+    },
+    "b9dev1": {
+      "jobs": 90,
+      "replacements": 0,
+      "running_seconds": 1366,
+      "rounded_running_minutes": 90,
+      "timing_sha256": "07f9f31ace37413341ffcf3f6d4a5a34829c5ccafbf31afb77e8c07648d01bf5"
+    },
+    "b9dev2": {
+      "jobs": 90,
+      "replacements": 0,
+      "running_seconds": 1381,
+      "rounded_running_minutes": 90,
+      "timing_sha256": "8a94ffcf05b49a6111840aee36a66fddf5968f18154ba2974c4cf26ad63713f9"
+    },
+    "b9dev3": {
+      "jobs": 90,
+      "replacements": 0,
+      "running_seconds": 1530,
+      "rounded_running_minutes": 92,
+      "timing_sha256": "ac1b7005ed966a2acab50f0dbce4617c124166a313eb8ecf85b41ce3c8c466c5"
+    },
+    "b9dev4": {
+      "jobs": 90,
+      "replacements": 0,
+      "running_seconds": 1384,
+      "rounded_running_minutes": 90,
+      "timing_sha256": "682600f03a6039f0b5b9b231258d90896ea6d84370c0b87178f3fd750ec4d66c"
+    },
+    "b9example": {
+      "jobs": 1,
+      "replacements": 0,
+      "running_seconds": 11,
+      "rounded_running_minutes": 1,
+      "timing_sha256": "4c22b94eb715f067748c4b870f1746c98279be486274d0b203fdbbd13014f522"
+    },
+    "b9test1": {
+      "jobs": 480,
+      "replacements": 0,
+      "running_seconds": 8889,
+      "rounded_running_minutes": 497,
+      "timing_sha256": "bd9e8fa04c396525623e3eb27cbc302465ddca8a0873b7c456a4aed036faacff"
+    },
+    "b9test2": {
+      "jobs": 480,
+      "replacements": 0,
+      "running_seconds": 8832,
+      "rounded_running_minutes": 498,
+      "timing_sha256": "f99787c5f17bd45fb753e91775cc7315361b78cd674fc54f407b0ff7253bb8bf"
+    },
+    "b10base": {
+      "jobs": 40,
+      "replacements": 0,
+      "running_seconds": 952,
+      "rounded_running_minutes": 44,
+      "timing_sha256": "ae2dff0b35afa66da1c1708a0cfc63e4209590ce117fa3688689571627847f29"
+    },
+    "b10dev1": {
+      "jobs": 80,
+      "replacements": 0,
+      "running_seconds": 1355,
+      "rounded_running_minutes": 83,
+      "timing_sha256": "b2f39b70f17abe44bb0a30aa6077e7e46a1835cc569f5859a18dae9b46e2bb11"
+    },
+    "b10dev2": {
+      "jobs": 80,
+      "replacements": 0,
+      "running_seconds": 1597,
+      "rounded_running_minutes": 85,
+      "timing_sha256": "f4231108ec22b929af7f7d25f0e176015f22f76146685a676b351e54c7d73800"
+    },
+    "b10test1": {
+      "jobs": 609,
+      "replacements": 9,
+      "running_seconds": 23229,
+      "rounded_running_minutes": 696,
+      "timing_sha256": "e09c79b039c9706ec208529b01f143d0898f82de3ad3b886f0f6ada770c0ba0f"
+    },
+    "b10test2": {
+      "jobs": 613,
+      "replacements": 13,
+      "running_seconds": 24444,
+      "rounded_running_minutes": 702,
+      "timing_sha256": "2a750ec3ed04d2de76269de22186a0c95c5dbf5830f05f1b8bcd1de1b94d731c"
+    },
+    "b11dev1": {
+      "jobs": 36,
+      "replacements": 0,
+      "running_seconds": 799,
+      "rounded_running_minutes": 36,
+      "timing_sha256": "33adec0bcab6d1b003c5bbadae3dde21d35da6cd3a1a7d09c061ac2158594855"
+    },
+    "b11dev2": {
+      "jobs": 36,
+      "replacements": 0,
+      "running_seconds": 778,
+      "rounded_running_minutes": 36,
+      "timing_sha256": "96b249ff3821811c42b7bcb30f3489189578b986611a6085bf4025b05c93d828"
+    },
+    "b11test1": {
+      "jobs": 218,
+      "replacements": 2,
+      "running_seconds": 6460,
+      "rounded_running_minutes": 224,
+      "timing_sha256": "6be4821bcb46241d0ac86d1c43a957bc66cf4474560affa293116dd3efc33f8a"
+    },
+    "b11test2": {
+      "jobs": 224,
+      "replacements": 8,
+      "running_seconds": 6700,
+      "rounded_running_minutes": 232,
+      "timing_sha256": "d822a3bad26b0d5cdc9c2f77a39e8879af355b7b8363a7319372842b02386854"
+    },
+    "b12base": {
+      "jobs": 24,
+      "replacements": 0,
+      "running_seconds": 3605,
+      "rounded_running_minutes": 74,
+      "timing_sha256": "84e274d4475b5a6e8ce517c248a93ecbc549530ecd50ce113e77463e4e65d147"
+    },
+    "b12dev1": {
+      "jobs": 36,
+      "replacements": 0,
+      "running_seconds": 2840,
+      "rounded_running_minutes": 71,
+      "timing_sha256": "3ad15704ead9a3ac0ae2fc6f415491631b4a160e6d53fba0d40c1670b872e6f5"
+    },
+    "b12dev2": {
+      "jobs": 36,
+      "replacements": 0,
+      "running_seconds": 2906,
+      "rounded_running_minutes": 72,
+      "timing_sha256": "92babf35293e121dc3b376379dca37630b65cf47b92e8fc80fc417b5f945158c"
+    },
+    "b12example": {
+      "jobs": 1,
+      "replacements": 0,
+      "running_seconds": 25,
+      "rounded_running_minutes": 1,
+      "timing_sha256": "16809d282fe8500ae55a60dc614a54a776fbe91b155af7e76a742fd260fe7950"
+    },
+    "b12shell": {
+      "jobs": 12,
+      "replacements": 0,
+      "running_seconds": 275,
+      "rounded_running_minutes": 12,
+      "timing_sha256": "bed73b714e4805379d00e32013b98287d023c5fe843bfe2ed5cd29654ee5ca8b"
+    },
+    "b12test1": {
+      "jobs": 320,
+      "replacements": 0,
+      "running_seconds": 37749,
+      "rounded_running_minutes": 806,
+      "timing_sha256": "275ad739543433c1ba56da988de8c9a82da3f4420bc464f313cee77d705d8b2c"
+    },
+    "b12test2": {
+      "jobs": 320,
+      "replacements": 0,
+      "running_seconds": 37317,
+      "rounded_running_minutes": 806,
+      "timing_sha256": "4da45e17ce0c4ebd904a5d4f12d7104a58aa94ba515de71105178ff647cefc52"
+    },
+    "b13base": {
+      "jobs": 15,
+      "replacements": 0,
+      "running_seconds": 950,
+      "rounded_running_minutes": 26,
+      "timing_sha256": "16577d759539a2068d8fd8354ef82bc1eaa08e512125a3a36421fab365156572"
+    },
+    "b13dev1": {
+      "jobs": 45,
+      "replacements": 0,
+      "running_seconds": 1278,
+      "rounded_running_minutes": 53,
+      "timing_sha256": "4cc1649a2f695bf810044f88b8aa6b1cbcf38cec0b489e051351fc80f3f4ff94"
+    },
+    "b13dev2": {
+      "jobs": 45,
+      "replacements": 0,
+      "running_seconds": 1531,
+      "rounded_running_minutes": 56,
+      "timing_sha256": "132ce8c71c365bb50f330b34bb1468ec502b352b1b21186e9e3c21b80cb2f2af"
+    },
+    "b13example": {
+      "jobs": 1,
+      "replacements": 0,
+      "running_seconds": 12,
+      "rounded_running_minutes": 1,
+      "timing_sha256": "9eee8d83c967b7e2627f350eb881209226b0a32a5d9940f8fac3b76eb48ae063"
+    },
+    "b13test1": {
+      "jobs": 180,
+      "replacements": 0,
+      "running_seconds": 4479,
+      "rounded_running_minutes": 209,
+      "timing_sha256": "4ba72e5bd8f013e3b324cf74e8bfd4c312f22a26a54472db937cfc15cdd6fe24"
+    },
+    "b13test2": {
+      "jobs": 180,
+      "replacements": 0,
+      "running_seconds": 4350,
+      "rounded_running_minutes": 208,
+      "timing_sha256": "58a8cfbf8b3369fb21f78da5bfceafadfc2ba1737ab27b50d7e889a69eb848b6"
+    },
+    "b14dev1": {
+      "jobs": 147,
+      "replacements": 0,
+      "running_seconds": 2804,
+      "rounded_running_minutes": 147,
+      "timing_sha256": "d409622ea700b80569679b9a4ebb77d96fa2e5a378a6620a8a32fed3c7e39965"
+    },
+    "b14dev2": {
+      "jobs": 147,
+      "replacements": 0,
+      "running_seconds": 2739,
+      "rounded_running_minutes": 148,
+      "timing_sha256": "045b50034eacebd89efb3e32cfa0dea246bdd4b3f594e2c4410aab18227eebd1"
+    },
+    "b14pilot": {
+      "jobs": 22,
+      "replacements": 0,
+      "running_seconds": 558,
+      "rounded_running_minutes": 22,
+      "timing_sha256": "0e7ea26d9a40eaae85fc1da7b7b609787e6330d2575369d472a9fd1933c06e1a"
+    },
+    "b14test1": {
+      "jobs": 488,
+      "replacements": 0,
+      "running_seconds": 12467,
+      "rounded_running_minutes": 516,
+      "timing_sha256": "1f3b4b49ada7837e7ee53ee1e5064f6d30f198786bde08c220123d779a7f4593"
+    },
+    "b14test2": {
+      "jobs": 488,
+      "replacements": 0,
+      "running_seconds": 12478,
+      "rounded_running_minutes": 517,
+      "timing_sha256": "25017b83d4cdfe2fe5909e5f60b15bca6a09d63e7b6c1914497cb411def4c9f5"
+    },
+    "b15base": {
+      "jobs": 15,
+      "replacements": 0,
+      "running_seconds": 547,
+      "rounded_running_minutes": 20,
+      "timing_sha256": "34633e820c6e6f4cb0d8634e949c6f65b01aaaa81323da44c4783a3b8d294164"
+    },
+    "b15dev1": {
+      "jobs": 45,
+      "replacements": 0,
+      "running_seconds": 772,
+      "rounded_running_minutes": 47,
+      "timing_sha256": "00d398bd59a18cbabd07ac780fc215b5e41abdcb4718059a1105a87c5346655f"
+    },
+    "b15dev2": {
+      "jobs": 45,
+      "replacements": 0,
+      "running_seconds": 844,
+      "rounded_running_minutes": 49,
+      "timing_sha256": "896a59ce4dea03d896ad932301d7b9e123917067b0dc8df96ed45f7247a24749"
+    },
+    "b15test1": {
+      "jobs": 180,
+      "replacements": 0,
+      "running_seconds": 4540,
+      "rounded_running_minutes": 205,
+      "timing_sha256": "9ee679c975bef3171e10f44cb7f953dcfe67c414a5a3a74c8f2270c95984cdd0"
+    },
+    "b15test2": {
+      "jobs": 180,
+      "replacements": 0,
+      "running_seconds": 4139,
+      "rounded_running_minutes": 199,
+      "timing_sha256": "fd944893b0c295cb9ce5f382a9ebdb8a7d7b319f0d21af6080d015deb598445b"
+    },
+    "b16dev1": {
+      "jobs": 54,
+      "replacements": 0,
+      "running_seconds": 1336,
+      "rounded_running_minutes": 55,
+      "timing_sha256": "c2c7836b5d3889d3a810a6d0b65217a729df807390b34c2a7976b54fd347ef6b"
+    },
+    "b16dev2": {
+      "jobs": 54,
+      "replacements": 0,
+      "running_seconds": 1293,
+      "rounded_running_minutes": 55,
+      "timing_sha256": "60282d471bbe2b6d92c2e278fbec4ff7301f537ab9c0b11ea7c2dd9caa9c52c6"
+    },
+    "b16test1": {
+      "jobs": 241,
+      "replacements": 1,
+      "running_seconds": 7908,
+      "rounded_running_minutes": 262,
+      "timing_sha256": "3282e42413fbf94af2e97380a0c6b635c89b27f6af6148f17589706925fbdf67"
+    },
+    "b16test2": {
+      "jobs": 240,
+      "replacements": 0,
+      "running_seconds": 6979,
+      "rounded_running_minutes": 246,
+      "timing_sha256": "0f25253a4ecefb938650656f3885e968670e8e1ba94a327e00777d886d184f3b"
+    },
+    "b17dev1": {
+      "jobs": 183,
+      "replacements": 0,
+      "running_seconds": 4356,
+      "rounded_running_minutes": 190,
+      "timing_sha256": "333b74ec98d80ff24966c0db2e6fd429ff6eb1655e567c0cd5c63f928ad1f14a"
+    },
+    "b17dev2": {
+      "jobs": 183,
+      "replacements": 0,
+      "running_seconds": 4768,
+      "rounded_running_minutes": 196,
+      "timing_sha256": "e8cd0d56ffd07b1f448362bac33152f36ce4ffa060c85ed005073003593eb662"
+    },
+    "b17pilot": {
+      "jobs": 16,
+      "replacements": 0,
+      "running_seconds": 502,
+      "rounded_running_minutes": 17,
+      "timing_sha256": "d0d0ac34010aca3a317190096daabd12584fd7f64e6b571bcbaeb1a3f9e9a9de"
+    },
+    "b17test1": {
+      "jobs": 616,
+      "replacements": 0,
+      "running_seconds": 15139,
+      "rounded_running_minutes": 643,
+      "timing_sha256": "4545615f167011f5caf2b106fc2c06c2ea9528835b46180854de30b91c876132"
+    },
+    "b17test2": {
+      "jobs": 616,
+      "replacements": 0,
+      "running_seconds": 15765,
+      "rounded_running_minutes": 657,
+      "timing_sha256": "20eeb3015207ffbee7b807a2a232aaba0cb6a56ef6b48dc07421552f40ad6754"
+    },
+    "b18dev1": {
+      "jobs": 54,
+      "replacements": 0,
+      "running_seconds": 1598,
+      "rounded_running_minutes": 55,
+      "timing_sha256": "902b8eabaf7fe8e7121c7b8a4240c7808953fe6541dd08bd74af2609c2db6747"
+    },
+    "b18dev2": {
+      "jobs": 54,
+      "replacements": 0,
+      "running_seconds": 1722,
+      "rounded_running_minutes": 55,
+      "timing_sha256": "fe7558cba91c92bff1c4506601b75966571df01bdd8196af7dcde1d633222df5"
+    },
+    "b18test1": {
+      "jobs": 384,
+      "replacements": 0,
+      "running_seconds": 11226,
+      "rounded_running_minutes": 390,
+      "timing_sha256": "98f1553a3bf74427da86f4e44b485b008b8c590d71241231cd7e195d7c835991"
+    },
+    "b18test2": {
+      "jobs": 384,
+      "replacements": 0,
+      "running_seconds": 11541,
+      "rounded_running_minutes": 395,
+      "timing_sha256": "9f5a2c49c9e94d0f9ec9ad9157d64eeccba4dc1257c23dde226598bfa55a1f51"
+    },
+    "b19rdev1": {
+      "jobs": 90,
+      "replacements": 0,
+      "running_seconds": 1321,
+      "rounded_running_minutes": 90,
+      "timing_sha256": "069f687300ac269761d3e16bddf12c6549222a8fadafd241275c090dc76da7bb"
+    },
+    "b19rdev2": {
+      "jobs": 90,
+      "replacements": 0,
+      "running_seconds": 1404,
+      "rounded_running_minutes": 92,
+      "timing_sha256": "d475d2ab7d62042405f094d9e4a671d1122f23badc9e08cdf055a558ffec7471"
+    },
+    "b19rtest1": {
+      "jobs": 320,
+      "replacements": 0,
+      "running_seconds": 4966,
+      "rounded_running_minutes": 324,
+      "timing_sha256": "e92a3796957c815ca88a6945867bf5448b179da417f73710c7f1bb6db14db8ff"
+    },
+    "b19rtest2": {
+      "jobs": 321,
+      "replacements": 1,
+      "running_seconds": 4826,
+      "rounded_running_minutes": 324,
+      "timing_sha256": "f32d0b9bc99c29b858fe853c3f71464a4e9428246a40e31f555ff8f8d48498ce"
+    },
+    "b20base": {
+      "jobs": 18,
+      "replacements": 0,
+      "running_seconds": 472,
+      "rounded_running_minutes": 18,
+      "timing_sha256": "0af31cb2786c4e91e6d5364ea67d9d61de17df64a260fea4909606bbb1c3b35f"
+    },
+    "b20dev1": {
+      "jobs": 54,
+      "replacements": 0,
+      "running_seconds": 1949,
+      "rounded_running_minutes": 54,
+      "timing_sha256": "088ac59b46557eefaf3e4ec623c8652931811f8eb27623e6cb4bb2c32d0e63ec"
+    },
+    "b20dev2": {
+      "jobs": 54,
+      "replacements": 0,
+      "running_seconds": 1970,
+      "rounded_running_minutes": 54,
+      "timing_sha256": "9d5f7942d644414edd86937400c1d10565460d55fc1e2fa0dfe4427618b54c98"
+    },
+    "b20test1": {
+      "jobs": 320,
+      "replacements": 0,
+      "running_seconds": 14888,
+      "rounded_running_minutes": 384,
+      "timing_sha256": "4879cb4ebccc02571233ad031e93d4cf6c1f43cb0510c2e5a7cfbcb0e4c73dbe"
+    },
+    "b20test2": {
+      "jobs": 320,
+      "replacements": 0,
+      "running_seconds": 14688,
+      "rounded_running_minutes": 384,
+      "timing_sha256": "de6006fe6bf495b56bc22bf1445f33ebc4ef9bfb528c2ed1387f2c65679b0a19"
+    },
+    "b21dev1": {
+      "jobs": 16,
+      "replacements": 0,
+      "running_seconds": 427,
+      "rounded_running_minutes": 16,
+      "timing_sha256": "f0912ac48003f20aea0c97421072955c4b55d0efaa014c7f7e7003138d321dd5"
+    },
+    "b21dev2": {
+      "jobs": 16,
+      "replacements": 0,
+      "running_seconds": 407,
+      "rounded_running_minutes": 16,
+      "timing_sha256": "778f76da3791c392ee541e4d0337334e939d533d02dcf62b7181038363081dda"
+    },
+    "b21test1": {
+      "jobs": 192,
+      "replacements": 0,
+      "running_seconds": 7242,
+      "rounded_running_minutes": 204,
+      "timing_sha256": "24ef7381addce54a3495bfddcb8e59b9a0fc4726b402825757cc71c4653b4501"
+    },
+    "b21test2": {
+      "jobs": 192,
+      "replacements": 0,
+      "running_seconds": 7658,
+      "rounded_running_minutes": 211,
+      "timing_sha256": "d1ed9b0a4e203a089185b7337be047705c36ec46b16b69d0a2229fd61955ff27"
+    },
+    "bk12pilot": {
+      "jobs": 4,
+      "replacements": 0,
+      "running_seconds": 73,
+      "rounded_running_minutes": 4,
+      "timing_sha256": "793dd1a2b3637b4225282a2cb90fa2971ef0a03fc2fd1f4ce4097a74cba08d47"
+    },
+    "bk12test1": {
+      "jobs": 160,
+      "replacements": 0,
+      "running_seconds": 3695,
+      "rounded_running_minutes": 160,
+      "timing_sha256": "1e7e8f844e4e1848228dbf836fad1a9a749acf24ccdb24dad4b719c66f176d6e"
+    },
+    "bk12test2": {
+      "jobs": 160,
+      "replacements": 0,
+      "running_seconds": 3682,
+      "rounded_running_minutes": 160,
+      "timing_sha256": "8d8fed2996e434ec724d3a7e1808aa8e270f6c327bf7221ee9120a2c30ef7db8"
+    },
+    "bk14pilot": {
+      "jobs": 6,
+      "replacements": 0,
+      "running_seconds": 108,
+      "rounded_running_minutes": 6,
+      "timing_sha256": "bbb184a9df650c848b124e6c1aa36853eeb367a05755dde8c45a0f90a07027fa"
+    },
+    "bk14test1": {
+      "jobs": 366,
+      "replacements": 0,
+      "running_seconds": 9129,
+      "rounded_running_minutes": 376,
+      "timing_sha256": "f506255540ae958a8f7b653350cbbe34f0c496ba22f6f3ea10e1b8ec430b5022"
+    },
+    "bk14test2": {
+      "jobs": 366,
+      "replacements": 0,
+      "running_seconds": 9380,
+      "rounded_running_minutes": 378,
+      "timing_sha256": "cf4d35c30add88a3fbfcde3a389fc07fe86321705853660d3c871f0aaf72ec6c"
+    },
+    "bk16pilot": {
+      "jobs": 6,
+      "replacements": 0,
+      "running_seconds": 208,
+      "rounded_running_minutes": 6,
+      "timing_sha256": "3b29a7dd9702aa8f6b4b6bb9288ae07546c0dbc752fef5edf8c4d9f77c5765de"
+    },
+    "bk16test1": {
+      "jobs": 180,
+      "replacements": 0,
+      "running_seconds": 6948,
+      "rounded_running_minutes": 201,
+      "timing_sha256": "c728a7c99cd8aceec4c1b83f817fcc21a901d4c67d8ca2e15a5e78eb87ece3ba"
+    },
+    "bk16test2": {
+      "jobs": 180,
+      "replacements": 0,
+      "running_seconds": 6413,
+      "rounded_running_minutes": 188,
+      "timing_sha256": "2a7bf012f4c4841064a2c4c437c1a4ae088584bafe5a0e6f0a5bbcd3ba136833"
+    }
+  }
+}

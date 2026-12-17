@@ -1,0 +1,11 @@
+{
+  "job": "6b230e3a0b2303e8158d059e",
+  "revision": "0f5b2142c039a49423439cd65cc950eca18c2859d5144cdf96fb1bf59bd32432",
+  "args": [
+    "select",
+    "b13dev1,b13dev2",
+    "continuity",
+    "point,pointmemory",
+    "b13fixtures"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "batches": [
+    "b20test1",
+    "b20test2"
+  ],
+  "changes": "b20checked",
+  "digest": "29db4c693afbaac2972d4f0fade9e3994e0d92402612be8256b74d803274e260",
+  "counts": {
+    "crosscheckkeep": {
+      "imported": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 80,
+        "last_page": 59,
+        "missing": [],
+        "unrevisited": []
+      },
+      "steady": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 80,
+        "last_page": 47,
+        "missing": [],
+        "unrevisited": []
+      }
+    },
+    "inspectkeep": {
+      "imported": {
+        "verified": 79,
+        "observed": 79,
+        "observed_and_done": 79,
+        "revisited": 79,
+        "last_page": 56,
+        "missing": [],
+        "unrevisited": []
+      },
+      "steady": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 80,
+        "last_page": 50,
+        "missing": [],
+        "unrevisited": []
+      }
+    },
+    "reviewkeep": {
+      "imported": {
+        "verified": 78,
+        "observed": 78,
+        "observed_and_done": 78,
+        "revisited": 78,
+        "last_page": 55,
+        "missing": [],
+        "unrevisited": []
+      },
+      "steady": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 80,
+        "last_page": 50,
+        "missing": [],
+        "unrevisited": []
+      }
+    },
+    "upstreamkeep": {
+      "imported": {
+        "verified": 65,
+        "observed": 64,
+        "observed_and_done": 64,
+        "revisited": 64,
+        "last_page": 7,
+        "missing": [
+          "5a31ab0f8679ec67904b070bd52443794f120fba31434280dcb4aaa68c03c611"
+        ],
+        "unrevisited": [
+          "5a31ab0f8679ec67904b070bd52443794f120fba31434280dcb4aaa68c03c611"
+        ]
+      },
+      "steady": {
+        "verified": 67,
+        "observed": 66,
+        "observed_and_done": 66,
+        "revisited": 66,
+        "last_page": 3,
+        "missing": [
+          "6d46aa6c5ffbad339c4ed6b1fdc46ca19f777cdf3341e63217f1d06d6f1deb7a"
+        ],
+        "unrevisited": [
+          "6d46aa6c5ffbad339c4ed6b1fdc46ca19f777cdf3341e63217f1d06d6f1deb7a"
+        ]
+      }
+    }
+  }
+}

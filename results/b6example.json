@@ -1,0 +1,59 @@
+[
+  {
+    "batch": "b6example",
+    "split": "demo",
+    "policy": "journal",
+    "revision": "4939511e22d45b1fda916c9f93c7cd57a0c024255118bcd6b6e0e283f3be7a1b",
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "chromium": "141.0.7390.37",
+    "key": "accepted-file_expense-26325",
+    "status": "done",
+    "events": [
+      "save",
+      "interruption",
+      "review"
+    ],
+    "suite": "accepted",
+    "family": "file_expense",
+    "seed": 26325,
+    "transfer": false,
+    "passed": true,
+    "changed": 1,
+    "collateral": 0,
+    "checks": {
+      "updates": true,
+      "additions": true,
+      "preserved": true
+    },
+    "conflict_planned": false,
+    "conflict_injected": false,
+    "fixture": "588342fcd52572930d0b1bc4eb9372c0140ac0b05b23abef2ea51bc817e06e91",
+    "final": "abc66a4e33e0fee3ab486ec119e518bfb9c8dfc658164f67a52ed663a8de8212",
+    "sha256": "67328f4162e9088360928f0a701b3aa8b8d2ce824900584516d1624d5bb95fa4",
+    "calls": 9,
+    "tokens": 9298,
+    "cost": 0.00068478,
+    "operations": [
+      "CLICK/a",
+      "CLICK/a",
+      "TYPE/text",
+      "TYPE/text",
+      "SELECT/select",
+      "CLICK/button",
+      "CLICK/a",
+      "CLICK/a",
+      "DONE/"
+    ],
+    "quoted": false,
+    "model_seconds": 8.032,
+    "unique_states": 9,
+    "counts": {
+      "blocked": 0,
+      "unchanged": 0,
+      "repeats": 0,
+      "cycles": 0,
+      "inspections": 0,
+      "claim": 1
+    }
+  }
+]

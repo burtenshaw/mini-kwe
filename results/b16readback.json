@@ -1,0 +1,81 @@
+{
+  "batches": [
+    "b16test1",
+    "b16test2"
+  ],
+  "digest": "c738c68d54a43c380cc9c1924a11c4071c5f13a1da666cb5d8e7da883ccabbb9",
+  "counts": {
+    "guarded": {
+      "jquery": {
+        "verified": 59,
+        "observed": 59,
+        "observed_and_done": 59,
+        "revisited": 0,
+        "last_page": 59,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 59,
+        "observed": 59,
+        "observed_and_done": 59,
+        "revisited": 0,
+        "last_page": 59,
+        "missing": []
+      }
+    },
+    "keymemory": {
+      "jquery": {
+        "verified": 57,
+        "observed": 57,
+        "observed_and_done": 57,
+        "revisited": 0,
+        "last_page": 57,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 56,
+        "observed": 56,
+        "observed_and_done": 56,
+        "revisited": 0,
+        "last_page": 56,
+        "missing": []
+      }
+    },
+    "rows": {
+      "jquery": {
+        "verified": 59,
+        "observed": 59,
+        "observed_and_done": 59,
+        "revisited": 0,
+        "last_page": 59,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 60,
+        "observed": 60,
+        "observed_and_done": 60,
+        "revisited": 0,
+        "last_page": 60,
+        "missing": []
+      }
+    },
+    "upstream": {
+      "jquery": {
+        "verified": 37,
+        "observed": 37,
+        "observed_and_done": 37,
+        "revisited": 0,
+        "last_page": 37,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 36,
+        "observed": 36,
+        "observed_and_done": 36,
+        "revisited": 0,
+        "last_page": 36,
+        "missing": []
+      }
+    }
+  }
+}

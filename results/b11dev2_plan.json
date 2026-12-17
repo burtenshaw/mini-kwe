@@ -1,0 +1,506 @@
+[
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 272060,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 272060,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 272060,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 272002,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 272002,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 272002,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 272062,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 272062,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 272062,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 272000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 272000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 272000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 272002,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 272002,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 272002,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 272001,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 272001,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 272001,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 272001,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 272001,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 272001,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 272061,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 272061,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 272061,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 272060,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 272060,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 272060,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 272000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 272000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 272000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 272061,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 272061,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 272061,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 272062,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "gestures",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 272062,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  },
+  {
+    "batch": "b11dev2",
+    "split": "intent_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 272062,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a"
+  }
+]

@@ -1,0 +1,3679 @@
+{
+  "baseline": "scopekeep",
+  "candidate": "coveragekeep",
+  "repeats": 2,
+  "suites": {
+    "jquery": {
+      "all": {
+        "tasks": 24,
+        "baseline": {
+          "trials": 48,
+          "completed": 47,
+          "rate": 0.9791666666666666,
+          "statuses": {
+            "done": 48
+          },
+          "calls": 604,
+          "tokens": 6506230,
+          "cost": 0.344939844,
+          "decisions": 604,
+          "actions": 556,
+          "counts": {
+            "blocked": 9,
+            "previews": 55,
+            "claim": 48,
+            "with_context": 552,
+            "with_reasoning": 552,
+            "reasoning_characters": 934930,
+            "profile_calls": 604,
+            "repeats": 7,
+            "unchanged": 20,
+            "scope_rejections": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 1030.84,
+          "false_done": 1,
+          "collateral": 1,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 48,
+          "completed": 48,
+          "rate": 1,
+          "statuses": {
+            "done": 48
+          },
+          "calls": 611,
+          "tokens": 6878309,
+          "cost": 0.370300836,
+          "decisions": 611,
+          "actions": 563,
+          "counts": {
+            "previews": 61,
+            "claim": 48,
+            "with_context": 556,
+            "with_reasoning": 556,
+            "reasoning_characters": 1065129,
+            "profile_calls": 611,
+            "filtered_preview": 10,
+            "blocked": 19,
+            "repeats": 3,
+            "unchanged": 17
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 1117.316,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0.020833333333333332,
+          "interval": [
+            0.0,
+            0.0625
+          ],
+          "wins": 1,
+          "ties": 23,
+          "losses": 0
+        },
+        "trials_won": 1,
+        "trials_lost": 0,
+        "family_paired": {
+          "delta": 0.020833333333333343,
+          "interval": [
+            0.0,
+            0.06250000000000003
+          ],
+          "wins": 1,
+          "ties": 3,
+          "losses": 0
+        }
+      },
+      "transfer": {
+        "tasks": 12,
+        "baseline": {
+          "trials": 24,
+          "completed": 23,
+          "rate": 0.9583333333333334,
+          "statuses": {
+            "done": 24
+          },
+          "calls": 356,
+          "tokens": 4086261,
+          "cost": 0.223687716,
+          "decisions": 356,
+          "actions": 332,
+          "counts": {
+            "blocked": 5,
+            "previews": 29,
+            "unchanged": 16,
+            "repeats": 5,
+            "scope_rejections": 2,
+            "claim": 24,
+            "with_context": 330,
+            "with_reasoning": 330,
+            "reasoning_characters": 601473,
+            "profile_calls": 356
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 653.13,
+          "false_done": 1,
+          "collateral": 1,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 24,
+          "completed": 24,
+          "rate": 1,
+          "statuses": {
+            "done": 24
+          },
+          "calls": 351,
+          "tokens": 4157853,
+          "cost": 0.229134156,
+          "decisions": 351,
+          "actions": 327,
+          "counts": {
+            "filtered_preview": 3,
+            "blocked": 8,
+            "previews": 27,
+            "claim": 24,
+            "with_context": 322,
+            "with_reasoning": 322,
+            "reasoning_characters": 691447,
+            "profile_calls": 351,
+            "unchanged": 11
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 690.466,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0.041666666666666664,
+          "interval": [
+            0.0,
+            0.125
+          ],
+          "wins": 1,
+          "ties": 11,
+          "losses": 0
+        },
+        "trials_won": 1,
+        "trials_lost": 0,
+        "family_paired": {
+          "delta": 0.041666666666666685,
+          "interval": [
+            0.0,
+            0.08333333333333337
+          ],
+          "wins": 1,
+          "ties": 1,
+          "losses": 0
+        }
+      },
+      "familiar": {
+        "tasks": 12,
+        "baseline": {
+          "trials": 24,
+          "completed": 24,
+          "rate": 1,
+          "statuses": {
+            "done": 24
+          },
+          "calls": 248,
+          "tokens": 2419969,
+          "cost": 0.121252128,
+          "decisions": 248,
+          "actions": 224,
+          "counts": {
+            "blocked": 4,
+            "previews": 26,
+            "claim": 24,
+            "with_context": 222,
+            "with_reasoning": 222,
+            "reasoning_characters": 333457,
+            "profile_calls": 248,
+            "repeats": 2,
+            "unchanged": 4
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 377.71,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 24,
+          "completed": 24,
+          "rate": 1,
+          "statuses": {
+            "done": 24
+          },
+          "calls": 260,
+          "tokens": 2720456,
+          "cost": 0.14116668,
+          "decisions": 260,
+          "actions": 236,
+          "counts": {
+            "previews": 34,
+            "claim": 24,
+            "with_context": 234,
+            "with_reasoning": 234,
+            "reasoning_characters": 373682,
+            "profile_calls": 260,
+            "filtered_preview": 7,
+            "blocked": 11,
+            "repeats": 3,
+            "unchanged": 6
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 426.85,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 12,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0,
+        "family_paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 2,
+          "losses": 0
+        }
+      },
+      "cancel": {
+        "tasks": 6,
+        "baseline": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 139,
+          "tokens": 1344680,
+          "cost": 0.068366484,
+          "decisions": 139,
+          "actions": 127,
+          "counts": {
+            "blocked": 4,
+            "previews": 14,
+            "claim": 12,
+            "with_context": 125,
+            "with_reasoning": 125,
+            "reasoning_characters": 151205,
+            "profile_calls": 139,
+            "repeats": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 190.386,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 142,
+          "tokens": 1473066,
+          "cost": 0.076001832,
+          "decisions": 142,
+          "actions": 130,
+          "counts": {
+            "previews": 18,
+            "claim": 12,
+            "with_context": 129,
+            "with_reasoning": 129,
+            "reasoning_characters": 174079,
+            "profile_calls": 142,
+            "filtered_preview": 4,
+            "blocked": 7,
+            "repeats": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 213.853,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 6,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0
+      },
+      "intersection": {
+        "tasks": 6,
+        "baseline": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 109,
+          "tokens": 1075289,
+          "cost": 0.052885644,
+          "decisions": 109,
+          "actions": 97,
+          "counts": {
+            "previews": 12,
+            "claim": 12,
+            "with_context": 97,
+            "with_reasoning": 97,
+            "reasoning_characters": 182252,
+            "profile_calls": 109,
+            "unchanged": 4
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 187.324,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 118,
+          "tokens": 1247390,
+          "cost": 0.065164848,
+          "decisions": 118,
+          "actions": 106,
+          "counts": {
+            "previews": 16,
+            "claim": 12,
+            "with_context": 105,
+            "with_reasoning": 105,
+            "reasoning_characters": 199603,
+            "profile_calls": 118,
+            "blocked": 4,
+            "unchanged": 6,
+            "filtered_preview": 3,
+            "repeats": 1
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 212.997,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 6,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0
+      },
+      "refresh": {
+        "tasks": 6,
+        "baseline": {
+          "trials": 12,
+          "completed": 11,
+          "rate": 0.9166666666666666,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 185,
+          "tokens": 2053425,
+          "cost": 0.1124742,
+          "decisions": 185,
+          "actions": 173,
+          "counts": {
+            "blocked": 4,
+            "previews": 16,
+            "unchanged": 12,
+            "repeats": 5,
+            "scope_rejections": 2,
+            "claim": 12,
+            "with_context": 172,
+            "with_reasoning": 172,
+            "reasoning_characters": 375976,
+            "profile_calls": 185
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 358.133,
+          "false_done": 1,
+          "collateral": 1,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 175,
+          "tokens": 2053501,
+          "cost": 0.113568372,
+          "decisions": 175,
+          "actions": 163,
+          "counts": {
+            "filtered_preview": 3,
+            "blocked": 3,
+            "previews": 15,
+            "claim": 12,
+            "with_context": 163,
+            "with_reasoning": 163,
+            "reasoning_characters": 462010,
+            "profile_calls": 175,
+            "unchanged": 6
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 374.884,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0.08333333333333333,
+          "interval": [
+            0.0,
+            0.25
+          ],
+          "wins": 1,
+          "ties": 5,
+          "losses": 0
+        },
+        "trials_won": 1,
+        "trials_lost": 0
+      },
+      "retag": {
+        "tasks": 6,
+        "baseline": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 171,
+          "tokens": 2032836,
+          "cost": 0.111213516,
+          "decisions": 171,
+          "actions": 159,
+          "counts": {
+            "previews": 13,
+            "claim": 12,
+            "with_context": 158,
+            "with_reasoning": 158,
+            "reasoning_characters": 225497,
+            "profile_calls": 171,
+            "blocked": 1,
+            "unchanged": 4
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 294.997,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 176,
+          "tokens": 2104352,
+          "cost": 0.115565784,
+          "decisions": 176,
+          "actions": 164,
+          "counts": {
+            "blocked": 5,
+            "previews": 12,
+            "claim": 12,
+            "with_context": 159,
+            "with_reasoning": 159,
+            "reasoning_characters": 229437,
+            "profile_calls": 176,
+            "unchanged": 5
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 315.582,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 6,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0
+      }
+    },
+    "vanillajs": {
+      "all": {
+        "tasks": 24,
+        "baseline": {
+          "trials": 48,
+          "completed": 48,
+          "rate": 1,
+          "statuses": {
+            "done": 48
+          },
+          "calls": 592,
+          "tokens": 6452288,
+          "cost": 0.343034436,
+          "decisions": 592,
+          "actions": 544,
+          "counts": {
+            "previews": 56,
+            "claim": 48,
+            "with_context": 542,
+            "with_reasoning": 542,
+            "reasoning_characters": 786465,
+            "profile_calls": 592,
+            "unchanged": 16,
+            "blocked": 7,
+            "repeats": 6,
+            "scope_rejections": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 926.247,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 48,
+          "completed": 48,
+          "rate": 1,
+          "statuses": {
+            "done": 48
+          },
+          "calls": 590,
+          "tokens": 6566267,
+          "cost": 0.33885096,
+          "decisions": 590,
+          "actions": 542,
+          "counts": {
+            "previews": 57,
+            "claim": 48,
+            "with_context": 537,
+            "with_reasoning": 537,
+            "reasoning_characters": 888535,
+            "profile_calls": 590,
+            "filtered_preview": 9,
+            "blocked": 14,
+            "unchanged": 11
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 1025.789,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 24,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0,
+        "family_paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 4,
+          "losses": 0
+        }
+      },
+      "transfer": {
+        "tasks": 12,
+        "baseline": {
+          "trials": 24,
+          "completed": 24,
+          "rate": 1,
+          "statuses": {
+            "done": 24
+          },
+          "calls": 350,
+          "tokens": 4059124,
+          "cost": 0.222411492,
+          "decisions": 350,
+          "actions": 326,
+          "counts": {
+            "blocked": 5,
+            "previews": 30,
+            "unchanged": 12,
+            "repeats": 4,
+            "claim": 24,
+            "with_context": 324,
+            "with_reasoning": 324,
+            "reasoning_characters": 475619,
+            "profile_calls": 350,
+            "scope_rejections": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 552.187,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 24,
+          "completed": 24,
+          "rate": 1,
+          "statuses": {
+            "done": 24
+          },
+          "calls": 341,
+          "tokens": 3976671,
+          "cost": 0.21025056,
+          "decisions": 341,
+          "actions": 317,
+          "counts": {
+            "previews": 28,
+            "claim": 24,
+            "with_context": 314,
+            "with_reasoning": 314,
+            "reasoning_characters": 528034,
+            "profile_calls": 341,
+            "blocked": 7,
+            "filtered_preview": 4,
+            "unchanged": 7
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 587.431,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 12,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0,
+        "family_paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 2,
+          "losses": 0
+        }
+      },
+      "familiar": {
+        "tasks": 12,
+        "baseline": {
+          "trials": 24,
+          "completed": 24,
+          "rate": 1,
+          "statuses": {
+            "done": 24
+          },
+          "calls": 242,
+          "tokens": 2393164,
+          "cost": 0.120622944,
+          "decisions": 242,
+          "actions": 218,
+          "counts": {
+            "previews": 26,
+            "claim": 24,
+            "with_context": 218,
+            "with_reasoning": 218,
+            "reasoning_characters": 310846,
+            "profile_calls": 242,
+            "unchanged": 4,
+            "blocked": 2,
+            "repeats": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 374.06,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 24,
+          "completed": 24,
+          "rate": 1,
+          "statuses": {
+            "done": 24
+          },
+          "calls": 249,
+          "tokens": 2589596,
+          "cost": 0.1286004,
+          "decisions": 249,
+          "actions": 225,
+          "counts": {
+            "previews": 29,
+            "claim": 24,
+            "with_context": 223,
+            "with_reasoning": 223,
+            "reasoning_characters": 360501,
+            "profile_calls": 249,
+            "filtered_preview": 5,
+            "blocked": 7,
+            "unchanged": 4
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 438.358,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 12,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0,
+        "family_paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 2,
+          "losses": 0
+        }
+      },
+      "cancel": {
+        "tasks": 6,
+        "baseline": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 135,
+          "tokens": 1320980,
+          "cost": 0.06674262,
+          "decisions": 135,
+          "actions": 123,
+          "counts": {
+            "previews": 14,
+            "claim": 12,
+            "with_context": 123,
+            "with_reasoning": 123,
+            "reasoning_characters": 148078,
+            "profile_calls": 135,
+            "blocked": 2,
+            "repeats": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 196.274,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 138,
+          "tokens": 1454031,
+          "cost": 0.075623388,
+          "decisions": 138,
+          "actions": 126,
+          "counts": {
+            "previews": 15,
+            "claim": 12,
+            "with_context": 125,
+            "with_reasoning": 125,
+            "reasoning_characters": 191797,
+            "profile_calls": 138,
+            "filtered_preview": 3,
+            "blocked": 4
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 226.891,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 6,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0
+      },
+      "intersection": {
+        "tasks": 6,
+        "baseline": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 107,
+          "tokens": 1072184,
+          "cost": 0.053880324,
+          "decisions": 107,
+          "actions": 95,
+          "counts": {
+            "previews": 12,
+            "claim": 12,
+            "with_context": 95,
+            "with_reasoning": 95,
+            "reasoning_characters": 162768,
+            "profile_calls": 107,
+            "unchanged": 4
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 177.786,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 111,
+          "tokens": 1135565,
+          "cost": 0.052977012000000004,
+          "decisions": 111,
+          "actions": 99,
+          "counts": {
+            "blocked": 3,
+            "previews": 14,
+            "claim": 12,
+            "with_context": 98,
+            "with_reasoning": 98,
+            "reasoning_characters": 168704,
+            "profile_calls": 111,
+            "unchanged": 4,
+            "filtered_preview": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 211.467,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 6,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0
+      },
+      "refresh": {
+        "tasks": 6,
+        "baseline": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 177,
+          "tokens": 1945760,
+          "cost": 0.10773642,
+          "decisions": 177,
+          "actions": 165,
+          "counts": {
+            "blocked": 4,
+            "previews": 17,
+            "unchanged": 8,
+            "repeats": 3,
+            "claim": 12,
+            "with_context": 164,
+            "with_reasoning": 164,
+            "reasoning_characters": 257095,
+            "profile_calls": 177,
+            "scope_rejections": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 283.726,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 167,
+          "tokens": 1845990,
+          "cost": 0.097442856,
+          "decisions": 167,
+          "actions": 155,
+          "counts": {
+            "previews": 14,
+            "claim": 12,
+            "with_context": 153,
+            "with_reasoning": 153,
+            "reasoning_characters": 204855,
+            "profile_calls": 167,
+            "blocked": 4,
+            "filtered_preview": 2,
+            "unchanged": 4
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 239.667,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 6,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0
+      },
+      "retag": {
+        "tasks": 6,
+        "baseline": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 173,
+          "tokens": 2113364,
+          "cost": 0.114675072,
+          "decisions": 173,
+          "actions": 161,
+          "counts": {
+            "repeats": 1,
+            "previews": 13,
+            "claim": 12,
+            "with_context": 160,
+            "with_reasoning": 160,
+            "reasoning_characters": 218524,
+            "profile_calls": 173,
+            "unchanged": 4,
+            "blocked": 1
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 268.461,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "candidate": {
+          "trials": 12,
+          "completed": 12,
+          "rate": 1,
+          "statuses": {
+            "done": 12
+          },
+          "calls": 174,
+          "tokens": 2130681,
+          "cost": 0.112807704,
+          "decisions": 174,
+          "actions": 162,
+          "counts": {
+            "previews": 14,
+            "claim": 12,
+            "with_context": 161,
+            "with_reasoning": 161,
+            "reasoning_characters": 323179,
+            "profile_calls": 174,
+            "unchanged": 3,
+            "blocked": 3,
+            "filtered_preview": 2
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 347.764,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "paired": {
+          "delta": 0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "wins": 0,
+          "ties": 6,
+          "losses": 0
+        },
+        "trials_won": 0,
+        "trials_lost": 0
+      }
+    }
+  },
+  "requests": 24,
+  "both": {
+    "baseline": 0.9791666666666666,
+    "candidate": 1,
+    "paired": {
+      "delta": 0.020833333333333332,
+      "interval": [
+        0.0,
+        0.0625
+      ],
+      "wins": 1,
+      "ties": 23,
+      "losses": 0
+    }
+  },
+  "mean": {
+    "baseline": 0.9895833333333334,
+    "candidate": 1,
+    "paired": {
+      "delta": 0.010416666666666666,
+      "interval": [
+        0.0,
+        0.03125
+      ],
+      "wins": 1,
+      "ties": 23,
+      "losses": 0
+    }
+  },
+  "upstream": {
+    "baseline": "upstreamkeep",
+    "candidate": "coveragekeep",
+    "repeats": 2,
+    "suites": {
+      "jquery": {
+        "all": {
+          "tasks": 24,
+          "baseline": {
+            "trials": 48,
+            "completed": 23,
+            "rate": 0.4791666666666667,
+            "statuses": {
+              "done": 48
+            },
+            "calls": 562,
+            "tokens": 3505313,
+            "cost": 0.14610114,
+            "decisions": 501,
+            "actions": 474,
+            "counts": {
+              "shell_turns": 561,
+              "claim": 27,
+              "profile_calls": 562,
+              "with_reasoning": 513,
+              "reasoning_characters": 1747659,
+              "unchanged": 5,
+              "blocked": 10,
+              "copy": 4,
+              "repeats": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 1254.268,
+            "false_done": 25,
+            "collateral": 24,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 48,
+            "completed": 48,
+            "rate": 1,
+            "statuses": {
+              "done": 48
+            },
+            "calls": 611,
+            "tokens": 6878309,
+            "cost": 0.370300836,
+            "decisions": 611,
+            "actions": 563,
+            "counts": {
+              "previews": 61,
+              "claim": 48,
+              "with_context": 556,
+              "with_reasoning": 556,
+              "reasoning_characters": 1065129,
+              "profile_calls": 611,
+              "filtered_preview": 10,
+              "blocked": 19,
+              "repeats": 3,
+              "unchanged": 17
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 1117.316,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.5208333333333334,
+            "interval": [
+              0.3541666666666667,
+              0.6875
+            ],
+            "wins": 16,
+            "ties": 8,
+            "losses": 0
+          },
+          "trials_won": 25,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0.5208333333333334,
+            "interval": [
+              0.25,
+              0.7916666666666667
+            ],
+            "wins": 4,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "transfer": {
+          "tasks": 12,
+          "baseline": {
+            "trials": 24,
+            "completed": 12,
+            "rate": 0.5,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 347,
+            "tokens": 2361752,
+            "cost": 0.094185864,
+            "decisions": 316,
+            "actions": 303,
+            "counts": {
+              "shell_turns": 346,
+              "claim": 13,
+              "profile_calls": 347,
+              "with_reasoning": 322,
+              "reasoning_characters": 1230156,
+              "unchanged": 4,
+              "blocked": 10,
+              "copy": 4,
+              "repeats": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 788.934,
+            "false_done": 12,
+            "collateral": 11,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 351,
+            "tokens": 4157853,
+            "cost": 0.229134156,
+            "decisions": 351,
+            "actions": 327,
+            "counts": {
+              "filtered_preview": 3,
+              "blocked": 8,
+              "previews": 27,
+              "claim": 24,
+              "with_context": 322,
+              "with_reasoning": 322,
+              "reasoning_characters": 691447,
+              "profile_calls": 351,
+              "unchanged": 11
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 690.466,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.5,
+            "interval": [
+              0.25,
+              0.7083333333333334
+            ],
+            "wins": 8,
+            "ties": 4,
+            "losses": 0
+          },
+          "trials_won": 12,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0.5,
+            "interval": [
+              0.16666666666666663,
+              0.8333333333333334
+            ],
+            "wins": 2,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "familiar": {
+          "tasks": 12,
+          "baseline": {
+            "trials": 24,
+            "completed": 11,
+            "rate": 0.4583333333333333,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 215,
+            "tokens": 1143561,
+            "cost": 0.051915276,
+            "decisions": 185,
+            "actions": 171,
+            "counts": {
+              "shell_turns": 215,
+              "claim": 14,
+              "profile_calls": 215,
+              "with_reasoning": 191,
+              "reasoning_characters": 517503,
+              "unchanged": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 465.334,
+            "false_done": 13,
+            "collateral": 13,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 260,
+            "tokens": 2720456,
+            "cost": 0.14116668,
+            "decisions": 260,
+            "actions": 236,
+            "counts": {
+              "previews": 34,
+              "claim": 24,
+              "with_context": 234,
+              "with_reasoning": 234,
+              "reasoning_characters": 373682,
+              "profile_calls": 260,
+              "filtered_preview": 7,
+              "blocked": 11,
+              "repeats": 3,
+              "unchanged": 6
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 426.85,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.5416666666666666,
+            "interval": [
+              0.2916666666666667,
+              0.7916666666666666
+            ],
+            "wins": 8,
+            "ties": 4,
+            "losses": 0
+          },
+          "trials_won": 13,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0.5416666666666667,
+            "interval": [
+              0.33333333333333337,
+              0.75
+            ],
+            "wins": 2,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "cancel": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 3,
+            "rate": 0.25,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 103,
+            "tokens": 528743,
+            "cost": 0.024032915999999998,
+            "decisions": 88,
+            "actions": 82,
+            "counts": {
+              "shell_turns": 103,
+              "claim": 6,
+              "profile_calls": 103,
+              "with_reasoning": 91,
+              "reasoning_characters": 243416
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 185.559,
+            "false_done": 9,
+            "collateral": 9,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 142,
+            "tokens": 1473066,
+            "cost": 0.076001832,
+            "decisions": 142,
+            "actions": 130,
+            "counts": {
+              "previews": 18,
+              "claim": 12,
+              "with_context": 129,
+              "with_reasoning": 129,
+              "reasoning_characters": 174079,
+              "profile_calls": 142,
+              "filtered_preview": 4,
+              "blocked": 7,
+              "repeats": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 213.853,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.75,
+            "interval": [
+              0.4166666666666667,
+              1.0
+            ],
+            "wins": 5,
+            "ties": 1,
+            "losses": 0
+          },
+          "trials_won": 9,
+          "trials_lost": 0
+        },
+        "intersection": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 8,
+            "rate": 0.6666666666666666,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 112,
+            "tokens": 614818,
+            "cost": 0.027882360000000002,
+            "decisions": 97,
+            "actions": 89,
+            "counts": {
+              "shell_turns": 112,
+              "claim": 8,
+              "profile_calls": 112,
+              "with_reasoning": 100,
+              "reasoning_characters": 274087,
+              "unchanged": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 279.775,
+            "false_done": 4,
+            "collateral": 4,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 118,
+            "tokens": 1247390,
+            "cost": 0.065164848,
+            "decisions": 118,
+            "actions": 106,
+            "counts": {
+              "previews": 16,
+              "claim": 12,
+              "with_context": 105,
+              "with_reasoning": 105,
+              "reasoning_characters": 199603,
+              "profile_calls": 118,
+              "blocked": 4,
+              "unchanged": 6,
+              "filtered_preview": 3,
+              "repeats": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 212.997,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.3333333333333333,
+            "interval": [
+              0.08333333333333333,
+              0.6666666666666666
+            ],
+            "wins": 3,
+            "ties": 3,
+            "losses": 0
+          },
+          "trials_won": 4,
+          "trials_lost": 0
+        },
+        "refresh": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 2,
+            "rate": 0.16666666666666666,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 172,
+            "tokens": 1072510,
+            "cost": 0.041048688,
+            "decisions": 156,
+            "actions": 150,
+            "counts": {
+              "shell_turns": 171,
+              "claim": 6,
+              "profile_calls": 172,
+              "with_reasoning": 159,
+              "reasoning_characters": 566210,
+              "unchanged": 3,
+              "blocked": 3,
+              "copy": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 415.329,
+            "false_done": 10,
+            "collateral": 9,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 175,
+            "tokens": 2053501,
+            "cost": 0.113568372,
+            "decisions": 175,
+            "actions": 163,
+            "counts": {
+              "filtered_preview": 3,
+              "blocked": 3,
+              "previews": 15,
+              "claim": 12,
+              "with_context": 163,
+              "with_reasoning": 163,
+              "reasoning_characters": 462010,
+              "profile_calls": 175,
+              "unchanged": 6
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 374.884,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.8333333333333334,
+            "interval": [
+              0.6666666666666666,
+              1.0
+            ],
+            "wins": 6,
+            "ties": 0,
+            "losses": 0
+          },
+          "trials_won": 10,
+          "trials_lost": 0
+        },
+        "retag": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 10,
+            "rate": 0.8333333333333334,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 175,
+            "tokens": 1289242,
+            "cost": 0.053137176,
+            "decisions": 160,
+            "actions": 153,
+            "counts": {
+              "shell_turns": 175,
+              "blocked": 7,
+              "profile_calls": 175,
+              "with_reasoning": 163,
+              "reasoning_characters": 663946,
+              "claim": 7,
+              "copy": 3,
+              "unchanged": 1,
+              "repeats": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 373.605,
+            "false_done": 2,
+            "collateral": 2,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 176,
+            "tokens": 2104352,
+            "cost": 0.115565784,
+            "decisions": 176,
+            "actions": 164,
+            "counts": {
+              "blocked": 5,
+              "previews": 12,
+              "claim": 12,
+              "with_context": 159,
+              "with_reasoning": 159,
+              "reasoning_characters": 229437,
+              "profile_calls": 176,
+              "unchanged": 5
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 315.582,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.16666666666666666,
+            "interval": [
+              0.0,
+              0.3333333333333333
+            ],
+            "wins": 2,
+            "ties": 4,
+            "losses": 0
+          },
+          "trials_won": 2,
+          "trials_lost": 0
+        }
+      },
+      "vanillajs": {
+        "all": {
+          "tasks": 24,
+          "baseline": {
+            "trials": 48,
+            "completed": 27,
+            "rate": 0.5625,
+            "statuses": {
+              "done": 46,
+              "LimitsExceeded": 2
+            },
+            "calls": 606,
+            "tokens": 4243188,
+            "cost": 0.167627028,
+            "decisions": 506,
+            "actions": 475,
+            "counts": {
+              "shell_turns": 605,
+              "claim": 31,
+              "profile_calls": 606,
+              "with_reasoning": 557,
+              "reasoning_characters": 3148641,
+              "blocked": 27,
+              "repeats": 9,
+              "unchanged": 8,
+              "copy": 5
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 1597.584,
+            "false_done": 19,
+            "collateral": 19,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 48,
+            "completed": 48,
+            "rate": 1,
+            "statuses": {
+              "done": 48
+            },
+            "calls": 590,
+            "tokens": 6566267,
+            "cost": 0.33885096,
+            "decisions": 590,
+            "actions": 542,
+            "counts": {
+              "previews": 57,
+              "claim": 48,
+              "with_context": 537,
+              "with_reasoning": 537,
+              "reasoning_characters": 888535,
+              "profile_calls": 590,
+              "filtered_preview": 9,
+              "blocked": 14,
+              "unchanged": 11
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 1025.789,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.4375,
+            "interval": [
+              0.2916666666666667,
+              0.5833333333333334
+            ],
+            "wins": 16,
+            "ties": 8,
+            "losses": 0
+          },
+          "trials_won": 21,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0.4375,
+            "interval": [
+              0.16666666666666669,
+              0.7083333333333334
+            ],
+            "wins": 4,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "transfer": {
+          "tasks": 12,
+          "baseline": {
+            "trials": 24,
+            "completed": 14,
+            "rate": 0.5833333333333334,
+            "statuses": {
+              "done": 23,
+              "LimitsExceeded": 1
+            },
+            "calls": 366,
+            "tokens": 2657101,
+            "cost": 0.101373024,
+            "decisions": 300,
+            "actions": 284,
+            "counts": {
+              "shell_turns": 366,
+              "blocked": 12,
+              "claim": 16,
+              "profile_calls": 366,
+              "with_reasoning": 342,
+              "reasoning_characters": 2057741,
+              "repeats": 2,
+              "copy": 5,
+              "unchanged": 6
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 934.337,
+            "false_done": 9,
+            "collateral": 8,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 341,
+            "tokens": 3976671,
+            "cost": 0.21025056,
+            "decisions": 341,
+            "actions": 317,
+            "counts": {
+              "previews": 28,
+              "claim": 24,
+              "with_context": 314,
+              "with_reasoning": 314,
+              "reasoning_characters": 528034,
+              "profile_calls": 341,
+              "blocked": 7,
+              "filtered_preview": 4,
+              "unchanged": 7
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 587.431,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.4166666666666667,
+            "interval": [
+              0.20833333333333334,
+              0.6666666666666666
+            ],
+            "wins": 7,
+            "ties": 5,
+            "losses": 0
+          },
+          "trials_won": 10,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0.4166666666666667,
+            "interval": [
+              0.08333333333333337,
+              0.75
+            ],
+            "wins": 2,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "familiar": {
+          "tasks": 12,
+          "baseline": {
+            "trials": 24,
+            "completed": 13,
+            "rate": 0.5416666666666666,
+            "statuses": {
+              "done": 23,
+              "LimitsExceeded": 1
+            },
+            "calls": 240,
+            "tokens": 1586087,
+            "cost": 0.066254004,
+            "decisions": 206,
+            "actions": 191,
+            "counts": {
+              "shell_turns": 239,
+              "claim": 15,
+              "profile_calls": 240,
+              "with_reasoning": 215,
+              "reasoning_characters": 1090900,
+              "blocked": 15,
+              "repeats": 7,
+              "unchanged": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 663.247,
+            "false_done": 10,
+            "collateral": 11,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 249,
+            "tokens": 2589596,
+            "cost": 0.1286004,
+            "decisions": 249,
+            "actions": 225,
+            "counts": {
+              "previews": 29,
+              "claim": 24,
+              "with_context": 223,
+              "with_reasoning": 223,
+              "reasoning_characters": 360501,
+              "profile_calls": 249,
+              "filtered_preview": 5,
+              "blocked": 7,
+              "unchanged": 4
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 438.358,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.4583333333333333,
+            "interval": [
+              0.2916666666666667,
+              0.625
+            ],
+            "wins": 9,
+            "ties": 3,
+            "losses": 0
+          },
+          "trials_won": 11,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0.45833333333333337,
+            "interval": [
+              0.25,
+              0.6666666666666667
+            ],
+            "wins": 2,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "cancel": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 4,
+            "rate": 0.3333333333333333,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 103,
+            "tokens": 551865,
+            "cost": 0.027814032,
+            "decisions": 88,
+            "actions": 82,
+            "counts": {
+              "shell_turns": 102,
+              "claim": 6,
+              "profile_calls": 103,
+              "with_reasoning": 90,
+              "reasoning_characters": 361824
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 272.477,
+            "false_done": 8,
+            "collateral": 8,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 138,
+            "tokens": 1454031,
+            "cost": 0.075623388,
+            "decisions": 138,
+            "actions": 126,
+            "counts": {
+              "previews": 15,
+              "claim": 12,
+              "with_context": 125,
+              "with_reasoning": 125,
+              "reasoning_characters": 191797,
+              "profile_calls": 138,
+              "filtered_preview": 3,
+              "blocked": 4
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 226.891,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.6666666666666666,
+            "interval": [
+              0.5,
+              0.8333333333333334
+            ],
+            "wins": 6,
+            "ties": 0,
+            "losses": 0
+          },
+          "trials_won": 8,
+          "trials_lost": 0
+        },
+        "intersection": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 9,
+            "rate": 0.75,
+            "statuses": {
+              "LimitsExceeded": 1,
+              "done": 11
+            },
+            "calls": 137,
+            "tokens": 1034222,
+            "cost": 0.038439972,
+            "decisions": 118,
+            "actions": 109,
+            "counts": {
+              "shell_turns": 137,
+              "blocked": 15,
+              "repeats": 7,
+              "profile_calls": 137,
+              "with_reasoning": 125,
+              "reasoning_characters": 729076,
+              "unchanged": 2,
+              "claim": 9
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 390.77,
+            "false_done": 2,
+            "collateral": 3,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 111,
+            "tokens": 1135565,
+            "cost": 0.052977012000000004,
+            "decisions": 111,
+            "actions": 99,
+            "counts": {
+              "blocked": 3,
+              "previews": 14,
+              "claim": 12,
+              "with_context": 98,
+              "with_reasoning": 98,
+              "reasoning_characters": 168704,
+              "profile_calls": 111,
+              "unchanged": 4,
+              "filtered_preview": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 211.467,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.25,
+            "interval": [
+              0.08333333333333333,
+              0.4166666666666667
+            ],
+            "wins": 3,
+            "ties": 3,
+            "losses": 0
+          },
+          "trials_won": 3,
+          "trials_lost": 0
+        },
+        "refresh": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 3,
+            "rate": 0.25,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 180,
+            "tokens": 1263631,
+            "cost": 0.052450584,
+            "decisions": 160,
+            "actions": 151,
+            "counts": {
+              "shell_turns": 180,
+              "blocked": 7,
+              "claim": 9,
+              "profile_calls": 180,
+              "with_reasoning": 168,
+              "reasoning_characters": 1054085,
+              "repeats": 1,
+              "copy": 3,
+              "unchanged": 3
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 434.347,
+            "false_done": 9,
+            "collateral": 8,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 167,
+            "tokens": 1845990,
+            "cost": 0.097442856,
+            "decisions": 167,
+            "actions": 155,
+            "counts": {
+              "previews": 14,
+              "claim": 12,
+              "with_context": 153,
+              "with_reasoning": 153,
+              "reasoning_characters": 204855,
+              "profile_calls": 167,
+              "blocked": 4,
+              "filtered_preview": 2,
+              "unchanged": 4
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 239.667,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.75,
+            "interval": [
+              0.5833333333333334,
+              0.9166666666666666
+            ],
+            "wins": 6,
+            "ties": 0,
+            "losses": 0
+          },
+          "trials_won": 9,
+          "trials_lost": 0
+        },
+        "retag": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 11,
+            "rate": 0.9166666666666666,
+            "statuses": {
+              "done": 11,
+              "LimitsExceeded": 1
+            },
+            "calls": 186,
+            "tokens": 1393470,
+            "cost": 0.04892244,
+            "decisions": 140,
+            "actions": 133,
+            "counts": {
+              "shell_turns": 186,
+              "unchanged": 3,
+              "profile_calls": 186,
+              "with_reasoning": 174,
+              "reasoning_characters": 1003656,
+              "claim": 7,
+              "blocked": 5,
+              "copy": 2,
+              "repeats": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 499.99,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 174,
+            "tokens": 2130681,
+            "cost": 0.112807704,
+            "decisions": 174,
+            "actions": 162,
+            "counts": {
+              "previews": 14,
+              "claim": 12,
+              "with_context": 161,
+              "with_reasoning": 161,
+              "reasoning_characters": 323179,
+              "profile_calls": 174,
+              "unchanged": 3,
+              "blocked": 3,
+              "filtered_preview": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 347.764,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.08333333333333333,
+            "interval": [
+              0.0,
+              0.25
+            ],
+            "wins": 1,
+            "ties": 5,
+            "losses": 0
+          },
+          "trials_won": 1,
+          "trials_lost": 0
+        }
+      }
+    },
+    "requests": 24,
+    "both": {
+      "baseline": 0.3333333333333333,
+      "candidate": 1,
+      "paired": {
+        "delta": 0.6666666666666666,
+        "interval": [
+          0.4791666666666667,
+          0.8333333333333334
+        ],
+        "wins": 17,
+        "ties": 7,
+        "losses": 0
+      }
+    },
+    "mean": {
+      "baseline": 0.5208333333333334,
+      "candidate": 1,
+      "paired": {
+        "delta": 0.4791666666666667,
+        "interval": [
+          0.3333333333333333,
+          0.625
+        ],
+        "wins": 17,
+        "ties": 7,
+        "losses": 0
+      }
+    }
+  },
+  "table": {
+    "baseline": "tabularkeep",
+    "candidate": "coveragekeep",
+    "repeats": 2,
+    "suites": {
+      "jquery": {
+        "all": {
+          "tasks": 24,
+          "baseline": {
+            "trials": 48,
+            "completed": 48,
+            "rate": 1,
+            "statuses": {
+              "done": 48
+            },
+            "calls": 540,
+            "tokens": 5328385,
+            "cost": 0.272421324,
+            "decisions": 540,
+            "actions": 492,
+            "counts": {
+              "claim": 48,
+              "with_context": 490,
+              "with_reasoning": 490,
+              "reasoning_characters": 834799,
+              "profile_calls": 540,
+              "blocked": 3,
+              "repeats": 1,
+              "row_rejections": 1,
+              "unchanged": 15
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 951.554,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 48,
+            "completed": 48,
+            "rate": 1,
+            "statuses": {
+              "done": 48
+            },
+            "calls": 611,
+            "tokens": 6878309,
+            "cost": 0.370300836,
+            "decisions": 611,
+            "actions": 563,
+            "counts": {
+              "previews": 61,
+              "claim": 48,
+              "with_context": 556,
+              "with_reasoning": 556,
+              "reasoning_characters": 1065129,
+              "profile_calls": 611,
+              "filtered_preview": 10,
+              "blocked": 19,
+              "repeats": 3,
+              "unchanged": 17
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 1117.316,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 24,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 4,
+            "losses": 0
+          }
+        },
+        "transfer": {
+          "tasks": 12,
+          "baseline": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 316,
+            "tokens": 3338961,
+            "cost": 0.17787774,
+            "decisions": 316,
+            "actions": 292,
+            "counts": {
+              "claim": 24,
+              "with_context": 292,
+              "with_reasoning": 292,
+              "reasoning_characters": 504584,
+              "profile_calls": 316,
+              "unchanged": 10
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 555.071,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 351,
+            "tokens": 4157853,
+            "cost": 0.229134156,
+            "decisions": 351,
+            "actions": 327,
+            "counts": {
+              "filtered_preview": 3,
+              "blocked": 8,
+              "previews": 27,
+              "claim": 24,
+              "with_context": 322,
+              "with_reasoning": 322,
+              "reasoning_characters": 691447,
+              "profile_calls": 351,
+              "unchanged": 11
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 690.466,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 12,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 2,
+            "losses": 0
+          }
+        },
+        "familiar": {
+          "tasks": 12,
+          "baseline": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 224,
+            "tokens": 1989424,
+            "cost": 0.094543584,
+            "decisions": 224,
+            "actions": 200,
+            "counts": {
+              "claim": 24,
+              "with_context": 198,
+              "with_reasoning": 198,
+              "reasoning_characters": 330215,
+              "profile_calls": 224,
+              "blocked": 3,
+              "repeats": 1,
+              "row_rejections": 1,
+              "unchanged": 5
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 396.483,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 260,
+            "tokens": 2720456,
+            "cost": 0.14116668,
+            "decisions": 260,
+            "actions": 236,
+            "counts": {
+              "previews": 34,
+              "claim": 24,
+              "with_context": 234,
+              "with_reasoning": 234,
+              "reasoning_characters": 373682,
+              "profile_calls": 260,
+              "filtered_preview": 7,
+              "blocked": 11,
+              "repeats": 3,
+              "unchanged": 6
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 426.85,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 12,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 2,
+            "losses": 0
+          }
+        },
+        "cancel": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 124,
+            "tokens": 1124217,
+            "cost": 0.056000496,
+            "decisions": 124,
+            "actions": 112,
+            "counts": {
+              "claim": 12,
+              "with_context": 111,
+              "with_reasoning": 111,
+              "reasoning_characters": 184109,
+              "profile_calls": 124,
+              "blocked": 2,
+              "repeats": 1,
+              "row_rejections": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 208.571,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 142,
+            "tokens": 1473066,
+            "cost": 0.076001832,
+            "decisions": 142,
+            "actions": 130,
+            "counts": {
+              "previews": 18,
+              "claim": 12,
+              "with_context": 129,
+              "with_reasoning": 129,
+              "reasoning_characters": 174079,
+              "profile_calls": 142,
+              "filtered_preview": 4,
+              "blocked": 7,
+              "repeats": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 213.853,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 6,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0
+        },
+        "intersection": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 100,
+            "tokens": 865207,
+            "cost": 0.038543087999999996,
+            "decisions": 100,
+            "actions": 88,
+            "counts": {
+              "claim": 12,
+              "with_context": 87,
+              "with_reasoning": 87,
+              "reasoning_characters": 146106,
+              "profile_calls": 100,
+              "unchanged": 5,
+              "blocked": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 187.912,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 118,
+            "tokens": 1247390,
+            "cost": 0.065164848,
+            "decisions": 118,
+            "actions": 106,
+            "counts": {
+              "previews": 16,
+              "claim": 12,
+              "with_context": 105,
+              "with_reasoning": 105,
+              "reasoning_characters": 199603,
+              "profile_calls": 118,
+              "blocked": 4,
+              "unchanged": 6,
+              "filtered_preview": 3,
+              "repeats": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 212.997,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 6,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0
+        },
+        "refresh": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 155,
+            "tokens": 1553004,
+            "cost": 0.082545888,
+            "decisions": 155,
+            "actions": 143,
+            "counts": {
+              "claim": 12,
+              "with_context": 143,
+              "with_reasoning": 143,
+              "reasoning_characters": 268555,
+              "profile_calls": 155,
+              "unchanged": 5
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 289.211,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 175,
+            "tokens": 2053501,
+            "cost": 0.113568372,
+            "decisions": 175,
+            "actions": 163,
+            "counts": {
+              "filtered_preview": 3,
+              "blocked": 3,
+              "previews": 15,
+              "claim": 12,
+              "with_context": 163,
+              "with_reasoning": 163,
+              "reasoning_characters": 462010,
+              "profile_calls": 175,
+              "unchanged": 6
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 374.884,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 6,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0
+        },
+        "retag": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 161,
+            "tokens": 1785957,
+            "cost": 0.095331852,
+            "decisions": 161,
+            "actions": 149,
+            "counts": {
+              "claim": 12,
+              "with_context": 149,
+              "with_reasoning": 149,
+              "reasoning_characters": 236029,
+              "profile_calls": 161,
+              "unchanged": 5
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 265.86,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 176,
+            "tokens": 2104352,
+            "cost": 0.115565784,
+            "decisions": 176,
+            "actions": 164,
+            "counts": {
+              "blocked": 5,
+              "previews": 12,
+              "claim": 12,
+              "with_context": 159,
+              "with_reasoning": 159,
+              "reasoning_characters": 229437,
+              "profile_calls": 176,
+              "unchanged": 5
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 315.582,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 6,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0
+        }
+      },
+      "vanillajs": {
+        "all": {
+          "tasks": 24,
+          "baseline": {
+            "trials": 48,
+            "completed": 47,
+            "rate": 0.9791666666666666,
+            "statuses": {
+              "done": 48
+            },
+            "calls": 546,
+            "tokens": 5340135,
+            "cost": 0.276220632,
+            "decisions": 546,
+            "actions": 498,
+            "counts": {
+              "claim": 48,
+              "with_context": 492,
+              "with_reasoning": 492,
+              "reasoning_characters": 814997,
+              "profile_calls": 546,
+              "blocked": 8,
+              "row_rejections": 2,
+              "unchanged": 11,
+              "repeats": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 959.092,
+            "false_done": 1,
+            "collateral": 1,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 48,
+            "completed": 48,
+            "rate": 1,
+            "statuses": {
+              "done": 48
+            },
+            "calls": 590,
+            "tokens": 6566267,
+            "cost": 0.33885096,
+            "decisions": 590,
+            "actions": 542,
+            "counts": {
+              "previews": 57,
+              "claim": 48,
+              "with_context": 537,
+              "with_reasoning": 537,
+              "reasoning_characters": 888535,
+              "profile_calls": 590,
+              "filtered_preview": 9,
+              "blocked": 14,
+              "unchanged": 11
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 1025.789,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.020833333333333332,
+            "interval": [
+              0.0,
+              0.0625
+            ],
+            "wins": 1,
+            "ties": 23,
+            "losses": 0
+          },
+          "trials_won": 1,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0.020833333333333343,
+            "interval": [
+              0.0,
+              0.06250000000000003
+            ],
+            "wins": 1,
+            "ties": 3,
+            "losses": 0
+          }
+        },
+        "transfer": {
+          "tasks": 12,
+          "baseline": {
+            "trials": 24,
+            "completed": 23,
+            "rate": 0.9583333333333334,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 325,
+            "tokens": 3392821,
+            "cost": 0.18300786,
+            "decisions": 325,
+            "actions": 301,
+            "counts": {
+              "blocked": 5,
+              "claim": 24,
+              "with_context": 297,
+              "with_reasoning": 297,
+              "reasoning_characters": 468235,
+              "profile_calls": 325,
+              "unchanged": 9,
+              "repeats": 1,
+              "row_rejections": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 566.873,
+            "false_done": 1,
+            "collateral": 1,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 341,
+            "tokens": 3976671,
+            "cost": 0.21025056,
+            "decisions": 341,
+            "actions": 317,
+            "counts": {
+              "previews": 28,
+              "claim": 24,
+              "with_context": 314,
+              "with_reasoning": 314,
+              "reasoning_characters": 528034,
+              "profile_calls": 341,
+              "blocked": 7,
+              "filtered_preview": 4,
+              "unchanged": 7
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 587.431,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.041666666666666664,
+            "interval": [
+              0.0,
+              0.125
+            ],
+            "wins": 1,
+            "ties": 11,
+            "losses": 0
+          },
+          "trials_won": 1,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0.041666666666666685,
+            "interval": [
+              0.0,
+              0.08333333333333337
+            ],
+            "wins": 1,
+            "ties": 1,
+            "losses": 0
+          }
+        },
+        "familiar": {
+          "tasks": 12,
+          "baseline": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 221,
+            "tokens": 1947314,
+            "cost": 0.093212772,
+            "decisions": 221,
+            "actions": 197,
+            "counts": {
+              "claim": 24,
+              "with_context": 195,
+              "with_reasoning": 195,
+              "reasoning_characters": 346762,
+              "profile_calls": 221,
+              "blocked": 3,
+              "row_rejections": 1,
+              "unchanged": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 392.219,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 24,
+            "completed": 24,
+            "rate": 1,
+            "statuses": {
+              "done": 24
+            },
+            "calls": 249,
+            "tokens": 2589596,
+            "cost": 0.1286004,
+            "decisions": 249,
+            "actions": 225,
+            "counts": {
+              "previews": 29,
+              "claim": 24,
+              "with_context": 223,
+              "with_reasoning": 223,
+              "reasoning_characters": 360501,
+              "profile_calls": 249,
+              "filtered_preview": 5,
+              "blocked": 7,
+              "unchanged": 4
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 438.358,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 12,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0,
+          "family_paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 2,
+            "losses": 0
+          }
+        },
+        "cancel": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 123,
+            "tokens": 1105804,
+            "cost": 0.055052856000000004,
+            "decisions": 123,
+            "actions": 111,
+            "counts": {
+              "claim": 12,
+              "with_context": 111,
+              "with_reasoning": 111,
+              "reasoning_characters": 168364,
+              "profile_calls": 123,
+              "blocked": 1,
+              "row_rejections": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 185.349,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 138,
+            "tokens": 1454031,
+            "cost": 0.075623388,
+            "decisions": 138,
+            "actions": 126,
+            "counts": {
+              "previews": 15,
+              "claim": 12,
+              "with_context": 125,
+              "with_reasoning": 125,
+              "reasoning_characters": 191797,
+              "profile_calls": 138,
+              "filtered_preview": 3,
+              "blocked": 4
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 226.891,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 6,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0
+        },
+        "intersection": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 98,
+            "tokens": 841510,
+            "cost": 0.038159916,
+            "decisions": 98,
+            "actions": 86,
+            "counts": {
+              "claim": 12,
+              "with_context": 84,
+              "with_reasoning": 84,
+              "reasoning_characters": 178398,
+              "profile_calls": 98,
+              "unchanged": 2,
+              "blocked": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 206.87,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 111,
+            "tokens": 1135565,
+            "cost": 0.052977012000000004,
+            "decisions": 111,
+            "actions": 99,
+            "counts": {
+              "blocked": 3,
+              "previews": 14,
+              "claim": 12,
+              "with_context": 98,
+              "with_reasoning": 98,
+              "reasoning_characters": 168704,
+              "profile_calls": 111,
+              "unchanged": 4,
+              "filtered_preview": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 211.467,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 6,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0
+        },
+        "refresh": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 11,
+            "rate": 0.9166666666666666,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 164,
+            "tokens": 1607578,
+            "cost": 0.087035352,
+            "decisions": 164,
+            "actions": 152,
+            "counts": {
+              "blocked": 3,
+              "claim": 12,
+              "with_context": 149,
+              "with_reasoning": 149,
+              "reasoning_characters": 242355,
+              "profile_calls": 164,
+              "unchanged": 5
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 272.909,
+            "false_done": 1,
+            "collateral": 1,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 167,
+            "tokens": 1845990,
+            "cost": 0.097442856,
+            "decisions": 167,
+            "actions": 155,
+            "counts": {
+              "previews": 14,
+              "claim": 12,
+              "with_context": 153,
+              "with_reasoning": 153,
+              "reasoning_characters": 204855,
+              "profile_calls": 167,
+              "blocked": 4,
+              "filtered_preview": 2,
+              "unchanged": 4
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 239.667,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0.08333333333333333,
+            "interval": [
+              0.0,
+              0.25
+            ],
+            "wins": 1,
+            "ties": 5,
+            "losses": 0
+          },
+          "trials_won": 1,
+          "trials_lost": 0
+        },
+        "retag": {
+          "tasks": 6,
+          "baseline": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 161,
+            "tokens": 1785243,
+            "cost": 0.095972508,
+            "decisions": 161,
+            "actions": 149,
+            "counts": {
+              "claim": 12,
+              "with_context": 148,
+              "with_reasoning": 148,
+              "reasoning_characters": 225880,
+              "profile_calls": 161,
+              "blocked": 2,
+              "unchanged": 4,
+              "repeats": 1,
+              "row_rejections": 1
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 293.964,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "candidate": {
+            "trials": 12,
+            "completed": 12,
+            "rate": 1,
+            "statuses": {
+              "done": 12
+            },
+            "calls": 174,
+            "tokens": 2130681,
+            "cost": 0.112807704,
+            "decisions": 174,
+            "actions": 162,
+            "counts": {
+              "previews": 14,
+              "claim": 12,
+              "with_context": 161,
+              "with_reasoning": 161,
+              "reasoning_characters": 323179,
+              "profile_calls": 174,
+              "unchanged": 3,
+              "blocked": 3,
+              "filtered_preview": 2
+            },
+            "cutoff_tasks": 0,
+            "quoted": 0,
+            "confirmed": 0,
+            "model_seconds": 347.764,
+            "false_done": 0,
+            "collateral": 0,
+            "planned": 0,
+            "conflicts": 0,
+            "recovered": 0
+          },
+          "paired": {
+            "delta": 0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 6,
+            "losses": 0
+          },
+          "trials_won": 0,
+          "trials_lost": 0
+        }
+      }
+    },
+    "requests": 24,
+    "both": {
+      "baseline": 0.9791666666666666,
+      "candidate": 1,
+      "paired": {
+        "delta": 0.020833333333333332,
+        "interval": [
+          0.0,
+          0.0625
+        ],
+        "wins": 1,
+        "ties": 23,
+        "losses": 0
+      }
+    },
+    "mean": {
+      "baseline": 0.9895833333333334,
+      "candidate": 1,
+      "paired": {
+        "delta": 0.010416666666666666,
+        "interval": [
+          0.0,
+          0.03125
+        ],
+        "wins": 1,
+        "ties": 23,
+        "losses": 0
+      }
+    }
+  },
+  "batches": [
+    "b21test1",
+    "b21test2"
+  ],
+  "revision": "f7e62df2afab30df5528c9a4b17c5234ee1e54ab4b6c8171d1b85e28b189008c",
+  "catalog": "68b0d8a146117b84d0e9ac4fd24ff8c35ce2a92c9d4d065e5baf7a2bf551b995"
+}

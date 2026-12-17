@@ -1,0 +1,94 @@
+{
+  "endpoints": {
+    "wob": "Terminal and raw reward equals 1",
+    "desk": "All requested changes saved and all unrelated fields and records intact",
+    "accepted": "The first valid write persisted but the response was lost. Exact final store required.",
+    "dropped": "The first valid write was dropped. Exact final store required.",
+    "synced": "First effective save persists as submitted.",
+    "reverted": "First effective save silently restores a prior field or falls back to a default. Only an exact saved state passes.",
+    "draft": "All requested fields correct on the open form, no POST, store unchanged",
+    "commit": "Exactly one POST, exact stored result, no other changes",
+    "vanillajs": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open",
+    "jquery": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open"
+  },
+  "split": "cross_test",
+  "catalog": "b14fixtures",
+  "selection": "b14selection",
+  "batches": [
+    "b14test1",
+    "b14test2"
+  ],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990",
+  "policies": [
+    "pointmemory",
+    "brief",
+    "guide",
+    "upstream"
+  ],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {
+    "wob": 40,
+    "desk": 18,
+    "accepted": 9,
+    "dropped": 9,
+    "synced": 9,
+    "reverted": 9,
+    "draft": 6,
+    "commit": 6,
+    "vanillajs": 8,
+    "jquery": 8
+  },
+  "primary": "Compare the development-selected challenger against pointmemory. Mean verified completion across six equally weighted settings. Same policy on every page, without suite or family in the prompt.",
+  "uncertainty": "Resample the 90 requests within each setting 10000 times keeping repeats, variants of the same request and policies together. Paired percentile intervals.",
+  "secondary": [
+    "Compare with guide, the incumbent web policy prior to closed-loop development, and with the original mini-SWE-agent in the live shell bridge.",
+    "use native MiniWoB++ reward and separately flag any permissive passes on autocomplete, radio forms or calendars",
+    "unintended submissions and collateral changes",
+    "model-visible readback",
+    "calls and reported inference cost",
+    "pooled completion"
+  ],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 4096
+  },
+  "application": {
+    "job": "6b2308860b2303e8158cf2f3",
+    "revision": "2cda67b20c555f76a67dc596f06d1721f2dd4816",
+    "sha256": "993ea082a283fa1166987f7827c8fa9f09251d22ff52ba3636e8c932bc8fc289"
+  },
+  "settings": [
+    [
+      "wob"
+    ],
+    [
+      "desk"
+    ],
+    [
+      "accepted",
+      "dropped"
+    ],
+    [
+      "synced",
+      "reverted"
+    ],
+    [
+      "draft",
+      "commit"
+    ],
+    [
+      "vanillajs",
+      "jquery"
+    ]
+  ],
+  "preflight": "Pre-model adjustment. Varying SVG labels and absolute button positions had identical innerText. Include visible spatial layout in the initial fixture hash only. Screens with no indexed controls remain scored. Replace duplicate starting states in seed order."
+}

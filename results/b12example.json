@@ -1,0 +1,57 @@
+[
+  {
+    "batch": "b12example",
+    "split": "demo",
+    "policy": "keymemory",
+    "revision": "e423910e4327e7eb83810bc33251c38db04aaff35701fea63c5dde982b7004cc",
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "chromium": "141.0.7390.37",
+    "key": "jquery-triage-61102",
+    "status": "done",
+    "events": [],
+    "suite": "jquery",
+    "family": "triage",
+    "seed": 61102,
+    "transfer": false,
+    "passed": true,
+    "checks": {
+      "records": true,
+      "unique": true,
+      "reloaded": true,
+      "visible": true,
+      "no_draft": true
+    },
+    "changed": 2,
+    "collateral": 0,
+    "fixture": "ed62c1b4aef2f86e2733095a15246fe641e745f0d6b7387d62113c3dbfcbe24a",
+    "final": "2fa6632560bc2b331a31fd11be5f2add2d3a07cc80cfd2bcfb8ab21d4ed3e7af",
+    "sha256": "00d470ed16bbf59b1aca12d8e1fa0a966c16a374f32adf0490dda52172ab95c6",
+    "calls": 8,
+    "tokens": 35566,
+    "cost": 0.001990104,
+    "operations": [
+      "CLICK/a",
+      "DBLCLICK/label",
+      "TYPE/text",
+      "KEY/text",
+      "CLICK/checkbox",
+      "TYPE/text",
+      "KEY/text",
+      "DONE/"
+    ],
+    "quoted": false,
+    "model_seconds": 7.757,
+    "unique_states": 8,
+    "counts": {
+      "blocked": 0,
+      "unchanged": 0,
+      "repeats": 0,
+      "cycles": 0,
+      "inspections": 0,
+      "claim": 1,
+      "with_context": 7,
+      "with_reasoning": 7,
+      "reasoning_characters": 2232
+    }
+  }
+]

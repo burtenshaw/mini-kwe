@@ -1,0 +1,58 @@
+{
+  "endpoints": {
+    "vanillajs": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open",
+    "jquery": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open"
+  },
+  "split": "records_test",
+  "catalog": "b16fixtures",
+  "selection": "b16selection",
+  "batches": [
+    "b16test1",
+    "b16test2"
+  ],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "0351fed2754a76ffa45516bc4d18fa8f8d61b0a770de7f53de78b32d55776116",
+  "policies": [
+    "keymemory",
+    "guarded",
+    "rows",
+    "upstream"
+  ],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {
+    "vanillajs": 30,
+    "jquery": 30
+  },
+  "primary": "Exact verified completion including preserved row IDs on ten-row bulk operations. Compare the development-selected challenger against keymemory. Average both repeats and both apps within each request.",
+  "uncertainty": "Resample changes 10000 times keeping both implementations, all policies and both repeats together. Use percentile intervals.",
+  "secondary": [
+    "Three additional workflows",
+    "Completing both implementations in the same repeat",
+    "Loss of preserved row identities",
+    "Collateral changes",
+    "Rejections and recovery",
+    "False DONE",
+    "Model calls and cost",
+    "Guarded vs rows with the same row information",
+    "Original mini-SWE-agent with browser shell bridge",
+    "Visibility of the final checklist to the model"
+  ],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 4096
+  },
+  "application": {
+    "job": "6b2308860b2303e8158cf2f3",
+    "revision": "2cda67b20c555f76a67dc596f06d1721f2dd4816",
+    "sha256": "993ea082a283fa1166987f7827c8fa9f09251d22ff52ba3636e8c932bc8fc289"
+  },
+  "shared_change": "All policies reject line breaks in TYPE for single-line inputs. Use an explicit key when a commit is requested."
+}

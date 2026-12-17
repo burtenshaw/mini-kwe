@@ -1,0 +1,226 @@
+[
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 587480,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "reviewkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 587480,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "pointmemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 587480,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "layoutkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "prune",
+      "seed": 587480,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "wob",
+      "family": "number-checkboxes",
+      "seed": 572120,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "reviewkeep",
+    "case": {
+      "suite": "wob",
+      "family": "number-checkboxes",
+      "seed": 572120,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "pointmemorykeep",
+    "case": {
+      "suite": "wob",
+      "family": "number-checkboxes",
+      "seed": 572120,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "layoutkeep",
+    "case": {
+      "suite": "wob",
+      "family": "number-checkboxes",
+      "seed": 572120,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "layoutkeep",
+    "case": {
+      "suite": "reverted",
+      "family": "file_expense",
+      "seed": 581000,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "pointmemorykeep",
+    "case": {
+      "suite": "reverted",
+      "family": "file_expense",
+      "seed": 581000,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "reviewkeep",
+    "case": {
+      "suite": "reverted",
+      "family": "file_expense",
+      "seed": 581000,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "reverted",
+      "family": "file_expense",
+      "seed": 581000,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "layoutkeep",
+    "case": {
+      "suite": "wob",
+      "family": "count-shape",
+      "seed": 572060,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "pointmemorykeep",
+    "case": {
+      "suite": "wob",
+      "family": "count-shape",
+      "seed": 572060,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "reviewkeep",
+    "case": {
+      "suite": "wob",
+      "family": "count-shape",
+      "seed": 572060,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  },
+  {
+    "batch": "b17pilot",
+    "split": "fresh_dev",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "wob",
+      "family": "count-shape",
+      "seed": 572060,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "cb547e58a369d4cba8cd58668ffa4d4e5b319ec5811a201d92959e121fe0bec5"
+  }
+]

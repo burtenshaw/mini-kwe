@@ -1,0 +1,11 @@
+{
+  "job": "6b22fa36ecc075d8acb662f3",
+  "revision": "1a904e43df027ac9fcbc1e65b1b5eca84521566fb9469f7a3d72e517a5c92f79",
+  "args": [
+    "select",
+    "b6dev1,b6dev2",
+    "direct",
+    "cautious,journal",
+    "b6fixtures"
+  ]
+}

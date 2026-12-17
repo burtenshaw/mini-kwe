@@ -1,0 +1,16 @@
+{
+  "batches": [
+    "b8test1",
+    "b8test2"
+  ],
+  "checked": 864,
+  "decisions": 10123,
+  "divergent": [],
+  "receipts": {
+    "dialog": 215,
+    "operator": 216,
+    "retain": 216,
+    "revisit": 216
+  },
+  "digest": "58be602fc0c4e60b6001dadf4a32f847fc6979f7619e4b7e3e09d8c079cab7d5"
+}

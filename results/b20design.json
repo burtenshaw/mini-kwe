@@ -1,0 +1,61 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 16384
+  },
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "keep": true,
+  "ranking": "Choose one challenger by mean development completion. Break ties by fewer episodes with collateral changes, false completions, blind retries, then lower inference cost and name.",
+  "endpoints": {
+    "steady": "Exact saved edits across all affected records. Every other field and record unchanged.",
+    "imported": "Same terminal check. The second distinct edited record triggers one background import that restores an earlier field."
+  },
+  "split": "linked_test",
+  "tasks": {
+    "steady": 40,
+    "imported": 40
+  },
+  "requests": 40,
+  "baseline": "reviewkeep",
+  "candidates": [
+    "inspectkeep",
+    "crosscheckkeep"
+  ],
+  "references": [
+    "upstreamkeep"
+  ],
+  "primary": "Change in exact verified completion versus Review, averaging both paired import conditions and both runs per request. Freeze the challenger before opening any test result. Include all attempts.",
+  "secondary": [
+    "Exact state and all affected rows visible to the model without relying on save receipts after the last stored change",
+    "Original mini-SWE-agent with matched inference settings",
+    "Crosscheck vs Inspect",
+    "Success on both branches of a request",
+    "Five new workflows",
+    "Restorations followed by successful repair",
+    "Wrong changes, tokens and cost"
+  ],
+  "uncertainty": "Resample 40 requests with replacement 10000 times keeping conditions, agents and repeats together. Use 95% paired percentile intervals. Secondary analyses are exploratory.",
+  "catalog": "b20fixtures",
+  "catalog_digest": "60182c6c325b503043009ca194a18cc11003cb8db33761c2c8cb93d1d57d6696",
+  "revision": "903f11313b10736982fb6c92148ddf5a3fd3950dc7fd9153e90e5f89ed02af11",
+  "selection": "b20selection",
+  "development": [
+    "b20dev1",
+    "b20dev2"
+  ],
+  "batches": [
+    "b20test1",
+    "b20test2"
+  ]
+}

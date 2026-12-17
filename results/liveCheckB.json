@@ -1,0 +1,69 @@
+[
+  {
+    "batch": "liveCheckB",
+    "split": "demo",
+    "policy": "reviewkeep",
+    "revision": "193af57545a8fbef7a1a84df94c43769bbd96205e3a094d293ece411690d0fe6",
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "chromium": "141.0.7390.37",
+    "key": "reverted-file_expense-887415",
+    "status": "done",
+    "events": [
+      "save",
+      "pending",
+      "defaulted",
+      "review",
+      "save"
+    ],
+    "suite": "reverted",
+    "family": "file_expense",
+    "seed": 887415,
+    "transfer": false,
+    "passed": true,
+    "changed": 1,
+    "collateral": 0,
+    "checks": {
+      "updates": true,
+      "additions": true,
+      "preserved": true
+    },
+    "conflict_planned": false,
+    "conflict_injected": false,
+    "fixture": "3fec8371dd732ad4d516daeee3db20bb8f6d266d14c95d7fa37cd60e47299b91",
+    "final": "a1a3e9805d845ef6f3aec28f9ed75c2b1e1dce9271c7d4cad370df67805d391d",
+    "sha256": "219945aeba09494f0593737239b5d7ded7012eba31d0c237fb74007cf5276613",
+    "calls": 13,
+    "tokens": 75926,
+    "cost": 0.004622496,
+    "operations": [
+      "CLICK/a",
+      "CLICK/a",
+      "TYPE/text",
+      "TYPE/text",
+      "SELECT/select",
+      "CLICK/button",
+      "CLICK/a",
+      "CLICK/a",
+      "CLICK/a",
+      "SELECT/select",
+      "CLICK/button",
+      "CLICK/a",
+      "DONE/"
+    ],
+    "quoted": false,
+    "model_seconds": 8.385,
+    "unique_states": 13,
+    "counts": {
+      "blocked": 0,
+      "unchanged": 0,
+      "repeats": 0,
+      "cycles": 0,
+      "inspections": 0,
+      "claim": 1,
+      "with_context": 12,
+      "with_reasoning": 12,
+      "reasoning_characters": 3856,
+      "profile_calls": 13
+    }
+  }
+]

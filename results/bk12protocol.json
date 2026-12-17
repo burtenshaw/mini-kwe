@@ -1,0 +1,57 @@
+{
+  "catalog": "b12fixtures",
+  "split": "todo_test",
+  "tasks": {
+    "vanillajs": 40,
+    "jquery": 40
+  },
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "reasoning_effort": "low",
+  "endpoints": {
+    "vanillajs": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open",
+    "jquery": "Exact ordered records with preserved original IDs, unique IDs, all changes visible in the original tab and after independent reload, no draft or inline edit left open"
+  },
+  "uncertainty": "Resample changes 10000 times keeping both implementations, all policies and both repeats together. Use percentile intervals.",
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "trials_per_task_per_policy": 2,
+  "application": {
+    "job": "6b2308860b2303e8158cf2f3",
+    "revision": "2cda67b20c555f76a67dc596f06d1721f2dd4816",
+    "sha256": "993ea082a283fa1166987f7827c8fa9f09251d22ff52ba3636e8c932bc8fc289"
+  },
+  "source": "b12",
+  "original": "bcdc6801b5a1188ff1c3583c923e5e1491b5fc4763f6b5182a52190d3e212a1c",
+  "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6",
+  "changed_files": {
+    "src/minikwe/agent.py": "9c06371dd57e4b153a41286666d3fdae2c690d58f693a63f40aca61238a6cb90",
+    "src/minikwe/browser.py": "021cec0199955361bf149a1c5a9fed7de000efe73a6f84c31dcdd489fd71cbb2",
+    "src/minikwe/upstream.py": "76cd8d254abefd8343b3480ce29f4a8030f08db9e2a1cbb5b16beb4d219f5e59",
+    "cloud/browser_trial.py": "a4dd764f11e87550c3cd7798c005ec9b29ccfb0cf39f6e60505ba8d094978035",
+    "cloud/browser_upstream.py": "b77253a1d75ce11b51bd0d2864b138948e017c66dd5e57f1a3300fb80bf520e6"
+  },
+  "catalog_digest": "f2bb0ff08304b12ad181486727cd428bb3edf7969a360d34473b19b331abb8a4",
+  "policies": [
+    "upstreamkeep",
+    "keymemorykeep"
+  ],
+  "batches": [
+    "bk12test1",
+    "bk12test2"
+  ],
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "keep": true,
+  "upstream_commit": "49212cb9c6db13bd2761f12961989b2f744890e3",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 16384
+  },
+  "primary": "Compare keymemorykeep against upstreamkeep on the same fixtures, repeating the original weighting. These are retests, not fresh holdouts.",
+  "secondary": "Other controller comparisons and within-agent differences from the earlier 4K run are exploratory."
+}

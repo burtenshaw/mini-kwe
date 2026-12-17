@@ -1,0 +1,104 @@
+{
+  "batches": [
+    "b14test1",
+    "b14test2"
+  ],
+  "suggestions": [
+    {
+      "sha256": "f5c29ac59b19f6b4e5ddab5693aecabe2e9714083531307365ae37c79e081231",
+      "policy": "brief",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "085eca14dd193ad882b9d40f6769422d892f96497333ace686c8cfa457d288d8",
+      "policy": "brief",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "1bedcf8a193a01b29cdf15734268c64c2e02ceeac75402e6f09032861eaefa04",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "a702969da9554bd1482443f10c0d0dcae5b534ffcb7a052b0fb7554f1ed4c5fc",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "220dda6b0dfa7a2c192db2c5337b2fb1feae5e264c20b1c2852b39a3093a78d5",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "f0a288839163eb5660d621bfe567ea89dd2a1c12777d29d86ffd60808a5b61c4",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "e1dffea1a906a56905f05c5c3cd0705d6acee86712ef443194d7e078336c551d",
+      "policy": "upstream",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "d96e579a57ccf2face6a7fc1d8b986a7d822c13b7146fa543aacff26388042a0",
+      "policy": "upstream",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "86aca87c3aefe95b6fbe0209d7e097614791f724b7f90dd404fbd5fb71586369",
+      "policy": "brief",
+      "passed": false,
+      "listed": true
+    },
+    {
+      "sha256": "d763baf9c67a7a226ca1ae10c54b59446ea4fc32e86645c89aac4bc7d65d3310",
+      "policy": "brief",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "8cc259ad6995baec6b10c5cc2d6ea98353fdf1718e472c3ea9fd46a9383a88d4",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "5c0e96ae234ed467ffb040c33abed15604642c48ff921efb4294ad55bb0decaf",
+      "policy": "guide",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "0994552edaae8c2dfb8d3d8fd15986148a58a61a36e4204faec0a6a30c6042ad",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "33c3886727a08fe75977b58d90089a9a4c79676514f2779692989ae1271d40d4",
+      "policy": "pointmemory",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "36e31179b93863522d0c1e7af3c7955937c1dfd792cb803f2979f7b1a9ccd1ca",
+      "policy": "upstream",
+      "passed": false,
+      "listed": false
+    },
+    {
+      "sha256": "dc93798744ac24ed55aab1b130dd9a6c32b137ca4f45c653ef47e87089650b29",
+      "policy": "upstream",
+      "passed": true,
+      "listed": true
+    }
+  ]
+}

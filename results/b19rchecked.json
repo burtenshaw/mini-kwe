@@ -1,0 +1,154 @@
+{
+  "batches": [
+    "b19rtest1",
+    "b19rtest2"
+  ],
+  "checked": 640,
+  "decisions": 1518,
+  "last_change": {},
+  "divergent": [
+    {
+      "batch": "b19rtest2",
+      "policy": "stablekeep",
+      "key": "wob-click-collapsible-2-733021",
+      "sha256": "c0f5fc0a269de64ac83028d07fc60db3a107d88f3d3f7b225d6270f98a972a05",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest2",
+      "policy": "stablekeep",
+      "key": "wob-click-collapsible-2-733022",
+      "sha256": "715f36b2cb17397ca576e5a9afd0b4893f0645b83cf16eb7dca2bfd262bca749",
+      "diverged": 2,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest2",
+      "policy": "stablekeep",
+      "key": "wob-click-collapsible-2-733023",
+      "sha256": "c8546d349c6277ec6274d6d7c70ebcc4af2ce8362cb2828a651b88ad89f6d920",
+      "diverged": 3,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest1",
+      "policy": "geometrykeep",
+      "key": "wob-click-collapsible-2-733021",
+      "sha256": "b0e792a120e97c2dc296616da5c86659aff2c54970bd609fd8a9c4b6bebd4114",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest1",
+      "policy": "geometrykeep",
+      "key": "wob-click-collapsible-2-733022",
+      "sha256": "5fff1d0548fc006f2b6c343a9bf1f21814cdef4f53d937ce43a4968331f54e83",
+      "diverged": 2,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest1",
+      "policy": "geometrykeep",
+      "key": "wob-click-collapsible-2-733023",
+      "sha256": "f4bd7c0ee05e7448f47364403674680d59ba04cc6d21b5ca1647b913487accf2",
+      "diverged": 2,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest2",
+      "policy": "reviewkeep",
+      "key": "wob-click-collapsible-2-733022",
+      "sha256": "e0d9e78936890ea5697247e8fbc8519438397cdeceaf4b0f868084dc23506b52",
+      "diverged": 3,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest2",
+      "policy": "geometrykeep",
+      "key": "wob-click-collapsible-2-733021",
+      "sha256": "cd395ebcdb5076146c33c074219f051592e2351eb6baeecfc620fdcba8b56843",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest2",
+      "policy": "geometrykeep",
+      "key": "wob-click-collapsible-2-733022",
+      "sha256": "c34bdcfe1a7cd6a1d5e79a17bd8efc3b817f6ab83de76de6d2175bb28630675d",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest2",
+      "policy": "geometrykeep",
+      "key": "wob-click-collapsible-2-733023",
+      "sha256": "98c21b95d5268519f524857939836420e7158bc781ffb5f43963331b567faa4f",
+      "diverged": 2,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest1",
+      "policy": "upstreamkeep",
+      "key": "wob-click-collapsible-2-733021",
+      "sha256": "bb2349b24d877252a2fa08f3cc831796afebe4d2d9da087430e08d7bf510abd9",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest1",
+      "policy": "upstreamkeep",
+      "key": "wob-click-collapsible-2-733023",
+      "sha256": "b579b350759abdc7f510b83e20e4ddc0ea15291d6ffcf9a5412d8d024c668c59",
+      "diverged": 2,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest1",
+      "policy": "stablekeep",
+      "key": "wob-click-collapsible-2-733021",
+      "sha256": "475e13477637cd399817efe10ebe5239dd2776813aedea33b0d582b9584756a6",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest1",
+      "policy": "stablekeep",
+      "key": "wob-click-collapsible-2-733023",
+      "sha256": "3fac6634421738c2d71e9f5546aab21fcb0d1cef51ea98faa4d31f5567df3a2d",
+      "diverged": 1,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest2",
+      "policy": "upstreamkeep",
+      "key": "wob-click-collapsible-2-733021",
+      "sha256": "e8f7839a0b72101307d81b3666115752ad994da0c4e966dbbdcf5584a883a35e",
+      "diverged": 3,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest2",
+      "policy": "upstreamkeep",
+      "key": "wob-click-collapsible-2-733022",
+      "sha256": "27a936e1d58b4a5c7bfa25fb2ae9d420fc0fd143a8901f138ff66b6211d924b5",
+      "diverged": 2,
+      "reason": "transition"
+    },
+    {
+      "batch": "b19rtest2",
+      "policy": "upstreamkeep",
+      "key": "wob-click-collapsible-2-733023",
+      "sha256": "4ec92e680d49e2d8613141e58e760bd20207fe2c6ff32b16bafc557827ca32ac",
+      "diverged": 2,
+      "reason": "transition"
+    }
+  ],
+  "receipts": {
+    "geometrykeep": 0,
+    "reviewkeep": 0,
+    "stablekeep": 0,
+    "upstreamkeep": 0
+  },
+  "digest": "ae1feebaf2860cd511b61a92b8d34ac06c0bf8ff1fc391e1c79518901cd35163"
+}

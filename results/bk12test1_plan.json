@@ -1,0 +1,2242 @@
+[
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 332120,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 332120,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 332302,
+      "transfer": true
+    },
+    "index": 55,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 332302,
+      "transfer": true
+    },
+    "index": 55,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 332063,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 332063,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 332184,
+      "transfer": false
+    },
+    "index": 39,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 332184,
+      "transfer": false
+    },
+    "index": 39,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 332302,
+      "transfer": true
+    },
+    "index": 54,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 332302,
+      "transfer": true
+    },
+    "index": 54,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 332360,
+      "transfer": true
+    },
+    "index": 60,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 332360,
+      "transfer": true
+    },
+    "index": 60,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 332424,
+      "transfer": true
+    },
+    "index": 79,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 332424,
+      "transfer": true
+    },
+    "index": 79,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 332122,
+      "transfer": false
+    },
+    "index": 25,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 332122,
+      "transfer": false
+    },
+    "index": 25,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 332420,
+      "transfer": true
+    },
+    "index": 70,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 332420,
+      "transfer": true
+    },
+    "index": 70,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 332244,
+      "transfer": true
+    },
+    "index": 49,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 332244,
+      "transfer": true
+    },
+    "index": 49,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 332064,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 332064,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 332364,
+      "transfer": true
+    },
+    "index": 68,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 332364,
+      "transfer": true
+    },
+    "index": 68,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 332001,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 332001,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 332361,
+      "transfer": true
+    },
+    "index": 62,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 332361,
+      "transfer": true
+    },
+    "index": 62,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 332002,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 332002,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 332423,
+      "transfer": true
+    },
+    "index": 77,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 332423,
+      "transfer": true
+    },
+    "index": 77,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 332121,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 332121,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 332124,
+      "transfer": false
+    },
+    "index": 29,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 332124,
+      "transfer": false
+    },
+    "index": 29,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 332061,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 332061,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 332182,
+      "transfer": false
+    },
+    "index": 35,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 332182,
+      "transfer": false
+    },
+    "index": 35,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 332180,
+      "transfer": false
+    },
+    "index": 30,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 332180,
+      "transfer": false
+    },
+    "index": 30,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 332063,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 332063,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 332183,
+      "transfer": false
+    },
+    "index": 36,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 332183,
+      "transfer": false
+    },
+    "index": 36,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 332240,
+      "transfer": true
+    },
+    "index": 40,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 332240,
+      "transfer": true
+    },
+    "index": 40,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 332300,
+      "transfer": true
+    },
+    "index": 50,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 332300,
+      "transfer": true
+    },
+    "index": 50,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 332181,
+      "transfer": false
+    },
+    "index": 33,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 332181,
+      "transfer": false
+    },
+    "index": 33,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 332181,
+      "transfer": false
+    },
+    "index": 32,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 332181,
+      "transfer": false
+    },
+    "index": 32,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 332000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 332000,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 332062,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 332062,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 332420,
+      "transfer": true
+    },
+    "index": 71,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 332420,
+      "transfer": true
+    },
+    "index": 71,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 332360,
+      "transfer": true
+    },
+    "index": 61,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 332360,
+      "transfer": true
+    },
+    "index": 61,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 332183,
+      "transfer": false
+    },
+    "index": 37,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 332183,
+      "transfer": false
+    },
+    "index": 37,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 332244,
+      "transfer": true
+    },
+    "index": 48,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 332244,
+      "transfer": true
+    },
+    "index": 48,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 332423,
+      "transfer": true
+    },
+    "index": 76,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 332423,
+      "transfer": true
+    },
+    "index": 76,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 332242,
+      "transfer": true
+    },
+    "index": 44,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 332242,
+      "transfer": true
+    },
+    "index": 44,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 332422,
+      "transfer": true
+    },
+    "index": 75,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 332422,
+      "transfer": true
+    },
+    "index": 75,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 332421,
+      "transfer": true
+    },
+    "index": 72,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 332421,
+      "transfer": true
+    },
+    "index": 72,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 332124,
+      "transfer": false
+    },
+    "index": 28,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 332124,
+      "transfer": false
+    },
+    "index": 28,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 332363,
+      "transfer": true
+    },
+    "index": 66,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 332363,
+      "transfer": true
+    },
+    "index": 66,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 332361,
+      "transfer": true
+    },
+    "index": 63,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 332361,
+      "transfer": true
+    },
+    "index": 63,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 332241,
+      "transfer": true
+    },
+    "index": 42,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 332241,
+      "transfer": true
+    },
+    "index": 42,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 332301,
+      "transfer": true
+    },
+    "index": 53,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 332301,
+      "transfer": true
+    },
+    "index": 53,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 332001,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 332001,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 332121,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 332121,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 332362,
+      "transfer": true
+    },
+    "index": 65,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 332362,
+      "transfer": true
+    },
+    "index": 65,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 332243,
+      "transfer": true
+    },
+    "index": 47,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 332243,
+      "transfer": true
+    },
+    "index": 47,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 332182,
+      "transfer": false
+    },
+    "index": 34,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 332182,
+      "transfer": false
+    },
+    "index": 34,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 332060,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 332060,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 332004,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 332004,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 332362,
+      "transfer": true
+    },
+    "index": 64,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 332362,
+      "transfer": true
+    },
+    "index": 64,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 332000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 332000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 332123,
+      "transfer": false
+    },
+    "index": 27,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 332123,
+      "transfer": false
+    },
+    "index": 27,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 332120,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 332120,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 332122,
+      "transfer": false
+    },
+    "index": 24,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 332122,
+      "transfer": false
+    },
+    "index": 24,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 332421,
+      "transfer": true
+    },
+    "index": 73,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 332421,
+      "transfer": true
+    },
+    "index": 73,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 332123,
+      "transfer": false
+    },
+    "index": 26,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 332123,
+      "transfer": false
+    },
+    "index": 26,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 332241,
+      "transfer": true
+    },
+    "index": 43,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 332241,
+      "transfer": true
+    },
+    "index": 43,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 332061,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 332061,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 332424,
+      "transfer": true
+    },
+    "index": 78,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 332424,
+      "transfer": true
+    },
+    "index": 78,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 332180,
+      "transfer": false
+    },
+    "index": 31,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 332180,
+      "transfer": false
+    },
+    "index": 31,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 332303,
+      "transfer": true
+    },
+    "index": 56,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 332303,
+      "transfer": true
+    },
+    "index": 56,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 332002,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 332002,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 332064,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 332064,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 332003,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 332003,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 332240,
+      "transfer": true
+    },
+    "index": 41,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 332240,
+      "transfer": true
+    },
+    "index": 41,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 332304,
+      "transfer": true
+    },
+    "index": 59,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 332304,
+      "transfer": true
+    },
+    "index": 59,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 332363,
+      "transfer": true
+    },
+    "index": 67,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 332363,
+      "transfer": true
+    },
+    "index": 67,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 332004,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 332004,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 332304,
+      "transfer": true
+    },
+    "index": 58,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 332304,
+      "transfer": true
+    },
+    "index": 58,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 332184,
+      "transfer": false
+    },
+    "index": 38,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 332184,
+      "transfer": false
+    },
+    "index": 38,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 332300,
+      "transfer": true
+    },
+    "index": 51,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 332300,
+      "transfer": true
+    },
+    "index": 51,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 332003,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 332003,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 332242,
+      "transfer": true
+    },
+    "index": 45,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 332242,
+      "transfer": true
+    },
+    "index": 45,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 332243,
+      "transfer": true
+    },
+    "index": 46,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 332243,
+      "transfer": true
+    },
+    "index": 46,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 332301,
+      "transfer": true
+    },
+    "index": 52,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 332301,
+      "transfer": true
+    },
+    "index": 52,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 332060,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 332060,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 332303,
+      "transfer": true
+    },
+    "index": 57,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 332303,
+      "transfer": true
+    },
+    "index": 57,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 332422,
+      "transfer": true
+    },
+    "index": 74,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 332422,
+      "transfer": true
+    },
+    "index": 74,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 332062,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 332062,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 332364,
+      "transfer": true
+    },
+    "index": 69,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12test1",
+    "split": "todo_test",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 332364,
+      "transfer": true
+    },
+    "index": 69,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  }
+]

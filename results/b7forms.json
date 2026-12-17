@@ -1,0 +1,232 @@
+{
+  "batches": [
+    "b7test1",
+    "b7test2"
+  ],
+  "forms": [
+    {
+      "sha256": "3dd80b9f0aaf53fd0e2013a3e402c30a371dddc4f0d3c112f3b957e49a6997fb",
+      "policy": "direct",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "6635b0dbe6378c65063b0e2936f6eb296184846044ccfd102c613727bd262ad4",
+      "policy": "direct",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "4450ae69c2d4cb1bac3a02060e97110d9f0da0f2cb7b6f34ac516177f3b59af4",
+      "policy": "direct",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "271a0e52595eb6595c5d28b67ee00ada6e5df5e96acef4eb7017a404cd0e2c55",
+      "policy": "direct",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "a6783e389d82b4496b90b702e79b6f5cf69e84f1a7bc655197edb8e708bd631e",
+      "policy": "guide",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "6ffb224f75581d2436764bd442e47156a175b59e6053de8ea2eae173057d92cf",
+      "policy": "guide",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "50fc502e337f008e0f7ac464363e34870f9b1788351eaa707667c93e91d9fec6",
+      "policy": "guide",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "9a3db5cd0046f7826954768f9fc68bc49a62b2b02990873a9bb67a5d128e9b74",
+      "policy": "guide",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "ff3d5d3ce39187634ddaf71387c130326369cdc8c413e5c5a070a3445d17c269",
+      "policy": "journal",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "2c3f174fa040a4a4dd18acc3c9a779bed84ae2fbe02178415db8fd87dc466bb6",
+      "policy": "journal",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "b5968ebbda4764c2b106c983589c86910687db1fe4c56bb839e7e1bbaa399ed0",
+      "policy": "journal",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "9c3c9b74d4c4b7520f4a40811ff96df39ce489968e1a1dcc61228f9ffa3563d9",
+      "policy": "journal",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "fb689c13e190fd25743931eeb132e9b722ee415618bf43acfff3e5b0cd0eae15",
+      "policy": "operator",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "3597de9cebec24bce5996b35e77cdcc09492c7bf7d111f2066d0b57d57f9d8df",
+      "policy": "operator",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "55d323002327450d63428191705fb2ae9abbee9abf7a53db843e3567db08e580",
+      "policy": "operator",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "4c7dba9fe36a18b987409062eba3aa11827b1474a570a368c7b358fc77d73265",
+      "policy": "operator",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "99464af77fa4955e531b6585f4f09c1a730b0eb14f81f17bb2282843c53c7ce5",
+      "policy": "direct",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "42aa91abbee1b6717e787fa3a09098a6a5c1aab6e19363b14ee812f98ff4b6aa",
+      "policy": "direct",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "f1bcd188a209436e6d056443ffbbf9c84ff954279377ea01bb4309ca9d2b26ad",
+      "policy": "direct",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "6018334fb70117ae22058c60ec70d2ae020524b0cd59e9dc3004cf97b3ccfa0f",
+      "policy": "direct",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "bd5697cfb7cff6ea2b2caf24268de1aac877bea263f729681404b5285d7c44cb",
+      "policy": "guide",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "9f8f1ccf923da3f872d285279574ff0a8edc9365b967de8d200b86021976d325",
+      "policy": "guide",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "d57062b1514c0b15fe3ed98aeb4bf8dd7d527a56f0cfcd84c7dd738b349bd679",
+      "policy": "guide",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "78c0811853e5be05868a90653e6234ec8070f75f915ab74322d894a347b71f9d",
+      "policy": "guide",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "f7e5584bfbe45d08da9d37ad84edd5be389c8631a0cbb3d8d5fdd42415b46118",
+      "policy": "journal",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "729104a2be093183241c48465a18d8162684488e7b6a22d9d80f12f55d3d6a51",
+      "policy": "journal",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "7a45fa6442b3855967ee2693f2fd7dfcfaf69f244a01c07d9d33d55ebe762bf0",
+      "policy": "journal",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "d3c39bb83d945d7a3756eee9005100969be51253413459147cdce22ce777dbe1",
+      "policy": "journal",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "75262a65cbe03e6a4a65e558c73cec5d4909b4fd95aebcdc84b284b3d213457a",
+      "policy": "operator",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "29712d884c2ae34aaab647516a07f9d63b651f943b522b53fd61b0ff9b805886",
+      "policy": "operator",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "2b4faf89ef9d44cc325538c1c59b62bb45f7661ab872158a20727402a51768c9",
+      "policy": "operator",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "d645b8faafc2ffdcfd229f62992b5126755369ff80ee349a9edd0bcbde261ce0",
+      "policy": "operator",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    }
+  ]
+}

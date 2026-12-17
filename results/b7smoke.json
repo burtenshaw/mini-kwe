@@ -1,0 +1,64 @@
+[
+  {
+    "batch": "b7smoke",
+    "split": "demo",
+    "policy": "retain",
+    "revision": "cf0bf76490a4755eb89eca83f79af8abde9e0ea2af2ce154992c3c720d75ef43",
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "chromium": "141.0.7390.37",
+    "key": "desk-handoff_tickets-148374",
+    "status": "done",
+    "events": [
+      "save",
+      "save"
+    ],
+    "suite": "desk",
+    "family": "handoff_tickets",
+    "seed": 148374,
+    "transfer": false,
+    "passed": true,
+    "changed": 2,
+    "collateral": 0,
+    "checks": {
+      "updates": true,
+      "additions": true,
+      "preserved": true
+    },
+    "conflict_planned": false,
+    "conflict_injected": false,
+    "fixture": "887145cffcead3e4830dab0d7234edf993bb57d07ea18921279e0f21f34a2a87",
+    "final": "8fe1c1e282499653c21021c477648627d285e8d5928c2644d2edb4e20c27f86a",
+    "sha256": "1b60e98470c69aae89f40326e54942065d721b333ac64c41c3ffcbba133df0d1",
+    "calls": 12,
+    "tokens": 62592,
+    "cost": 0.003665664,
+    "operations": [
+      "CLICK/a",
+      "CLICK/a",
+      "CLICK/a",
+      "SELECT/select",
+      "CLICK/button",
+      "CLICK/a",
+      "CLICK/a",
+      "CLICK/a",
+      "SELECT/select",
+      "CLICK/button",
+      "CLICK/a",
+      "DONE/"
+    ],
+    "quoted": false,
+    "model_seconds": 14.246,
+    "unique_states": 12,
+    "counts": {
+      "blocked": 0,
+      "unchanged": 0,
+      "repeats": 0,
+      "cycles": 0,
+      "inspections": 0,
+      "claim": 1,
+      "with_context": 11,
+      "with_reasoning": 11,
+      "reasoning_characters": 5362
+    }
+  }
+]

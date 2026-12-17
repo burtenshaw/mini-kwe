@@ -1,0 +1,11 @@
+{
+  "job": "6b230cf6ecc075d8acb6be03",
+  "revision": "e423910e4327e7eb83810bc33251c38db04aaff35701fea63c5dde982b7004cc",
+  "args": [
+    "select",
+    "b12dev1,b12dev2",
+    "continuity",
+    "keyboard,keymemory",
+    "b12fixtures"
+  ]
+}

@@ -1,0 +1,310 @@
+[
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 404060,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 404060,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "synced",
+      "family": "audit_expense",
+      "seed": 401060,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "synced",
+      "family": "audit_expense",
+      "seed": 401060,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "wob",
+      "family": "daily-calendar",
+      "seed": 392000,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "daily-calendar",
+      "seed": 392000,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "wob",
+      "family": "social-media-all",
+      "seed": 392660,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "social-media-all",
+      "seed": 392660,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "reverted",
+      "family": "audit_expense",
+      "seed": 401060,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "reverted",
+      "family": "audit_expense",
+      "seed": 401060,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 398060,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 398060,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 398060,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 398060,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 407420,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 407420,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 404060,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 404060,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 395480,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 395480,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "upstream",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 407420,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14pilot",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 407420,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  }
+]

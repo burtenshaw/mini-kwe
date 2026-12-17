@@ -1,0 +1,58 @@
+[
+  {
+    "batch": "bk12pilot",
+    "split": "todo_dev",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 312001,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12pilot",
+    "split": "todo_dev",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 312001,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12pilot",
+    "split": "todo_dev",
+    "policy": "keymemorykeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 312000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  },
+  {
+    "batch": "bk12pilot",
+    "split": "todo_dev",
+    "policy": "upstreamkeep",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 312000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "dde28859900887d3d0b08f1c5ab3497d7b0e7d68f32974e97946992bdf60d8b6"
+  }
+]

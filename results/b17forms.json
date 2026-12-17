@@ -1,0 +1,176 @@
+{
+  "batches": [
+    "b17test1",
+    "b17test2"
+  ],
+  "forms": [
+    {
+      "sha256": "bd1618cb36acd7a411761e9a48622c5520c1ec53bf8acc36818c11badd1dc778",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "1a1394553c2e4ee36529393a445afed5662ff42cc308e3f6557040e5f23f63c6",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "216a5460512a408c76464de3ebb9eb3a9e7af9f765d31df0a5a95759786abe55",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "c488a326a2f8e2b846184b200cd8198d03a6492c152979fa5aee8ee7300e0a5d",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "66d37441925791cc9dec400570bf657a7c14ea2b6712e533771b1fd4e31cbebc",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "3e391f70cbdf59f3d1143578228b762d08f679b70129a53f6fdb5ee3a6ad46fa",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "d57f42e9f0ce216ebeedb452bd7d9915a8e319a1da88a41469c0a9e9ce16c8b6",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "8255e7764f809153807a4717f474d6e6b479d383bb148250dc32fc38c79b71b0",
+      "policy": "reviewkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "2b9bc9af4d8ce8bd00f06f927ba5d734101eece02ee978da5b6e9a41515a4962",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "162fa11572e93458d36f3f0aad8e0eceda6f3272ad9136492a9f9fcc70f8d514",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "421c8f6a76215561a91124ccacd7fe60ab4c41b5b965a5fd7e898223d8b95b2f",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "32b30127b9f49662bf1069acbb967efea6fd52da5a48ad2db912a83af512b29f",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": false,
+      "submitted": true
+    },
+    {
+      "sha256": "a2e124fe51023f38f1c25a8c3a90a725aba9b7a8d870da416c8acddc6d344e67",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "f2a4a1345c52ae08fffddfb62687c2ce63da12c225f720722f24632368fee832",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "1e46a3d2a4da3b44c2d5473a1a6fe6605adc99cc08ebab4a3735b644243a47b0",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "c0fec73da5933359d4dcd0fa718bca63a4ca5b3b7cbe375df96e68f84f000550",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "90f06f58e85d10eea04a1d0decc222e8261a64b5ce477c88458d57a8468f0930",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "fe177af636eadc68800f188ee996895789948a437356e6ebd4cbb5d45476ffcb",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "82535f806a82b11ce6c2a5ce736800ba521c71458700ae1a03cb4833ac35fddd",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "933fa9d8ce72f84ddfccecf99d16d0442967e0185d20b6941195d9f6fc367475",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "5a6ec8ddeb44039284f5170855926c64c2fd0e2ac2ecad8d15782e5de8645814",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "ed34abe018238eae2890c1b6341ce1592112319e1cc35920d75adc2725e8348f",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true,
+      "submitted": true
+    },
+    {
+      "sha256": "f5529d643c2caf764b2c7afdeeb43f63550edf512d5f8b7478455266a12d8f63",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    },
+    {
+      "sha256": "3554e4a1d2f8078d999d35d3cc139501bff6b94dfed77ffa5c9abd4eefd7ef97",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": true,
+      "submitted": false
+    }
+  ]
+}

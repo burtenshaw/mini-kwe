@@ -1,0 +1,11 @@
+{
+  "job": "6b230121ecc075d8acb687a6",
+  "revision": "07d73211ec1f137852ff7e99a43f393517e2630c5e5d8f071d6531eb1ff61089",
+  "args": [
+    "select",
+    "b8dev1,b8dev2",
+    "operator",
+    "dialog,retain,revisit",
+    "b8fixtures"
+  ]
+}

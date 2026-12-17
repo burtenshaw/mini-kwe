@@ -1,0 +1,82 @@
+{
+  "batches": [
+    "b18test1",
+    "b18test2"
+  ],
+  "changes": "",
+  "digest": "73a612a90ba75de775df3734e5159e38478e538fd4f107efe39e5aaadef4bfef",
+  "counts": {
+    "reviewkeep": {
+      "jquery": {
+        "verified": 93,
+        "observed": 93,
+        "observed_and_done": 93,
+        "revisited": 0,
+        "last_page": 93,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 93,
+        "observed": 93,
+        "observed_and_done": 93,
+        "revisited": 0,
+        "last_page": 93,
+        "missing": []
+      }
+    },
+    "scopekeep": {
+      "jquery": {
+        "verified": 96,
+        "observed": 96,
+        "observed_and_done": 96,
+        "revisited": 0,
+        "last_page": 96,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 94,
+        "observed": 94,
+        "observed_and_done": 94,
+        "revisited": 0,
+        "last_page": 94,
+        "missing": []
+      }
+    },
+    "tabularkeep": {
+      "jquery": {
+        "verified": 96,
+        "observed": 96,
+        "observed_and_done": 96,
+        "revisited": 0,
+        "last_page": 96,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 95,
+        "observed": 95,
+        "observed_and_done": 95,
+        "revisited": 0,
+        "last_page": 95,
+        "missing": []
+      }
+    },
+    "upstreamkeep": {
+      "jquery": {
+        "verified": 75,
+        "observed": 75,
+        "observed_and_done": 75,
+        "revisited": 0,
+        "last_page": 75,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 75,
+        "observed": 75,
+        "observed_and_done": 75,
+        "revisited": 0,
+        "last_page": 75,
+        "missing": []
+      }
+    }
+  }
+}

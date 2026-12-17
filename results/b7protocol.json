@@ -1,0 +1,54 @@
+{
+  "endpoints": {
+    "wob": "Terminal and raw reward equals 1",
+    "desk": "All requested changes saved and all unrelated fields and records intact",
+    "accepted": "The first valid write persisted but the response was lost. Exact final store required.",
+    "dropped": "The first valid write was dropped. Exact final store required."
+  },
+  "split": "mixed_test",
+  "catalog": "b7fixtures",
+  "selection": "b7selection",
+  "batches": [
+    "b7test1",
+    "b7test2"
+  ],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99",
+  "policies": [
+    "direct",
+    "operator",
+    "guide",
+    "journal"
+  ],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {
+    "wob": 120,
+    "desk": 54,
+    "accepted": 27,
+    "dropped": 27
+  },
+  "primary": "Verified completion averaged equally over MiniWoB++, ordinary desk and interrupted desk. Compare the selected policy with direct. Use guide as the original reference and journal as the previous recovery reference.",
+  "uncertainty": "Resample independent requests within each setting 10000 times. Keep all agents, both repeats and both interruption outcomes together. Report paired percentile intervals.",
+  "secondary": [
+    "per-setting completion",
+    "both outcomes correct",
+    "ten previously unseen MiniWoB++ families",
+    "blind retries",
+    "collateral edits",
+    "DONE on failed states",
+    "cost",
+    "calls"
+  ],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 4096
+  }
+}

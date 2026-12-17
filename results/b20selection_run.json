@@ -1,0 +1,11 @@
+{
+  "job": "6b233b95ecc075d8acb77ce5",
+  "revision": "903f11313b10736982fb6c92148ddf5a3fd3950dc7fd9153e90e5f89ed02af11",
+  "args": [
+    "select",
+    "b20dev1,b20dev2",
+    "reviewkeep",
+    "inspectkeep,crosscheckkeep",
+    "b20fixtures"
+  ]
+}

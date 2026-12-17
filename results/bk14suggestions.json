@@ -1,0 +1,80 @@
+{
+  "batches": [
+    "bk14test1",
+    "bk14test2"
+  ],
+  "suggestions": [
+    {
+      "sha256": "b8191310784a9e067ce388c7d66eea8ee020451977f3de2aa9084750885a2df0",
+      "policy": "briefkeep",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "f5713a61e138470af23cf07a50ef7579bc07bd9deff186f01f99d59140bc26e4",
+      "policy": "briefkeep",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "6256c616e7ad94e5c5976c339e24bf1aced29a877cfc0efcbefcdc31fdfea20e",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "bfd4f9e1471fb0455c25a3ff6c07f2a66a98252c7ef380189f2dcf898a54a5a9",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "f4e95551ab042c4595e1d947d0351e6026fa8f65ad396757d6e4939aab4ad403",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "c201cb5285c172e050365ee15791ea03fd1652e2676aa38ea3eb6e57d88cfc3d",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "62148871410e6b4ae9ed2f07dec59884986f85663e6e5f6a8b24cce5eb215842",
+      "policy": "briefkeep",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "a6b59052f33692cdb4e9f5fcfd810f7d79b1b38d5b97d8f0163e86d8b2f5c5c6",
+      "policy": "briefkeep",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "e447f0ded109843a3e9476182f019a0663e4ec6f73676c24153bcae0539e76db",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "listed": false
+    },
+    {
+      "sha256": "b04e6b350f05e5fe9b0dbdc4f6c868f8a30db6ebfc34d63688ce2897bb2e556b",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "1f64af7ef8534fe73f02939aef7f08565676a70773984d7cf35c6c2174eee900",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "listed": true
+    },
+    {
+      "sha256": "768ae0a2d9c2225125b481d8f79dbb7ee3be18047e5cbf99f31bebd00ead0ab8",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "listed": true
+    }
+  ]
+}

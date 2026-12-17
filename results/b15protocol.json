@@ -1,0 +1,45 @@
+{
+  "endpoints": {
+    "wob": "Terminal and raw reward equals 1"
+  },
+  "split": "layout_test",
+  "catalog": "b15fixtures",
+  "selection": "b15selection",
+  "batches": [
+    "b15test1",
+    "b15test2"
+  ],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "d51d2a3c70bff45697279c3c4ecaaf7d05a13d5949040279eb2645f57e52cce9",
+  "policies": [
+    "pointmemory",
+    "layout",
+    "spatial"
+  ],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {
+    "wob": 60
+  },
+  "primary": "Full terminal reward. Compare the development-selected challenger with pointmemory on fresh tasks requiring visual layout or formatting.",
+  "uncertainty": "Resample tasks 10000 times keeping policies and repeats paired, with family-cluster sensitivity. Use percentile intervals.",
+  "secondary": [
+    "Five families outside the development set, including one also tested independently in the frozen cross-site round",
+    "Per-family completion",
+    "False DONE",
+    "Model calls and cost",
+    "Spatial instructions versus the same geometry without the extra instructions"
+  ],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 4096
+  },
+  "fixtures": "Initial fingerprints on the seven new visual families include a screenshot hash unavailable to the model. Include tasks with no indexed controls."
+}

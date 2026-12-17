@@ -1,0 +1,3922 @@
+[
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 118000,
+      "transfer": false
+    },
+    "index": 38,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 118000,
+      "transfer": false
+    },
+    "index": 38,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 118000,
+      "transfer": false
+    },
+    "index": 38,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 118000,
+      "transfer": false
+    },
+    "index": 38,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 118000,
+      "transfer": false
+    },
+    "index": 38,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "phone-book",
+      "seed": 112480,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "phone-book",
+      "seed": 112480,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "phone-book",
+      "seed": 112480,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "phone-book",
+      "seed": 112480,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "phone-book",
+      "seed": 112480,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 115120,
+      "transfer": false
+    },
+    "index": 24,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 115120,
+      "transfer": false
+    },
+    "index": 24,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 115120,
+      "transfer": false
+    },
+    "index": 24,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 115120,
+      "transfer": false
+    },
+    "index": 24,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 115120,
+      "transfer": false
+    },
+    "index": 24,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 118060,
+      "transfer": false
+    },
+    "index": 40,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 118060,
+      "transfer": false
+    },
+    "index": 40,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 118060,
+      "transfer": false
+    },
+    "index": 40,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 118060,
+      "transfer": false
+    },
+    "index": 40,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 118060,
+      "transfer": false
+    },
+    "index": 40,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "multi-orderings",
+      "seed": 112840,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "multi-orderings",
+      "seed": 112840,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "multi-orderings",
+      "seed": 112840,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "multi-orderings",
+      "seed": 112840,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "multi-orderings",
+      "seed": 112840,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "accepted",
+      "family": "staff_project",
+      "seed": 118480,
+      "transfer": false
+    },
+    "index": 54,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "accepted",
+      "family": "staff_project",
+      "seed": 118480,
+      "transfer": false
+    },
+    "index": 54,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "accepted",
+      "family": "staff_project",
+      "seed": 118480,
+      "transfer": false
+    },
+    "index": 54,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "accepted",
+      "family": "staff_project",
+      "seed": 118480,
+      "transfer": false
+    },
+    "index": 54,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "staff_project",
+      "seed": 118480,
+      "transfer": false
+    },
+    "index": 54,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 118300,
+      "transfer": false
+    },
+    "index": 48,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 118300,
+      "transfer": false
+    },
+    "index": 48,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 118300,
+      "transfer": false
+    },
+    "index": 48,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 118300,
+      "transfer": false
+    },
+    "index": 48,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "create_project",
+      "seed": 118300,
+      "transfer": false
+    },
+    "index": 48,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "accepted",
+      "family": "audit_expense",
+      "seed": 118180,
+      "transfer": false
+    },
+    "index": 44,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "accepted",
+      "family": "audit_expense",
+      "seed": 118180,
+      "transfer": false
+    },
+    "index": 44,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "accepted",
+      "family": "audit_expense",
+      "seed": 118180,
+      "transfer": false
+    },
+    "index": 44,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "accepted",
+      "family": "audit_expense",
+      "seed": 118180,
+      "transfer": false
+    },
+    "index": 44,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "audit_expense",
+      "seed": 118180,
+      "transfer": false
+    },
+    "index": 44,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "use-autocomplete-nodelay",
+      "seed": 112540,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "use-autocomplete-nodelay",
+      "seed": 112540,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "use-autocomplete-nodelay",
+      "seed": 112540,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "use-autocomplete-nodelay",
+      "seed": 112540,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "use-autocomplete-nodelay",
+      "seed": 112540,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "order-food",
+      "seed": 112960,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "order-food",
+      "seed": 112960,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "order-food",
+      "seed": 112960,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "order-food",
+      "seed": 112960,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "order-food",
+      "seed": 112960,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "accepted",
+      "family": "replace_expense",
+      "seed": 118420,
+      "transfer": false
+    },
+    "index": 52,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "accepted",
+      "family": "replace_expense",
+      "seed": 118420,
+      "transfer": false
+    },
+    "index": 52,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "accepted",
+      "family": "replace_expense",
+      "seed": 118420,
+      "transfer": false
+    },
+    "index": 52,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "accepted",
+      "family": "replace_expense",
+      "seed": 118420,
+      "transfer": false
+    },
+    "index": 52,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "replace_expense",
+      "seed": 118420,
+      "transfer": false
+    },
+    "index": 52,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "multi-layouts",
+      "seed": 112120,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "multi-layouts",
+      "seed": 112120,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "multi-layouts",
+      "seed": 112120,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "multi-layouts",
+      "seed": 112120,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "multi-layouts",
+      "seed": 112120,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 118120,
+      "transfer": false
+    },
+    "index": 43,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 118120,
+      "transfer": false
+    },
+    "index": 43,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 118120,
+      "transfer": false
+    },
+    "index": 43,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 118120,
+      "transfer": false
+    },
+    "index": 43,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "dropped",
+      "family": "file_expense",
+      "seed": 118120,
+      "transfer": false
+    },
+    "index": 43,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 115181,
+      "transfer": false
+    },
+    "index": 27,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 115181,
+      "transfer": false
+    },
+    "index": 27,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 115181,
+      "transfer": false
+    },
+    "index": 27,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 115181,
+      "transfer": false
+    },
+    "index": 27,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 115181,
+      "transfer": false
+    },
+    "index": 27,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 115300,
+      "transfer": false
+    },
+    "index": 30,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 115300,
+      "transfer": false
+    },
+    "index": 30,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 115300,
+      "transfer": false
+    },
+    "index": 30,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 115300,
+      "transfer": false
+    },
+    "index": 30,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 115300,
+      "transfer": false
+    },
+    "index": 30,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "click-checkboxes",
+      "seed": 112060,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "click-checkboxes",
+      "seed": 112060,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "click-checkboxes",
+      "seed": 112060,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "click-checkboxes",
+      "seed": 112060,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "click-checkboxes",
+      "seed": 112060,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "click-tab-2-hard",
+      "seed": 112660,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "click-tab-2-hard",
+      "seed": 112660,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "click-tab-2-hard",
+      "seed": 112660,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "click-tab-2-hard",
+      "seed": 112660,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "click-tab-2-hard",
+      "seed": 112660,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 115360,
+      "transfer": false
+    },
+    "index": 32,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 115360,
+      "transfer": false
+    },
+    "index": 32,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 115360,
+      "transfer": false
+    },
+    "index": 32,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 115360,
+      "transfer": false
+    },
+    "index": 32,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 115360,
+      "transfer": false
+    },
+    "index": 32,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "accepted",
+      "family": "schedule_project",
+      "seed": 118240,
+      "transfer": false
+    },
+    "index": 46,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "accepted",
+      "family": "schedule_project",
+      "seed": 118240,
+      "transfer": false
+    },
+    "index": 46,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "accepted",
+      "family": "schedule_project",
+      "seed": 118240,
+      "transfer": false
+    },
+    "index": 46,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "accepted",
+      "family": "schedule_project",
+      "seed": 118240,
+      "transfer": false
+    },
+    "index": 46,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "schedule_project",
+      "seed": 118240,
+      "transfer": false
+    },
+    "index": 46,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox-forward",
+      "seed": 113020,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox-forward",
+      "seed": 113020,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox-forward",
+      "seed": 113020,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox-forward",
+      "seed": 113020,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox-forward",
+      "seed": 113020,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 118300,
+      "transfer": false
+    },
+    "index": 49,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 118300,
+      "transfer": false
+    },
+    "index": 49,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 118300,
+      "transfer": false
+    },
+    "index": 49,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 118300,
+      "transfer": false
+    },
+    "index": 49,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "dropped",
+      "family": "create_project",
+      "seed": 118300,
+      "transfer": false
+    },
+    "index": 49,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 115361,
+      "transfer": false
+    },
+    "index": 33,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 115361,
+      "transfer": false
+    },
+    "index": 33,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 115361,
+      "transfer": false
+    },
+    "index": 33,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 115361,
+      "transfer": false
+    },
+    "index": 33,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 115361,
+      "transfer": false
+    },
+    "index": 33,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "handoff_tickets",
+      "seed": 118360,
+      "transfer": false
+    },
+    "index": 51,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "dropped",
+      "family": "handoff_tickets",
+      "seed": 118360,
+      "transfer": false
+    },
+    "index": 51,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "dropped",
+      "family": "handoff_tickets",
+      "seed": 118360,
+      "transfer": false
+    },
+    "index": 51,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "dropped",
+      "family": "handoff_tickets",
+      "seed": 118360,
+      "transfer": false
+    },
+    "index": 51,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "dropped",
+      "family": "handoff_tickets",
+      "seed": 118360,
+      "transfer": false
+    },
+    "index": 51,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "choose-list",
+      "seed": 112000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "choose-list",
+      "seed": 112000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "choose-list",
+      "seed": 112000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "choose-list",
+      "seed": 112000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "choose-list",
+      "seed": 112000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "accepted",
+      "family": "handoff_tickets",
+      "seed": 118360,
+      "transfer": false
+    },
+    "index": 50,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "accepted",
+      "family": "handoff_tickets",
+      "seed": 118360,
+      "transfer": false
+    },
+    "index": 50,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "accepted",
+      "family": "handoff_tickets",
+      "seed": 118360,
+      "transfer": false
+    },
+    "index": 50,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "accepted",
+      "family": "handoff_tickets",
+      "seed": 118360,
+      "transfer": false
+    },
+    "index": 50,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "handoff_tickets",
+      "seed": 118360,
+      "transfer": false
+    },
+    "index": 50,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "click-checkboxes-large",
+      "seed": 112600,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "click-checkboxes-large",
+      "seed": 112600,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "click-checkboxes-large",
+      "seed": 112600,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "click-checkboxes-large",
+      "seed": 112600,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "click-checkboxes-large",
+      "seed": 112600,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "click-collapsible-2-nodelay",
+      "seed": 112720,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "click-collapsible-2-nodelay",
+      "seed": 112720,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "click-collapsible-2-nodelay",
+      "seed": 112720,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "click-collapsible-2-nodelay",
+      "seed": 112720,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "click-collapsible-2-nodelay",
+      "seed": 112720,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "schedule_project",
+      "seed": 118240,
+      "transfer": false
+    },
+    "index": 47,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "dropped",
+      "family": "schedule_project",
+      "seed": 118240,
+      "transfer": false
+    },
+    "index": 47,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "dropped",
+      "family": "schedule_project",
+      "seed": 118240,
+      "transfer": false
+    },
+    "index": 47,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "dropped",
+      "family": "schedule_project",
+      "seed": 118240,
+      "transfer": false
+    },
+    "index": 47,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "dropped",
+      "family": "schedule_project",
+      "seed": 118240,
+      "transfer": false
+    },
+    "index": 47,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "form-sequence-3",
+      "seed": 112781,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "form-sequence-3",
+      "seed": 112781,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "form-sequence-3",
+      "seed": 112781,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "form-sequence-3",
+      "seed": 112781,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "form-sequence-3",
+      "seed": 112781,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 115001,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 115001,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 115001,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 115001,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 115001,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox-reply",
+      "seed": 112360,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox-reply",
+      "seed": 112360,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox-reply",
+      "seed": 112360,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox-reply",
+      "seed": 112360,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox-reply",
+      "seed": 112360,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "enter-time",
+      "seed": 112900,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "enter-time",
+      "seed": 112900,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "enter-time",
+      "seed": 112900,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "enter-time",
+      "seed": 112900,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "enter-time",
+      "seed": 112900,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 115301,
+      "transfer": false
+    },
+    "index": 31,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 115301,
+      "transfer": false
+    },
+    "index": 31,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 115301,
+      "transfer": false
+    },
+    "index": 31,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 115301,
+      "transfer": false
+    },
+    "index": 31,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 115301,
+      "transfer": false
+    },
+    "index": 31,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 118000,
+      "transfer": false
+    },
+    "index": 39,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 118000,
+      "transfer": false
+    },
+    "index": 39,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 118000,
+      "transfer": false
+    },
+    "index": 39,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 118000,
+      "transfer": false
+    },
+    "index": 39,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 118000,
+      "transfer": false
+    },
+    "index": 39,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox",
+      "seed": 113080,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox",
+      "seed": 113080,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox",
+      "seed": 113080,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox",
+      "seed": 113080,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox",
+      "seed": 113080,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "staff_project",
+      "seed": 118480,
+      "transfer": false
+    },
+    "index": 55,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "dropped",
+      "family": "staff_project",
+      "seed": 118480,
+      "transfer": false
+    },
+    "index": 55,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "dropped",
+      "family": "staff_project",
+      "seed": 118480,
+      "transfer": false
+    },
+    "index": 55,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "dropped",
+      "family": "staff_project",
+      "seed": 118480,
+      "transfer": false
+    },
+    "index": 55,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "dropped",
+      "family": "staff_project",
+      "seed": 118480,
+      "transfer": false
+    },
+    "index": 55,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 115000,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 115000,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 115000,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 115000,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 115000,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 115480,
+      "transfer": false
+    },
+    "index": 36,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 115480,
+      "transfer": false
+    },
+    "index": 36,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 115480,
+      "transfer": false
+    },
+    "index": 36,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 115480,
+      "transfer": false
+    },
+    "index": 36,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 115480,
+      "transfer": false
+    },
+    "index": 36,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 118120,
+      "transfer": false
+    },
+    "index": 42,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 118120,
+      "transfer": false
+    },
+    "index": 42,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 118120,
+      "transfer": false
+    },
+    "index": 42,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 118120,
+      "transfer": false
+    },
+    "index": 42,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "accepted",
+      "family": "file_expense",
+      "seed": 118120,
+      "transfer": false
+    },
+    "index": 42,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "replace_expense",
+      "seed": 118420,
+      "transfer": false
+    },
+    "index": 53,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "dropped",
+      "family": "replace_expense",
+      "seed": 118420,
+      "transfer": false
+    },
+    "index": 53,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "dropped",
+      "family": "replace_expense",
+      "seed": 118420,
+      "transfer": false
+    },
+    "index": 53,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "dropped",
+      "family": "replace_expense",
+      "seed": 118420,
+      "transfer": false
+    },
+    "index": 53,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "dropped",
+      "family": "replace_expense",
+      "seed": 118420,
+      "transfer": false
+    },
+    "index": 53,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 115421,
+      "transfer": false
+    },
+    "index": 35,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 115421,
+      "transfer": false
+    },
+    "index": 35,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 115421,
+      "transfer": false
+    },
+    "index": 35,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 115421,
+      "transfer": false
+    },
+    "index": 35,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 115421,
+      "transfer": false
+    },
+    "index": 35,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "enter-date",
+      "seed": 112240,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "enter-date",
+      "seed": 112240,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "enter-date",
+      "seed": 112240,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "enter-date",
+      "seed": 112240,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "enter-date",
+      "seed": 112240,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 115241,
+      "transfer": false
+    },
+    "index": 29,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 115241,
+      "transfer": false
+    },
+    "index": 29,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 115241,
+      "transfer": false
+    },
+    "index": 29,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 115241,
+      "transfer": false
+    },
+    "index": 29,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 115241,
+      "transfer": false
+    },
+    "index": 29,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "book-flight-nodelay",
+      "seed": 113140,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "book-flight-nodelay",
+      "seed": 113140,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "book-flight-nodelay",
+      "seed": 113140,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "book-flight-nodelay",
+      "seed": 113140,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "book-flight-nodelay",
+      "seed": 113140,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 115121,
+      "transfer": false
+    },
+    "index": 25,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 115121,
+      "transfer": false
+    },
+    "index": 25,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 115121,
+      "transfer": false
+    },
+    "index": 25,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 115121,
+      "transfer": false
+    },
+    "index": 25,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 115121,
+      "transfer": false
+    },
+    "index": 25,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "copy-paste-2",
+      "seed": 112180,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "copy-paste-2",
+      "seed": 112180,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "copy-paste-2",
+      "seed": 112180,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "copy-paste-2",
+      "seed": 112180,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "copy-paste-2",
+      "seed": 112180,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 115060,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 115060,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 115060,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 115060,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 115060,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 115061,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 115061,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 115061,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 115061,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 115061,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 115180,
+      "transfer": false
+    },
+    "index": 26,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 115180,
+      "transfer": false
+    },
+    "index": 26,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 115180,
+      "transfer": false
+    },
+    "index": 26,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 115180,
+      "transfer": false
+    },
+    "index": 26,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 115180,
+      "transfer": false
+    },
+    "index": 26,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "read-table-2",
+      "seed": 112300,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "read-table-2",
+      "seed": 112300,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "read-table-2",
+      "seed": 112300,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "read-table-2",
+      "seed": 112300,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "read-table-2",
+      "seed": 112300,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 115240,
+      "transfer": false
+    },
+    "index": 28,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 115240,
+      "transfer": false
+    },
+    "index": 28,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 115240,
+      "transfer": false
+    },
+    "index": 28,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 115240,
+      "transfer": false
+    },
+    "index": 28,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 115240,
+      "transfer": false
+    },
+    "index": 28,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 115481,
+      "transfer": false
+    },
+    "index": 37,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 115481,
+      "transfer": false
+    },
+    "index": 37,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 115481,
+      "transfer": false
+    },
+    "index": 37,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 115481,
+      "transfer": false
+    },
+    "index": 37,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 115481,
+      "transfer": false
+    },
+    "index": 37,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "wob",
+      "family": "search-engine",
+      "seed": 112420,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "wob",
+      "family": "search-engine",
+      "seed": 112420,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "wob",
+      "family": "search-engine",
+      "seed": 112420,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "wob",
+      "family": "search-engine",
+      "seed": 112420,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "wob",
+      "family": "search-engine",
+      "seed": 112420,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 118060,
+      "transfer": false
+    },
+    "index": 41,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 118060,
+      "transfer": false
+    },
+    "index": 41,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 118060,
+      "transfer": false
+    },
+    "index": 41,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 118060,
+      "transfer": false
+    },
+    "index": 41,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 118060,
+      "transfer": false
+    },
+    "index": 41,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 115420,
+      "transfer": false
+    },
+    "index": 34,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 115420,
+      "transfer": false
+    },
+    "index": 34,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 115420,
+      "transfer": false
+    },
+    "index": 34,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 115420,
+      "transfer": false
+    },
+    "index": 34,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 115420,
+      "transfer": false
+    },
+    "index": 34,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "direct",
+    "case": {
+      "suite": "dropped",
+      "family": "audit_expense",
+      "seed": 118180,
+      "transfer": false
+    },
+    "index": 45,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "journal",
+    "case": {
+      "suite": "dropped",
+      "family": "audit_expense",
+      "seed": 118180,
+      "transfer": false
+    },
+    "index": 45,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "dropped",
+      "family": "audit_expense",
+      "seed": 118180,
+      "transfer": false
+    },
+    "index": 45,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "dialog",
+    "case": {
+      "suite": "dropped",
+      "family": "audit_expense",
+      "seed": 118180,
+      "transfer": false
+    },
+    "index": 45,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  },
+  {
+    "batch": "b7dev2",
+    "split": "mixed_dev",
+    "policy": "retain",
+    "case": {
+      "suite": "dropped",
+      "family": "audit_expense",
+      "seed": 118180,
+      "transfer": false
+    },
+    "index": 45,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "f2e7d1025e9fa3b5f6ef8ace9702e75c1645466dad9df87b581addfa87be0e99"
+  }
+]

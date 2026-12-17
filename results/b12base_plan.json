@@ -1,0 +1,338 @@
+[
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 312120,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 312120,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 312061,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 312061,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 312181,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 312181,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 312000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 312000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 312062,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 312062,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 312002,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 312002,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 312060,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 312060,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 312180,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 312180,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 312121,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 312121,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 312001,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 312001,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 312122,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 312122,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "operator",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 312182,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  },
+  {
+    "batch": "b12base",
+    "split": "todo_dev",
+    "policy": "continuity",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 312182,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "4c088fe13f6a85cd026511ba71d249c46736b73591a37e1db969f64254ab8057"
+  }
+]

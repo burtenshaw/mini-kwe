@@ -1,0 +1,158 @@
+{
+  "batches": [
+    "b21dev1",
+    "b21dev2"
+  ],
+  "revision": "f7e62df2afab30df5528c9a4b17c5234ee1e54ab4b6c8171d1b85e28b189008c",
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "catalog": "68b0d8a146117b84d0e9ac4fd24ff8c35ce2a92c9d4d065e5baf7a2bf551b995",
+  "baseline": "scopekeep",
+  "challenger": "coveragekeep",
+  "split": "filtered_dev",
+  "best": "scopekeep",
+  "scores": {
+    "scopekeep": {
+      "completion": 1,
+      "blind_retries": 0,
+      "collateral": 0,
+      "false_done": 0,
+      "cost": 0.084384636,
+      "suites": {
+        "jquery": {
+          "trials": 8,
+          "completed": 8,
+          "rate": 1,
+          "statuses": {
+            "done": 8
+          },
+          "calls": 81,
+          "tokens": 841220,
+          "cost": 0.041367288,
+          "decisions": 81,
+          "actions": 73,
+          "counts": {
+            "previews": 8,
+            "claim": 8,
+            "with_context": 73,
+            "with_reasoning": 73,
+            "reasoning_characters": 127668,
+            "profile_calls": 81
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 107.251,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "vanillajs": {
+          "trials": 8,
+          "completed": 8,
+          "rate": 1,
+          "statuses": {
+            "done": 8
+          },
+          "calls": 83,
+          "tokens": 865791,
+          "cost": 0.043017348,
+          "decisions": 83,
+          "actions": 75,
+          "counts": {
+            "previews": 8,
+            "claim": 8,
+            "with_context": 75,
+            "with_reasoning": 75,
+            "reasoning_characters": 147645,
+            "profile_calls": 83
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 109.724,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    },
+    "coveragekeep": {
+      "completion": 1,
+      "blind_retries": 0,
+      "collateral": 0,
+      "false_done": 0,
+      "cost": 0.08710998,
+      "suites": {
+        "jquery": {
+          "trials": 8,
+          "completed": 8,
+          "rate": 1,
+          "statuses": {
+            "done": 8
+          },
+          "calls": 83,
+          "tokens": 866683,
+          "cost": 0.044138568,
+          "decisions": 83,
+          "actions": 75,
+          "counts": {
+            "previews": 9,
+            "claim": 8,
+            "with_context": 75,
+            "with_reasoning": 75,
+            "reasoning_characters": 107773,
+            "profile_calls": 83,
+            "filtered_preview": 1,
+            "blocked": 1
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 95.255,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        },
+        "vanillajs": {
+          "trials": 8,
+          "completed": 8,
+          "rate": 1,
+          "statuses": {
+            "done": 8
+          },
+          "calls": 86,
+          "tokens": 877480,
+          "cost": 0.042971412,
+          "decisions": 86,
+          "actions": 78,
+          "counts": {
+            "filtered_preview": 2,
+            "blocked": 5,
+            "previews": 11,
+            "claim": 8,
+            "with_context": 76,
+            "with_reasoning": 76,
+            "reasoning_characters": 128876,
+            "profile_calls": 86,
+            "repeats": 1
+          },
+          "cutoff_tasks": 0,
+          "quoted": 0,
+          "confirmed": 0,
+          "model_seconds": 111.307,
+          "false_done": 0,
+          "collateral": 0,
+          "planned": 0,
+          "conflicts": 0,
+          "recovered": 0
+        }
+      }
+    }
+  }
+}

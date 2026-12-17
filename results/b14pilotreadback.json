@@ -1,0 +1,140 @@
+{
+  "batches": [
+    "b14pilot"
+  ],
+  "digest": "8ab91e44559bc97154e511436a755ae8b137f5af8aed7e543209296e3310408c",
+  "counts": {
+    "pointmemory": {
+      "accepted": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 1,
+        "missing": []
+      },
+      "commit": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 0,
+        "last_page": 1,
+        "missing": []
+      },
+      "desk": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 1,
+        "missing": []
+      },
+      "dropped": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 0,
+        "last_page": 1,
+        "missing": []
+      },
+      "jquery": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 0,
+        "last_page": 1,
+        "missing": []
+      },
+      "reverted": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 1,
+        "missing": []
+      },
+      "synced": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 1,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 0,
+        "last_page": 1,
+        "missing": []
+      }
+    },
+    "upstream": {
+      "accepted": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 1,
+        "missing": []
+      },
+      "commit": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 0,
+        "last_page": 1,
+        "missing": []
+      },
+      "desk": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 0,
+        "missing": []
+      },
+      "dropped": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 1,
+        "missing": []
+      },
+      "jquery": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 0,
+        "last_page": 1,
+        "missing": []
+      },
+      "reverted": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 1,
+        "missing": []
+      },
+      "synced": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 1,
+        "missing": []
+      },
+      "vanillajs": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 0,
+        "last_page": 1,
+        "missing": []
+      }
+    }
+  }
+}

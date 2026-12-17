@@ -1,0 +1,39 @@
+{
+  "batches": [
+    "liveCheckA",
+    "liveCheckB",
+    "liveCheckC"
+  ],
+  "changes": "liveChecked",
+  "digest": "96804f72175c4fe9ab994e64a127ecb1cbbfd3703e5de974d842fa4cc4980a92",
+  "counts": {
+    "reviewkeep": {
+      "dropped": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 1,
+        "missing": []
+      },
+      "reverted": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 1,
+        "last_page": 1,
+        "missing": []
+      }
+    },
+    "scopekeep": {
+      "jquery": {
+        "verified": 1,
+        "observed": 1,
+        "observed_and_done": 1,
+        "revisited": 0,
+        "last_page": 1,
+        "missing": []
+      }
+    }
+  }
+}

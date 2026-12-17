@@ -1,0 +1,220 @@
+{
+  "audit": "b14checked",
+  "rows": [
+    {
+      "sha256": "fdbb685fe571c26cdc2d30dfcb6ab018edc3a7ff28b1308287e7f1733fab454d",
+      "family": "book-flight",
+      "passed": true,
+      "fast": {
+        "applied": 12,
+        "total": 12,
+        "differences": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "same_verdict": false,
+        "passed": false
+      },
+      "paced": {
+        "applied": 12,
+        "total": 12,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "afa8a098b6a53a96dc63701627e03040cf3abd2018ff393bc7c73ffdc642fd8f",
+      "family": "book-flight",
+      "passed": true,
+      "fast": {
+        "applied": 13,
+        "total": 13,
+        "differences": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "same_verdict": false,
+        "passed": false
+      },
+      "paced": {
+        "applied": 13,
+        "total": 13,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "8cc259ad6995baec6b10c5cc2d6ea98353fdf1718e472c3ea9fd46a9383a88d4",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 4,
+        "total": 4,
+        "differences": [
+          1,
+          2,
+          3
+        ],
+        "same_verdict": false,
+        "passed": false
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "5c0e96ae234ed467ffb040c33abed15604642c48ff921efb4294ad55bb0decaf",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "1bedcf8a193a01b29cdf15734268c64c2e02ceeac75402e6f09032861eaefa04",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": false,
+        "passed": false
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "a702969da9554bd1482443f10c0d0dcae5b534ffcb7a052b0fb7554f1ed4c5fc",
+      "family": "use-autocomplete",
+      "passed": true,
+      "fast": {
+        "applied": 2,
+        "total": 4,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": true
+      },
+      "paced": {
+        "applied": 4,
+        "total": 4,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    },
+    {
+      "sha256": "884089889c8fdb146c37bed33baf689a93da1bbe714dd982caab6b7a214ee00d",
+      "family": "book-flight",
+      "passed": false,
+      "fast": {
+        "applied": 16,
+        "total": 16,
+        "differences": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 16,
+        "total": 16,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "ce9f16fb7f2331b167dd0a2448f0f067c3080977925dcfd90c468856f1045cfd",
+      "family": "book-flight",
+      "passed": true,
+      "fast": {
+        "applied": 12,
+        "total": 12,
+        "differences": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "same_verdict": false,
+        "passed": false
+      },
+      "paced": {
+        "applied": 12,
+        "total": 12,
+        "differences": [],
+        "same_verdict": true,
+        "passed": true
+      }
+    }
+  ]
+}

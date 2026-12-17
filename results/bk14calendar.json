@@ -1,0 +1,80 @@
+{
+  "batches": [
+    "bk14test1",
+    "bk14test2"
+  ],
+  "calendar": [
+    {
+      "sha256": "9ab90632684ccf1ed8cd4554f4284ade52ce372783430b8cccbad0983cda3dbe",
+      "policy": "briefkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "5abf26df62a0a1ed87a5ad216e8062ef7f6fecbbe816b4986514a1faf89b645b",
+      "policy": "briefkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "9ed9e909cb3137d1b2ce7b24307e7e2c35534ec47774044aefacb44835f82603",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "8ef11620700e04d3793e05d2527ddb0fdd20fa101a74aa63469f7c93bb4146ac",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "2d0807d6b273b751bf7464567bba308b93ae203e82e55a53338aa458ebebfc80",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "964b10f4755272538e1f314f0dd445a17f93f264dfaf878ac39ae3ba3f213515",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "cd58b17d30521c7e4f827970328f1dcd972a78c82eecd6a3e5df18c7c69cf30b",
+      "policy": "briefkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "a1cecdb81af0bfdd41e96121340f9175bfdc8437139f6edf917d0fe45e04945f",
+      "policy": "briefkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "b058a55c4ecaf00f3d8a67ef761972d39c2383fa710a4a48a790e69076f7f601",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "a1edc8c6f977043a176e3a5d428b165e1b5cde4f524d8bcbf8f684e00153bd5b",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "b00bf57a22187fa610af1429d1af64a9fe638e3285bf25be40d9e5dd1a70e318",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "91eb7b17039e3c417a30710d7ed25c1fe51bcdd68ce7436f9642013e2d4798c2",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true
+    }
+  ]
+}

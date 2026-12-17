@@ -1,0 +1,11 @@
+{
+  "job": "6b2304840b2303e8158cdcac",
+  "revision": "6ca302a34b6101f166337769387fac34e0f57e9a653b262f79792a2973a057ce",
+  "args": [
+    "select",
+    "b9dev3,b9dev4",
+    "operator",
+    "landmarks,finalize",
+    "b9fixtures"
+  ]
+}

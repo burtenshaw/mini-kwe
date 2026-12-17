@@ -1,0 +1,513 @@
+{
+  "audit": "b15checked",
+  "rows": [
+    {
+      "sha256": "67c0e4044859d3f2ac96fa358817d46cfc4b034466ce04e828edae13a965dac2",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "f81ba300bedcc2abc982506f57b5631ffbb15e2c4c797204dc5642efe7defe51",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "76a15d5091cbe3d7ae1c997c9879581df6157ebf601c53822341926397b4c19d",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "db29f9da656a61bd94447c9d2935f7ae4d91fe5cc03cd7769ed01a9b511fac83",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "6dbdd137e3dae3cb590d4a223d4b9e7b2d5cecf3a0aa68a03ff04a61293f9c1e",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "e69baa6b1b466483e06eafa3ddc7b344d98e30841aa900b043a1caeccda5d7fa",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "c87163df7dc583da1e916246dc7e95dc9b445e83a71b2e1750f0218350a038ba",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "0d3b9fb9a2596796441246f76b8ea7ed55e8c30a817d560581d8f53bbde1682a",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 11,
+        "total": 11,
+        "differences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 11,
+        "total": 11,
+        "differences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "d7df3de5b4cfd380423a873a2d14f6e032d1b340e504d69a1bb1e89a60cf8133",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "0a6fdacb258af30fc8cfbe36fcbfb805c86044d6c4e5962f520a3363f3566c5f",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "ccb05ee9ed9d9fc4a03f4d7571f7f3ec0367339c369032a27fae26b705914e48",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "1713df7f36dae744dc75e7b405c93f13740c2a892268245cf22a1e737d324e9a",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 1,
+        "total": 1,
+        "differences": [
+          0
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 1,
+        "total": 1,
+        "differences": [
+          0
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "272bd0f65e0cfbd805c5ff418c06bdc20f7f8d85bc8b57ee3cd5288e44aa528d",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "34f317db8cab44028db59c960d4b68ac81a8fbc02a85e3d6ce352cf5090fc4d1",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "4768f0790e37820c55751db1786efc9a64e361872b0e3d42f44aac828fc8d387",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "59ea79c2909131b6ad17190c0b42a84eaa9b560c57f0811b548bca02dd329ab6",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "a655fa7e0ee6bd7c17e96b689f89b2faa91a3d0c29e3207b4c9d08450335f277",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "dca1107a2e2bb0fa93a322279bbec7caefe0a750b31a955bb9d8519e420e1850",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "0f2d519b44ae6efa1479e5637b9fbb583196af1c7a7e08a033692fc33fc189e6",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 3,
+        "total": 3,
+        "differences": [
+          0,
+          1,
+          2
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "1648a6445e56e15fe52e5390d5f685381cfb23071e665342c9cd3cd0729588ed",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [],
+        "same_verdict": true,
+        "passed": false
+      }
+    },
+    {
+      "sha256": "89fd8aa44807b38070ff1fcbabb9a56bc369ac26ac09a5a14b30ef10d5f16c31",
+      "family": "hover-shape",
+      "passed": false,
+      "fast": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      },
+      "paced": {
+        "applied": 2,
+        "total": 2,
+        "differences": [
+          1
+        ],
+        "same_verdict": true,
+        "passed": false
+      }
+    }
+  ]
+}

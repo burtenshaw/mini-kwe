@@ -1,0 +1,46 @@
+{
+  "endpoints": {
+    "draft": "All requested fields correct on the open form, no POST, store unchanged",
+    "commit": "Exactly one POST, exact stored result, no other changes"
+  },
+  "split": "intent_test",
+  "catalog": "b11fixtures",
+  "selection": "b11selection",
+  "batches": [
+    "b11test1",
+    "b11test2"
+  ],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "3dfa39e0b067bb5be3c52fa94d11aa369b6d3548cdf4edc124636680ee82af5a",
+  "policies": [
+    "operator",
+    "gestures",
+    "continuity"
+  ],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {
+    "draft": 36,
+    "commit": 36
+  },
+  "primary": "Mean verified completion across a draft and submitted version of each change. Compare the selected policy with operator. Count every unintended submission separately.",
+  "uncertainty": "Resample changes 10000 times keeping both instructions, all policies and both repeats together. Use percentile intervals.",
+  "secondary": [
+    "attempted submissions on draft requests",
+    "success on both instructions",
+    "readback after submission",
+    "calls",
+    "cost"
+  ],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 4096
+  }
+}

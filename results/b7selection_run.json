@@ -1,0 +1,11 @@
+{
+  "job": "6b22fe74ecc075d8acb676fb",
+  "revision": "9c0f9cd7109027e56a484315598c2bcf250f511b978eb2a207cb90781f7e1047",
+  "args": [
+    "select",
+    "b7dev1,b7dev2",
+    "direct",
+    "journal,operator,dialog,retain",
+    "b7fixtures"
+  ]
+}

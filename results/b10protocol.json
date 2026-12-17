@@ -1,0 +1,48 @@
+{
+  "endpoints": {
+    "wob": "Terminal and raw reward equals 1"
+  },
+  "split": "widgets_test",
+  "catalog": "b10fixtures",
+  "selection": "b10selection",
+  "batches": [
+    "b10test1",
+    "b10test2"
+  ],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "b9de98f1724311a03e5fea3569a84b029af98a20b8842816419f6bc5b01c4e37",
+  "policies": [
+    "landmarks",
+    "continuity",
+    "operator",
+    "gestures",
+    "conversation"
+  ],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {
+    "wob": 120
+  },
+  "primary": "Complete all requirements in a terminal MiniWoB++ episode. Compare selected challenger with landmarks on a deliberately challenging set of controls. Operator is a second reference.",
+  "uncertainty": "Resample tasks 10000 times keeping policies and repeats paired, with family-cluster sensitivity. Use percentile intervals.",
+  "secondary": [
+    "ten additional families",
+    "per-family results",
+    "DONE on failed states",
+    "calls",
+    "cost",
+    "conversation vs continuity with provider reasoning",
+    "native form and calendar validity"
+  ],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 4096
+  }
+}

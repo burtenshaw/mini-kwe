@@ -1,0 +1,46 @@
+{
+  "endpoints": {
+    "wob": "Terminal and raw reward equals 1"
+  },
+  "split": "pointer_test",
+  "catalog": "b13fixtures",
+  "selection": "b13selection",
+  "batches": [
+    "b13test1",
+    "b13test2"
+  ],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "9d9136e5442f654854d63a065c7e3dad91a15ee1ce231031e653feb64b0e3f44",
+  "policies": [
+    "continuity",
+    "pointmemory",
+    "point"
+  ],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {
+    "wob": 60
+  },
+  "primary": "Complete all requirements in a terminal MiniWoB++ episode. Compare the selected controller with continuity on a text and drag population with five additional task families.",
+  "uncertainty": "Resample tasks 10000 times keeping policies and repeats paired, with family-cluster sensitivity. Use percentile intervals.",
+  "secondary": [
+    "five additional families",
+    "per-family results",
+    "DONE on failed states",
+    "calls",
+    "cost",
+    "point vs pointmemory with context",
+    "list membership on autocomplete"
+  ],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 4096
+  }
+}

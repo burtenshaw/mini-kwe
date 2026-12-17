@@ -1,0 +1,152 @@
+{
+  "batches": [
+    "b17test1",
+    "b17test2"
+  ],
+  "calendar": [
+    {
+      "sha256": "dab8daabd6535ace64d2b2fffcd8564de7c8f73196c5616f476f25cdc2f6b8c8",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "c3e319bbb1e6b30688a3faa018b4887697590165d22889db47039b08b7cd02f3",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "2c5c2847964defc8a5b2a2fb317f51113f725bce873f4f052ed3e61dbeb95d6a",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "c330a6a991d247a53ffae191bb5d4db28b68e66de8b88425d77485a7164f4101",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "2593cc5eb72e5cf90905e325a1a61d8f4117598f0c578f61406d14c3c59fadb1",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "d645527e4a2be95e5ff26415eb21a3fe419ae17ca054475199dffe23a8131c06",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "6cbca59b4aec295b0a5c855815cc948d492549b2df7f3a20c6f5f54260fbb193",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "c82089001728c5391aef74336b41f06f1614847697c159781e581811e5fff311",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "c69f45d034a260ae257bd342333a69abd12ee8d08c9b4afab79fc2790919b411",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "1ea24f5f1152e14bfaa46c36b1896d1d62e092eeea0cb5dc0ad73182612d21fd",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": false
+    },
+    {
+      "sha256": "e426c033370ad54d08470b69ce52d04aef75ca49bd0845c60699b627f9209194",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "d9c16a1acd4b074e7d1eeca22eaee163f72946b07f9eb6271ab68d8a6bd6b0ec",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "2f1b8ed21eebae882bb3896e5d7b6a9122405a83411703c82ce9a4ab6fa0c8f2",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "4afa42dcdfdadd1ae10a989fdda8375ba9782ca7383ddfa6171c0290238c6e8e",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "d5636baf73256e1e3509607313cb4f1cab25b1d8138e0787f6aef6011f56b36f",
+      "policy": "layoutkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "11535d720cd495036dd61f5a785f117b05622e3e30835e7364a9617792f97278",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "811cacae6e21c4e4fbd994e215f866545761b7000ba95f98d8846e81ce8c5ec1",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "321e10963914f975329bf782b2fcc834b8faa1beeedfb7d1cbb8073a7b46fc59",
+      "policy": "pointmemorykeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "991050ebda965bbc83b223441022c3a6a888dfbf39e049ff51db891c424816d5",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "b98f647c7dc7b35746ace5501b6fc5884b90c6f5871369f1521d2f5866d079a9",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "cafd0b28a939846d6c8a439b2210a8b7d098b6e751cf9c3a12ee58170e90ecbf",
+      "policy": "reviewkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "a0ce841c8c8c3a767403cae261392ceed0ced088fa729f1fe4368a93fa68059c",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": false
+    },
+    {
+      "sha256": "f3559bfc7fd2523fd7801b8e6aaa400d964d89654f60ac69b32c1a7c484ce3d9",
+      "policy": "upstreamkeep",
+      "passed": true,
+      "matches": true
+    },
+    {
+      "sha256": "356df66d101afa84ae1b8da1e09db08ef48e60d067511cb5511e80f5a64d4063",
+      "policy": "upstreamkeep",
+      "passed": false,
+      "matches": false
+    }
+  ]
+}

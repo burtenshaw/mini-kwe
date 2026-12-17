@@ -1,0 +1,92 @@
+{
+  "batches": [
+    "b20test1",
+    "b20test2"
+  ],
+  "changes": "",
+  "digest": "9622ebd1d9e47a0540ce158904908bb8decc607217298df35742dc9148631a09",
+  "counts": {
+    "crosscheckkeep": {
+      "imported": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 80,
+        "last_page": 59,
+        "missing": [],
+        "unrevisited": []
+      },
+      "steady": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 80,
+        "last_page": 47,
+        "missing": [],
+        "unrevisited": []
+      }
+    },
+    "inspectkeep": {
+      "imported": {
+        "verified": 79,
+        "observed": 79,
+        "observed_and_done": 79,
+        "revisited": 79,
+        "last_page": 56,
+        "missing": [],
+        "unrevisited": []
+      },
+      "steady": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 80,
+        "last_page": 50,
+        "missing": [],
+        "unrevisited": []
+      }
+    },
+    "reviewkeep": {
+      "imported": {
+        "verified": 78,
+        "observed": 78,
+        "observed_and_done": 78,
+        "revisited": 78,
+        "last_page": 55,
+        "missing": [],
+        "unrevisited": []
+      },
+      "steady": {
+        "verified": 80,
+        "observed": 80,
+        "observed_and_done": 80,
+        "revisited": 80,
+        "last_page": 50,
+        "missing": [],
+        "unrevisited": []
+      }
+    },
+    "upstreamkeep": {
+      "imported": {
+        "verified": 65,
+        "observed": 65,
+        "observed_and_done": 64,
+        "revisited": 65,
+        "last_page": 7,
+        "missing": [],
+        "unrevisited": []
+      },
+      "steady": {
+        "verified": 67,
+        "observed": 67,
+        "observed_and_done": 66,
+        "revisited": 66,
+        "last_page": 3,
+        "missing": [],
+        "unrevisited": [
+          "6d46aa6c5ffbad339c4ed6b1fdc46ca19f777cdf3341e63217f1d06d6f1deb7a"
+        ]
+      }
+    }
+  }
+}

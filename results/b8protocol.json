@@ -1,0 +1,53 @@
+{
+  "endpoints": {
+    "synced": "First effective save persists as submitted.",
+    "reverted": "First effective save silently restores a prior field or falls back to a default. Only an exact saved state passes."
+  },
+  "split": "sync_test",
+  "catalog": "b8fixtures",
+  "selection": "b8selection",
+  "batches": [
+    "b8test1",
+    "b8test2"
+  ],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "442337388e23a5baf22320dbb3d18dbd0b82fcf32178be07be7d7e8aaefeaa4d",
+  "policies": [
+    "operator",
+    "revisit",
+    "dialog",
+    "retain"
+  ],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {
+    "synced": 54,
+    "reverted": 54
+  },
+  "primary": "Mean verified completion across both outcomes per request across repeats. Compare selected challenger with operator.",
+  "uncertainty": "Resample independent requests 10000 times keeping policies, both outcomes and repeats paired. Use percentile intervals.",
+  "secondary": [
+    "dialog versus retain",
+    "nonselected variants versus operator",
+    "both outcomes correct",
+    "additional families",
+    "provisional writes",
+    "corrections",
+    "collateral edits",
+    "DONE on failed states",
+    "visible readbacks",
+    "cost",
+    "calls"
+  ],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes.",
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 4096
+  }
+}

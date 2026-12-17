@@ -1,0 +1,1011 @@
+{
+  "baseline": "pointmemorykeep",
+  "batches": [
+    "b17test1",
+    "b17test2"
+  ],
+  "arms": {
+    "layoutkeep": {
+      "trials": 308,
+      "passed": 285,
+      "repeat_histogram": {
+        "0": 7,
+        "1": 9,
+        "2": 138
+      },
+      "gains": 27,
+      "regressions": [
+        [
+          "b17test1",
+          "vanillajs-archive-607360"
+        ],
+        [
+          "b17test1",
+          "wob-text-editor-592360"
+        ],
+        [
+          "b17test2",
+          "jquery-rotate-607600"
+        ],
+        [
+          "b17test2",
+          "vanillajs-cancel-607540"
+        ],
+        [
+          "b17test2",
+          "wob-count-sides-592720"
+        ],
+        [
+          "b17test2",
+          "wob-number-checkboxes-592121"
+        ]
+      ],
+      "families": {
+        "add": {
+          "trials": 4,
+          "misses": 0
+        },
+        "archive": {
+          "trials": 4,
+          "misses": 1
+        },
+        "ascending-numbers": {
+          "trials": 6,
+          "misses": 0
+        },
+        "audit_expense": {
+          "trials": 16,
+          "misses": 0
+        },
+        "cancel": {
+          "trials": 4,
+          "misses": 2
+        },
+        "click-pie": {
+          "trials": 6,
+          "misses": 0
+        },
+        "click-shape": {
+          "trials": 6,
+          "misses": 0
+        },
+        "count-shape": {
+          "trials": 6,
+          "misses": 1
+        },
+        "count-sides": {
+          "trials": 6,
+          "misses": 6
+        },
+        "create_project": {
+          "trials": 16,
+          "misses": 0
+        },
+        "daily-calendar": {
+          "trials": 6,
+          "misses": 0
+        },
+        "drag-items-grid": {
+          "trials": 6,
+          "misses": 2
+        },
+        "email-inbox": {
+          "trials": 6,
+          "misses": 0
+        },
+        "email-inbox-noscroll": {
+          "trials": 6,
+          "misses": 0
+        },
+        "file_expense": {
+          "trials": 16,
+          "misses": 0
+        },
+        "find-greatest": {
+          "trials": 6,
+          "misses": 0
+        },
+        "finish": {
+          "trials": 4,
+          "misses": 0
+        },
+        "form-sequence-2": {
+          "trials": 6,
+          "misses": 0
+        },
+        "grid-coordinate": {
+          "trials": 6,
+          "misses": 1
+        },
+        "handoff": {
+          "trials": 4,
+          "misses": 0
+        },
+        "handoff_tickets": {
+          "trials": 12,
+          "misses": 0
+        },
+        "identify-shape": {
+          "trials": 6,
+          "misses": 0
+        },
+        "navigate-tree": {
+          "trials": 6,
+          "misses": 0
+        },
+        "number-checkboxes": {
+          "trials": 6,
+          "misses": 5
+        },
+        "prune": {
+          "trials": 4,
+          "misses": 0
+        },
+        "refresh": {
+          "trials": 4,
+          "misses": 0
+        },
+        "remove": {
+          "trials": 4,
+          "misses": 0
+        },
+        "rename": {
+          "trials": 4,
+          "misses": 0
+        },
+        "reopen": {
+          "trials": 4,
+          "misses": 0
+        },
+        "replace": {
+          "trials": 4,
+          "misses": 0
+        },
+        "replace_expense": {
+          "trials": 12,
+          "misses": 0
+        },
+        "resolve_ticket": {
+          "trials": 16,
+          "misses": 0
+        },
+        "rotate": {
+          "trials": 4,
+          "misses": 1
+        },
+        "route_ticket": {
+          "trials": 16,
+          "misses": 0
+        },
+        "schedule_project": {
+          "trials": 16,
+          "misses": 0
+        },
+        "simple-algebra": {
+          "trials": 6,
+          "misses": 0
+        },
+        "social-media": {
+          "trials": 6,
+          "misses": 2
+        },
+        "staff_project": {
+          "trials": 12,
+          "misses": 0
+        },
+        "sweep": {
+          "trials": 4,
+          "misses": 0
+        },
+        "text-editor": {
+          "trials": 6,
+          "misses": 2
+        },
+        "triage": {
+          "trials": 4,
+          "misses": 0
+        },
+        "use-autocomplete": {
+          "trials": 6,
+          "misses": 0
+        },
+        "visual-addition": {
+          "trials": 6,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 6,
+      "failed_at_browser_done": 6,
+      "failed_after_budget": 0,
+      "failed_checks": {
+        "records": 4,
+        "reloaded": 4,
+        "visible": 4
+      },
+      "affected_records": 10,
+      "lost_originals": 2,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 32,
+          "passed": 32
+        },
+        "repeats": {
+          "trials": 28,
+          "passed": 28
+        }
+      }
+    },
+    "pointmemorykeep": {
+      "trials": 308,
+      "passed": 264,
+      "repeat_histogram": {
+        "0": 20,
+        "1": 4,
+        "2": 130
+      },
+      "gains": 0,
+      "regressions": [],
+      "families": {
+        "add": {
+          "trials": 4,
+          "misses": 0
+        },
+        "archive": {
+          "trials": 4,
+          "misses": 0
+        },
+        "ascending-numbers": {
+          "trials": 6,
+          "misses": 6
+        },
+        "audit_expense": {
+          "trials": 16,
+          "misses": 0
+        },
+        "cancel": {
+          "trials": 4,
+          "misses": 1
+        },
+        "click-pie": {
+          "trials": 6,
+          "misses": 2
+        },
+        "click-shape": {
+          "trials": 6,
+          "misses": 2
+        },
+        "count-shape": {
+          "trials": 6,
+          "misses": 4
+        },
+        "count-sides": {
+          "trials": 6,
+          "misses": 5
+        },
+        "create_project": {
+          "trials": 16,
+          "misses": 0
+        },
+        "daily-calendar": {
+          "trials": 6,
+          "misses": 0
+        },
+        "drag-items-grid": {
+          "trials": 6,
+          "misses": 2
+        },
+        "email-inbox": {
+          "trials": 6,
+          "misses": 0
+        },
+        "email-inbox-noscroll": {
+          "trials": 6,
+          "misses": 0
+        },
+        "file_expense": {
+          "trials": 16,
+          "misses": 0
+        },
+        "find-greatest": {
+          "trials": 6,
+          "misses": 0
+        },
+        "finish": {
+          "trials": 4,
+          "misses": 0
+        },
+        "form-sequence-2": {
+          "trials": 6,
+          "misses": 0
+        },
+        "grid-coordinate": {
+          "trials": 6,
+          "misses": 6
+        },
+        "handoff": {
+          "trials": 4,
+          "misses": 1
+        },
+        "handoff_tickets": {
+          "trials": 12,
+          "misses": 0
+        },
+        "identify-shape": {
+          "trials": 6,
+          "misses": 0
+        },
+        "navigate-tree": {
+          "trials": 6,
+          "misses": 0
+        },
+        "number-checkboxes": {
+          "trials": 6,
+          "misses": 4
+        },
+        "prune": {
+          "trials": 4,
+          "misses": 0
+        },
+        "refresh": {
+          "trials": 4,
+          "misses": 0
+        },
+        "remove": {
+          "trials": 4,
+          "misses": 0
+        },
+        "rename": {
+          "trials": 4,
+          "misses": 0
+        },
+        "reopen": {
+          "trials": 4,
+          "misses": 0
+        },
+        "replace": {
+          "trials": 4,
+          "misses": 0
+        },
+        "replace_expense": {
+          "trials": 12,
+          "misses": 0
+        },
+        "resolve_ticket": {
+          "trials": 16,
+          "misses": 0
+        },
+        "rotate": {
+          "trials": 4,
+          "misses": 0
+        },
+        "route_ticket": {
+          "trials": 16,
+          "misses": 0
+        },
+        "schedule_project": {
+          "trials": 16,
+          "misses": 0
+        },
+        "simple-algebra": {
+          "trials": 6,
+          "misses": 0
+        },
+        "social-media": {
+          "trials": 6,
+          "misses": 2
+        },
+        "staff_project": {
+          "trials": 12,
+          "misses": 0
+        },
+        "sweep": {
+          "trials": 4,
+          "misses": 0
+        },
+        "text-editor": {
+          "trials": 6,
+          "misses": 3
+        },
+        "triage": {
+          "trials": 4,
+          "misses": 0
+        },
+        "use-autocomplete": {
+          "trials": 6,
+          "misses": 0
+        },
+        "visual-addition": {
+          "trials": 6,
+          "misses": 6
+        }
+      },
+      "failed_at_submission": 20,
+      "failed_at_browser_done": 20,
+      "failed_after_budget": 1,
+      "failed_checks": {
+        "records": 2,
+        "reloaded": 2,
+        "visible": 2
+      },
+      "affected_records": 8,
+      "lost_originals": 2,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 3,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 42,
+          "passed": 37
+        },
+        "repeats": {
+          "trials": 29,
+          "passed": 26
+        }
+      }
+    },
+    "reviewkeep": {
+      "trials": 308,
+      "passed": 289,
+      "repeat_histogram": {
+        "0": 6,
+        "1": 7,
+        "2": 141
+      },
+      "gains": 28,
+      "regressions": [
+        [
+          "b17test1",
+          "wob-count-shape-592060"
+        ],
+        [
+          "b17test1",
+          "wob-form-sequence-2-592421"
+        ],
+        [
+          "b17test2",
+          "wob-number-checkboxes-592121"
+        ]
+      ],
+      "families": {
+        "add": {
+          "trials": 4,
+          "misses": 0
+        },
+        "archive": {
+          "trials": 4,
+          "misses": 0
+        },
+        "ascending-numbers": {
+          "trials": 6,
+          "misses": 1
+        },
+        "audit_expense": {
+          "trials": 16,
+          "misses": 0
+        },
+        "cancel": {
+          "trials": 4,
+          "misses": 0
+        },
+        "click-pie": {
+          "trials": 6,
+          "misses": 0
+        },
+        "click-shape": {
+          "trials": 6,
+          "misses": 0
+        },
+        "count-shape": {
+          "trials": 6,
+          "misses": 3
+        },
+        "count-sides": {
+          "trials": 6,
+          "misses": 4
+        },
+        "create_project": {
+          "trials": 16,
+          "misses": 0
+        },
+        "daily-calendar": {
+          "trials": 6,
+          "misses": 0
+        },
+        "drag-items-grid": {
+          "trials": 6,
+          "misses": 2
+        },
+        "email-inbox": {
+          "trials": 6,
+          "misses": 0
+        },
+        "email-inbox-noscroll": {
+          "trials": 6,
+          "misses": 0
+        },
+        "file_expense": {
+          "trials": 16,
+          "misses": 0
+        },
+        "find-greatest": {
+          "trials": 6,
+          "misses": 0
+        },
+        "finish": {
+          "trials": 4,
+          "misses": 0
+        },
+        "form-sequence-2": {
+          "trials": 6,
+          "misses": 1
+        },
+        "grid-coordinate": {
+          "trials": 6,
+          "misses": 1
+        },
+        "handoff": {
+          "trials": 4,
+          "misses": 0
+        },
+        "handoff_tickets": {
+          "trials": 12,
+          "misses": 0
+        },
+        "identify-shape": {
+          "trials": 6,
+          "misses": 0
+        },
+        "navigate-tree": {
+          "trials": 6,
+          "misses": 0
+        },
+        "number-checkboxes": {
+          "trials": 6,
+          "misses": 4
+        },
+        "prune": {
+          "trials": 4,
+          "misses": 0
+        },
+        "refresh": {
+          "trials": 4,
+          "misses": 0
+        },
+        "remove": {
+          "trials": 4,
+          "misses": 0
+        },
+        "rename": {
+          "trials": 4,
+          "misses": 0
+        },
+        "reopen": {
+          "trials": 4,
+          "misses": 0
+        },
+        "replace": {
+          "trials": 4,
+          "misses": 0
+        },
+        "replace_expense": {
+          "trials": 12,
+          "misses": 0
+        },
+        "resolve_ticket": {
+          "trials": 16,
+          "misses": 0
+        },
+        "rotate": {
+          "trials": 4,
+          "misses": 0
+        },
+        "route_ticket": {
+          "trials": 16,
+          "misses": 0
+        },
+        "schedule_project": {
+          "trials": 16,
+          "misses": 0
+        },
+        "simple-algebra": {
+          "trials": 6,
+          "misses": 0
+        },
+        "social-media": {
+          "trials": 6,
+          "misses": 2
+        },
+        "staff_project": {
+          "trials": 12,
+          "misses": 0
+        },
+        "sweep": {
+          "trials": 4,
+          "misses": 0
+        },
+        "text-editor": {
+          "trials": 6,
+          "misses": 1
+        },
+        "triage": {
+          "trials": 4,
+          "misses": 0
+        },
+        "use-autocomplete": {
+          "trials": 6,
+          "misses": 0
+        },
+        "visual-addition": {
+          "trials": 6,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 6,
+      "failed_at_browser_done": 6,
+      "failed_after_budget": 0,
+      "failed_checks": {},
+      "affected_records": 0,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 1,
+          "passed": 1
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 31,
+          "passed": 31
+        },
+        "repeats": {
+          "trials": 25,
+          "passed": 25
+        }
+      }
+    },
+    "upstreamkeep": {
+      "trials": 308,
+      "passed": 276,
+      "repeat_histogram": {
+        "0": 8,
+        "1": 16,
+        "2": 130
+      },
+      "gains": 32,
+      "regressions": [
+        [
+          "b17test1",
+          "desk-create_project-595301"
+        ],
+        [
+          "b17test1",
+          "dropped-staff_project-598480"
+        ],
+        [
+          "b17test1",
+          "reverted-staff_project-601480"
+        ],
+        [
+          "b17test1",
+          "vanillajs-cancel-607540"
+        ],
+        [
+          "b17test1",
+          "wob-daily-calendar-592480"
+        ],
+        [
+          "b17test1",
+          "wob-form-sequence-2-592420"
+        ],
+        [
+          "b17test1",
+          "wob-form-sequence-2-592421"
+        ],
+        [
+          "b17test1",
+          "wob-number-checkboxes-592121"
+        ],
+        [
+          "b17test2",
+          "desk-audit_expense-595180"
+        ],
+        [
+          "b17test2",
+          "desk-staff_project-595480"
+        ],
+        [
+          "b17test2",
+          "jquery-reopen-607240"
+        ],
+        [
+          "b17test2",
+          "reverted-audit_expense-601180"
+        ],
+        [
+          "b17test2",
+          "synced-staff_project-601480"
+        ],
+        [
+          "b17test2",
+          "vanillajs-cancel-607540"
+        ],
+        [
+          "b17test2",
+          "wob-count-sides-592720"
+        ],
+        [
+          "b17test2",
+          "wob-daily-calendar-592480"
+        ],
+        [
+          "b17test2",
+          "wob-daily-calendar-592482"
+        ],
+        [
+          "b17test2",
+          "wob-form-sequence-2-592421"
+        ],
+        [
+          "b17test2",
+          "wob-form-sequence-2-592422"
+        ],
+        [
+          "b17test2",
+          "wob-number-checkboxes-592121"
+        ]
+      ],
+      "families": {
+        "add": {
+          "trials": 4,
+          "misses": 0
+        },
+        "archive": {
+          "trials": 4,
+          "misses": 0
+        },
+        "ascending-numbers": {
+          "trials": 6,
+          "misses": 0
+        },
+        "audit_expense": {
+          "trials": 16,
+          "misses": 2
+        },
+        "cancel": {
+          "trials": 4,
+          "misses": 3
+        },
+        "click-pie": {
+          "trials": 6,
+          "misses": 0
+        },
+        "click-shape": {
+          "trials": 6,
+          "misses": 0
+        },
+        "count-shape": {
+          "trials": 6,
+          "misses": 0
+        },
+        "count-sides": {
+          "trials": 6,
+          "misses": 5
+        },
+        "create_project": {
+          "trials": 16,
+          "misses": 1
+        },
+        "daily-calendar": {
+          "trials": 6,
+          "misses": 3
+        },
+        "drag-items-grid": {
+          "trials": 6,
+          "misses": 1
+        },
+        "email-inbox": {
+          "trials": 6,
+          "misses": 0
+        },
+        "email-inbox-noscroll": {
+          "trials": 6,
+          "misses": 0
+        },
+        "file_expense": {
+          "trials": 16,
+          "misses": 0
+        },
+        "find-greatest": {
+          "trials": 6,
+          "misses": 0
+        },
+        "finish": {
+          "trials": 4,
+          "misses": 0
+        },
+        "form-sequence-2": {
+          "trials": 6,
+          "misses": 4
+        },
+        "grid-coordinate": {
+          "trials": 6,
+          "misses": 1
+        },
+        "handoff": {
+          "trials": 4,
+          "misses": 0
+        },
+        "handoff_tickets": {
+          "trials": 12,
+          "misses": 0
+        },
+        "identify-shape": {
+          "trials": 6,
+          "misses": 0
+        },
+        "navigate-tree": {
+          "trials": 6,
+          "misses": 0
+        },
+        "number-checkboxes": {
+          "trials": 6,
+          "misses": 4
+        },
+        "prune": {
+          "trials": 4,
+          "misses": 0
+        },
+        "refresh": {
+          "trials": 4,
+          "misses": 0
+        },
+        "remove": {
+          "trials": 4,
+          "misses": 0
+        },
+        "rename": {
+          "trials": 4,
+          "misses": 0
+        },
+        "reopen": {
+          "trials": 4,
+          "misses": 1
+        },
+        "replace": {
+          "trials": 4,
+          "misses": 0
+        },
+        "replace_expense": {
+          "trials": 12,
+          "misses": 0
+        },
+        "resolve_ticket": {
+          "trials": 16,
+          "misses": 0
+        },
+        "rotate": {
+          "trials": 4,
+          "misses": 0
+        },
+        "route_ticket": {
+          "trials": 16,
+          "misses": 0
+        },
+        "schedule_project": {
+          "trials": 16,
+          "misses": 0
+        },
+        "simple-algebra": {
+          "trials": 6,
+          "misses": 0
+        },
+        "social-media": {
+          "trials": 6,
+          "misses": 1
+        },
+        "staff_project": {
+          "trials": 12,
+          "misses": 4
+        },
+        "sweep": {
+          "trials": 4,
+          "misses": 0
+        },
+        "text-editor": {
+          "trials": 6,
+          "misses": 2
+        },
+        "triage": {
+          "trials": 4,
+          "misses": 0
+        },
+        "use-autocomplete": {
+          "trials": 6,
+          "misses": 0
+        },
+        "visual-addition": {
+          "trials": 6,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 29,
+      "failed_at_browser_done": 13,
+      "failed_after_budget": 3,
+      "failed_checks": {
+        "additions": 1,
+        "updates": 6,
+        "preserved": 3,
+        "records": 4,
+        "reloaded": 4,
+        "visible": 4
+      },
+      "affected_records": 15,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 42,
+          "passed": 38
+        },
+        "repeats": {
+          "trials": 35,
+          "passed": 30
+        }
+      }
+    }
+  }
+}

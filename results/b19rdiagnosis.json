@@ -1,0 +1,584 @@
+{
+  "baseline": "reviewkeep",
+  "batches": [
+    "b19rtest1",
+    "b19rtest2"
+  ],
+  "arms": {
+    "geometrykeep": {
+      "trials": 160,
+      "passed": 158,
+      "repeat_histogram": {
+        "0": 0,
+        "1": 2,
+        "2": 78
+      },
+      "gains": 11,
+      "regressions": [
+        [
+          "b19rtest1",
+          "wob-form-sequence-2-732601"
+        ],
+        [
+          "b19rtest1",
+          "wob-highlight-text-2-732782"
+        ]
+      ],
+      "families": {
+        "ascending-numbers": {
+          "trials": 8,
+          "misses": 0
+        },
+        "choose-date-easy": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-collapsible-2": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-menu-2": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-option": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-shape": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-tab-2-medium": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-widget": {
+          "trials": 8,
+          "misses": 0
+        },
+        "count-shape": {
+          "trials": 8,
+          "misses": 0
+        },
+        "count-sides": {
+          "trials": 8,
+          "misses": 0
+        },
+        "drag-items-grid": {
+          "trials": 8,
+          "misses": 0
+        },
+        "email-inbox-star-reply": {
+          "trials": 8,
+          "misses": 0
+        },
+        "form-sequence-2": {
+          "trials": 8,
+          "misses": 1
+        },
+        "grid-coordinate": {
+          "trials": 8,
+          "misses": 0
+        },
+        "highlight-text-2": {
+          "trials": 8,
+          "misses": 1
+        },
+        "social-media": {
+          "trials": 8,
+          "misses": 0
+        },
+        "social-media-all": {
+          "trials": 8,
+          "misses": 0
+        },
+        "social-media-some": {
+          "trials": 8,
+          "misses": 0
+        },
+        "text-editor": {
+          "trials": 8,
+          "misses": 0
+        },
+        "use-autocomplete": {
+          "trials": 8,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 1,
+      "failed_at_browser_done": 1,
+      "failed_after_budget": 0,
+      "failed_checks": {},
+      "affected_records": 0,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 0,
+          "passed": 0
+        },
+        "repeats": {
+          "trials": 0,
+          "passed": 0
+        }
+      }
+    },
+    "reviewkeep": {
+      "trials": 160,
+      "passed": 149,
+      "repeat_histogram": {
+        "0": 3,
+        "1": 5,
+        "2": 72
+      },
+      "gains": 0,
+      "regressions": [],
+      "families": {
+        "ascending-numbers": {
+          "trials": 8,
+          "misses": 1
+        },
+        "choose-date-easy": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-collapsible-2": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-menu-2": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-option": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-shape": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-tab-2-medium": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-widget": {
+          "trials": 8,
+          "misses": 0
+        },
+        "count-shape": {
+          "trials": 8,
+          "misses": 2
+        },
+        "count-sides": {
+          "trials": 8,
+          "misses": 7
+        },
+        "drag-items-grid": {
+          "trials": 8,
+          "misses": 0
+        },
+        "email-inbox-star-reply": {
+          "trials": 8,
+          "misses": 0
+        },
+        "form-sequence-2": {
+          "trials": 8,
+          "misses": 1
+        },
+        "grid-coordinate": {
+          "trials": 8,
+          "misses": 0
+        },
+        "highlight-text-2": {
+          "trials": 8,
+          "misses": 0
+        },
+        "social-media": {
+          "trials": 8,
+          "misses": 0
+        },
+        "social-media-all": {
+          "trials": 8,
+          "misses": 0
+        },
+        "social-media-some": {
+          "trials": 8,
+          "misses": 0
+        },
+        "text-editor": {
+          "trials": 8,
+          "misses": 0
+        },
+        "use-autocomplete": {
+          "trials": 8,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 2,
+      "failed_at_browser_done": 2,
+      "failed_after_budget": 0,
+      "failed_checks": {},
+      "affected_records": 0,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 2,
+          "passed": 2
+        },
+        "repeats": {
+          "trials": 2,
+          "passed": 2
+        }
+      }
+    },
+    "stablekeep": {
+      "trials": 160,
+      "passed": 148,
+      "repeat_histogram": {
+        "0": 4,
+        "1": 4,
+        "2": 72
+      },
+      "gains": 4,
+      "regressions": [
+        [
+          "b19rtest1",
+          "wob-form-sequence-2-732600"
+        ],
+        [
+          "b19rtest1",
+          "wob-form-sequence-2-732602"
+        ],
+        [
+          "b19rtest2",
+          "wob-count-shape-732242"
+        ],
+        [
+          "b19rtest2",
+          "wob-count-shape-732243"
+        ],
+        [
+          "b19rtest2",
+          "wob-count-sides-732182"
+        ]
+      ],
+      "families": {
+        "ascending-numbers": {
+          "trials": 8,
+          "misses": 0
+        },
+        "choose-date-easy": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-collapsible-2": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-menu-2": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-option": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-shape": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-tab-2-medium": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-widget": {
+          "trials": 8,
+          "misses": 0
+        },
+        "count-shape": {
+          "trials": 8,
+          "misses": 3
+        },
+        "count-sides": {
+          "trials": 8,
+          "misses": 7
+        },
+        "drag-items-grid": {
+          "trials": 8,
+          "misses": 0
+        },
+        "email-inbox-star-reply": {
+          "trials": 8,
+          "misses": 0
+        },
+        "form-sequence-2": {
+          "trials": 8,
+          "misses": 2
+        },
+        "grid-coordinate": {
+          "trials": 8,
+          "misses": 0
+        },
+        "highlight-text-2": {
+          "trials": 8,
+          "misses": 0
+        },
+        "social-media": {
+          "trials": 8,
+          "misses": 0
+        },
+        "social-media-all": {
+          "trials": 8,
+          "misses": 0
+        },
+        "social-media-some": {
+          "trials": 8,
+          "misses": 0
+        },
+        "text-editor": {
+          "trials": 8,
+          "misses": 0
+        },
+        "use-autocomplete": {
+          "trials": 8,
+          "misses": 0
+        }
+      },
+      "failed_at_submission": 5,
+      "failed_at_browser_done": 5,
+      "failed_after_budget": 0,
+      "failed_checks": {},
+      "affected_records": 0,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 1,
+          "passed": 1
+        },
+        "repeats": {
+          "trials": 1,
+          "passed": 1
+        }
+      }
+    },
+    "upstreamkeep": {
+      "trials": 160,
+      "passed": 147,
+      "repeat_histogram": {
+        "0": 4,
+        "1": 5,
+        "2": 71
+      },
+      "gains": 9,
+      "regressions": [
+        [
+          "b19rtest1",
+          "wob-form-sequence-2-732601"
+        ],
+        [
+          "b19rtest1",
+          "wob-form-sequence-2-732602"
+        ],
+        [
+          "b19rtest1",
+          "wob-form-sequence-2-732603"
+        ],
+        [
+          "b19rtest1",
+          "wob-highlight-text-2-732781"
+        ],
+        [
+          "b19rtest2",
+          "wob-ascending-numbers-732480"
+        ],
+        [
+          "b19rtest2",
+          "wob-ascending-numbers-732482"
+        ],
+        [
+          "b19rtest2",
+          "wob-count-shape-732242"
+        ],
+        [
+          "b19rtest2",
+          "wob-count-shape-732243"
+        ],
+        [
+          "b19rtest2",
+          "wob-form-sequence-2-732602"
+        ],
+        [
+          "b19rtest2",
+          "wob-form-sequence-2-732603"
+        ],
+        [
+          "b19rtest2",
+          "wob-use-autocomplete-732723"
+        ]
+      ],
+      "families": {
+        "ascending-numbers": {
+          "trials": 8,
+          "misses": 3
+        },
+        "choose-date-easy": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-collapsible-2": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-menu-2": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-option": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-shape": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-tab-2-medium": {
+          "trials": 8,
+          "misses": 0
+        },
+        "click-widget": {
+          "trials": 8,
+          "misses": 0
+        },
+        "count-shape": {
+          "trials": 8,
+          "misses": 2
+        },
+        "count-sides": {
+          "trials": 8,
+          "misses": 0
+        },
+        "drag-items-grid": {
+          "trials": 8,
+          "misses": 0
+        },
+        "email-inbox-star-reply": {
+          "trials": 8,
+          "misses": 0
+        },
+        "form-sequence-2": {
+          "trials": 8,
+          "misses": 6
+        },
+        "grid-coordinate": {
+          "trials": 8,
+          "misses": 0
+        },
+        "highlight-text-2": {
+          "trials": 8,
+          "misses": 1
+        },
+        "social-media": {
+          "trials": 8,
+          "misses": 0
+        },
+        "social-media-all": {
+          "trials": 8,
+          "misses": 0
+        },
+        "social-media-some": {
+          "trials": 8,
+          "misses": 0
+        },
+        "text-editor": {
+          "trials": 8,
+          "misses": 0
+        },
+        "use-autocomplete": {
+          "trials": 8,
+          "misses": 1
+        }
+      },
+      "failed_at_submission": 13,
+      "failed_at_browser_done": 3,
+      "failed_after_budget": 0,
+      "failed_checks": {},
+      "affected_records": 0,
+      "lost_originals": 0,
+      "episodes_with": {
+        "cutoff": {
+          "trials": 0,
+          "passed": 0
+        },
+        "row_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "scope_rejections": {
+          "trials": 0,
+          "passed": 0
+        },
+        "previews": {
+          "trials": 0,
+          "passed": 0
+        },
+        "cycles": {
+          "trials": 4,
+          "passed": 4
+        },
+        "repeats": {
+          "trials": 2,
+          "passed": 2
+        }
+      }
+    }
+  }
+}

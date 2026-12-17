@@ -1,0 +1,81 @@
+{
+  "batches": [
+    "b8test1",
+    "b8test2"
+  ],
+  "digest": "ea3315e4285146b38468799f327a4b2fa669f83e6a1fd1b799b511ad072495b7",
+  "counts": {
+    "dialog": {
+      "reverted": {
+        "verified": 108,
+        "observed": 108,
+        "observed_and_done": 108,
+        "revisited": 83,
+        "last_page": 105,
+        "missing": []
+      },
+      "synced": {
+        "verified": 107,
+        "observed": 107,
+        "observed_and_done": 107,
+        "revisited": 107,
+        "last_page": 102,
+        "missing": []
+      }
+    },
+    "operator": {
+      "reverted": {
+        "verified": 108,
+        "observed": 108,
+        "observed_and_done": 108,
+        "revisited": 26,
+        "last_page": 92,
+        "missing": []
+      },
+      "synced": {
+        "verified": 107,
+        "observed": 107,
+        "observed_and_done": 107,
+        "revisited": 107,
+        "last_page": 97,
+        "missing": []
+      }
+    },
+    "retain": {
+      "reverted": {
+        "verified": 108,
+        "observed": 108,
+        "observed_and_done": 108,
+        "revisited": 107,
+        "last_page": 107,
+        "missing": []
+      },
+      "synced": {
+        "verified": 108,
+        "observed": 108,
+        "observed_and_done": 108,
+        "revisited": 108,
+        "last_page": 103,
+        "missing": []
+      }
+    },
+    "revisit": {
+      "reverted": {
+        "verified": 108,
+        "observed": 108,
+        "observed_and_done": 108,
+        "revisited": 104,
+        "last_page": 107,
+        "missing": []
+      },
+      "synced": {
+        "verified": 108,
+        "observed": 108,
+        "observed_and_done": 108,
+        "revisited": 108,
+        "last_page": 102,
+        "missing": []
+      }
+    }
+  }
+}

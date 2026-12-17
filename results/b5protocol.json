@@ -1,0 +1,22 @@
+{
+  "endpoints": {
+    "wob": "Terminal and raw reward equals 1",
+    "desk": "All requested changes saved and all unrelated fields and records intact"
+  },
+  "split": "test",
+  "catalog": "b5fixtures",
+  "selection": "b5selection",
+  "batches": ["b5test1", "b5test2"],
+  "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+  "revision": "d1a3f1d0717bc550c25e75f78b7226fa6e127b769b1fb5e67c60542b54f88b0c",
+  "policies": ["guide", "direct"],
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "trials_per_task_per_policy": 2,
+  "tasks": {"desk": 108, "wob": 100},
+  "primary": "Mean verified completion separately by suite, paired by fixture, repeats averaged within task",
+  "uncertainty": "Paired 10000-draw percentile bootstrap across tasks. Also resample equal-size task families for sensitivity.",
+  "secondary": ["family transfer", "save conflict recovery", "false claims", "unrelated changes", "cost", "calls"],
+  "retry": "One replacement for infrastructure failure with no trace. Include all model and environment outcomes."
+}

@@ -1,0 +1,20 @@
+{
+  "batches": [
+    "liveCheckA",
+    "liveCheckB",
+    "liveCheckC"
+  ],
+  "checked": 3,
+  "decisions": 39,
+  "last_change": {
+    "05016750dad95c357107f489342ec526810825ee90f1913d2dac409e1ec59b77": 15,
+    "219945aeba09494f0593737239b5d7ded7012eba31d0c237fb74007cf5276613": 11,
+    "e640f36c0bc9eca1cacfbe0b3689f51d2e312fe59411ae5ccd1a36a031c6116b": 8
+  },
+  "divergent": [],
+  "receipts": {
+    "reviewkeep": 2,
+    "scopekeep": 0
+  },
+  "digest": "86c3eb0ec1dd392e87a480523a31a851111d98ea92ab488d8ced666892ec9e75"
+}

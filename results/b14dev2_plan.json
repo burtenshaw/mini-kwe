@@ -1,0 +1,2060 @@
+[
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "social-media-all",
+      "seed": 392660,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "social-media-all",
+      "seed": 392660,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "social-media-all",
+      "seed": 392660,
+      "transfer": false
+    },
+    "index": 11,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 395120,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 395120,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "desk",
+      "family": "file_expense",
+      "seed": 395120,
+      "transfer": false
+    },
+    "index": 14,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "search-engine",
+      "seed": 392480,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "search-engine",
+      "seed": 392480,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "search-engine",
+      "seed": 392480,
+      "transfer": false
+    },
+    "index": 8,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 395360,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 395360,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "desk",
+      "family": "handoff_tickets",
+      "seed": 395360,
+      "transfer": false
+    },
+    "index": 18,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 407180,
+      "transfer": false
+    },
+    "index": 39,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 407180,
+      "transfer": false
+    },
+    "index": 39,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "vanillajs",
+      "family": "finish",
+      "seed": 407180,
+      "transfer": false
+    },
+    "index": 39,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 407120,
+      "transfer": false
+    },
+    "index": 38,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 407120,
+      "transfer": false
+    },
+    "index": 38,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "jquery",
+      "family": "remove",
+      "seed": 407120,
+      "transfer": false
+    },
+    "index": 38,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 398060,
+      "transfer": false
+    },
+    "index": 24,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 398060,
+      "transfer": false
+    },
+    "index": 24,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "dropped",
+      "family": "resolve_ticket",
+      "seed": 398060,
+      "transfer": false
+    },
+    "index": 24,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 404060,
+      "transfer": false
+    },
+    "index": 32,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 404060,
+      "transfer": false
+    },
+    "index": 32,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "commit",
+      "family": "resolve_ticket",
+      "seed": 404060,
+      "transfer": false
+    },
+    "index": 32,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 407360,
+      "transfer": false
+    },
+    "index": 46,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 407360,
+      "transfer": false
+    },
+    "index": 46,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "jquery",
+      "family": "archive",
+      "seed": 407360,
+      "transfer": false
+    },
+    "index": 46,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 407300,
+      "transfer": false
+    },
+    "index": 43,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 407300,
+      "transfer": false
+    },
+    "index": 43,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "vanillajs",
+      "family": "triage",
+      "seed": 407300,
+      "transfer": false
+    },
+    "index": 43,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 404000,
+      "transfer": false
+    },
+    "index": 30,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 404000,
+      "transfer": false
+    },
+    "index": 30,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "commit",
+      "family": "route_ticket",
+      "seed": 404000,
+      "transfer": false
+    },
+    "index": 30,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 404060,
+      "transfer": false
+    },
+    "index": 31,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 404060,
+      "transfer": false
+    },
+    "index": 31,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "draft",
+      "family": "resolve_ticket",
+      "seed": 404060,
+      "transfer": false
+    },
+    "index": 31,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 407300,
+      "transfer": false
+    },
+    "index": 44,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 407300,
+      "transfer": false
+    },
+    "index": 44,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "jquery",
+      "family": "triage",
+      "seed": 407300,
+      "transfer": false
+    },
+    "index": 44,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 407060,
+      "transfer": false
+    },
+    "index": 36,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 407060,
+      "transfer": false
+    },
+    "index": 36,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "jquery",
+      "family": "rename",
+      "seed": 407060,
+      "transfer": false
+    },
+    "index": 36,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 395240,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 395240,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "desk",
+      "family": "schedule_project",
+      "seed": 395240,
+      "transfer": false
+    },
+    "index": 16,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "synced",
+      "family": "audit_expense",
+      "seed": 401060,
+      "transfer": false
+    },
+    "index": 27,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "synced",
+      "family": "audit_expense",
+      "seed": 401060,
+      "transfer": false
+    },
+    "index": 27,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "synced",
+      "family": "audit_expense",
+      "seed": 401060,
+      "transfer": false
+    },
+    "index": 27,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 395300,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 395300,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "desk",
+      "family": "create_project",
+      "seed": 395300,
+      "transfer": false
+    },
+    "index": 17,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 407240,
+      "transfer": false
+    },
+    "index": 42,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 407240,
+      "transfer": false
+    },
+    "index": 42,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "jquery",
+      "family": "reopen",
+      "seed": 407240,
+      "transfer": false
+    },
+    "index": 42,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 407000,
+      "transfer": false
+    },
+    "index": 33,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 407000,
+      "transfer": false
+    },
+    "index": 33,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "vanillajs",
+      "family": "add",
+      "seed": 407000,
+      "transfer": false
+    },
+    "index": 33,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "daily-calendar",
+      "seed": 392000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "daily-calendar",
+      "seed": 392000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "daily-calendar",
+      "seed": 392000,
+      "transfer": false
+    },
+    "index": 0,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 407180,
+      "transfer": false
+    },
+    "index": 40,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 407180,
+      "transfer": false
+    },
+    "index": 40,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "jquery",
+      "family": "finish",
+      "seed": 407180,
+      "transfer": false
+    },
+    "index": 40,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "form-sequence-2",
+      "seed": 392600,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "form-sequence-2",
+      "seed": 392600,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "form-sequence-2",
+      "seed": 392600,
+      "transfer": false
+    },
+    "index": 10,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 395000,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 395000,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "desk",
+      "family": "route_ticket",
+      "seed": 395000,
+      "transfer": false
+    },
+    "index": 12,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 395060,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 395060,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "desk",
+      "family": "resolve_ticket",
+      "seed": 395060,
+      "transfer": false
+    },
+    "index": 13,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 398000,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 398000,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "accepted",
+      "family": "route_ticket",
+      "seed": 398000,
+      "transfer": false
+    },
+    "index": 21,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "book-flight",
+      "seed": 392360,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "book-flight",
+      "seed": 392360,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "book-flight",
+      "seed": 392360,
+      "transfer": false
+    },
+    "index": 6,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 407420,
+      "transfer": false
+    },
+    "index": 48,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 407420,
+      "transfer": false
+    },
+    "index": 48,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "jquery",
+      "family": "replace",
+      "seed": 407420,
+      "transfer": false
+    },
+    "index": 48,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 395180,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 395180,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "desk",
+      "family": "audit_expense",
+      "seed": 395180,
+      "transfer": false
+    },
+    "index": 15,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "drag-items",
+      "seed": 392120,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "drag-items",
+      "seed": 392120,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "drag-items",
+      "seed": 392120,
+      "transfer": false
+    },
+    "index": 2,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox",
+      "seed": 392540,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox",
+      "seed": 392540,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "email-inbox",
+      "seed": 392540,
+      "transfer": false
+    },
+    "index": 9,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "use-slider-2",
+      "seed": 392060,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "use-slider-2",
+      "seed": 392060,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "use-slider-2",
+      "seed": 392060,
+      "transfer": false
+    },
+    "index": 1,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 395480,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 395480,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "desk",
+      "family": "staff_project",
+      "seed": 395480,
+      "transfer": false
+    },
+    "index": 20,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 407060,
+      "transfer": false
+    },
+    "index": 35,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 407060,
+      "transfer": false
+    },
+    "index": 35,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "vanillajs",
+      "family": "rename",
+      "seed": 407060,
+      "transfer": false
+    },
+    "index": 35,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 407420,
+      "transfer": false
+    },
+    "index": 47,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 407420,
+      "transfer": false
+    },
+    "index": 47,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "vanillajs",
+      "family": "replace",
+      "seed": 407420,
+      "transfer": false
+    },
+    "index": 47,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "highlight-text",
+      "seed": 392240,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "highlight-text",
+      "seed": 392240,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "highlight-text",
+      "seed": 392240,
+      "transfer": false
+    },
+    "index": 4,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 404000,
+      "transfer": false
+    },
+    "index": 29,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 404000,
+      "transfer": false
+    },
+    "index": 29,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "draft",
+      "family": "route_ticket",
+      "seed": 404000,
+      "transfer": false
+    },
+    "index": 29,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 395420,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 395420,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "desk",
+      "family": "replace_expense",
+      "seed": 395420,
+      "transfer": false
+    },
+    "index": 19,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "synced",
+      "family": "file_expense",
+      "seed": 401000,
+      "transfer": false
+    },
+    "index": 25,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "synced",
+      "family": "file_expense",
+      "seed": 401000,
+      "transfer": false
+    },
+    "index": 25,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "synced",
+      "family": "file_expense",
+      "seed": 401000,
+      "transfer": false
+    },
+    "index": 25,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "text-editor",
+      "seed": 392180,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "text-editor",
+      "seed": 392180,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "text-editor",
+      "seed": 392180,
+      "transfer": false
+    },
+    "index": 3,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 398000,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 398000,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "dropped",
+      "family": "route_ticket",
+      "seed": 398000,
+      "transfer": false
+    },
+    "index": 22,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 398060,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 398060,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "accepted",
+      "family": "resolve_ticket",
+      "seed": 398060,
+      "transfer": false
+    },
+    "index": 23,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "reverted",
+      "family": "file_expense",
+      "seed": 401000,
+      "transfer": false
+    },
+    "index": 26,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "reverted",
+      "family": "file_expense",
+      "seed": 401000,
+      "transfer": false
+    },
+    "index": 26,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "reverted",
+      "family": "file_expense",
+      "seed": 401000,
+      "transfer": false
+    },
+    "index": 26,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "use-autocomplete",
+      "seed": 392300,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "use-autocomplete",
+      "seed": 392300,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "use-autocomplete",
+      "seed": 392300,
+      "transfer": false
+    },
+    "index": 5,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "reverted",
+      "family": "audit_expense",
+      "seed": 401060,
+      "transfer": false
+    },
+    "index": 28,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "reverted",
+      "family": "audit_expense",
+      "seed": 401060,
+      "transfer": false
+    },
+    "index": 28,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "reverted",
+      "family": "audit_expense",
+      "seed": 401060,
+      "transfer": false
+    },
+    "index": 28,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 407120,
+      "transfer": false
+    },
+    "index": 37,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 407120,
+      "transfer": false
+    },
+    "index": 37,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "vanillajs",
+      "family": "remove",
+      "seed": 407120,
+      "transfer": false
+    },
+    "index": 37,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "wob",
+      "family": "navigate-tree",
+      "seed": 392420,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "wob",
+      "family": "navigate-tree",
+      "seed": 392420,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "wob",
+      "family": "navigate-tree",
+      "seed": 392420,
+      "transfer": false
+    },
+    "index": 7,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 407240,
+      "transfer": false
+    },
+    "index": 41,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 407240,
+      "transfer": false
+    },
+    "index": 41,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "vanillajs",
+      "family": "reopen",
+      "seed": 407240,
+      "transfer": false
+    },
+    "index": 41,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 407000,
+      "transfer": false
+    },
+    "index": 34,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 407000,
+      "transfer": false
+    },
+    "index": 34,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "jquery",
+      "family": "add",
+      "seed": 407000,
+      "transfer": false
+    },
+    "index": 34,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "pointmemory",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 407360,
+      "transfer": false
+    },
+    "index": 45,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "brief",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 407360,
+      "transfer": false
+    },
+    "index": 45,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  },
+  {
+    "batch": "b14dev2",
+    "split": "cross_dev",
+    "policy": "live",
+    "case": {
+      "suite": "vanillajs",
+      "family": "archive",
+      "seed": 407360,
+      "transfer": false
+    },
+    "index": 45,
+    "runtime": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "revision": "c0920c1b7599d5dae6774a5459c088831b55ca0a53aa440ad0e5bb38e7e1b990"
+  }
+]
