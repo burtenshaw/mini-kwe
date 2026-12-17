@@ -1,0 +1,76 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+  "reasoning_effort": "low",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "top_k": 20,
+  "keep": true,
+  "limits": {
+    "actions": 24,
+    "calls": 32,
+    "per_decision": 8,
+    "seconds": 1200,
+    "cost": 0.25,
+    "tokens": 16384
+  },
+  "benchmark": {
+    "name": "WebArena-Verified",
+    "version": "1.2.3",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "assets": {
+      "webarena-verified": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30",
+      "subsets/webarena-verified-hard": "3b0a4df231bb5a0c642215e521c3fa97701a384f52a734dc2db8f617ad0591a7"
+    }
+  },
+  "services": {
+    "shopping_admin": "am1n3e/webarena-verified-shopping_admin@sha256:d0531dd27ed98d0c459ff9e88118bf2ed8b660b0ed99c38837db46c065a5be13",
+    "shopping": "am1n3e/webarena-verified-shopping@sha256:3e8cb9b945ea9b1c94ab26dba53e8d12dd0406abbf4bf686fd3bb2b6a5908feb",
+    "reddit": "am1n3e/webarena-verified-reddit@sha256:0594908059a03e5f610005689440a95c05e776e734006197c7b1eba12734cb46"
+  },
+  "runtime": {
+    "image": "mcr.microsoft.com/playwright/python:v1.56.0-noble",
+    "chromium": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544"
+  },
+  "catalog": "c9f9b4ea66080019c6f63499c658936c4d9e9a5c174ce2b8ef1a84035ec99df8",
+  "revision": "deda3848108607550ed35c65449af2da959177545a6e55ce7d7fbd53cc83ad49",
+  "harness": [
+    "One fresh application Job and one worker Job per trial on a private network group",
+    "Wait for env-ctrl status, then POST /init on Magento sites and require success",
+    "Start page must return a status below 400",
+    "Wait up to 10 s for document and XHR requests and up to 20 s for Magento loading masks before each observation",
+    "Page controls plus GOTO on the same origin, BACK and SWITCH between tabs",
+    "DONE must carry a response object with a valid task_type and status; otherwise it is rejected and the episode continues",
+    "The shell may instead save the response in /outputs/answer.json; a DONE response takes precedence"
+  ],
+  "arms": {
+    "incumbent": "reviewkeep",
+    "challenger": "sitekeep",
+    "reference": "upstreamkeep"
+  },
+  "selection": {
+    "split": "select",
+    "tasks": 48,
+    "trials_per_task_per_policy": 1,
+    "rule": "Choose between reviewkeep and sitekeep by passed tasks. Ties go to the lower total inference cost. Development runs are diagnostics only."
+  },
+  "test": {
+    "split": "hard",
+    "tasks": 153,
+    "trials_per_task_per_policy": 1,
+    "arms": [
+      "reviewkeep",
+      "sitekeep",
+      "upstreamkeep"
+    ],
+    "primary": "Pass rate of the selected mini-kwe policy minus the original mini-SWE-agent (upstreamkeep) on all 153 Hard tasks of the three sites.",
+    "secondary": [
+      "Selected policy minus the other mini-kwe policy",
+      "Per-site pass counts",
+      "The same comparisons without tasks 528, 529 and 530, which expect a dummy_bin form snapshot absent from the public release",
+      "Failure modes from the trajectories, cost, calls and actions"
+    ]
+  },
+  "uncertainty": "Resample tasks with replacement 10000 times, keeping arms together, and report 95% paired percentile intervals.",
+  "retry": "Replace a pair once only when no episode was recorded. Report every model and environment outcome.",
+  "exclusions": "GitLab, map, Wikipedia and multi-site tasks are outside this harness."
+}

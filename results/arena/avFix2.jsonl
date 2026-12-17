@@ -1,0 +1,27 @@
+{"id": 189, "site": "shopping", "policy": "reviewkeep", "network": "kwe-wa-5c0ef5d4d52da5859659", "service": "6b23a2e8ecc075d8acb883a8", "phase": "created"}
+{"id": 189, "site": "shopping", "policy": "sitekeep", "network": "kwe-wa-d129227328b06f6be7b9", "service": "6b23a2e9ecc075d8acb883ad", "phase": "created"}
+{"id": 144, "site": "shopping", "policy": "upstreamkeep", "network": "kwe-wa-833e51293e60f0662e65", "service": "6b23a2e90b2303e8158eae1d", "phase": "created"}
+{"id": 678, "site": "shopping_admin", "policy": "sitekeep", "network": "kwe-wa-d5940327264a04579a67", "service": "6b23a2e9ecc075d8acb883b7", "phase": "created"}
+{"id": 144, "site": "shopping", "policy": "sitekeep", "network": "kwe-wa-d86fd6dbd5147ac7e82a", "service": "6b23a2e90b2303e8158eae21", "phase": "created"}
+{"id": 678, "site": "shopping_admin", "policy": "upstreamkeep", "network": "kwe-wa-4408ae2959b5abf4b455", "service": "6b23a2e9ecc075d8acb883b9", "phase": "created"}
+{"id": 144, "site": "shopping", "policy": "reviewkeep", "network": "kwe-wa-8d9c25b8287d38920fd2", "service": "6b23a2eaecc075d8acb883bb", "phase": "created"}
+{"id": 189, "site": "shopping", "policy": "upstreamkeep", "network": "kwe-wa-bbd02c379c58e2e8df41", "service": "6b23a2eaecc075d8acb883bc", "phase": "created"}
+{"id": 678, "site": "shopping_admin", "policy": "reviewkeep", "network": "kwe-wa-8448fecc302339a2595b", "service": "6b23a2eaecc075d8acb883bf", "phase": "created"}
+{"id": 189, "site": "shopping", "policy": "reviewkeep", "network": "kwe-wa-5c0ef5d4d52da5859659", "service": "6b23a2e8ecc075d8acb883a8", "worker": "6b23a2f20b2303e8158eae37", "phase": "started"}
+{"id": 189, "site": "shopping", "policy": "sitekeep", "network": "kwe-wa-d129227328b06f6be7b9", "service": "6b23a2e9ecc075d8acb883ad", "worker": "6b23a2f3ecc075d8acb883d3", "phase": "started"}
+{"id": 144, "site": "shopping", "policy": "upstreamkeep", "network": "kwe-wa-833e51293e60f0662e65", "service": "6b23a2e90b2303e8158eae1d", "worker": "6b23a2f3ecc075d8acb883d5", "phase": "started"}
+{"id": 678, "site": "shopping_admin", "policy": "sitekeep", "network": "kwe-wa-d5940327264a04579a67", "service": "6b23a2e9ecc075d8acb883b7", "worker": "6b23a2f30b2303e8158eae39", "phase": "started"}
+{"id": 678, "site": "shopping_admin", "policy": "upstreamkeep", "network": "kwe-wa-4408ae2959b5abf4b455", "service": "6b23a2e9ecc075d8acb883b9", "worker": "6b23a2f4ecc075d8acb883d7", "phase": "started"}
+{"id": 144, "site": "shopping", "policy": "reviewkeep", "network": "kwe-wa-8d9c25b8287d38920fd2", "service": "6b23a2eaecc075d8acb883bb", "worker": "6b23a2f4ecc075d8acb883d9", "phase": "started"}
+{"id": 189, "site": "shopping", "policy": "upstreamkeep", "network": "kwe-wa-bbd02c379c58e2e8df41", "service": "6b23a2eaecc075d8acb883bc", "worker": "6b23a2f4ecc075d8acb883db", "phase": "started"}
+{"id": 144, "site": "shopping", "policy": "sitekeep", "network": "kwe-wa-d86fd6dbd5147ac7e82a", "service": "6b23a2e90b2303e8158eae21", "worker": "6b23a2f40b2303e8158eae3b", "phase": "started"}
+{"id": 678, "site": "shopping_admin", "policy": "reviewkeep", "network": "kwe-wa-8448fecc302339a2595b", "service": "6b23a2eaecc075d8acb883bf", "worker": "6b23a3190b2303e8158eaed4", "phase": "started"}
+{"id": 189, "site": "shopping", "policy": "sitekeep", "network": "kwe-wa-d129227328b06f6be7b9", "service": "6b23a2e9ecc075d8acb883ad", "worker": "6b23a2f3ecc075d8acb883d3", "phase": "finished", "state": "COMPLETED"}
+{"id": 144, "site": "shopping", "policy": "reviewkeep", "network": "kwe-wa-8d9c25b8287d38920fd2", "service": "6b23a2eaecc075d8acb883bb", "worker": "6b23a2f4ecc075d8acb883d9", "phase": "finished", "state": "COMPLETED"}
+{"id": 144, "site": "shopping", "policy": "upstreamkeep", "network": "kwe-wa-833e51293e60f0662e65", "service": "6b23a2e90b2303e8158eae1d", "worker": "6b23a2f3ecc075d8acb883d5", "phase": "finished", "state": "COMPLETED"}
+{"id": 189, "site": "shopping", "policy": "reviewkeep", "network": "kwe-wa-5c0ef5d4d52da5859659", "service": "6b23a2e8ecc075d8acb883a8", "worker": "6b23a2f20b2303e8158eae37", "phase": "finished", "state": "COMPLETED"}
+{"id": 189, "site": "shopping", "policy": "upstreamkeep", "network": "kwe-wa-bbd02c379c58e2e8df41", "service": "6b23a2eaecc075d8acb883bc", "worker": "6b23a2f4ecc075d8acb883db", "phase": "finished", "state": "COMPLETED"}
+{"id": 144, "site": "shopping", "policy": "sitekeep", "network": "kwe-wa-d86fd6dbd5147ac7e82a", "service": "6b23a2e90b2303e8158eae21", "worker": "6b23a2f40b2303e8158eae3b", "phase": "finished", "state": "COMPLETED"}
+{"id": 678, "site": "shopping_admin", "policy": "sitekeep", "network": "kwe-wa-d5940327264a04579a67", "service": "6b23a2e9ecc075d8acb883b7", "worker": "6b23a2f30b2303e8158eae39", "phase": "finished", "state": "COMPLETED"}
+{"id": 678, "site": "shopping_admin", "policy": "reviewkeep", "network": "kwe-wa-8448fecc302339a2595b", "service": "6b23a2eaecc075d8acb883bf", "worker": "6b23a3190b2303e8158eaed4", "phase": "finished", "state": "COMPLETED"}
+{"id": 678, "site": "shopping_admin", "policy": "upstreamkeep", "network": "kwe-wa-4408ae2959b5abf4b455", "service": "6b23a2e9ecc075d8acb883b9", "worker": "6b23a2f4ecc075d8acb883d7", "phase": "finished", "state": "COMPLETED"}

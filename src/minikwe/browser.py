@@ -470,13 +470,14 @@ def interact(
     *,
     limits: Limits | None = None,
     terminal: Callable[[], bool] | None = None,
+    driver: Browser | None = None,
 ) -> dict:
     """Control an isolated page. Return the observed trajectory without access to a scorer."""
     requested = policy
     limits = limits or limits_for(policy)
     agent = EpisodeRouter(limits, requested)
     policy = policy.removesuffix("keep")
-    driver = Browser(tab)
+    driver = driver or Browser(tab)
     first = driver.observe()
     driver.rich = policy in interaction.RICH
     driver.structured = policy in interaction.STRUCTURED

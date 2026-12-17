@@ -176,7 +176,7 @@ def solve(
                 "\nThe benchmark functions are available via the command: bench FUNCTION_NAME 'JSON_OBJECT'. Schemas: "
                 + json.dumps(tools)
             )
-            if suite in ("web", "replay"):
+            if suite in ("web", "replay", "arena"):
                 prompt += "\nSave the requested JSON in /outputs/answer.json before submitting."
         agent = DefaultAgent(
             ShellModel(router, config["model"], policy),

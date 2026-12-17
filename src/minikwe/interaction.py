@@ -93,7 +93,7 @@ LIVE = {"live", "brief"}
 STABLE = {"stable", "geometry"}
 VERIFY_WRITES = {"inspect", "crosscheck"}
 PREVIEW = {"scope", "coverage"}
-VISUAL = {"review", "tabular", *PREVIEW, *STABLE, *VERIFY_WRITES}
+VISUAL = {"review", "site", "tabular", *PREVIEW, *STABLE, *VERIFY_WRITES}
 LAYOUT = {"layout", "spatial", *VISUAL}
 ROWS = {"rows", "guarded", *VISUAL}
 POINTER = {"point", "pointmemory", *LIVE, *LAYOUT}
@@ -111,6 +111,17 @@ Edit existing entries in place. Never use a bulk action to remove an individual 
 Check the entire final list, preserving original order and unrelated items."""
 BROWSER_PROMPTS.update(dict.fromkeys(sorted(KEYBOARD), LANDMARKS + EDITING))
 BROWSER_PROMPTS.update(dict.fromkeys(sorted(POINTER), LANDMARKS + PRACTICE + EDITING))
+BROWSER_PROMPTS["site"] = (
+    LANDMARKS
+    + EDITING
+    + """
+This is a live website with real records. Use its search, filters, sorting and pagination
+rather than scanning by hand. A person's or item's own page lists everything related to it.
+Check every result page before counting or concluding that nothing matches. A record matches
+only when it satisfies every condition. A similar name is not a match. Read each answer from
+the page that holds the authoritative value and copy it exactly. Save each requested change
+once, then reopen the record to confirm that it persisted."""
+)
 BROWSER_PROMPTS.update(
     dict.fromkeys(
         sorted(LIVE),

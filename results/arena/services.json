@@ -1,0 +1,38 @@
+{
+  "shopping_admin": {
+    "ref": "am1n3e/webarena-verified-shopping_admin@sha256:d0531dd27ed98d0c459ff9e88118bf2ed8b660b0ed99c38837db46c065a5be13",
+    "entry": [
+      "/custom-entrypoint.sh",
+      "supervisord",
+      "-n",
+      "-j",
+      "/supervisord.pid"
+    ]
+  },
+  "shopping": {
+    "ref": "am1n3e/webarena-verified-shopping@sha256:3e8cb9b945ea9b1c94ab26dba53e8d12dd0406abbf4bf686fd3bb2b6a5908feb",
+    "entry": [
+      "/custom-entrypoint.sh",
+      "supervisord",
+      "-n",
+      "-j",
+      "/supervisord.pid"
+    ]
+  },
+  "reddit": {
+    "ref": "am1n3e/webarena-verified-reddit@sha256:0594908059a03e5f610005689440a95c05e776e734006197c7b1eba12734cb46",
+    "entry": [
+      "/docker-entrypoint.sh",
+      "supervisord",
+      "-n",
+      "-j",
+      "/supervisord.pid"
+    ]
+  },
+  "gitlab": {
+    "ref": "am1n3e/webarena-verified-gitlab@sha256:673ba94d757c5b3f4bb55751ad8b745a33bad2b987349322403cbc41035a92e0",
+    "entry": [
+      "/opt/entrypoint.sh"
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "batch": "avFix2",
+  "split": "develop",
+  "profiles": [
+    "reviewkeep",
+    "sitekeep",
+    "upstreamkeep"
+  ],
+  "trials": [
+    {
+      "id": 189,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 189,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 189,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 678,
+      "site": "shopping_admin",
+      "policy": "upstreamkeep"
+    },
+    {
+      "id": 678,
+      "site": "shopping_admin",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 678,
+      "site": "shopping_admin",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 144,
+      "site": "shopping",
+      "policy": "sitekeep"
+    },
+    {
+      "id": 144,
+      "site": "shopping",
+      "policy": "reviewkeep"
+    },
+    {
+      "id": 144,
+      "site": "shopping",
+      "policy": "upstreamkeep"
+    }
+  ],
+  "catalog": "c9f9b4ea66080019c6f63499c658936c4d9e9a5c174ce2b8ef1a84035ec99df8",
+  "services": {
+    "shopping_admin": {
+      "ref": "am1n3e/webarena-verified-shopping_admin@sha256:d0531dd27ed98d0c459ff9e88118bf2ed8b660b0ed99c38837db46c065a5be13",
+      "entry": [
+        "/custom-entrypoint.sh",
+        "supervisord",
+        "-n",
+        "-j",
+        "/supervisord.pid"
+      ]
+    },
+    "shopping": {
+      "ref": "am1n3e/webarena-verified-shopping@sha256:3e8cb9b945ea9b1c94ab26dba53e8d12dd0406abbf4bf686fd3bb2b6a5908feb",
+      "entry": [
+        "/custom-entrypoint.sh",
+        "supervisord",
+        "-n",
+        "-j",
+        "/supervisord.pid"
+      ]
+    },
+    "reddit": {
+      "ref": "am1n3e/webarena-verified-reddit@sha256:0594908059a03e5f610005689440a95c05e776e734006197c7b1eba12734cb46",
+      "entry": [
+        "/docker-entrypoint.sh",
+        "supervisord",
+        "-n",
+        "-j",
+        "/supervisord.pid"
+      ]
+    }
+  },
+  "environment": {
+    "RUNTIME": "df2b8bbe719b4d39b629c251da9445c9e7638062370c03606fb63778ad2a9544",
+    "EVALUATOR": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "KWE_REV": "acbb86db2562a1383e96a91a051e0dea65ff3f4d3c756bbd6e2cf63d483429af"
+  }
+}

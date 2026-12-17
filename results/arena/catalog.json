@@ -1,0 +1,2810 @@
+{
+  "shopping_admin": {
+    "hard": [
+      {
+        "id": 11,
+        "site": "shopping_admin",
+        "template": 288,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 15,
+        "site": "shopping_admin",
+        "template": 288,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 42,
+        "site": "shopping_admin",
+        "template": 285,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 63,
+        "site": "shopping_admin",
+        "template": 276,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 64,
+        "site": "shopping_admin",
+        "template": 276,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 65,
+        "site": "shopping_admin",
+        "template": 276,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 108,
+        "site": "shopping_admin",
+        "template": 270,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 110,
+        "site": "shopping_admin",
+        "template": 270,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 111,
+        "site": "shopping_admin",
+        "template": 270,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 113,
+        "site": "shopping_admin",
+        "template": 245,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 116,
+        "site": "shopping_admin",
+        "template": 245,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 127,
+        "site": "shopping_admin",
+        "template": 1001,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 157,
+        "site": "shopping_admin",
+        "template": 255,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 184,
+        "site": "shopping_admin",
+        "template": 368,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 185,
+        "site": "shopping_admin",
+        "template": 368,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 186,
+        "site": "shopping_admin",
+        "template": 368,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 193,
+        "site": "shopping_admin",
+        "template": 367,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 196,
+        "site": "shopping_admin",
+        "template": 367,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 197,
+        "site": "shopping_admin",
+        "template": 367,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 200,
+        "site": "shopping_admin",
+        "template": 366,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 204,
+        "site": "shopping_admin",
+        "template": 366,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 212,
+        "site": "shopping_admin",
+        "template": 364,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 214,
+        "site": "shopping_admin",
+        "template": 249,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 345,
+        "site": "shopping_admin",
+        "template": 248,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 375,
+        "site": "shopping_admin",
+        "template": 266,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 488,
+        "site": "shopping_admin",
+        "template": 275,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 489,
+        "site": "shopping_admin",
+        "template": 275,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 491,
+        "site": "shopping_admin",
+        "template": 280,
+        "kind": "mutate",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 493,
+        "site": "shopping_admin",
+        "template": 280,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 499,
+        "site": "shopping_admin",
+        "template": 284,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 502,
+        "site": "shopping_admin",
+        "template": 287,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 505,
+        "site": "shopping_admin",
+        "template": 287,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 544,
+        "site": "shopping_admin",
+        "template": 251,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 545,
+        "site": "shopping_admin",
+        "template": 251,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 546,
+        "site": "shopping_admin",
+        "template": 251,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 549,
+        "site": "shopping_admin",
+        "template": 252,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 550,
+        "site": "shopping_admin",
+        "template": 252,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 551,
+        "site": "shopping_admin",
+        "template": 252,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 679,
+        "site": "shopping_admin",
+        "template": 253,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 694,
+        "site": "shopping_admin",
+        "template": 256,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 696,
+        "site": "shopping_admin",
+        "template": 256,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 697,
+        "site": "shopping_admin",
+        "template": 256,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 701,
+        "site": "shopping_admin",
+        "template": 258,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 702,
+        "site": "shopping_admin",
+        "template": 258,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 703,
+        "site": "shopping_admin",
+        "template": 258,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 707,
+        "site": "shopping_admin",
+        "template": 268,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 708,
+        "site": "shopping_admin",
+        "template": 268,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 709,
+        "site": "shopping_admin",
+        "template": 271,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 769,
+        "site": "shopping_admin",
+        "template": 241,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 771,
+        "site": "shopping_admin",
+        "template": 243,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 774,
+        "site": "shopping_admin",
+        "template": 246,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 776,
+        "site": "shopping_admin",
+        "template": 246,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 778,
+        "site": "shopping_admin",
+        "template": 742,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 780,
+        "site": "shopping_admin",
+        "template": 742,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 782,
+        "site": "shopping_admin",
+        "template": 742,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "baseline": [
+      {
+        "id": 374,
+        "site": "shopping_admin",
+        "template": 266,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 777,
+        "site": "shopping_admin",
+        "template": 742,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 129,
+        "site": "shopping_admin",
+        "template": 1002,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 209,
+        "site": "shopping_admin",
+        "template": 364,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 543,
+        "site": "shopping_admin",
+        "template": 251,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 676,
+        "site": "shopping_admin",
+        "template": 253,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "develop": [
+      {
+        "id": 121,
+        "site": "shopping_admin",
+        "template": 250,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 503,
+        "site": "shopping_admin",
+        "template": 287,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 706,
+        "site": "shopping_admin",
+        "template": 268,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 201,
+        "site": "shopping_admin",
+        "template": 366,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 423,
+        "site": "shopping_admin",
+        "template": 237,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 710,
+        "site": "shopping_admin",
+        "template": 271,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 1,
+        "site": "shopping_admin",
+        "template": 279,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 548,
+        "site": "shopping_admin",
+        "template": 252,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 678,
+        "site": "shopping_admin",
+        "template": 253,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 107,
+        "site": "shopping_admin",
+        "template": 270,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 500,
+        "site": "shopping_admin",
+        "template": 284,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 704,
+        "site": "shopping_admin",
+        "template": 268,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "select": [
+      {
+        "id": 246,
+        "site": "shopping_admin",
+        "template": 244,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 770,
+        "site": "shopping_admin",
+        "template": 241,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 711,
+        "site": "shopping_admin",
+        "template": 271,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 95,
+        "site": "shopping_admin",
+        "template": 274,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 474,
+        "site": "shopping_admin",
+        "template": 257,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 680,
+        "site": "shopping_admin",
+        "template": 253,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 288,
+        "site": "shopping_admin",
+        "template": 234,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 790,
+        "site": "shopping_admin",
+        "template": 246,
+        "kind": "mutate",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 705,
+        "site": "shopping_admin",
+        "template": 268,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 541,
+        "site": "shopping_admin",
+        "template": 240,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 12,
+        "site": "shopping_admin",
+        "template": 288,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 712,
+        "site": "shopping_admin",
+        "template": 271,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 494,
+        "site": "shopping_admin",
+        "template": 280,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 347,
+        "site": "shopping_admin",
+        "template": 248,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 677,
+        "site": "shopping_admin",
+        "template": 253,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 487,
+        "site": "shopping_admin",
+        "template": 275,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      }
+    ]
+  },
+  "shopping": {
+    "hard": [
+      {
+        "id": 21,
+        "site": "shopping",
+        "template": 222,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 25,
+        "site": "shopping",
+        "template": 222,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 50,
+        "site": "shopping",
+        "template": 197,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 96,
+        "site": "shopping",
+        "template": 193,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 124,
+        "site": "shopping",
+        "template": 159,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 125,
+        "site": "shopping",
+        "template": 159,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 142,
+        "site": "shopping",
+        "template": 162,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 143,
+        "site": "shopping",
+        "template": 162,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 147,
+        "site": "shopping",
+        "template": 155,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 148,
+        "site": "shopping",
+        "template": 155,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 149,
+        "site": "shopping",
+        "template": 155,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 163,
+        "site": "shopping",
+        "template": 136,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 165,
+        "site": "shopping",
+        "template": 136,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 166,
+        "site": "shopping",
+        "template": 136,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 191,
+        "site": "shopping",
+        "template": 214,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 226,
+        "site": "shopping",
+        "template": 370,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 235,
+        "site": "shopping",
+        "template": 213,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 240,
+        "site": "shopping",
+        "template": 138,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 269,
+        "site": "shopping",
+        "template": 139,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 271,
+        "site": "shopping",
+        "template": 139,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 273,
+        "site": "shopping",
+        "template": 139,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 284,
+        "site": "shopping",
+        "template": 207,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 286,
+        "site": "shopping",
+        "template": 207,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 301,
+        "site": "shopping",
+        "template": 180,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 320,
+        "site": "shopping",
+        "template": 160,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 321,
+        "site": "shopping",
+        "template": 160,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 323,
+        "site": "shopping",
+        "template": 160,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 325,
+        "site": "shopping",
+        "template": 208,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 327,
+        "site": "shopping",
+        "template": 208,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 328,
+        "site": "shopping",
+        "template": 208,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 335,
+        "site": "shopping",
+        "template": 169,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 337,
+        "site": "shopping",
+        "template": 169,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 338,
+        "site": "shopping",
+        "template": 169,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 387,
+        "site": "shopping",
+        "template": 1356,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 388,
+        "site": "shopping",
+        "template": 1356,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 431,
+        "site": "shopping",
+        "template": 145,
+        "kind": "mutate",
+        "starts": 3,
+        "network": true
+      },
+      {
+        "id": 432,
+        "site": "shopping",
+        "template": 145,
+        "kind": "mutate",
+        "starts": 2,
+        "network": true
+      },
+      {
+        "id": 435,
+        "site": "shopping",
+        "template": 145,
+        "kind": "mutate",
+        "starts": 2,
+        "network": true
+      },
+      {
+        "id": 466,
+        "site": "shopping",
+        "template": 186,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 507,
+        "site": "shopping",
+        "template": 172,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 508,
+        "site": "shopping",
+        "template": 172,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 509,
+        "site": "shopping",
+        "template": 216,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 519,
+        "site": "shopping",
+        "template": 196,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 520,
+        "site": "shopping",
+        "template": 196,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 521,
+        "site": "shopping",
+        "template": 199,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 528,
+        "site": "shopping",
+        "template": 154,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 529,
+        "site": "shopping",
+        "template": 154,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 530,
+        "site": "shopping",
+        "template": 154,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 571,
+        "site": "shopping",
+        "template": 165,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 572,
+        "site": "shopping",
+        "template": 165,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 585,
+        "site": "shopping",
+        "template": 194,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 586,
+        "site": "shopping",
+        "template": 194,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 587,
+        "site": "shopping",
+        "template": 194,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 795,
+        "site": "shopping",
+        "template": 191,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 797,
+        "site": "shopping",
+        "template": 191,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 798,
+        "site": "shopping",
+        "template": 191,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "baseline": [
+      {
+        "id": 298,
+        "site": "shopping",
+        "template": 180,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 511,
+        "site": "shopping",
+        "template": 189,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 368,
+        "site": "shopping",
+        "template": 188,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 437,
+        "site": "shopping",
+        "template": 156,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 164,
+        "site": "shopping",
+        "template": 136,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 285,
+        "site": "shopping",
+        "template": 207,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "develop": [
+      {
+        "id": 465,
+        "site": "shopping",
+        "template": 186,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 354,
+        "site": "shopping",
+        "template": 137,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 793,
+        "site": "shopping",
+        "template": 172,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 655,
+        "site": "shopping",
+        "template": 153,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 376,
+        "site": "shopping",
+        "template": 182,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 158,
+        "site": "shopping",
+        "template": 171,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 144,
+        "site": "shopping",
+        "template": 162,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 278,
+        "site": "shopping",
+        "template": 212,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 689,
+        "site": "shopping",
+        "template": 163,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 189,
+        "site": "shopping",
+        "template": 214,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 517,
+        "site": "shopping",
+        "template": 196,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 242,
+        "site": "shopping",
+        "template": 138,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "select": [
+      {
+        "id": 313,
+        "site": "shopping",
+        "template": 134,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 794,
+        "site": "shopping",
+        "template": 191,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 264,
+        "site": "shopping",
+        "template": 211,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 26,
+        "site": "shopping",
+        "template": 222,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 573,
+        "site": "shopping",
+        "template": 165,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 272,
+        "site": "shopping",
+        "template": 139,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 331,
+        "site": "shopping",
+        "template": 147,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 510,
+        "site": "shopping",
+        "template": 216,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 118,
+        "site": "shopping",
+        "template": 151,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 282,
+        "site": "shopping",
+        "template": 204,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 588,
+        "site": "shopping",
+        "template": 194,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 324,
+        "site": "shopping",
+        "template": 208,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 225,
+        "site": "shopping",
+        "template": 135,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 532,
+        "site": "shopping",
+        "template": 154,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 283,
+        "site": "shopping",
+        "template": 210,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 228,
+        "site": "shopping",
+        "template": 370,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      }
+    ]
+  },
+  "reddit": {
+    "hard": [
+      {
+        "id": 28,
+        "site": "reddit",
+        "template": 33,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 29,
+        "site": "reddit",
+        "template": 33,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 31,
+        "site": "reddit",
+        "template": 33,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 66,
+        "site": "reddit",
+        "template": 17,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 67,
+        "site": "reddit",
+        "template": 17,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 68,
+        "site": "reddit",
+        "template": 17,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 399,
+        "site": "reddit",
+        "template": 6,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 400,
+        "site": "reddit",
+        "template": 6,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 401,
+        "site": "reddit",
+        "template": 6,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 407,
+        "site": "reddit",
+        "template": 22,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 408,
+        "site": "reddit",
+        "template": 22,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 409,
+        "site": "reddit",
+        "template": 23,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 410,
+        "site": "reddit",
+        "template": 23,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 580,
+        "site": "reddit",
+        "template": 7,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 581,
+        "site": "reddit",
+        "template": 7,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 584,
+        "site": "reddit",
+        "template": 7,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 596,
+        "site": "reddit",
+        "template": 4,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 597,
+        "site": "reddit",
+        "template": 4,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 598,
+        "site": "reddit",
+        "template": 4,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 603,
+        "site": "reddit",
+        "template": 3765,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 610,
+        "site": "reddit",
+        "template": 9,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 615,
+        "site": "reddit",
+        "template": 11,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 617,
+        "site": "reddit",
+        "template": 11,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 618,
+        "site": "reddit",
+        "template": 11,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 624,
+        "site": "reddit",
+        "template": 12,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 625,
+        "site": "reddit",
+        "template": 13,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 634,
+        "site": "reddit",
+        "template": 15,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 636,
+        "site": "reddit",
+        "template": 6100,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 638,
+        "site": "reddit",
+        "template": 6100,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 640,
+        "site": "reddit",
+        "template": 16,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 644,
+        "site": "reddit",
+        "template": 16,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 645,
+        "site": "reddit",
+        "template": 19,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 646,
+        "site": "reddit",
+        "template": 19,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 647,
+        "site": "reddit",
+        "template": 19,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 651,
+        "site": "reddit",
+        "template": 23,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 715,
+        "site": "reddit",
+        "template": 24,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 721,
+        "site": "reddit",
+        "template": 25,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 724,
+        "site": "reddit",
+        "template": 25,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 730,
+        "site": "reddit",
+        "template": 1510,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 733,
+        "site": "reddit",
+        "template": 27,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 734,
+        "site": "reddit",
+        "template": 27,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 735,
+        "site": "reddit",
+        "template": 27,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "baseline": [
+      {
+        "id": 605,
+        "site": "reddit",
+        "template": 5,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 30,
+        "site": "reddit",
+        "template": 33,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 630,
+        "site": "reddit",
+        "template": 15,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 69,
+        "site": "reddit",
+        "template": 17,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 722,
+        "site": "reddit",
+        "template": 25,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 726,
+        "site": "reddit",
+        "template": 1510,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      }
+    ],
+    "develop": [
+      {
+        "id": 718,
+        "site": "reddit",
+        "template": 24,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 723,
+        "site": "reddit",
+        "template": 25,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 613,
+        "site": "reddit",
+        "template": 9,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 27,
+        "site": "reddit",
+        "template": 33,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 404,
+        "site": "reddit",
+        "template": 22,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 627,
+        "site": "reddit",
+        "template": 13,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 619,
+        "site": "reddit",
+        "template": 11,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 599,
+        "site": "reddit",
+        "template": 4,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 403,
+        "site": "reddit",
+        "template": 6,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 583,
+        "site": "reddit",
+        "template": 7,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 650,
+        "site": "reddit",
+        "template": 23,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 637,
+        "site": "reddit",
+        "template": 6100,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "select": [
+      {
+        "id": 731,
+        "site": "reddit",
+        "template": 27,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 649,
+        "site": "reddit",
+        "template": 19,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 600,
+        "site": "reddit",
+        "template": 3765,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 623,
+        "site": "reddit",
+        "template": 12,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 642,
+        "site": "reddit",
+        "template": 16,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 716,
+        "site": "reddit",
+        "template": 24,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 606,
+        "site": "reddit",
+        "template": 5,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 405,
+        "site": "reddit",
+        "template": 22,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 595,
+        "site": "reddit",
+        "template": 4,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 725,
+        "site": "reddit",
+        "template": 1510,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 628,
+        "site": "reddit",
+        "template": 13,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 582,
+        "site": "reddit",
+        "template": 7,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 639,
+        "site": "reddit",
+        "template": 6100,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 611,
+        "site": "reddit",
+        "template": 9,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 616,
+        "site": "reddit",
+        "template": 11,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 631,
+        "site": "reddit",
+        "template": 15,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      }
+    ]
+  },
+  "gitlab": {
+    "hard": [
+      {
+        "id": 44,
+        "site": "gitlab",
+        "template": 303,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 105,
+        "site": "gitlab",
+        "template": 349,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 106,
+        "site": "gitlab",
+        "template": 349,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 156,
+        "site": "gitlab",
+        "template": 290,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 170,
+        "site": "gitlab",
+        "template": 289,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 171,
+        "site": "gitlab",
+        "template": 289,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 172,
+        "site": "gitlab",
+        "template": 289,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 259,
+        "site": "gitlab",
+        "template": 312,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 293,
+        "site": "gitlab",
+        "template": 329,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 296,
+        "site": "gitlab",
+        "template": 329,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 297,
+        "site": "gitlab",
+        "template": 329,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 303,
+        "site": "gitlab",
+        "template": 321,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 304,
+        "site": "gitlab",
+        "template": 321,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 307,
+        "site": "gitlab",
+        "template": 321,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 316,
+        "site": "gitlab",
+        "template": 324,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 343,
+        "site": "gitlab",
+        "template": 299,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 349,
+        "site": "gitlab",
+        "template": 298,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 350,
+        "site": "gitlab",
+        "template": 298,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 357,
+        "site": "gitlab",
+        "template": 291,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 397,
+        "site": "gitlab",
+        "template": 352,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 398,
+        "site": "gitlab",
+        "template": 352,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 415,
+        "site": "gitlab",
+        "template": 360,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 416,
+        "site": "gitlab",
+        "template": 360,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 417,
+        "site": "gitlab",
+        "template": 360,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 418,
+        "site": "gitlab",
+        "template": 361,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 441,
+        "site": "gitlab",
+        "template": 308,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 443,
+        "site": "gitlab",
+        "template": 308,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 444,
+        "site": "gitlab",
+        "template": 308,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 446,
+        "site": "gitlab",
+        "template": 999,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 449,
+        "site": "gitlab",
+        "template": 331,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 451,
+        "site": "gitlab",
+        "template": 331,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 522,
+        "site": "gitlab",
+        "template": 352,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 523,
+        "site": "gitlab",
+        "template": 354,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 525,
+        "site": "gitlab",
+        "template": 354,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 526,
+        "site": "gitlab",
+        "template": 354,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 576,
+        "site": "gitlab",
+        "template": 351,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 577,
+        "site": "gitlab",
+        "template": 351,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 578,
+        "site": "gitlab",
+        "template": 351,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 590,
+        "site": "gitlab",
+        "template": 339,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 591,
+        "site": "gitlab",
+        "template": 339,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 592,
+        "site": "gitlab",
+        "template": 339,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 658,
+        "site": "gitlab",
+        "template": 327,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 659,
+        "site": "gitlab",
+        "template": 327,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 660,
+        "site": "gitlab",
+        "template": 327,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 668,
+        "site": "gitlab",
+        "template": 335,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 747,
+        "site": "gitlab",
+        "template": 2100,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 750,
+        "site": "gitlab",
+        "template": 2100,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 752,
+        "site": "gitlab",
+        "template": 332,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 786,
+        "site": "gitlab",
+        "template": 316,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 788,
+        "site": "gitlab",
+        "template": 316,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 799,
+        "site": "gitlab",
+        "template": 600,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 800,
+        "site": "gitlab",
+        "template": 600,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 801,
+        "site": "gitlab",
+        "template": 600,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 804,
+        "site": "gitlab",
+        "template": 999,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 806,
+        "site": "gitlab",
+        "template": 335,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 807,
+        "site": "gitlab",
+        "template": 335,
+        "kind": "mutate",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 810,
+        "site": "gitlab",
+        "template": 999,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "baseline": [
+      {
+        "id": 393,
+        "site": "gitlab",
+        "template": 348,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 258,
+        "site": "gitlab",
+        "template": 325,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 308,
+        "site": "gitlab",
+        "template": 323,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 743,
+        "site": "gitlab",
+        "template": 332,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 176,
+        "site": "gitlab",
+        "template": 310,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 104,
+        "site": "gitlab",
+        "template": 349,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "develop": [
+      {
+        "id": 485,
+        "site": "gitlab",
+        "template": 294,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 784,
+        "site": "gitlab",
+        "template": 316,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 341,
+        "site": "gitlab",
+        "template": 299,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 536,
+        "site": "gitlab",
+        "template": 330,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 295,
+        "site": "gitlab",
+        "template": 329,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 45,
+        "site": "gitlab",
+        "template": 300,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 419,
+        "site": "gitlab",
+        "template": 361,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 178,
+        "site": "gitlab",
+        "template": 500,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 103,
+        "site": "gitlab",
+        "template": 349,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 414,
+        "site": "gitlab",
+        "template": 355,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 305,
+        "site": "gitlab",
+        "template": 321,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 340,
+        "site": "gitlab",
+        "template": 299,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      }
+    ],
+    "select": [
+      {
+        "id": 669,
+        "site": "gitlab",
+        "template": 337,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 783,
+        "site": "gitlab",
+        "template": 351,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 46,
+        "site": "gitlab",
+        "template": 300,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 567,
+        "site": "gitlab",
+        "template": 293,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 168,
+        "site": "gitlab",
+        "template": 289,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 102,
+        "site": "gitlab",
+        "template": 349,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 665,
+        "site": "gitlab",
+        "template": 328,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 133,
+        "site": "gitlab",
+        "template": 322,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 339,
+        "site": "gitlab",
+        "template": 299,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 475,
+        "site": "gitlab",
+        "template": 292,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 205,
+        "site": "gitlab",
+        "template": 320,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 342,
+        "site": "gitlab",
+        "template": 299,
+        "kind": "navigate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 394,
+        "site": "gitlab",
+        "template": 352,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 315,
+        "site": "gitlab",
+        "template": 324,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      },
+      {
+        "id": 593,
+        "site": "gitlab",
+        "template": 339,
+        "kind": "mutate",
+        "starts": 1,
+        "network": true
+      },
+      {
+        "id": 312,
+        "site": "gitlab",
+        "template": 323,
+        "kind": "retrieve",
+        "starts": 1,
+        "network": false
+      }
+    ]
+  }
+}

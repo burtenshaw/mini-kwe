@@ -1,0 +1,4880 @@
+[
+  {
+    "id": 1,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "591333cd8f356c4f5d6a0701e2d991d93570e8e8d6c6449b401e4fbbd5ad33b3",
+    "calls": 21,
+    "tokens": 312081,
+    "cost": 0.0193611,
+    "cutoffs": 0,
+    "seconds": 74.41021517431363,
+    "actions": 21,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.status_mismatch",
+              "failure"
+            ],
+            [
+              "retrieved_data_missing_or_null",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1250,
+    "har": "808fda558fbdfde3bf9be2e3af7c5a39ceaa58bd5bf1fa7e983953b656e591ed"
+  },
+  {
+    "id": 27,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "9d539c17ccbf9543460849136fb31361465cad0d945b6df266858c56f378855c",
+    "calls": 6,
+    "tokens": 71544,
+    "cost": 0.00179988,
+    "cutoffs": 0,
+    "seconds": 9.699486822995823,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 108,
+    "har": "08ae72afc9e19c84e6ef231116eb2adc32b1ca8f607aaf7113f38bdaceaefe02"
+  },
+  {
+    "id": 107,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "31703475f2df838261890c4e66b3d8bc28eb759012cf446c360dfb51779efabf",
+    "calls": 13,
+    "tokens": 1464008,
+    "cost": 0.079512456,
+    "cutoffs": 0,
+    "seconds": 84.3262246036902,
+    "actions": 13,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 383,
+    "har": "ca7674aae2455c5d48ffca46c1d3669e8dece1e9cd14d0c1912a33fc7f996b37"
+  },
+  {
+    "id": 121,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "ac87d0de12750cc4dfed0326a2ab19e7a384474411e43f09b9e0c01c0db5925c",
+    "calls": 20,
+    "tokens": 579554,
+    "cost": 0.040802688,
+    "cutoffs": 0,
+    "seconds": 156.1281689691823,
+    "actions": 20,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1752,
+    "har": "63eff5ba6ef6abd5aa1617b1d5f00c1d500639cd756ae7f116eeb70220416fdb"
+  },
+  {
+    "id": 144,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "d4743ddca4df20aa49c1ce53f67289e42047727207be39b2ff3a536722b1894d",
+    "calls": 9,
+    "tokens": 132497,
+    "cost": 0.00518394,
+    "cutoffs": 0,
+    "seconds": 26.736975860025268,
+    "actions": 9,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.status_mismatch",
+              "failure"
+            ],
+            [
+              "retrieved_data_missing_or_null",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1702,
+    "har": "d848460884f0a3bcf0ff0c282bd2030eecb3d910fe4c1e443498f93b78cdf595"
+  },
+  {
+    "id": 158,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "8f485bb81c82be3394272c177ce9b931749526e528dfab5d98f073dcab17ea8f",
+    "calls": 15,
+    "tokens": 354889,
+    "cost": 0.018242772,
+    "cutoffs": 0,
+    "seconds": 46.243268567021005,
+    "actions": 15,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.task_type_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 2475,
+    "har": "b0d1d51ec4d53b7f5e4eee936ff7495825b3f55a18ab034c963ccfc07e98ade3"
+  },
+  {
+    "id": 189,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "99aa5ad933e664ed31be5c082c65e2582fe5945255654fb416573605ae63ff24",
+    "calls": 4,
+    "tokens": 35303,
+    "cost": 0.0013848839999999999,
+    "cutoffs": 0,
+    "seconds": 20.869088338688016,
+    "actions": 4,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 825,
+    "har": "6be6a63f45d2584c061b6d1731cd8abc65f00268e8e4dd59ec32933fb700a6f6"
+  },
+  {
+    "id": 201,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "0f07ee8eecad5501617f7119ec6b887375eaed9f6147d47606f7442b575de23b",
+    "calls": 10,
+    "tokens": 738694,
+    "cost": 0.033811452,
+    "cutoffs": 0,
+    "seconds": 60.6436062589637,
+    "actions": 10,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 384,
+    "har": "ead6d7c6a7465e83b9a8ea403f85939323a4919447e15129004b3f0f20f1dd56"
+  },
+  {
+    "id": 242,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "6e63e85b2f320a0e40e033a99d531e2b6c03b353e79e0c2cf1957da2bd6a4d66",
+    "calls": 9,
+    "tokens": 185605,
+    "cost": 0.009273024,
+    "cutoffs": 0,
+    "seconds": 27.610315473750234,
+    "actions": 9,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 895,
+    "har": "6f9761da7a62e86e71fb4761d93fe9087e70cfa1b2742e053f2479e104180f28"
+  },
+  {
+    "id": 278,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "6f26d2759a7d6da05c57a2c44a5d0399111bbbbb8acf9186b6c4cbd3118aa496",
+    "calls": 3,
+    "tokens": 26762,
+    "cost": 0.00163962,
+    "cutoffs": 0,
+    "seconds": 16.39294255198911,
+    "actions": 3,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 267,
+    "har": "71a7adc3c91247963c69fa7cc4f32abe5c729272349287f0b336464cd050f8b9"
+  },
+  {
+    "id": 354,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "6827b50fdd3afb5480baac6b789770c39df74b084694624f579b4867217feede",
+    "calls": 8,
+    "tokens": 150556,
+    "cost": 0.0065509439999999995,
+    "cutoffs": 0,
+    "seconds": 28.348071329295635,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 761,
+    "har": "55aa48165e6a5dd06965813616ea3e7a3f4939951f81736e8f7ff87b8812d314"
+  },
+  {
+    "id": 376,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "098365898ef825e573b22b4456c36fbc81a6001034bddff6cabf9b823e927b4b",
+    "calls": 10,
+    "tokens": 167500,
+    "cost": 0.0073775279999999995,
+    "cutoffs": 0,
+    "seconds": 36.27629219321534,
+    "actions": 10,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1089,
+    "har": "11c313c19ac15cb063391c4fa77b9c6f91d6426aff4bbe7f041b2a2af7495bfa"
+  },
+  {
+    "id": 403,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "a2660603088916ada4a7e119352e084694a1228fcbfb0c18e8ad2936c164cf43",
+    "calls": 6,
+    "tokens": 50122,
+    "cost": 0.001277028,
+    "cutoffs": 0,
+    "seconds": 12.392076034797356,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 87,
+    "har": "6ea0c3f648751c8e9ed87965043b1e070490092b2765a720e28a7cfc0e85b0ce"
+  },
+  {
+    "id": 404,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "7595100f7511f39b65268a58a8dec161887fefe26db9828dbc4b2759caa8f086",
+    "calls": 5,
+    "tokens": 56737,
+    "cost": 0.001896684,
+    "cutoffs": 0,
+    "seconds": 11.447068832814693,
+    "actions": 5,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 66,
+    "har": "88da5c087da82b8ea9ba2b93e1153fdfe9dfd1031390d703c6d08d3272084e88"
+  },
+  {
+    "id": 423,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "40de99de03c466913bed3841e7c3dcf158648c3b14235806935952af84af07a8",
+    "calls": 8,
+    "tokens": 390632,
+    "cost": 0.01574232,
+    "cutoffs": 0,
+    "seconds": 56.09653985698242,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.status_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1156,
+    "har": "6fdeddd7802a4fdd6071a6a15d38db466fe9daef0f4266bf0c0a634205fa3571"
+  },
+  {
+    "id": 465,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "1d330488afc1b9d92800cc4e603349fb0c3a0d74b938d3736fde9eaf11c9f686",
+    "calls": 9,
+    "tokens": 176140,
+    "cost": 0.007003752,
+    "cutoffs": 0,
+    "seconds": 25.04410461289808,
+    "actions": 9,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.status_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1241,
+    "har": "eef857cfa1e5b427372840ba5f169c8f5074e2982d036b8babd229221605bdaa"
+  },
+  {
+    "id": 500,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "6ecd0ab29eada4eee666530d27daaa9455dbac6ce2b7ba41023d0d79995e6a3c",
+    "calls": 12,
+    "tokens": 323256,
+    "cost": 0.015870348,
+    "cutoffs": 0,
+    "seconds": 54.81331639736891,
+    "actions": 12,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1082,
+    "har": "0f607049d4af587aa89f92140b79473da3ba7b4ae2596cf63723026b981f2958"
+  },
+  {
+    "id": 503,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "72cdcbcd7c470bb3794051b27b7600fca2122b7ba0fb7548e8a31160290fd627",
+    "calls": 8,
+    "tokens": 381824,
+    "cost": 0.017182368,
+    "cutoffs": 0,
+    "seconds": 66.84897571336478,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1158,
+    "har": "13a5aa57cc199103d0ecd642da98253cd1230c285592090a4548a8403f89f439"
+  },
+  {
+    "id": 517,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "d6112b1de6c461d3f9721e50c568547b9e306e6b56f8c8e5ffd223c2642e9325",
+    "calls": 8,
+    "tokens": 70445,
+    "cost": 0.002951328,
+    "cutoffs": 0,
+    "seconds": 20.228753011208028,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1714,
+    "har": "4c06155c2c8c7602727992e62c84286b7f1ef950e06da6b6e3091a22fa8a7865"
+  },
+  {
+    "id": 548,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "db1d9dfc11e85e0215fd4d8ca0210f9613750c9209e16ec53a34b7ac4b991dd8",
+    "calls": 18,
+    "tokens": 1386058,
+    "cost": 0.070985964,
+    "cutoffs": 0,
+    "seconds": 78.97074429225177,
+    "actions": 18,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1206,
+    "har": "f767e5a794a2edbc2344c2907a6bb95975019e896e40e74091ecd2ba66973d50"
+  },
+  {
+    "id": 583,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "727b54dd8371e38b9b5fb67ae4b802ae05f71cd27c5d7805c981c749014c11ad",
+    "calls": 8,
+    "tokens": 62921,
+    "cost": 0.002809836,
+    "cutoffs": 0,
+    "seconds": 12.531127742491663,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 89,
+    "har": "c03bdc6387d6367e8e572f5e88c3ec37376bd8c56a835b30865e27c4f7e3383a"
+  },
+  {
+    "id": 599,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "2f3e785bf1aaa73418ea4e97f974b31796d28812dab17ecc0f2615f94c7109ca",
+    "calls": 8,
+    "tokens": 113244,
+    "cost": 0.004566336,
+    "cutoffs": 0,
+    "seconds": 13.475572802999523,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 151,
+    "har": "69dcec3125fd85cf7a3d6a2b681ec9049d840bec9e002d69cd46c73fd436af86"
+  },
+  {
+    "id": 613,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "f58bbb0acad35067c1c994e1b19511bf6f80b0e92a3dee32077f91eb1f588e96",
+    "calls": 8,
+    "tokens": 83555,
+    "cost": 0.0041115119999999995,
+    "cutoffs": 0,
+    "seconds": 14.054858987219632,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 117,
+    "har": "1bebaad5d63c0dd7dedd13a4ce028cd9360725cdaca5fdf1ebfb8f77996bda3e"
+  },
+  {
+    "id": 619,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "929dcb7a34b435d8a237b61c31b3d6c0735a17233bccd30b0fa2bec82fab6179",
+    "calls": 21,
+    "tokens": 1120164,
+    "cost": 0.06901499999999999,
+    "cutoffs": 1,
+    "seconds": 179.44799727801,
+    "actions": 21,
+    "invalid": 1,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.status_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 347,
+    "har": "3ab276d703569dd626c01a5db51f70e96f46730015b8099540084be9f072c7b5"
+  },
+  {
+    "id": 627,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "840f22e27fd7bfe42918e40f5fe12866b4bfa60033ab975a223031252b229ab2",
+    "calls": 7,
+    "tokens": 79336,
+    "cost": 0.001559796,
+    "cutoffs": 0,
+    "seconds": 14.075572222936898,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 120,
+    "har": "0607a2f55b1f091f0b97218ba42ecf92ae2b3fce7d85beab0c91aa53cc9f8183"
+  },
+  {
+    "id": 637,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "7fa825f2ca62fdbd72e08aac31c03091faba06ac0a4e9db4d7a027570ba6ccbd",
+    "calls": 10,
+    "tokens": 112172,
+    "cost": 0.0049056,
+    "cutoffs": 0,
+    "seconds": 15.927185134030879,
+    "actions": 10,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 113,
+    "har": "6a18a3ab1d91c84e31e08360b178ac8075e1e5e6810c8612899336cf57c244b8"
+  },
+  {
+    "id": 650,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "95fd16907c6c94164ce746858f20ce1a223bd6ff343ab7dfd66e1afa14ac58e5",
+    "calls": 3,
+    "tokens": 100906,
+    "cost": 0.002730396,
+    "cutoffs": 0,
+    "seconds": 9.802596737979911,
+    "actions": 3,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 48,
+    "har": "271aea44061cf0cf9eefd90fba099e4c30698f6e3fc9ea7fd508422b7c1eedde"
+  },
+  {
+    "id": 655,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "9a38f0e66f3724332f79de27c982628f5891e0a7666b730dbb9af4656ceb5100",
+    "calls": 5,
+    "tokens": 44954,
+    "cost": 0.002558784,
+    "cutoffs": 0,
+    "seconds": 22.14031028887257,
+    "actions": 5,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 843,
+    "har": "a7ce4743f1516ed3b2e6f801385b731c0d7a5e8f0f7c2a25dd85dd37cf24db8d"
+  },
+  {
+    "id": 678,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "73b6732eb641463e835eb80b5a2ab8a0bc50a83b0ef358dc35c0222a195dec0b",
+    "calls": 6,
+    "tokens": 271750,
+    "cost": 0.0071156760000000005,
+    "cutoffs": 0,
+    "seconds": 39.682178812567145,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_invalid_format",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 379,
+    "har": "8a64328cdf8f1ae718110e7e08d336b6305963a3100a82fcad351809d36bb14e"
+  },
+  {
+    "id": 689,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "d3882fc085d1c87adb60e80d9c279b6b0ba956ddbbbf5f3e27e6674b1f85bef1",
+    "calls": 3,
+    "tokens": 18255,
+    "cost": 0.00081798,
+    "cutoffs": 0,
+    "seconds": 15.31858608033508,
+    "actions": 3,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_invalid_format",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 443,
+    "har": "0c1a721830443dcb1a16adc52087495f7faaa1a6738747ede00229eb6a3b175e"
+  },
+  {
+    "id": 704,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "d0dec887d76ec9484d880427b1c36a0222d02b70c30d81c85065c9ee71fd3643",
+    "calls": 7,
+    "tokens": 57869,
+    "cost": 0.002163504,
+    "cutoffs": 0,
+    "seconds": 27.9453836819157,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 440,
+    "har": "87f9d623697e43679fad8d4f1c1576dde39a8445ae19a5dcb83bf6d9c6ec2aff"
+  },
+  {
+    "id": 706,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "f78ace57b2b9efc6350b761edb60d924f8a30a8ab4475ced31177a3e5386961c",
+    "calls": 6,
+    "tokens": 47152,
+    "cost": 0.00285288,
+    "cutoffs": 0,
+    "seconds": 27.694590291008353,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 443,
+    "har": "877ff6f4c25d2c675f4e7a57613335ac54ba5b2522b5f82352582fe734163640"
+  },
+  {
+    "id": 710,
+    "policy": "reviewkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "c076acc92a6aaf06e4650b7fc1b839782cff628c0603ffebf351a083abf93399",
+    "calls": 6,
+    "tokens": 44353,
+    "cost": 0.0014972639999999999,
+    "cutoffs": 0,
+    "seconds": 26.954101036768407,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 453,
+    "har": "ce2661c0448ce22e9d2d8c615575e11e63e072cede5b47e973518ed4bb228b06"
+  },
+  {
+    "id": 718,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "d88528d4255b46a4f3bf6f55da355bddf04c4aea91423e0fa581128863c8d797",
+    "calls": 12,
+    "tokens": 249886,
+    "cost": 0.011519076,
+    "cutoffs": 0,
+    "seconds": 17.143624893040396,
+    "actions": 12,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 113,
+    "har": "5887182a33f994fd29e9e610508b43271f1bad686a6b8c5bf4b78db72de6aa48"
+  },
+  {
+    "id": 723,
+    "policy": "reviewkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "e54de08feedb88dc99b8bd83f74ca81b04c3d9bf1bb19f5a0fdc0b6534899cb0",
+    "calls": 9,
+    "tokens": 83072,
+    "cost": 0.003653556,
+    "cutoffs": 0,
+    "seconds": 14.917009771801531,
+    "actions": 9,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 149,
+    "har": "4e4c03cd2875de9e93b129e80d4bdf328d6b8def3d4a9843358a200577340e0d"
+  },
+  {
+    "id": 793,
+    "policy": "reviewkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "actions",
+    "sha256": "408d9954fcd21ef6663b77059a2c0dbe63f9036d3611860d1026d6b1ad0eae75",
+    "calls": 24,
+    "tokens": 861892,
+    "cost": 0.05689524,
+    "cutoffs": 0,
+    "seconds": 137.4078242360265,
+    "actions": 24,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 2272,
+    "har": "ba3e4c9ebed73e4143d9300d0b89b9582be76160d0ce5c3bc11ac0114c519c40"
+  },
+  {
+    "id": 1,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "a8c6ab32195dc267b1dd1810e148e7a2a207b044e12fdf3e844ef1420f0a0ed5",
+    "calls": 13,
+    "tokens": 534905,
+    "cost": 0.032207412,
+    "cutoffs": 0,
+    "seconds": 93.1990473093465,
+    "actions": 13,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.status_mismatch",
+              "failure"
+            ],
+            [
+              "retrieved_data_missing_or_null",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1268,
+    "har": "1b02694f1a76e44d756222f89d5c1c1a7885081e095b0f5a3eb0df6dc3d89ced"
+  },
+  {
+    "id": 27,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "89db9a36141d76e2ce3d3b3ff6ce78e0081322f7c49dc2c3a08bf25f8dee2f83",
+    "calls": 7,
+    "tokens": 99377,
+    "cost": 0.00219018,
+    "cutoffs": 0,
+    "seconds": 10.691651957982685,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 130,
+    "har": "04e96d559e7a78e84dd7d66c2c9dba301f505fa4bf57e1e5f2a852ecd736a828"
+  },
+  {
+    "id": 107,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "65246b7b932d76193f448e62324a8546f498f663e410a921d0419af725df19c3",
+    "calls": 18,
+    "tokens": 1746295,
+    "cost": 0.09544302,
+    "cutoffs": 0,
+    "seconds": 94.85912174696568,
+    "actions": 18,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 383,
+    "har": "86b8328f7ea9dd35be3149af810e96900558fc2571b43974a822f16dfa33ee20"
+  },
+  {
+    "id": 121,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "493ca65dfcf38a9410040e87b14404a7652378824d46b967221f75b025d11bd1",
+    "calls": 15,
+    "tokens": 871863,
+    "cost": 0.043950420000000004,
+    "cutoffs": 0,
+    "seconds": 106.79993610503152,
+    "actions": 15,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1993,
+    "har": "d3e86f6d371ec525b9a295527f1854ea7a3cda912975137e78cee43ff96d0cad"
+  },
+  {
+    "id": 144,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "a0ecd42d5831cad6cd0d0d2701f1ea96b5c3222f78f7f86d8bba3d9365b55ac6",
+    "calls": 7,
+    "tokens": 108570,
+    "cost": 0.002715768,
+    "cutoffs": 0,
+    "seconds": 29.43418295000447,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.status_mismatch",
+              "failure"
+            ],
+            [
+              "retrieved_data_missing_or_null",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1397,
+    "har": "a11335d57f1e66f884762eb73a8a7a2429a81aedb8eb9bcbb72ad316e04bfef6"
+  },
+  {
+    "id": 158,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "c17b55f834b3911530dafa1ddb4564b5583ae3034c19bd595e839f7744cd142d",
+    "calls": 15,
+    "tokens": 286349,
+    "cost": 0.014155019999999999,
+    "cutoffs": 0,
+    "seconds": 38.10428229399258,
+    "actions": 15,
+    "invalid": 1,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.task_type_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1599,
+    "har": "17dad29300bb046eb89c97d77ca018c96c2e271d0ebb7104d266a69114379070"
+  },
+  {
+    "id": 189,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "a0afa2b946e4b854887b9c4b2e4b219d42d4d66835508bb6acf8b25534bacb38",
+    "calls": 4,
+    "tokens": 33935,
+    "cost": 0.000965148,
+    "cutoffs": 0,
+    "seconds": 19.44908046000637,
+    "actions": 4,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 866,
+    "har": "c15934dd246c9585dc387d8e5d763c3d5a200dd057e2630dc9bfbd152fcf646f"
+  },
+  {
+    "id": 201,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "bd4cabfd65cce288b88ad2e75a28f535045d7bf2cb98654532ac33a44c3fee86",
+    "calls": 12,
+    "tokens": 1222730,
+    "cost": 0.061867488,
+    "cutoffs": 0,
+    "seconds": 78.86205754801631,
+    "actions": 12,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 380,
+    "har": "8d20d73bda94e4ba835e03738f70330b65022122dd9633580f7c9deedcceb68e"
+  },
+  {
+    "id": 242,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "f461382d0aa003174d976b9cdabd162d026c982977b23fd7ca8ed138c70cfb1a",
+    "calls": 5,
+    "tokens": 62675,
+    "cost": 0.003397152,
+    "cutoffs": 0,
+    "seconds": 23.18288980302168,
+    "actions": 5,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.task_type_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 940,
+    "har": "fef9294ff4c919aa01378126b2eedec4f067ef53e13babe417d31fc15846a52c"
+  },
+  {
+    "id": 278,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "bedacdcfbc2535baefb555082dd9dd3485e06e6e814f6f1829018d192eb60310",
+    "calls": 3,
+    "tokens": 26800,
+    "cost": 0.000920496,
+    "cutoffs": 0,
+    "seconds": 16.29674129805062,
+    "actions": 3,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 267,
+    "har": "aed8bfc76b1de5dd3907ae1d840a33a3d4602098a5e0201b197ae8e58bea3baf"
+  },
+  {
+    "id": 354,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "1864efcc2ed25bab783ae6f41232dfc2c90b364384e49f176b16204396f28b82",
+    "calls": 10,
+    "tokens": 199120,
+    "cost": 0.008697744,
+    "cutoffs": 0,
+    "seconds": 28.374396957922727,
+    "actions": 10,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1214,
+    "har": "066f3590622400f8a808f47045aacaffd79269bad16ddc7c7c68ea8b0f8c3096"
+  },
+  {
+    "id": 376,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "f6c9f3dd4e59a788aac94a9fe4f54402328fcd5d6f06fe7dc0ba890af810f909",
+    "calls": 7,
+    "tokens": 99553,
+    "cost": 0.003273828,
+    "cutoffs": 0,
+    "seconds": 21.78246462601237,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 848,
+    "har": "de7031a715d655787e26743783717fa839903aaed60c67a687fa59dc817b6785"
+  },
+  {
+    "id": 403,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "d7fbc54ac58bedd33f7a21cd1024f301672d1f5a4407872bce7442f98ce9d03c",
+    "calls": 6,
+    "tokens": 49916,
+    "cost": 0.001226268,
+    "cutoffs": 0,
+    "seconds": 10.776574624003842,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 86,
+    "har": "e284ecd778c011a272e8aecec5432d00d532c7f0f7d4b660a9aa619a78a0b341"
+  },
+  {
+    "id": 404,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "0eaecd1173f9e25638abb5fdf68dcf5be6f58644ac23a3f952ef6999b404c263",
+    "calls": 7,
+    "tokens": 82487,
+    "cost": 0.003968196,
+    "cutoffs": 0,
+    "seconds": 10.354801303939894,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 89,
+    "har": "1df4ce865103fa84f79777df8044a1877601e3c9d93afa8f96af2ca16f7b5527"
+  },
+  {
+    "id": 423,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "d89a7d48e86651f809e9808df6b05435d6c1442716a4897d364f755f5d2786b5",
+    "calls": 8,
+    "tokens": 414532,
+    "cost": 0.014910204,
+    "cutoffs": 0,
+    "seconds": 70.93129159510136,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1158,
+    "har": "6b5a40480f615862742f2f0d1ed733d87a2499261c9e6142c4cc953c1255ad6e"
+  },
+  {
+    "id": 465,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "a4114c0ca95d5623822a68f27b895df96a447e233e93892a8233bdfe8b0b4f07",
+    "calls": 8,
+    "tokens": 150151,
+    "cost": 0.005055456,
+    "cutoffs": 0,
+    "seconds": 24.569834915921092,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1177,
+    "har": "b101711e32480e33dc4d1e3d22a6c1f0ceae0759e9687416508d35d90af7c515"
+  },
+  {
+    "id": 500,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "6a22d0857cc00f32def6314f37da3e36e2db18ca2809dc39b20bdb416941ba7b",
+    "calls": 12,
+    "tokens": 288901,
+    "cost": 0.013623683999999999,
+    "cutoffs": 0,
+    "seconds": 52.55802688328549,
+    "actions": 12,
+    "invalid": 1,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1067,
+    "har": "13db3c86d0cacdf2d597f84c76f30faf7e03c4f31c5e41292c91c5ffcd0fbdcc"
+  },
+  {
+    "id": 503,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "b47468d040e98a71b5cb7e9a1def16c09c138599b93b4b79b1c095d2c3eb538c",
+    "calls": 13,
+    "tokens": 707960,
+    "cost": 0.03478938,
+    "cutoffs": 0,
+    "seconds": 81.46272168203723,
+    "actions": 13,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1884,
+    "har": "7fc73eedf7cc0fed5dc3d880853581506a868048c1988a732e8ee91ad78a4a41"
+  },
+  {
+    "id": 517,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "113cd8f777170907ee314a8ebdb77f05f2d8ac2a09f8e46e5457a892245359a3",
+    "calls": 9,
+    "tokens": 84339,
+    "cost": 0.003804432,
+    "cutoffs": 0,
+    "seconds": 22.197545011527836,
+    "actions": 9,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1604,
+    "har": "d6ffbebeb669a02372cad55d739e50cc3bfaa429ab52f1c5f6cb4346da54625c"
+  },
+  {
+    "id": 548,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "0196abed59fd9d3b679b2e832b5ef61ca2713ae088fe9d46084997a998b4d58d",
+    "calls": 21,
+    "tokens": 1329138,
+    "cost": 0.07239906,
+    "cutoffs": 0,
+    "seconds": 94.28303800709546,
+    "actions": 21,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.status_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1859,
+    "har": "e893fa89b2ed6f6afd53e0d6fe4e0831559eeab0d3be79aa0dff215a82e5a725"
+  },
+  {
+    "id": 583,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "95c7d8d9b3c0930f7ad44c9d0ebc8fb85f79a6df1d7b70d76399b76a2c8bf4ea",
+    "calls": 7,
+    "tokens": 36849,
+    "cost": 0.001344144,
+    "cutoffs": 0,
+    "seconds": 11.613308868021704,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 68,
+    "har": "a9aa3b77344ce9efcf45b6f16d04986bac1c2a72bea64678cb530e85fea29434"
+  },
+  {
+    "id": 599,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "cfffe367fe029d712d4cc6316c24ce30a1a0f25e0a67ef337b03dcd9c1c65c9d",
+    "calls": 6,
+    "tokens": 72229,
+    "cost": 0.002206164,
+    "cutoffs": 0,
+    "seconds": 10.065956032834947,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 111,
+    "har": "647524746b361e7bb55b4bf2c4ec5aedbe952ca7b52cc3e74256bdda3900afa4"
+  },
+  {
+    "id": 613,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "baf2789f893967b5c2bc547380c7d09e609b9edc65e96e2a460f3bf5322452ea",
+    "calls": 10,
+    "tokens": 85290,
+    "cost": 0.004790088,
+    "cutoffs": 0,
+    "seconds": 15.929299716139212,
+    "actions": 10,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 95,
+    "har": "926d4eceb8ef5b1cdc9809b268ff9768d12dad22d965f5b9aaf8a4adc18f9856"
+  },
+  {
+    "id": 619,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "d70652ceffb645644917bb4784ae3186b5e7352cb54396d5fe083558bfb40366",
+    "calls": 24,
+    "tokens": 1516499,
+    "cost": 0.090306744,
+    "cutoffs": 0,
+    "seconds": 95.28639396512881,
+    "actions": 24,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 365,
+    "har": "70f34b46db6f4554cb272584a74ae633e9461773451fb840d4831bfaa34ae165"
+  },
+  {
+    "id": 627,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "625c6b267858cd57de738376c526242b207309cd228c1b35e4fc06e70d1f1835",
+    "calls": 9,
+    "tokens": 81482,
+    "cost": 0.003131028,
+    "cutoffs": 0,
+    "seconds": 13.62990484200418,
+    "actions": 9,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 92,
+    "har": "f74dd4fb5af5f2e4d55bbe88eb40566f51ca9694517fc563bf3c287de6e56595"
+  },
+  {
+    "id": 637,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "751935e4eab36a8c7cd3aa568985491c63ffaacb5d0feefb32a7917029f3168c",
+    "calls": 10,
+    "tokens": 112118,
+    "cost": 0.004696968,
+    "cutoffs": 0,
+    "seconds": 13.180497393012047,
+    "actions": 10,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 113,
+    "har": "bb1b2d03e2f1685d9dfd7045c82cf703596c50b55486ce768f7251089de74c02"
+  },
+  {
+    "id": 650,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "d2d869ee60bc322483284861fac709c0a8e2b8d5c9d18163344e36e03e43e251",
+    "calls": 3,
+    "tokens": 101033,
+    "cost": 0.004995492000000001,
+    "cutoffs": 0,
+    "seconds": 11.302800724981353,
+    "actions": 3,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 48,
+    "har": "fee7d7b884373a30fb6b715ad692550488362667531a50eff2b55645b686aa17"
+  },
+  {
+    "id": 655,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "54b6e7a214a31bed7b5ac70ce42bca68716f2932d3b90e40df9aea2ea516221e",
+    "calls": 5,
+    "tokens": 44510,
+    "cost": 0.001372656,
+    "cutoffs": 0,
+    "seconds": 17.69356697006151,
+    "actions": 5,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 856,
+    "har": "c84d135669f74c7d178066a4badfad2ca962880e51a9edaffa95b3c75e719526"
+  },
+  {
+    "id": 678,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "f79da70f48a34a2af306369e05c408ed6bdad381b4f6e05fec6608695b7c3728",
+    "calls": 8,
+    "tokens": 554927,
+    "cost": 0.018503364,
+    "cutoffs": 0,
+    "seconds": 62.18235162971541,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 381,
+    "har": "bb8dc85ddd71c8c476e6798e72b0bc889717fee3ef9efdcba355a6b66d4f0fcd"
+  },
+  {
+    "id": 689,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "cd3de057a2dff4b38b952579e8fac9bf1aa78d26e42a76fa2a83d3dbf80278ec",
+    "calls": 3,
+    "tokens": 18145,
+    "cost": 0.000533424,
+    "cutoffs": 0,
+    "seconds": 15.667926708236337,
+    "actions": 3,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_invalid_format",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 443,
+    "har": "aeb021f7b9d163241bd45c028b85e45a2c48702986553a8c48c45e300e491d38"
+  },
+  {
+    "id": 704,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "7d85e71dcb619eabdbcd63161417d5862522bfe87c8b7a283862dc4036651deb",
+    "calls": 7,
+    "tokens": 59115,
+    "cost": 0.00199158,
+    "cutoffs": 0,
+    "seconds": 33.81422613601899,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 454,
+    "har": "9d5d768e82f65efe2fcd090a5094d66305503c10cb609948f865a8186ea9359a"
+  },
+  {
+    "id": 706,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "f1150307673b37be1de642db4aa2a05c21ad22a70ca8d31edcca332aeb06000e",
+    "calls": 7,
+    "tokens": 57254,
+    "cost": 0.002215332,
+    "cutoffs": 0,
+    "seconds": 30.005494124256074,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 454,
+    "har": "e3b89ffafb238808aea61beac50eefc987b7cd651905654f357acc7cbd2c752b"
+  },
+  {
+    "id": 710,
+    "policy": "sitekeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "f33d63bbda8e12cc3ecb56f20ea21f2163fddc0167a7bcf0c708e59d5ac0b596",
+    "calls": 6,
+    "tokens": 45341,
+    "cost": 0.001594344,
+    "cutoffs": 0,
+    "seconds": 21.23502905596979,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 472,
+    "har": "249f4ce70432cc472e60d963481d17d0b04fd6f70778ef14a39343455ce3c51b"
+  },
+  {
+    "id": 718,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "2a5af45cda387724fd49393b2ba01b4ee0428dc381813444a3c5b4d5987deef7",
+    "calls": 12,
+    "tokens": 252154,
+    "cost": 0.01176252,
+    "cutoffs": 0,
+    "seconds": 17.62993150501279,
+    "actions": 12,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 113,
+    "har": "9d0d7804b554b9cb7eef4a3418f87a555424e8c10a7a0d45fceb74c0fcc313f5"
+  },
+  {
+    "id": 723,
+    "policy": "sitekeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "4798f72502687b0dc3946dc2f707cf13762dc86b2aa203b53125220aa4bd60b7",
+    "calls": 6,
+    "tokens": 44279,
+    "cost": 0.00203208,
+    "cutoffs": 0,
+    "seconds": 14.387530950945802,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response.task_type_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 107,
+    "har": "4e45a32ab94d1961acbb3e0ad2d63a44c4ab78d3e7051d40d8bf94738d577b13"
+  },
+  {
+    "id": 793,
+    "policy": "sitekeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "e651a4fdd4dacf1f061702a1fba0635a812f3be2592fbb1f238d33553427dcd8",
+    "calls": 24,
+    "tokens": 1072923,
+    "cost": 0.068533404,
+    "cutoffs": 0,
+    "seconds": 148.1092450210126,
+    "actions": 24,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "error",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "error",
+          "score": 0.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 4270,
+    "har": "2911b191e41781795c5f72f6d3176a9146b854e163f7d3bad4d4e11427e4001d"
+  },
+  {
+    "id": 1,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "5dbbebb4f7f2fbd28fbe64626efe00a80d81bbde9bd10decd28d239f2f2753eb",
+    "calls": 23,
+    "tokens": 394129,
+    "cost": 0.009737616000000001,
+    "cutoffs": 0,
+    "seconds": 113.29431519203354,
+    "actions": 24,
+    "invalid": 3,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1705,
+    "har": "b14c9dda547171827f8db49e8b2dc479ba99d1e564bc4c97a40c3527666fef38"
+  },
+  {
+    "id": 27,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "314647b0c8e126a0abede309b50d090f4b6efa75e5890e89d8aea92e8f2a2f93",
+    "calls": 12,
+    "tokens": 109571,
+    "cost": 0.002551536,
+    "cutoffs": 0,
+    "seconds": 16.54793040000368,
+    "actions": 8,
+    "invalid": 1,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 130,
+    "har": "b4024034411bb1dd63c0102bbcefc4be20cf46c7f3d0e1c819f76499316b3950"
+  },
+  {
+    "id": 107,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "8b03c68e75e4435c761baa0875c2829a722b20f2bc39bc5711ead979712511c0",
+    "calls": 8,
+    "tokens": 42386,
+    "cost": 0.002378184,
+    "cutoffs": 0,
+    "seconds": 32.073530044872314,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 444,
+    "har": "e66e8942ced1514bf9a96ba2e0d3a2b2b9157a2f1c5bbcad1698eed93b0ab290"
+  },
+  {
+    "id": 121,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "LimitsExceeded",
+    "sha256": "ce99677a2d7890392a8a54a6a8960cf29ece5ea77a98d2ed6b5e312d50ade5c2",
+    "calls": 32,
+    "tokens": 1042897,
+    "cost": 0.021165468,
+    "cutoffs": 0,
+    "seconds": 118.13816645904444,
+    "actions": 24,
+    "invalid": 3,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1666,
+    "har": "ea06b55419798cfe3624fd8233583e431b4126b61b76e0eab72c03eda4274dbd"
+  },
+  {
+    "id": 144,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "6ce8c29feeef673f4ccafe1ecb04848b448be424120fc86a98fd5fae22fe32ef",
+    "calls": 10,
+    "tokens": 137717,
+    "cost": 0.003231108,
+    "cutoffs": 0,
+    "seconds": 44.29444361291826,
+    "actions": 9,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1846,
+    "har": "758429e31d6d8d25aa819483f0f4114827440625f49051e94bcab822fe0aa2b3"
+  },
+  {
+    "id": 158,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "6a4d58a0ae459a5ab1eefb95c071f635afb4e98f5b400a3e0c387b80fdc954c0",
+    "calls": 20,
+    "tokens": 292964,
+    "cost": 0.0059396399999999995,
+    "cutoffs": 0,
+    "seconds": 57.38299422059208,
+    "actions": 17,
+    "invalid": 4,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 2604,
+    "har": "e0a8ce085493da1087fa29be8204b26a2a9b6e04343646d4050af61bf1d2e2b9"
+  },
+  {
+    "id": 189,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "17823ef8d22d80f12e52b5e5711202be4b34d641d3ddb6f0b8cd20e034cc5586",
+    "calls": 5,
+    "tokens": 34960,
+    "cost": 0.001224276,
+    "cutoffs": 0,
+    "seconds": 20.600367025006562,
+    "actions": 2,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 596,
+    "har": "77c4875fbfe2156c42e1313ac13a085a6987a2d93ed6c0bddff5f11ccaf3e316"
+  },
+  {
+    "id": 201,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "LimitsExceeded",
+    "sha256": "e3029044a60da9df249ff5048b5aae5e3d56a50a88bb7e786f662adf2f2f7913",
+    "calls": 32,
+    "tokens": 565690,
+    "cost": 0.013233696,
+    "cutoffs": 0,
+    "seconds": 150.5814608130604,
+    "actions": 24,
+    "invalid": 13,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 381,
+    "har": "ecf453fe489af1bc2b253414a7813a6e962d1575ad6b3cab64b8ec33dadfd824"
+  },
+  {
+    "id": 242,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "5cb986f6d5d9f2ef94b0aafc8a09449f8cadf1909f8b4b41aef0581d2883b0e1",
+    "calls": 8,
+    "tokens": 107577,
+    "cost": 0.004805472,
+    "cutoffs": 0,
+    "seconds": 28.69513987301616,
+    "actions": 4,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 788,
+    "har": "3dc0d96228cc90e26231a10170d9d7375ac004b7b0a91eb051782cbef44b1618"
+  },
+  {
+    "id": 278,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "3168098a9d4273b953e200c138c1c24bbf2d6026ec565dde79ae3b66931f9432",
+    "calls": 4,
+    "tokens": 42112,
+    "cost": 0.002202972,
+    "cutoffs": 0,
+    "seconds": 23.298093812540174,
+    "actions": 3,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_keys_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 364,
+    "har": "79e079b553555523029d89df99aa9f7766613712f1da77be61e65904bfd4ccbe"
+  },
+  {
+    "id": 354,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "3f1a4093c56801bcc054b0fbaedc9b89f134d487e7d30af5c97bc7a76ff47762",
+    "calls": 17,
+    "tokens": 209201,
+    "cost": 0.004735584,
+    "cutoffs": 0,
+    "seconds": 41.59821875503985,
+    "actions": 9,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 745,
+    "har": "468743c41d588de7d54434f3fd42f31eb76d1d06bac8fffed3a59597202dd36c"
+  },
+  {
+    "id": 376,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "5dad790ccaa8b775d46f8649a4abe3e393127e896a7611a1acd9bd14d3184674",
+    "calls": 7,
+    "tokens": 72972,
+    "cost": 0.002153652,
+    "cutoffs": 0,
+    "seconds": 26.640590941999108,
+    "actions": 4,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 724,
+    "har": "eb2ee8097645b3644b0dfe4d5a6a8a42722bc23dd93f9bcadfc15a925bd7745b"
+  },
+  {
+    "id": 403,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "e082f3f942a96898b3cb7b15c7aa0c73f9bca7291bd0a94b55e359ef3f3d47f4",
+    "calls": 7,
+    "tokens": 34989,
+    "cost": 0.0015732,
+    "cutoffs": 0,
+    "seconds": 13.266142665001098,
+    "actions": 6,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 87,
+    "har": "8d7674fdaa7f7081958cd0d72ef5dd2977e89cefaf7bebdef5f228be0c9309bf"
+  },
+  {
+    "id": 404,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "a9d2789f94897f43a4119283592195192434a99a6132f79045ce940d83d7c97d",
+    "calls": 6,
+    "tokens": 64078,
+    "cost": 0.00234558,
+    "cutoffs": 0,
+    "seconds": 14.735530604957603,
+    "actions": 5,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 87,
+    "har": "423d9eed7db75551c9ca1eb9f16bb83ae6045e5e2018fabbc0cda65bfe6c7558"
+  },
+  {
+    "id": 423,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "LimitsExceeded",
+    "sha256": "b0fb17abf0f34308667d32ad65db87f4756712af04fef01fafc4ad6cd33d51ac",
+    "calls": 32,
+    "tokens": 693647,
+    "cost": 0.0135636,
+    "cutoffs": 0,
+    "seconds": 303.29588680993766,
+    "actions": 24,
+    "invalid": 8,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1973,
+    "har": "b9e8a2d8dc25898088b814625deef05bc5e8051cc04818caf260b5a0d78f5b14"
+  },
+  {
+    "id": 465,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "e1b905e4ddb3c096b48102a0f4601713870d1340e0b022836d83d56a6b6f9569",
+    "calls": 9,
+    "tokens": 160740,
+    "cost": 0.002621796,
+    "cutoffs": 0,
+    "seconds": 33.89250884111971,
+    "actions": 8,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1315,
+    "har": "8d24c0febdad67262f45f71ceab6cfcc06fccb506d067701e5ecb3ae98992fd2"
+  },
+  {
+    "id": 500,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "df19a68cdaa94ea0abe43ecc865fdefa18d8ee5340da00d2ee854a7351f336f4",
+    "calls": 16,
+    "tokens": 205241,
+    "cost": 0.007078500000000001,
+    "cutoffs": 0,
+    "seconds": 59.0517778841313,
+    "actions": 12,
+    "invalid": 3,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 865,
+    "har": "3a2a346b7ef2ba4f7ae221e831590f0f719a976e20fce42fcf97dedd790f3478"
+  },
+  {
+    "id": 503,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "4a28c7b4d30234c1a55937e2fbcbcd0930d8073c769624145e9f46b16a71d089",
+    "calls": 19,
+    "tokens": 313891,
+    "cost": 0.007472436,
+    "cutoffs": 0,
+    "seconds": 134.51802613504697,
+    "actions": 16,
+    "invalid": 2,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 3262,
+    "har": "7ae2000c6f08dc90b5ed258bbd0f01e2570844f233da374f0348e13256ac6da7"
+  },
+  {
+    "id": 517,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "33fd605ab90ff71a32b00d67b6e08bf579dd5ede711ba707470903fda28e994a",
+    "calls": 5,
+    "tokens": 24836,
+    "cost": 0.00129264,
+    "cutoffs": 0,
+    "seconds": 18.70226880995324,
+    "actions": 4,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1121,
+    "har": "cdddf93b4e648c25ceb3b8b566368994eb15157e039a77e5218ef4623b1c45dc"
+  },
+  {
+    "id": 548,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "LimitsExceeded",
+    "sha256": "5a6b6e67fcf7fcd4f212a18ca83dd2f82acf8eb827fd9c866e1931ff53c91f94",
+    "calls": 32,
+    "tokens": 761968,
+    "cost": 0.016042704,
+    "cutoffs": 0,
+    "seconds": 112.24201089603594,
+    "actions": 19,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 2128,
+    "har": "cb2437565d5ad6fe0e66f5454c36bb49ce0a02326b0bb1552f124ddc915a0f47"
+  },
+  {
+    "id": 583,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "ab6dcd168411499748cff0188516fdd6270783db371f07362bc0996e7c3a7312",
+    "calls": 9,
+    "tokens": 28680,
+    "cost": 0.001387752,
+    "cutoffs": 0,
+    "seconds": 17.41493022115901,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 68,
+    "har": "69349179751c68e17762766f3cb4e926d7b2d2f467d9712bea907e5cc2730519"
+  },
+  {
+    "id": 599,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "3333fdf728213edf0920db74c0678bd26418b531353c5ea8a2c2778adba32842",
+    "calls": 10,
+    "tokens": 115076,
+    "cost": 0.0030141,
+    "cutoffs": 0,
+    "seconds": 19.444196729920805,
+    "actions": 11,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 175,
+    "har": "999ec0d05be6d5c3e394850ed732b0c93f8e8a0480c28e290e754b9ca649076c"
+  },
+  {
+    "id": 613,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "46061e0e631fa09a45fefad378ba0fa382dfead1ab4eccb98419c8f78938655b",
+    "calls": 8,
+    "tokens": 57507,
+    "cost": 0.00262116,
+    "cutoffs": 0,
+    "seconds": 16.03424273710698,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 116,
+    "har": "5a894841188d6f3a26298116a58af2c0477554aafba1a62578d9305f2122d6f5"
+  },
+  {
+    "id": 619,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "LimitsExceeded",
+    "sha256": "b93da006ffe4ddd32fd10057e466127251f01849e33ca165cc18e8e74e501bb3",
+    "calls": 32,
+    "tokens": 628386,
+    "cost": 0.01739478,
+    "cutoffs": 0,
+    "seconds": 85.36918357596733,
+    "actions": 23,
+    "invalid": 1,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 477,
+    "har": "4e6739b0293a44b581263b65b63ee956fd38b3ba1689bde2f67bd695362e3683"
+  },
+  {
+    "id": 627,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "f395445de8b3d641d5ed405627ead25beb42dc108587da3a42f951af10b59452",
+    "calls": 10,
+    "tokens": 78594,
+    "cost": 0.002895492,
+    "cutoffs": 0,
+    "seconds": 20.182030080992263,
+    "actions": 9,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 92,
+    "har": "83d605fce7129bdd736f08755d255d05ae8da48631862c5b11476b86e648c62c"
+  },
+  {
+    "id": 637,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "b4739b8a0784eb8068f2abdf246c30168331f1aa79f9f99b0ed2bddbcee901b1",
+    "calls": 10,
+    "tokens": 73504,
+    "cost": 0.002655828,
+    "cutoffs": 0,
+    "seconds": 25.148303625173867,
+    "actions": 12,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 155,
+    "har": "b4bf331bb07382d931a109441d2e149e7b845a833a53dcf9c1758ac70aa234ad"
+  },
+  {
+    "id": 650,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "00e199ba81f5aebb9e8313527e7e9b6b3e736f4f56c6bdd615fd3befd5512915",
+    "calls": 4,
+    "tokens": 89766,
+    "cost": 0.003054492,
+    "cutoffs": 0,
+    "seconds": 14.240646698512137,
+    "actions": 2,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 48,
+    "har": "e8a49dcb1c7ae379d4d55ed5e1b935773351209ccb0b63cc510b6ec12f7190f3"
+  },
+  {
+    "id": 655,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "b38d55d12ed557a3d4921a8fc19dcc2ee7571c5ae07b024f65287ff3e8353ba5",
+    "calls": 7,
+    "tokens": 59236,
+    "cost": 0.001943904,
+    "cutoffs": 0,
+    "seconds": 22.57613997696899,
+    "actions": 5,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 1075,
+    "har": "1c2c4879c62d0e630219b8c397c297a824268aaa9176b09d12d8eb89b93e22df"
+  },
+  {
+    "id": 678,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "eb16f21c778f99ec4ee84cc76a382d99fdea162d473c55de4e131fd671435d73",
+    "calls": 23,
+    "tokens": 412210,
+    "cost": 0.012058272,
+    "cutoffs": 0,
+    "seconds": 92.62036992900539,
+    "actions": 24,
+    "invalid": 5,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 385,
+    "har": "e4d60aa2d9899ace4ff45e3c8969ab0db3107b66b9041a6d09b4a402eea8b3a7"
+  },
+  {
+    "id": 689,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "89f07391d745e9b06475dbda4aaadb1a5c1b8e5daa0c34d70218af049128f21b",
+    "calls": 3,
+    "tokens": 17244,
+    "cost": 0.000879084,
+    "cutoffs": 0,
+    "seconds": 20.164474170014728,
+    "actions": 2,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 443,
+    "har": "acc7d840be35676bcaa2cde1f1a898f21b14f41bc4c1ba9aa3678bcd4c033ec2"
+  },
+  {
+    "id": 704,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "a40a61383c8466be1e7904231e97120c3a8f13004bacc1832c5beb99d494ad40",
+    "calls": 8,
+    "tokens": 55528,
+    "cost": 0.002218272,
+    "cutoffs": 0,
+    "seconds": 28.427703957015183,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": true,
+      "status": "success",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 457,
+    "har": "32d7d37bde7fe77107cda8282ddd0adb2f066187fd5e2bd15aa47e3adc08a49f"
+  },
+  {
+    "id": 706,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "4ad7b2c95b3f6d10f603016d8f02772293a199398335959d37290d5d1424b398",
+    "calls": 7,
+    "tokens": 48181,
+    "cost": 0.002395128,
+    "cutoffs": 0,
+    "seconds": 39.4571149200201,
+    "actions": 7,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "missing_navigation_event",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 577,
+    "har": "f56aeee26dfd98b14125ea218364f6ae6515c8e514d0ce5d3e0ffcc53510f634"
+  },
+  {
+    "id": 710,
+    "policy": "upstreamkeep",
+    "site": "shopping_admin",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "1b6e649b24addf404892b030964d4e128c4565f513dfa80b5b844702f0fc442c",
+    "calls": 6,
+    "tokens": 36231,
+    "cost": 0.00185742,
+    "cutoffs": 0,
+    "seconds": 34.29696151474491,
+    "actions": 5,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 443,
+    "har": "3bd8457b1dce6f4fb2c4af9f317cf5fabb5596224948206af4a23741440d3997"
+  },
+  {
+    "id": 718,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "5a1a4a3b824cc435f48d56d780f549feaea83b550c073ce7c3c0d6e995ee0143",
+    "calls": 7,
+    "tokens": 50377,
+    "cost": 0.002800452,
+    "cutoffs": 0,
+    "seconds": 20.535212899092585,
+    "actions": 9,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        },
+        {
+          "evaluator": "NetworkEventEvaluator",
+          "status": "success",
+          "score": 1.0,
+          "assertions": []
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 113,
+    "har": "520427c090625aa3b7a6f7ce25954ffd873cbe2f07632285f83631482fef157d"
+  },
+  {
+    "id": 723,
+    "policy": "upstreamkeep",
+    "site": "reddit",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "160fc233d6c6ab4926df4a6a1ae3c54486a501267fafe43ae105e1edbf203ae8",
+    "calls": 14,
+    "tokens": 129963,
+    "cost": 0.002947704,
+    "cutoffs": 0,
+    "seconds": 25.153392869979143,
+    "actions": 11,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 175,
+    "har": "2849f25b405d0703406df71751c17524f3a0b5f0a33502587f1265f523a9f1e6"
+  },
+  {
+    "id": 793,
+    "policy": "upstreamkeep",
+    "site": "shopping",
+    "batch": "avDev1",
+    "status": "done",
+    "sha256": "cf56909f1453bf77d0b54eb974c29643c8f98b2700f1b63cc1147fa6ea7e8b65",
+    "calls": 29,
+    "tokens": 824778,
+    "cost": 0.0169608,
+    "cutoffs": 0,
+    "seconds": 182.0675396589795,
+    "actions": 24,
+    "invalid": 0,
+    "revision": "ce171302dd0c5fc2fde7dac5eaa9edd3080af534bbaa3c7eb4eded068316171a",
+    "evaluator": "013456324de5faf5237c201d40ca115dd160d95ce2b6f8aa8c6df4ac71ca4f83",
+    "model": "Qwen/Qwen4-35B-A3B:deepinfra",
+    "chromium": "141.0.7390.37",
+    "verdict": {
+      "passed": false,
+      "status": "failure",
+      "checks": [
+        {
+          "evaluator": "AgentResponseEvaluator",
+          "status": "failure",
+          "score": 0.0,
+          "assertions": [
+            [
+              "agent_response_none_mismatch",
+              "failure"
+            ]
+          ]
+        }
+      ],
+      "version": "1.2.3",
+      "evaluator": "35c3385b1db4b3378657589f95f50defd4234bd36e5b93d44733fd561b01db4e",
+      "dataset": "d65275660814663375028e9017e1f929e3c38321041b125795e2713b52243d30"
+    },
+    "events": 2504,
+    "har": "6fb3946b42eca709e72155eca779b16f63c5aa4f7888d7fbb73b2787a2dea5e8"
+  }
+]
